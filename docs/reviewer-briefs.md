@@ -2847,6 +2847,2832 @@ Time: about 10 minutes per work to skim the introduction and quiz, so 4 to 5 hou
 - **Link:** https://wasiulbahar.com/ascent/#/path/social-policy
 - **Look first at:** I, Daniel Blake (sy3); Losing Ground (sy13); Reading current research (sy24).
 
+## Philosophy of mathematics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** philosophers and mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/philosophy-of-mathematics
+- **Look first at:** Is math discovered or invented? (hx4); The Emperor's New Mind (hx16); Where Mathematics Comes From (hx23); Reading current research (hx24).
+
+## Actuarial science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** actuaries from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/actuarial-science
+- **Look first at:** Reading current research (hz24).
+
+## Complex systems
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** complexity scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/complex-systems
+- **Look first at:** Self-organized criticality: An explanation of 1/f noise (ik11); A New Kind of Science (ik23); Reading current research (ik24).
+
+## Library and information science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** librarians and information scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/library-science
+- **Look first at:** Question-negotiation and information seeking in libraries (lf13); Reading current research (lf24).
+
+## Archives and records
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** archivists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/archival-science
+- **Look first at:** Reading current research (in24).
+
+## Knowledge management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** knowledge management scholars and practitioners from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/knowledge-management
+- **Look first at:** Reading current research (ka24).
+
+## Early childhood education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** early childhood educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/early-childhood-education
+- **Look first at:** Reading current research (io24).
+
+## Special and inclusive education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** teachers and disabled people's organisations from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/special-education
+- **Look first at:** Reading current research (ip24).
+
+## Instructional design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** instructional designers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/instructional-design
+- **Look first at:** Reading current research (iq24).
+
+## Educational technology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** educational technology researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/educational-technology
+- **Look first at:** Learning analytics: drivers, developments and challenges (it19); Reading current research (it24).
+
+## Internal medicine
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** physicians and medical educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/internal-medicine
+- **Look first at:** Evidence-Based Medicine: How to Practice and Teach EBM (ih12); Reading current research (ih24).
+
+## Family medicine and primary care
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** family doctors and primary care researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/family-medicine
+- **Look first at:** Reading current research (gk24).
+
+## Nuclear medicine
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** nuclear medicine physicians, technologists and physicists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/nuclear-medicine
+- **Look first at:** Reading current research (nc24).
+
+## Sexual and reproductive health
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sexual and reproductive health clinicians and public-health experts from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sexual-and-reproductive-health
+- **Look first at:** Reading current research (gn24).
+
+## Environmental health
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** environmental health practitioners and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/environmental-health
+- **Look first at:** Reading current research (go24).
+
+## Occupational health
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** occupational physicians, nurses and hygienists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/occupational-health
+- **Look first at:** Reading current research (oj24).
+
+## Health policy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** health policy researchers and practitioners from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/health-policy
+- **Look first at:** The World Health Report 2000: Health Systems: Improving Performance (hj2); Japan: Universal Health Care at 50 Years (hj16); Reading current research (hj24).
+
+## Health promotion
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** health promotion practitioners and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/health-promotion
+- **Look first at:** Health literacy as a public health goal (hk16); Reading current research (hk24).
+
+## Medical education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** medical educators and students from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/medical-education
+- **Look first at:** Reading current research (gp24).
+
+## Medical laboratory science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** medical laboratory scientists and pathologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/medical-laboratory-science
+- **Look first at:** Reading current research (gq24).
+
+## Atomic physics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** atomic physicists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/atomic-physics
+- **Look first at:** Reading current research (fo24).
+
+## Mathematical physics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematical physicists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/mathematical-physics
+- **Look first at:** Reading current research (fp24).
+
+## Solar physics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** solar physicists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/solar-physics
+- **Look first at:** Reading current research (fq24).
+
+## Galaxies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** astronomers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/galaxies
+- **Look first at:** Reading current research (gf24).
+
+## Observational astronomy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** astronomers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/observational-astronomy
+- **Look first at:** Reading current research (oi24).
+
+## Geophysics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** geophysicists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/geophysics
+- **Look first at:** Reading current research (gh24).
+
+## Geomorphology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** geomorphologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/geomorphology
+- **Look first at:** Reading current research (gi24).
+
+## Paleoclimatology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** paleoclimatologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/paleoclimatology
+- **Look first at:** Reading current research (fr24).
+
+## Photochemistry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** photochemists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/photochemistry
+- **Look first at:** Reading current research (ft24).
+
+## Computational chemistry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** computational chemists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/computational-chemistry
+- **Look first at:** Reading current research (fu24).
+
+## International business
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** international business teachers and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/international-business
+- **Look first at:** Toward a Theory of International New Ventures (jp15); Reading current research (jp24).
+
+## E-commerce
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** e-commerce teachers and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/e-commerce
+- **Look first at:** Platform Competition in Two-Sided Markets (jq6); Recommendation on Consumer Protection in E-commerce (jq19); Reading current research (jq24).
+
+## Brand management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** brand management teachers and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/brand-management
+- **Look first at:** On Brand (jr11); Reading current research (jr24).
+
+## Change management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** change management teachers and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/change-management
+- **Look first at:** Reinventing Organizations (js22); Reading current research (js24).
+
+## Corporate governance
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** governance scholars and company directors from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/corporate-governance
+- **Look first at:** Law and Finance (jt8); The Changing of the Boards: The Impact on Firm Valuation of Mandated Female Board Representation (jt12); Reading current research (jt24).
+
+## Islamic finance
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** Islamic finance scholars, practitioners and critics from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/islamic-finance
+- **Look first at:** Reading current research (jv24).
+
+## Microfinance
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** microfinance researchers and practitioners from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/microfinance
+- **Look first at:** Caught in Micro Debt (jw4); Reading current research (jw24).
+
+## Financial technology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** fintech researchers, regulators and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/fintech
+- **Look first at:** Reading current research (jx24).
+
+## Cyber law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** internet lawyers from more than one legal tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/cyber-law
+- **Look first at:** The Internet's Own Boy: The Story of Aaron Swartz (jy4); Law and Borders: The Rise of Law in Cyberspace (jy5); United Nations Convention against Cybercrime (jy12); Report of the Group of Governmental Experts on information and communications technologies (jy21); Reading current research (jy24).
+
+## Securities law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** securities lawyers from more than one legal tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/securities-law
+- **Look first at:** The SEC climate disclosure rule (kb23); Reading current research (kb24).
+
+## Water resources engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** water engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/water-resources-engineering
+- **Look first at:** Open-Channel Hydraulics (we5); Silenced Rivers: The Ecology and Politics of Large Dams (we14); Water Wars: Privatization, Pollution and Profit (we23); Reading current research (we24).
+
+## Coastal engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** coastal engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/coastal-engineering
+- **Look first at:** Reading current research (gr24).
+
+## Construction management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** construction managers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/construction-management
+- **Look first at:** FIDIC Conditions of Contract for Construction (the Red Book) (gu15); Global Construction Disputes Report (gu16); Reading current research (gu24).
+
+## Surveying and geomatics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** surveyors, geodesists and educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/surveying
+- **Look first at:** Reading current research (gv24).
+
+## Petroleum engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** petroleum engineers, energy transition researchers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/petroleum-engineering
+- **Look first at:** Reading current research (gw24).
+
+## Marine engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** marine engineers, naval architects and maritime educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/marine-engineering
+- **Look first at:** Reading current research (gx24).
+
+## Safety engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** safety engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/safety-engineering
+- **Look first at:** Reading current research (gy24).
+
+## Energy storage
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** energy storage engineers, electrochemists and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/energy-storage
+- **Look first at:** Reading current research (gz24).
+
+## Semiconductor engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** semiconductor engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/semiconductor-engineering
+- **Look first at:** Reading current research (hl24).
+
+## Industrial engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** industrial engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/industrial-engineering
+- **Look first at:** Reading current research (ii24).
+
+## Biomaterials
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** biomaterials scientists and clinicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/biomaterials
+- **Look first at:** Reading current research (hm24).
+
+## Composite materials
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** composites engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/composite-materials
+- **Look first at:** Reading current research (hp24).
+
+## Rocket propulsion
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** aerospace engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/rocket-propulsion
+- **Look first at:** Reading current research (rg24).
+
+## Satellite engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** spacecraft engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/satellite-engineering
+- **Look first at:** Reading current research (hq24).
+
+## Avionics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** avionics engineers and pilots from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/avionics
+- **Look first at:** Lawrence Sperry's gyroscopic stabiliser (ht5); Reading current research (ht24).
+
+## Process engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** process engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/process-engineering
+- **Look first at:** Reading current research (hu24).
+
+## Theoretical computer science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** theoretical computer scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/theoretical-computer-science
+- **Look first at:** An unsolvable problem of elementary number theory (td6); Classes of recursively enumerable sets and their decision problems (td8); Reading current research (td24).
+
+## Search engines and information retrieval
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** information retrieval researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/information-retrieval
+- **Look first at:** Reading current research (ij24).
+
+## Data engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** data engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/data-engineering
+- **Look first at:** Reading current research (hv24).
+
+## Scientific computing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** computational scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/scientific-computing
+- **Look first at:** Reading current research (hw24).
+
+## Reproductive biology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** reproductive biologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/reproductive-biology
+- **Look first at:** Reading current research (rf24).
+
+## Landscape ecology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** landscape ecologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/landscape-ecology
+- **Look first at:** Reading current research (le24).
+
+## Wetlands
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** wetland scientists from more than one country, including tropical countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/wetland-ecology
+- **Look first at:** Reading current research (wb24).
+
+## Invasive species
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** invasion biologists from more than one country, including island nations.
+- **Link:** https://wasiulbahar.com/ascent/#/path/invasion-biology
+- **Look first at:** Reading current research (ig24).
+
+## Marine conservation
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** marine conservation scientists from more than one country, including small island states.
+- **Link:** https://wasiulbahar.com/ascent/#/path/marine-conservation
+- **Look first at:** Reading current research (fv24).
+
+## Wildlife management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** wildlife managers from more than one country, including African and Asian range states.
+- **Link:** https://wasiulbahar.com/ascent/#/path/wildlife-management
+- **Look first at:** Reading current research (wc24).
+
+## Plant diseases
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** plant pathologists from more than one country, including tropical countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/plant-pathology
+- **Look first at:** Reading current research (fx24).
+
+## Plant breeding
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** plant breeders from more than one country, including breeders in Africa and Asia.
+- **Link:** https://wasiulbahar.com/ascent/#/path/plant-breeding
+- **Look first at:** Reading current research (fy24).
+
+## Food safety
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** food safety scientists from more than one country, including low- and middle-income countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/food-safety
+- **Look first at:** Reading current research (fz24).
+
+## Food microbiology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** food microbiologists from more than one country, including countries with strong fermentation traditions.
+- **Link:** https://wasiulbahar.com/ascent/#/path/food-microbiology
+- **Look first at:** Reading current research (gj24).
+
+## Counselling psychology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** counselling psychologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/counselling-psychology
+- **Look first at:** The Seven Principles for Making Marriage Work (jh19); Reading current research (jh24).
+
+## Work and organisational psychology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** work psychologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/organisational-psychology
+- **Look first at:** Reading current research (ok24).
+
+## Neuropsychology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** neuropsychologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/neuropsychology
+- **Look first at:** Independent functioning of verbal memory stores: a neuropsychological study (nd7); Reading current research (nd24).
+
+## Cross-cultural psychology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** psychologists from several world regions.
+- **Link:** https://wasiulbahar.com/ascent/#/path/cross-cultural-psychology
+- **Look first at:** Is there a universal need for positive self-regard? (ji16); Reading current research (ji24).
+
+## Environmental psychology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** environmental psychologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/environmental-psychology
+- **Look first at:** Reading current research (jj24).
+
+## Psychometrics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** psychometricians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/psychometrics
+- **Look first at:** Reading current research (jk24).
+
+## Linguistic anthropology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** linguistic anthropologists from more than one region, including Indigenous scholars.
+- **Link:** https://wasiulbahar.com/ascent/#/path/linguistic-anthropology
+- **Look first at:** Cultural constraints on grammar and cognition in Pirahã (lh11); Reading current research (lh24).
+
+## Economic anthropology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** economic anthropologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/economic-anthropology
+- **Look first at:** Economic Anthropology: History, Ethnography, Critique (jl7); Reading current research (jl24).
+
+## Bioarchaeology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** bioarchaeologists from more than one region, with descendant community advisers.
+- **Link:** https://wasiulbahar.com/ascent/#/path/bioarchaeology
+- **Look first at:** Reading current research (jm24).
+
+## Maritime and underwater archaeology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** maritime archaeologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/maritime-archaeology
+- **Look first at:** Shipwrecked: Tang Treasures and Monsoon Winds (jn11); Reading current research (jn24).
+
+## Social class and inequality
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sociologists of inequality from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/social-stratification
+- **Look first at:** Some Principles of Stratification (iu7); Social Class in the 21st Century (iu15); Homo Hierarchicus (iu18); Reading current research (iu24).
+
+## Sociology of education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sociologists of education from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sociology-of-education
+- **Look first at:** The Beautiful Tree (iw20); Reading current research (iw24).
+
+## Political sociology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** political sociologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/political-sociology
+- **Look first at:** Cultural Backlash (iz20); Reading current research (iz24).
+
+## Medical sociology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** medical sociologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/medical-sociology
+- **Look first at:** Sicko (jb1); The Social Transformation of American Medicine (jb21); Selling Sickness (jb23); Reading current research (jb24).
+
+## Sociology of work
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sociologists of work from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sociology-of-work
+- **Look first at:** Bullshit Jobs (jc2); Reading current research (jc24).
+
+## Digital sociology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** digital sociologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/digital-sociology
+- **Look first at:** The Social Dilemma (jd3); Digital Sociology (jd8); Antisocial Media: How Facebook Disconnects Us and Undermines Democracy (jd21); The Costs of Connection (jd23); Reading current research (jd24).
+
+## Environmental sociology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** environmental sociologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/environmental-sociology
+- **Look first at:** Ecological Modernisation Theory in Debate (je17); Laudato si': On Care for Our Common Home (je19); An Ecomodernist Manifesto (je21); Reading current research (je24).
+
+## Race and ethnicity
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sociologists of race and ethnicity from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/race-and-ethnicity
+- **Look first at:** Race in Another America (rh14); Reading current research (rh24).
+
+## Sociology of family
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sociologists of family from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sociology-of-family
+- **Look first at:** Family, Socialization and Interaction Process (jf6); Reading current research (jf24).
+
+## Political communication
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** political communication scholars from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/political-communication
+- **Look first at:** The Nature and Origins of Mass Opinion (jg11); Four Theories of the Press (jg21); Hearing the Other Side (jg23); Reading current research (jg24).
+
+## Energy law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** energy lawyers from more than one legal tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/energy-law
+- **Look first at:** Reading current research (kc24).
+
+## Sports law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sports lawyers from more than one legal tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sports-law
+- **Look first at:** The Olympic Charter (kd1); *Flood v Kuhn* (kd4); *Mutu and Pechstein v Switzerland* (kd10); *Dutee Chand v Athletics Federation of India and IAAF* (kd11); *Semenya v Switzerland* (kd12); *FIFA v BZ* (the Diarra case) (kd17); Reading current research (kd24).
+
+## Comparative law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** comparative lawyers from more than one legal tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/comparative-law
+- **Look first at:** Legal Formants: A Dynamic Approach to Comparative Law (ke6); Reading current research (ke24).
+
+## Legal history
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** legal historians from more than one tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/legal-history
+- **Look first at:** Law and Colonial Cultures: Legal Regimes in World History, 1400–1900 (lj15); Critical Legal Histories (lj23); Reading current research (lj24).
+
+## International criminal law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** international criminal lawyers from more than one legal tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/international-criminal-law
+- **Look first at:** Reading current research (kf24).
+
+## History of ideas
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** intellectual historians from more than one tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/intellectual-history
+- **Look first at:** Reading current research (kg24).
+
+## Cultural history
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** cultural historians from more than one tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/cultural-history
+- **Look first at:** Reading current research (kh24).
+
+## Labour history
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** labour historians from more than one tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/labour-history
+- **Look first at:** Reading current research (lk24).
+
+## Oral history
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** oral historians from more than one tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/oral-history
+- **Look first at:** Reading current research (ol24).
+
+## Philosophy of technology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** philosophers of technology from more than one tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/philosophy-of-technology
+- **Look first at:** Philosophy of Technology (ki1); Phaedrus (ki2); A Cyborg Manifesto (ki23); Reading current research (ki24).
+
+## Cinematography
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** working cinematographers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/cinematography
+- **Look first at:** Reading current research (ln24).
+
+## Film editing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** working film editors from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/film-editing
+- **Look first at:** Reading current research (lo24).
+
+## Documentary filmmaking
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** documentary makers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/documentary-filmmaking
+- **Look first at:** Reading current research (lp24).
+
+## Visual effects
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** VFX artists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/visual-effects
+- **Look first at:** Reading current research (vb24).
+
+## Film history
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** film historians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/film-history
+- **Look first at:** The 400 Blows (lq14); Reading current research (lq24).
+
+## Film theory
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** film theorists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/film-theory
+- **Look first at:** The Oppositional Gaze: Black Female Spectators (lr14); Reading current research (lr24).
+
+## Sound design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sound designers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sound-design
+- **Look first at:** Reading current research (ls24).
+
+## Photojournalism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** photojournalists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/photojournalism
+- **Look first at:** The Iconic Image on Social Media: A Rapid Research Response to the Death of Aylan Kurdi (lu16); Everyday Africa (lu21); After Photography (lu22); Reading current research (lu24).
+
+## Podcasting
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** podcast makers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/podcasting
+- **Look first at:** Reading current research (lv24).
+
+## Television production
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** television producers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/television-production
+- **Look first at:** The Revolution Was Televised (ti2); Eurovision Song Contest (ti14); TV Formats Worldwide: Localizing Global Programs (ti20); Reading current research (ti24).
+
+## Neurolinguistics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** neurolinguists and clinicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/neurolinguistics
+- **Look first at:** Biological Foundations of Language (nq8); Reading current research (nq24).
+
+## Applied linguistics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** applied linguists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/applied-linguistics
+- **Look first at:** Reading current research (ns24).
+
+## Corpus linguistics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** corpus linguists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/corpus-linguistics
+- **Look first at:** Corpus Linguistics: Method, Theory and Practice (nv7); Reading current research (nv24).
+
+## Discourse analysis
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** discourse analysts from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/discourse-analysis
+- **Look first at:** You Just Don't Understand (nw2); Principles of critical discourse analysis (nw14); Don't Think of an Elephant! (nw17); UN General Debate Corpus (nw20); Reading current research (nw24).
+
+## Language acquisition
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** child language researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/language-acquisition
+- **Look first at:** Reading current research (ny24).
+
+## Lexicography
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** lexicographers from more than one language tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/lexicography
+- **Look first at:** Reading current research (nz24).
+
+## Dialectology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** dialectologists from more than one language area.
+- **Link:** https://wasiulbahar.com/ascent/#/path/dialectology
+- **Look first at:** How Y'all, Youse and You Guys Talk (oo1); Reading current research (oo24).
+
+## Endangered languages
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** linguists and members of speaker communities from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/endangered-languages
+- **Look first at:** Reading current research (oq24).
+
+## Multilingualism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** multilingualism researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/multilingualism
+- **Look first at:** There is no coherent evidence for a bilingual advantage in executive processing (or10); The three-language formula (or20); Reading current research (or24).
+
+## Interpreting
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** conference, community and sign language interpreters from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/interpreting
+- **Look first at:** Reading current research (ot24).
+
+## Arabic literature
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars and translators of Arabic literature.
+- **Link:** https://wasiulbahar.com/ascent/#/path/arabic-literature
+- **Look first at:** Reading current research (ou24).
+
+## French literature
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of French and Francophone literature.
+- **Link:** https://wasiulbahar.com/ascent/#/path/french-literature
+- **Look first at:** Reading current research (ov24).
+
+## German literature
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of German literature.
+- **Link:** https://wasiulbahar.com/ascent/#/path/german-literature
+- **Look first at:** Parzival (ow6); Herta Müller's Nobel lecture (ow23); Reading current research (ow24).
+
+## American literature
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of American literature.
+- **Link:** https://wasiulbahar.com/ascent/#/path/american-literature
+- **Look first at:** Reading current research (ox24).
+
+## South Asian literature
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars and translators of South Asian literatures.
+- **Link:** https://wasiulbahar.com/ascent/#/path/south-asian-literature
+- **Look first at:** Reading current research (oy24).
+
+## Postcolonial literature
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of postcolonial literature from several regions.
+- **Link:** https://wasiulbahar.com/ascent/#/path/postcolonial-literature
+- **Look first at:** Colonialism/postcolonialism (oz20); Reading current research (oz24).
+
+## Indigenous literatures
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** Indigenous writers and scholars from several nations.
+- **Link:** https://wasiulbahar.com/ascent/#/path/indigenous-literatures
+- **Look first at:** Reading current research (qa24).
+
+## Drama studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of drama and theatre.
+- **Link:** https://wasiulbahar.com/ascent/#/path/drama-studies
+- **Look first at:** Reading current research (qb24).
+
+## Southeast Asian studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of Southeast Asia from the region and elsewhere.
+- **Link:** https://wasiulbahar.com/ascent/#/path/southeast-asian-studies
+- **Look first at:** Freedom from fear (qc19); Reading current research (qc24).
+
+## Memory studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of memory studies from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/memory-studies
+- **Look first at:** Reading current research (qd24).
+
+## Climate policy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** climate policy experts from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/climate-policy
+- **Look first at:** Reading current research (qx24).
+
+## Climate adaptation
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** adaptation researchers and practitioners from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/climate-adaptation
+- **Look first at:** Reading current research (qy24).
+
+## Climate justice
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** climate justice scholars from more than one country, including the Global South.
+- **Link:** https://wasiulbahar.com/ascent/#/path/climate-justice
+- **Look first at:** Reading current research (qz24).
+
+## Climate modelling
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** climate scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/climate-modelling
+- **Look first at:** Reading current research (ri24).
+
+## Renewable energy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** energy engineers and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/renewable-energy
+- **Look first at:** Reading current research (rj24).
+
+## Nuclear energy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** nuclear engineers and energy researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/nuclear-energy
+- **Look first at:** Nuclear Reactor Physics (ro8); Reading current research (ro24).
+
+## Energy policy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** energy policy experts from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/energy-policy
+- **Look first at:** Reading current research (rp24).
+
+## Hydrogen energy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** chemical engineers and energy researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/hydrogen-energy
+- **Look first at:** Reading current research (rq24).
+
+## Environmental justice
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** environmental justice scholars and advocates from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/environmental-justice
+- **Look first at:** Reading current research (rr24).
+
+## Environmental impact assessment
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** impact assessment practitioners and scholars from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/environmental-impact-assessment
+- **Look first at:** *Gabčíkovo–Nagymaros Project (Hungary/Slovakia)* (rs8); Reading current research (rs24).
+
+## Mathematics education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematics educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/mathematics-education
+- **Look first at:** Reading current research (qe24).
+
+## Science education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** science educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/science-education
+- **Look first at:** Talking Science: Language, Learning, and Values (qf16); Reading current research (qf24).
+
+## Language teaching
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** language teachers and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/language-teaching
+- **Look first at:** Reading current research (qg24).
+
+## Higher education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** higher education researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/higher-education
+- **Look first at:** Academically Adrift: Limited Learning on College Campuses (qh2); What the Best College Teachers Do (qh16); Reading current research (qh24).
+
+## Adult education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** adult educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/adult-education
+- **Look first at:** Transformative Dimensions of Adult Learning (qi8); What's the point of lifelong learning if lifelong learning has no point? (qi22); Reading current research (qi24).
+
+## Education policy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** education policy researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/education-policy
+- **Look first at:** Reading current research (qj24).
+
+## Educational assessment
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** assessment specialists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/educational-assessment
+- **Look first at:** Reading current research (qk24).
+
+## Learning sciences
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** learning scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/learning-sciences
+- **Look first at:** Reading current research (ql24).
+
+## History of education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** historians of education from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/history-of-education
+- **Look first at:** Education: A Very Short Introduction (qm4); Reading current research (qm24).
+
+## Philosophy of education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** philosophers of education from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/philosophy-of-education
+- **Look first at:** Philosophy of education (Stanford Encyclopedia of Philosophy) (qo3); Not for Profit: Why Democracy Needs the Humanities (qo19); Reading current research (qo24).
+
+## Music composition
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** composers and composition teachers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/music-composition
+- **Also check:** Every date and edition checked
+- **Look first at:** Reading current research (kt24).
+
+## Conducting
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** conductors and conducting teachers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/conducting
+- **Also check:** Every date and edition checked
+- **Look first at:** The Maestro Myth (ku2); On Conducting (Über das Dirigieren) (ku10); The Great Conductors (ku11); Reading current research (ku24).
+
+## Music therapy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** music therapists and clients from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/music-therapy
+- **Look first at:** Reading current research (kv24).
+
+## Music education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** music teachers and researchers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/music-education
+- **Also check:** Every date and edition checked
+- **Look first at:** Music, Society, Education (kw6); El Sistema: Orchestrating Venezuela's Youth (kw18); Seoul Agenda: Goals for the Development of Arts Education (kw22); Reading current research (kw24).
+
+## Singing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** singers and voice teachers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/singing
+- **Also check:** Every recording and date checked
+- **Look first at:** Reading current research (kx24).
+
+## Acting
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** actors and acting teachers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/acting
+- **Also check:** Every date and edition checked
+- **Look first at:** Reading current research (ky24).
+
+## Theatre directing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** directors and directing teachers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/theatre-directing
+- **Also check:** Every production and premiere date checked
+- **Look first at:** Reading current research (tg24).
+
+## Playwriting
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** playwrights and playwriting teachers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/playwriting
+- **Also check:** Every premiere and publication date checked
+- **Look first at:** Hamburg Dramaturgy (kz6); Reading current research (kz24).
+
+## Puppetry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** puppeteers and puppetry scholars from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/puppetry
+- **Also check:** Every tradition and date checked
+- **Look first at:** Reading current research (ll24).
+
+## Circus arts
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** circus artists, teachers and scholars from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/circus-arts
+- **Also check:** Every date and safety statement checked
+- **Look first at:** Reading current research (lm24).
+
+## Architectural history
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** architectural historians from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/architectural-history
+- **Also check:** Every building date and attribution checked
+- **Look first at:** Pioneers of the Modern Movement (qq19); Reading current research (qq24).
+
+## Landscape architecture
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** landscape architects from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/landscape-architecture
+- **Also check:** Every project date and designer checked
+- **Look first at:** Reading current research (qr24).
+
+## Urban design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** urban designers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/urban-design
+- **Also check:** Every project date and designer checked
+- **Look first at:** City Planning According to Artistic Principles (uc5); Reading current research (uc24).
+
+## Sustainable architecture
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** architects and building scientists from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sustainable-architecture
+- **Also check:** Every standard, target and date checked
+- **Look first at:** Reading current research (qs24).
+
+## Vernacular architecture
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** vernacular architecture scholars from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/vernacular-architecture
+- **Also check:** Every site date and attribution checked
+- **Look first at:** Reading current research (vc24).
+
+## Heritage conservation
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** conservation architects and heritage specialists from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/heritage-conservation
+- **Also check:** Every site date and charter checked
+- **Look first at:** Reading current research (qt24).
+
+## Building science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** building scientists and engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/building-science
+- **Also check:** Every formula and figure checked
+- **Look first at:** Reading current research (qu24).
+
+## Transport planning
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** transport planners from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/transport-planning
+- **Look first at:** Mobility Justice (tj18); Reading current research (tj24).
+
+## Smart cities
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** urban scholars and technologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/smart-cities
+- **Look first at:** Decidim (qv13); vTaiwan (qv14); Sidewalk Toronto: Master Innovation and Development Plan (qv17); Reading current research (qv24).
+
+## Housing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** housing researchers and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/housing
+- **Look first at:** Reading current research (qw24).
+
+## Investigative journalism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** investigative reporters and journalism scholars from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/investigative-journalism
+- **Look first at:** Reading current research (lw24).
+
+## Data journalism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** data journalists and journalism scholars from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/data-journalism
+- **Look first at:** Surgeon Scorecard (ly20); Data Journalism in the Global South (ly21); Reading current research (ly24).
+
+## Science communication
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** science communicators and researchers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/science-communication
+- **Look first at:** Communicating Science Effectively: A Research Agenda (lz10); Reading current research (lz24).
+
+## Intercultural communication
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** intercultural communication scholars from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/intercultural-communication
+- **Also check:** Balance checked: non-Western scholars and critics of national stereotypes represented
+- **Look first at:** Intercultural Communication and Conflict Resolution (nf4); Reading current research (nf24).
+
+## Health communication
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** health communication researchers and practitioners from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/health-communication
+- **Look first at:** Reading current research (nh24).
+
+## Crisis communication
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** crisis communication researchers and practitioners from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/crisis-communication
+- **Look first at:** Reading current research (ni24).
+
+## Media effects
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** media effects researchers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/media-effects
+- **Also check:** Balance checked: evidence of strong and weak effects both represented
+- **Look first at:** The Invasion from Mars: A Study in the Psychology of Panic (nj2); Uses and gratifications research (nj9); Reading current research (nj24).
+
+## Social media studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** social media researchers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/social-media-studies
+- **Also check:** Balance checked: benefits and harms of social media both represented
+- **Look first at:** #HashtagActivism: Networks of Race and Gender Justice (nk17); Reading current research (nk24).
+
+## Broadcast journalism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** broadcast journalists and journalism scholars from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/broadcast-journalism
+- **Look first at:** Good Night, and Good Luck (nm2); The “Uncensored War”: The Media and Vietnam (nm7); Al-Jazeera: How the Free Arab News Network Scooped the World and Changed the Middle East (nm13); Reading current research (nm24).
+
+## Journalism ethics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** journalists and media ethicists from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/journalism-ethics
+- **Also check:** Balance checked: defenders and critics of objectivity represented
+- **Look first at:** Reading current research (nn24).
+
+## Printmaking
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** printmakers and print curators from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/printmaking
+- **Also check:** Every museum link checked in several regions
+- **Look first at:** Reading current research (kj24).
+
+## Typography
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** typographers and type designers from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/typography
+- **Also check:** Every link checked in several regions
+- **Look first at:** Reading current research (te24).
+
+## Industrial design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** industrial designers and design educators from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/industrial-design
+- **Also check:** Every link checked in several regions
+- **Look first at:** Design as an Attitude (kk19); The Industrial Design Reader (kk22); Reading current research (kk24).
+
+## Interior design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** interior designers and design educators from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/interior-design
+- **Also check:** Every link checked in several regions
+- **Look first at:** Reading current research (kl24).
+
+## UX design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** UX designers and researchers from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/ux-design
+- **Also check:** Every link checked in several regions
+- **Look first at:** Reading current research (ub24).
+
+## Motion graphics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** motion designers and design educators from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/motion-graphics
+- **Also check:** Every link checked in several regions
+- **Look first at:** Reading current research (kn24).
+
+## Contemporary art
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** artists, curators and art historians from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/contemporary-art
+- **Also check:** Every link checked in several regions
+- **Look first at:** Contemporary Art: A Very Short Introduction (kq1); Six Years: The Dematerialization of the Art Object from 1966 to 1972 (kq7); Artificial Hells: Participatory Art and the Politics of Spectatorship (kq14); The Biennial Reader (kq19); Hyperallergic (kq23); Reading current research (kq24).
+
+## Art conservation
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** conservators and conservation scientists from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/art-conservation
+- **Also check:** Every link checked in several regions
+- **Look first at:** Art Restoration: The Culture, the Business and the Scandal (kr17); Reading current research (kr24).
+
+## Textile design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** textile designers, makers and curators from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/textile-design
+- **Also check:** Every link checked in several regions
+- **Look first at:** Fibershed (tf22); Reading current research (tf24).
+
+## Sustainable design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** designers and sustainability researchers from several countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sustainable-design
+- **Also check:** Every link checked in several regions
+- **Look first at:** Reading current research (ks24).
+
+## Sustainable tourism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** tourism researchers and community tourism practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sustainable-tourism
+- **Look first at:** Tourism and Sustainability: Development, Globalisation and New Tourism in the Third World (rt5); Reading current research (rt24).
+
+## Hospitality management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** hotel and restaurant managers and hospitality educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/hospitality-management
+- **Look first at:** The Airbnb Story (ru18); Reading current research (ru24).
+
+## Event management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** event managers, safety advisers and event researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/event-management
+- **Look first at:** Reading current research (rw24).
+
+## Sports psychology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sports psychologists and athletes from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sports-psychology
+- **Look first at:** The Inner Game of Tennis (rx1); Reading current research (rx24).
+
+## Sports nutrition
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sports dietitians and exercise scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sports-nutrition
+- **Look first at:** Reading current research (ry24).
+
+## Sports management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sport managers and sport management researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sports-management
+- **Look first at:** Reading current research (rz24).
+
+## Sports analytics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** club analysts and sports statisticians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sports-analytics
+- **Look first at:** Reading current research (tk24).
+
+## Aviation management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** airline and airport managers and air transport researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/aviation-management
+- **Look first at:** How airline markets work… or do they? Regulatory reform in the airline industry (tl8); Reading current research (tl24).
+
+## Emergency management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** emergency managers, humanitarian workers and disaster researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/emergency-management
+- **Look first at:** Reading current research (tm24).
+
+## Peacekeeping
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** peacekeepers, UN staff and peace researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/peacekeeping
+- **Look first at:** Reading current research (tn24).
+
+## Medical law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** medical lawyers and clinicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/medical-law
+- **Look first at:** Reading current research (wt24).
+
+## Legal research
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** law librarians and legal scholars from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/legal-research
+- **Look first at:** *Pepper v Hart* (xg12); Feminist Legal Methods (xg15); Reading current research (xg24).
+
+## Legal ethics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** lawyers, judges and ethics teachers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/legal-ethics
+- **Look first at:** An Autobiography: The Story of My Experiments with Truth (vx2); Reading current research (vx24).
+
+## Legal technology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** legal technologists, lawyers and computer scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/legal-technology
+- **Look first at:** The Civil Resolution Tribunal (vp11); China's internet courts (vp12); *State v Loomis* (vp21); Reading current research (vp24).
+
+## Medieval archaeology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** medieval archaeologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/medieval-archaeology
+- **Look first at:** A female Viking warrior confirmed by genomics (xp10); Reading current research (xp24).
+
+## Industrial archaeology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** industrial archaeologists and heritage professionals from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/industrial-archaeology
+- **Look first at:** Sites of Japan's Meiji Industrial Revolution (vv13); Reading current research (vv24).
+
+## Theology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** theologians from more than one religious tradition and region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/theology
+- **Look first at:** The Cambridge Companion to Classical Islamic Theology (xj10); The Kairos Document (xj17); Daughters of Anowa: African Women and Patriarchy (xj20); Reading current research (xj24).
+
+## Jain studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of Jainism and members of Jain communities.
+- **Link:** https://wasiulbahar.com/ascent/#/path/jain-studies
+- **Look first at:** Gender and Salvation (yo12); Reading current research (yo24).
+
+## Interfaith studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars and practitioners from several religious traditions.
+- **Link:** https://wasiulbahar.com/ascent/#/path/interfaith-studies
+- **Look first at:** The Pluralism Project (xi3); Christians and Religious Pluralism (xi6); Reading current research (xi24).
+
+## Secularism studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of religion, politics and law from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/secularism-studies
+- **Look first at:** Secularism and Its Critics (xk15); Why the French Don't Like Headscarves (xk20); Reading current research (xk24).
+
+## Pure mathematics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/pure-mathematics
+- **Look first at:** Reading current research (zj24).
+
+## Supramolecular chemistry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** chemists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/supramolecular-chemistry
+- **Look first at:** Reading current research (ys24).
+
+## Nuclear chemistry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** chemists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/nuclear-chemistry
+- **Look first at:** Reading current research (yy24).
+
+## Behavioural biology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** biologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/behavioural-biology
+- **Look first at:** The challenge hypothesis (xr11); Design for a Life (xr20); If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals? (xr23); Reading current research (xr24).
+
+## Management information systems
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** information systems teachers and practitioners from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/management-information-systems
+- **Look first at:** Aadhaar: A Biometric History of India's 12-Digit Revolution (wf20); Reading current research (wf24).
+
+## Decision support systems
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** information systems and decision scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/decision-support-systems
+- **Look first at:** Reading current research (vf24).
+
+## Business intelligence
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** BI practitioners and teachers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/business-intelligence
+- **Look first at:** Reading current research (ul24).
+
+## IT governance
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** IT governance and audit professionals from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/it-governance
+- **Look first at:** Principles for Operational Resilience (vs15); Reading current research (vs24).
+
+## Knowledge discovery
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** data mining researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/knowledge-discovery
+- **Look first at:** Reading current research (xo24).
+
+## Bibliometrics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** bibliometricians and librarians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/bibliometrics
+- **Look first at:** Reading current research (xt24).
+
+## Innovation economics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** economists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/innovation-economics
+- **Look first at:** Reading current research (tq24).
+
+## New venture creation
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** founders and entrepreneurship teachers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/new-venture-creation
+- **Look first at:** Reading current research (wz24).
+
+## Reinsurance
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** reinsurance practitioners and actuaries from more than one market.
+- **Link:** https://wasiulbahar.com/ascent/#/path/reinsurance
+- **Look first at:** The World Bank pandemic bonds (wu16); Reading current research (wu24).
+
+## Pension management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** pension professionals and actuaries from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/pension-management
+- **Look first at:** Reading current research (vh24).
+
+## Civil law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** lawyers trained in civil law and common law systems.
+- **Link:** https://wasiulbahar.com/ascent/#/path/civil-law
+- **Look first at:** Judicial Deliberations (zw18); Reading current research (zw24).
+
+## Succession law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** succession lawyers from more than one legal tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/succession-law
+- **Look first at:** Bleak House (uu1); Inherited Wealth (uu23); Reading current research (uu24).
+
+## International trade law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** trade lawyers from developed and developing countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/international-trade-law
+- **Look first at:** The World Trade Organization: A Very Short Introduction (ws1); Introduction to the WTO (ws2); The Law and Policy of the World Trade Organization (ws8); *US — Upland Cotton* (ws12); *EC — Bananas III* (ws15); Reading current research (ws24).
+
+## International investment law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** investment lawyers from capital-exporting and capital-importing countries.
+- **Link:** https://wasiulbahar.com/ascent/#/path/international-investment-law
+- **Look first at:** Principles of International Investment Law (xd1); ICSID Convention (xd2); Profiting from Injustice (xd4); The Hull formula (xd5); *Philip Morris v Uruguay* (xd13); *Urbaser v Argentina* (xd15); South Africa's Protection of Investment Act (xd19); Brazil's Cooperation and Facilitation Investment Agreement model (xd20); The International Law on Foreign Investment (xd22); Reading current research (xd24).
+
+## Diplomatic law
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** international lawyers and diplomats from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/diplomatic-law
+- **Look first at:** Reading current research (zi24).
+
+## International arbitration
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** arbitration practitioners from common law and civil law backgrounds.
+- **Link:** https://wasiulbahar.com/ascent/#/path/international-arbitration
+- **Look first at:** Kluwer Arbitration Blog (ym3); SOAS Arbitration in Africa Survey (ym4); *Fiona Trust v Privalov* (ym9); Reading current research (ym24).
+
+## Digital pedagogy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** teachers and education researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/digital-pedagogy
+- **Look first at:** Reading current research (za24).
+
+## Open educational resources
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** open education practitioners and researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/open-educational-resources
+- **Look first at:** Reading current research (zv24).
+
+## Environmental education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** environmental educators and researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/environmental-education
+- **Look first at:** The best of both worlds: a critical pedagogy of place (xw12); Reading current research (xw24).
+
+## Watershed management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** hydrologists and watershed managers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/watershed-management
+- **Look first at:** Forests and Floods: Drowning in Fiction or Thriving on Facts? (ze9); The Nile: History's Greatest River (ze18); Reading current research (ze24).
+
+## Regional planning
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** planners and planning scholars from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/regional-planning
+- **Look first at:** Reading current research (yn24).
+
+## Building materials
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** materials scientists, engineers and architects from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/building-materials
+- **Look first at:** Reading current research (xn24).
+
+## Facilities management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** facilities managers and researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/facilities-management
+- **Look first at:** Reading current research (xu24).
+
+## Real estate development
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** developers, planners and property researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/real-estate-development
+- **Look first at:** African urban fantasies: dreams or nightmares? (xc16); Reading current research (xc24).
+
+## Organisational communication
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** communication scholars and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/organisational-communication
+- **Look first at:** Organizational Communication: Approaches and Processes (ux1); European Communication Monitor (ux16); Reading current research (ux24).
+
+## Development communication
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** development communication scholars and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/development-communication
+- **Look first at:** Reading current research (zx24).
+
+## Fertility studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** demographers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/fertility-studies
+- **Look first at:** Reproductive Rights and Wrongs (uw13); What to Expect When No One's Expecting (uw20); Reading current research (uw24).
+
+## Mortality studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** demographers and epidemiologists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/mortality-studies
+- **Look first at:** The Modern Rise of Population (xb9); A Potential Decline in Life Expectancy in the United States in the 21st Century (xb18); Evidence for a limit to human lifespan (xb19); Reading current research (xb24).
+
+## Social welfare
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** social policy scholars and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/social-welfare
+- **Look first at:** Reading current research (yc24).
+
+## Criminal behaviour
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** criminologists and forensic psychologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/criminal-behaviour
+- **Look first at:** Crime and Human Nature (wi4); Reading current research (wi24).
+
+## Sustainable finance
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sustainable finance practitioners and researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sustainable-finance
+- **Look first at:** Aggregate Confusion: The Divergence of ESG Ratings (zf6); Reading current research (zf24).
+
+## Retail marketing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** retail practitioners and marketing scholars from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/retail-marketing
+- **Look first at:** Reading current research (xa24).
+
+## Relationship marketing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** marketing scholars and customer management practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/relationship-marketing
+- **Look first at:** Repeat-Buying: Facts, Theory and Applications (zy19); The One Number You Need to Grow (zy21); Reading current research (zy24).
+
+## Sales management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** sales leaders and marketing scholars from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sales-management
+- **Look first at:** Motivating Salespeople: What Really Works (wm14); Reading current research (wm24).
+
+## Family business
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** family business advisers and researchers from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/family-business
+- **Look first at:** Reading current research (zz24).
+
+## Corporate strategy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** strategy scholars and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/corporate-strategy
+- **Look first at:** Reading current research (vz24).
+
+## Animal genetics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** animal geneticists from more than one country, including African and Asian livestock researchers.
+- **Link:** https://wasiulbahar.com/ascent/#/path/animal-genetics
+- **Look first at:** Reading current research (yl24).
+
+## Dairy science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** dairy scientists from more than one country, including South Asian and East African experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/dairy-science
+- **Look first at:** General Standard for the Use of Dairy Terms (wj20); Reading current research (wj24).
+
+## Poultry science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** poultry scientists from more than one country, including African and Asian experts on village poultry.
+- **Link:** https://wasiulbahar.com/ascent/#/path/poultry-science
+- **Look first at:** The Chicken of Tomorrow contest (tz8); Reading current research (tz24).
+
+## Pastoralism studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars and pastoralist organisations from more than one region, including Africa, Central Asia and the Arctic.
+- **Link:** https://wasiulbahar.com/ascent/#/path/pastoralism-studies
+- **Look first at:** Reading current research (xl24).
+
+## Forest economics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** forest and environmental economists from more than one country, including tropical forest nations.
+- **Link:** https://wasiulbahar.com/ascent/#/path/forest-economics
+- **Look first at:** Reading current research (yq24).
+
+## Forest products
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** wood scientists and forest products researchers from more than one country, including Asian and South American experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/forest-products
+- **Look first at:** Reading current research (xq24).
+
+## Agroforestry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** agroforestry scientists and farmers from more than one country, including African, Asian and Latin American experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/agroforestry
+- **Look first at:** Reading current research (zq24).
+
+## Inland fisheries
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** inland fisheries scientists from more than one country, including Asian, African and South American experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/inland-fisheries
+- **Look first at:** Reading current research (zk24).
+
+## Fisheries economics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** fisheries economists from more than one country, including African, Asian, Latin American and Pacific experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/fisheries-economics
+- **Look first at:** When fishery rhymes with poverty: a first step beyond the old paradigm on poverty in small-scale fisheries (wq18); Reading current research (wq24).
+
+## Veterinary pathology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** veterinary pathologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/veterinary-pathology
+- **Look first at:** Reading current research (ve24).
+
+## Terminology studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** terminologists and translators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/terminology-studies
+- **Look first at:** Reading current research (xx24).
+
+## Narrative studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** narrative scholars from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/narrative-studies
+- **Look first at:** Reading current research (vu24).
+
+## Packaging design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** packaging designers and design educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/packaging-design
+- **Look first at:** Reading current research (ue24).
+
+## Exhibition design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** exhibition designers and curators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/exhibition-design
+- **Look first at:** What Makes a Great Exhibition? (vi4); Reading current research (vi24).
+
+## Stage design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** stage designers and theatre educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/stage-design
+- **Look first at:** Continental Stagecraft (uq11); Reading current research (uq24).
+
+## Performance art
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** artists and art historians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/performance-art
+- **Look first at:** Body Art/Performing the Subject (yj12); Reading current research (yj24).
+
+## Generative art
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** artists and educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/generative-art
+- **Look first at:** Reading current research (wl24).
+
+## New media art
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** artists, curators and media scholars from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/new-media-art
+- **Look first at:** GFP Bunny (vy19); Reading current research (vy24).
+
+## Digital storytelling
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** digital storytellers, journalists and media educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/digital-storytelling
+- **Look first at:** Reading current research (ts24).
+
+## Physical education
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** physical education teachers and teacher educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/physical-education
+- **Look first at:** Reading current research (vn24).
+
+## Veterinary pharmacology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** veterinary pharmacologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/veterinary-pharmacology
+- **Look first at:** Reading current research (um24).
+
+## Veterinary surgery
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** veterinary surgeons from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/veterinary-surgery
+- **Look first at:** Reading current research (wx24).
+
+## Veterinary parasitology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** veterinary parasitologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/veterinary-parasitology
+- **Look first at:** Reading current research (uj24).
+
+## Regional economics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** regional economists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/regional-economics
+- **Look first at:** Reading current research (xe24).
+
+## Computational economics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** computational economists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/computational-economics
+- **Look first at:** Reading current research (uh24).
+
+## Rural sociology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** rural sociologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/rural-sociology
+- **Look first at:** Reading current research (xf24).
+
+## Local government studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** local government scholars and practitioners from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/local-government-studies
+- **Look first at:** Militants and Citizens: The Politics of Participatory Democracy in Porto Alegre (zr13); Reading current research (zr24).
+
+## Tourism geography
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** tourism geographers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/tourism-geography
+- **Look first at:** The Golden Hordes: International Tourism and the Pleasure Periphery (zp7); Reading current research (zp24).
+
+## Medical geography
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** health geographers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/medical-geography
+- **Look first at:** Reading current research (yi24).
+
+## Propulsion systems
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** propulsion engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/propulsion-systems
+- **Look first at:** Reading current research (tw24).
+
+## Flight mechanics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** aerospace engineers and test pilots from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/flight-mechanics
+- **Look first at:** Reading current research (vw24).
+
+## Agricultural engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** agricultural engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/agricultural-engineering
+- **Look first at:** Reading current research (ur24).
+
+## Palliative and supportive care
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** palliative care doctors, nurses and families from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/palliative-and-supportive-care
+- **Look first at:** Reading current research (vj24).
+
+## Health administration
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** health managers and educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/health-administration
+- **Look first at:** Getting more for their dollar: a comparison of the NHS with California's Kaiser Permanente (ug20); Reading current research (ug24).
+
+## Agricultural extension
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** extension workers, farmers and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/agricultural-extension
+- **Look first at:** Reading current research (xy24).
+
+## Agricultural chemistry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** agricultural chemists, agronomists and regulators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/agricultural-chemistry
+- **Look first at:** Reading current research (xv24).
+
+## Precision agriculture
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** agronomists, agricultural engineers and farmers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/precision-agriculture
+- **Look first at:** Reading current research (zt24).
+
+## Organic agriculture
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** organic and conventional farmers, agronomists and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/organic-agriculture
+- **Look first at:** Reading current research (wn24).
+
+## Dryland agriculture
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** dryland farmers, agronomists and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/dryland-agriculture
+- **Look first at:** Reading current research (yw24).
+
+## Digital preservation
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** digital archivists and librarians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/digital-preservation
+- **Look first at:** Reading current research (wr24).
+
+## Metadata studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** metadata librarians and information scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/metadata-studies
+- **Look first at:** The Power to Name: Locating the Limits of Subject Representation in Libraries (vg17); Reading current research (vg24).
+
+## Municipal engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** municipal engineers and utility managers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/municipal-engineering
+- **Look first at:** Reading current research (zd24).
+
+## Instrumentation engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** instrumentation engineers and metrologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/instrumentation-engineering
+- **Look first at:** Reading current research (ty24).
+
+## Machine design
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mechanical designers and engineering teachers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/machine-design
+- **Look first at:** Reading current research (vl24).
+
+## Reaction engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** chemical engineers and catalysis researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/reaction-engineering
+- **Look first at:** Reading current research (wp24).
+
+## Petroleum refining
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** refinery engineers and energy researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/petroleum-refining
+- **Look first at:** Reading current research (zg24).
+
+## Pharmaceutical engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** pharmaceutical engineers and regulators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/pharmaceutical-engineering
+- **Look first at:** ICH Q8(R2): Pharmaceutical Development (yv6); Reading current research (yv24).
+
+## Food process engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** food engineers and food safety specialists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/food-process-engineering
+- **Look first at:** HACCP: concept, development, and application (xh17); Reading current research (xh24).
+
+## Ceramics engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** ceramic engineers, potters and materials scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/ceramics-engineering
+- **Look first at:** Reading current research (ye24).
+
+## Ring theory
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/ring-theory
+- **Look first at:** Reading current research (kcu24).
+
+## Functional analysis
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/functional-analysis
+- **Look first at:** Reading current research (kni24).
+
+## Harmonic analysis
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/harmonic-analysis
+- **Look first at:** The vibrating string controversy (jwu5); Reading current research (jwu24).
+
+## Measure theory
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/measure-theory
+- **Look first at:** Reading current research (jse24).
+
+## Algebraic geometry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/algebraic-geometry
+- **Look first at:** Reading current research (qci24).
+
+## Model theory
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians and logicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/model-theory
+- **Look first at:** Reading current research (kdu24).
+
+## Proof theory
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians, logicians and computer scientists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/proof-theory
+- **Look first at:** Reading current research (jka24).
+
+## Regression analysis
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** statisticians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/regression-analysis
+- **Also check:** Every worked number checked by recalculation
+- **Look first at:** Reading current research (qgo24).
+
+## Multivariate statistics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** statisticians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/multivariate-statistics
+- **Also check:** Every worked number checked by recalculation
+- **Look first at:** Reading current research (kma24).
+
+## Survival analysis
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** biostatisticians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/survival-analysis
+- **Also check:** Every worked number checked by recalculation
+- **Look first at:** Survival Analysis: A Self-Learning Text (qnu1); Reading current research (qnu24).
+
+## Bridge engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** bridge engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/bridge-engineering
+- **Look first at:** Reading current research (kqa24).
+
+## Foundation engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** foundation engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/foundation-engineering
+- **Look first at:** The Lotus Riverside building collapse (qqa4); Reading current research (qqa24).
+
+## Rock mechanics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** rock engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/rock-mechanics
+- **Look first at:** The Malpasset Dam failure (jke1); Reading current research (jke24).
+
+## Highway engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** highway engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/highway-engineering
+- **Look first at:** Reading current research (jvo24).
+
+## Railway engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** railway engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/railway-engineering
+- **Look first at:** Reading current research (qxi24).
+
+## Traffic engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** traffic engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/traffic-engineering
+- **Look first at:** ALINEA: a local feedback control law for on-ramp metering (joi21); Reading current research (joi24).
+
+## River engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** river engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/river-engineering
+- **Look first at:** Reading current research (qlo24).
+
+## Power generation
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** power engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/power-generation
+- **Look first at:** Reading current research (qho24).
+
+## Smart grids
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** power engineers and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/smart-grids
+- **Look first at:** Reading current research (qve24).
+
+## Geothermal energy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** geothermal engineers, geoscientists and engineering educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/geothermal-energy
+- **Look first at:** Reading current research (jui24).
+
+## Cell signalling
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** cell biologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/cell-signalling
+- **Look first at:** Reading current research (jua24).
+
+## RNA biology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** molecular biologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/rna-biology
+- **Look first at:** Reading current research (qri24).
+
+## Speciation
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** evolutionary biologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/speciation
+- **Look first at:** Reading current research (kuu24).
+
+## Ornithology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** ornithologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/ornithology
+- **Look first at:** Reading current research (qpa24).
+
+## Ichthyology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** ichthyologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/ichthyology
+- **Look first at:** Reading current research (kha24).
+
+## Herpetology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** herpetologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/herpetology
+- **Look first at:** Reading current research (jma24).
+
+## Mammalogy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mammalogists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/mammalogy
+- **Look first at:** Reading current research (jyo24).
+
+## Mycology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mycologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/mycology
+- **Look first at:** Reading current research (jvu24).
+
+## Phytochemistry
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** phytochemists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/phytochemistry
+- **Look first at:** Reading current research (jee24).
+
+## Primatology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** primatologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/primatology
+- **Look first at:** Reading current research (jzu24).
+
+## Weed science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** weed scientists and farmers from more than one country, including African and Asian experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/weed-science
+- **Look first at:** Reading current research (qva24).
+
+## Seed science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** seed scientists and gene bank staff from more than one country, including African and Asian experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/seed-science
+- **Look first at:** The UPOV Convention (qau18); Reading current research (qau24).
+
+## Pomology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** fruit scientists and growers from more than one country, including tropical and subtropical experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/pomology
+- **Look first at:** Reading current research (qpu24).
+
+## Floriculture
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** floriculture scientists and growers from more than one country, including African, Latin American and Asian experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/floriculture
+- **Look first at:** Reading current research (qqu24).
+
+## Crop physiology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** crop physiologists and agronomists from more than one country, including African and Asian experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/crop-physiology
+- **Look first at:** Feeding the Ten Billion: Plants and Population Growth (kwa2); Reading current research (kwa24).
+
+## Animal breeding
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** animal breeders and livestock keepers from more than one country, including African and Asian experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/animal-breeding
+- **Look first at:** Reading current research (qti24).
+
+## Forest genetics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** forest geneticists and tree breeders from more than one country, including tropical and Asian experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/forest-genetics
+- **Look first at:** Reading current research (kli24).
+
+## Veterinary reproduction
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** veterinarians specialising in reproduction from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/veterinary-reproduction
+- **Look first at:** Reading current research (qgu24).
+
+## Ocean energy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** ocean energy engineers and scientists from more than one country, including Asian and island-state experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/ocean-energy
+- **Look first at:** Turning the Tide: Tidal Power in the UK (kte16); Reading current research (kte24).
+
+## Mineral resource management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** geologists, mining engineers, economists and community advocates from more than one country, including African and Latin American experts.
+- **Link:** https://wasiulbahar.com/ascent/#/path/mineral-resource-management
+- **Look first at:** Kimberley Process Certification Scheme (qfu20); Reading current research (qfu24).
+
+## Requirements engineering
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** requirements engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/requirements-engineering
+- **Look first at:** Reading current research (qei24).
+
+## Functional programming
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** programmers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/functional-programming
+- **Look first at:** Reading current research (jii24).
+
+## Object-oriented programming
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** programmers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/object-oriented-programming
+- **Look first at:** Reading current research (qku24).
+
+## Reinforcement learning
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/reinforcement-learning
+- **Look first at:** Reading current research (jeo24).
+
+## Generative AI
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/generative-ai
+- **Look first at:** Reading current research (qca24).
+
+## Explainable AI
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/explainable-ai
+- **Look first at:** Reading current research (qki24).
+
+## User experience
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** UX professionals from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/user-experience
+- **Look first at:** Reading current research (joe24).
+
+## Augmented reality
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** AR researchers and developers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/augmented-reality
+- **Look first at:** Current status, opportunities and challenges of augmented reality in education (qli14); Revisiting trends in augmented reality research: a review of the 2nd decade of ISMAR (2008–2017) (qli20); Reading current research (qli24).
+
+## Edge computing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** engineers and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/edge-computing
+- **Look first at:** Mobile Edge Computing: A Survey (kxi23); Reading current research (kxi24).
+
+## Expert systems
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/expert-systems
+- **Look first at:** Reading current research (kza24).
+
+## Gastroenterology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** gastroenterologists and medical educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/gastroenterology
+- **Look first at:** Reading current research (kju24).
+
+## Nephrology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** nephrologists and people with kidney disease from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/nephrology
+- **Look first at:** New creatinine- and cystatin C-based equations to estimate GFR without race (qwe11); Reading current research (qwe24).
+
+## Pulmonology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** pulmonologists and people with lung disease from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/pulmonology
+- **Look first at:** Reading current research (kve24).
+
+## Rheumatology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** rheumatologists and people with rheumatic disease from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/rheumatology
+- **Look first at:** Reading current research (khe24).
+
+## Neurosurgery
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** neurosurgeons and medical educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/neurosurgery
+- **Look first at:** Egas Moniz and cerebral angiography (jmi8); Reading current research (jmi24).
+
+## Orthopaedic surgery
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** orthopaedic surgeons and medical educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/orthopaedic-surgery
+- **Look first at:** Reading current research (qma24).
+
+## Plastic surgery
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** plastic surgeons and patients from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/plastic-surgery
+- **Look first at:** Reading current research (qpi24).
+
+## Urology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** urologists and medical educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/urology
+- **Look first at:** Reading current research (qra24).
+
+## Clinical pharmacy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** clinical pharmacists and pharmacy educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/clinical-pharmacy
+- **Look first at:** Drug information questions and how to answer them (qai12); Reading current research (qai24).
+
+## Orthodontics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** orthodontists and dental educators from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/orthodontics
+- **Look first at:** Reading current research (jxe24).
+
+## Watercolour
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** watercolour painters and art historians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/watercolour
+- **Look first at:** Reading current research (qyo24).
+
+## Mural painting
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** muralists, conservators and art historians from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/mural-painting
+- **Look first at:** Reading current research (qze24).
+
+## Wildlife photography
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** wildlife photographers and conservation scientists from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/wildlife-photography
+- **Look first at:** Wildlife Photographer of the Year (kei1); Memorial to a Species (kei20); Comedy Wildlife Photography Awards (kei22); Reading current research (kei24).
+
+## Landscape photography
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** landscape photographers and historians of photography from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/landscape-photography
+- **Look first at:** International Landscape Photographer of the Year (kzu4); Reading current research (kzu24).
+
+## Documentary production
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** documentary producers and directors from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/documentary-production
+- **Look first at:** Searching for Sugar Man (jpo16); Reading current research (jpo24).
+
+## Science journalism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** science journalists and researchers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/science-journalism
+- **Look first at:** KSJ Science Editing Handbook (qoi12); WFSJ Online Course in Science Journalism (qoi18); Reading current research (qoi24).
+
+## Environmental journalism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** environmental journalists and researchers from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/environmental-journalism
+- **Look first at:** The Uninhabitable Earth (khi1); Why the Guardian is changing the language it uses about the environment (khi22); Reading current research (khi24).
+
+## Public relations and strategic communication
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** PR scholars and practitioners from more than one continent.
+- **Link:** https://wasiulbahar.com/ascent/#/path/public-relations-and-strategic-communication
+- **Look first at:** Reading current research (jwi24).
+
+## Military science
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** military historians, strategists and officers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/military-science
+- **Look first at:** War on the Rocks (kai3); A Theory of the Drone (kai21); Reading current research (kai24).
+
+## Funeral and bereavement studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** funeral professionals, bereavement counsellors and researchers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/funeral-and-bereavement-studies
+- **Look first at:** Reading current research (jli24).
+
+## Spatial statistics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** statisticians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/spatial-statistics
+- **Look first at:** Reading current research (qna24).
+
+## Linear programming
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/linear-programming
+- **Look first at:** Reading current research (jpi24).
+
+## Queuing theory
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians and engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/queuing-theory
+- **Look first at:** Reading current research (qii24).
+
+## Financial mathematics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/financial-mathematics
+- **Look first at:** Reading current research (jne24).
+
+## Fuzzy logic
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** mathematicians and engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/fuzzy-logic
+- **Look first at:** Reading current research (kla24).
+
+## Cybernetics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/cybernetics
+- **Look first at:** The Cybernetics Group (qse8); Reading current research (qse24).
+
+## Continuum mechanics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** physicists and engineers from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/continuum-mechanics
+- **Look first at:** Reading current research (qqo24).
+
+## Petrology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** geologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/petrology
+- **Look first at:** Reading current research (qge24).
+
+## Sedimentology
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** geologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/sedimentology
+- **Look first at:** Reading current research (kco24).
+
+## Stratigraphy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** geologists from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/stratigraphy
+- **Look first at:** Reading current research (qzu24).
+
+## Market failure
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** economists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/market-failure
+- **Look first at:** Monopoly and Resource Allocation (jju17); Information and Efficiency: Another Look (jju21); Reading current research (jju24).
+
+## Information economics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** economists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/information-economics
+- **Look first at:** Reading current research (qxe24).
+
+## Business cycles
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** macroeconomists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/business-cycles
+- **Look first at:** Reading current research (qpe24).
+
+## Exchange rate economics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** international economists from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/exchange-rate-economics
+- **Look first at:** Triennial Central Bank Survey of Foreign Exchange and Over-the-Counter Derivatives Markets (qka23); Reading current research (qka24).
+
+## Institutional economics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** economists and economic historians from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/institutional-economics
+- **Look first at:** Vertical Integration, Appropriable Rents, and the Competitive Contracting Process (kga11); The Role of Institutions in the Revival of Trade: The Law Merchant, Private Judges, and the Champagne Fairs (kga14); Reading current research (kga24).
+
+## Fiscal federalism
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** public finance experts from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/fiscal-federalism
+- **Look first at:** Reading current research (qle24).
+
+## Bureaucracy
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of public administration from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/bureaucracy
+- **Look first at:** Reading current research (quo24).
+
+## Capital budgeting
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** finance scholars and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/capital-budgeting
+- **Look first at:** On the Theory of Optimal Investment Decision (jhi5); Reading current research (jhi24).
+
+## Mergers and acquisitions
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** finance scholars, lawyers and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/mergers-and-acquisitions
+- **Look first at:** Reading current research (jhu24).
+
+## Derivatives
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** finance scholars and practitioners from more than one region.
+- **Link:** https://wasiulbahar.com/ascent/#/path/derivatives
+- **Look first at:** Reading current research (jqu24).
+
+## Portfolio theory
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** finance academics from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/portfolio-theory
+- **Look first at:** The Myth of the Rational Market (kdi2); Determinants of portfolio performance (kdi15); Reading current research (kdi24).
+
+## Fixed-income securities
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** finance academics and bond market professionals from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/fixed-income-securities
+- **Look first at:** Reading current research (kqu24).
+
+## Alternative investments
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** finance academics and investment professionals from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/alternative-investments
+- **Look first at:** Reading current research (kyu24).
+
+## Wealth management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** finance academics, planners and industry critics from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/wealth-management
+- **Look first at:** Lifetime portfolio selection by dynamic stochastic programming (kro8); Reading current research (kro24).
+
+## Internal auditing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** internal auditors and auditing academics from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/internal-auditing
+- **Look first at:** Reading current research (jte24).
+
+## Talent management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** HR practitioners and academics from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/talent-management
+- **Look first at:** Orchestrating impartiality: the impact of “blind” auditions on female musicians (qga9); The Lessons of Experience (qga13); Reading current research (qga24).
+
+## Inventory management
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** operations academics and practitioners from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/inventory-management
+- **Look first at:** M5 accuracy competition: results, findings and conclusions (jtu11); Reading current research (jtu24).
+
+## Content marketing
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** marketing academics and practitioners from more than one country.
+- **Link:** https://wasiulbahar.com/ascent/#/path/content-marketing
+- **Look first at:** Content shock: why content marketing is not a sustainable strategy (jio12); Reading current research (jio24).
+
+## Metaethics
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** philosophers from more than one tradition.
+- **Link:** https://wasiulbahar.com/ascent/#/path/metaethics
+- **Look first at:** Crash Course Philosophy: Metaethics (jgu3); Reason and Tradition in Islamic Ethics (jgu23); Reading current research (jgu24).
+
+## Quranic studies
+
+- **Size:** 6 stages, 24 works, 96 quiz questions.
+- **Ideal reviewers:** scholars of the Qur'an from more than one tradition, including Muslim scholars.
+- **Link:** https://wasiulbahar.com/ascent/#/path/quranic-studies
+- **Look first at:** The History of the Qur'anic Text from Revelation to Compilation (qvu9); The Qur'an: A Historical-Critical Introduction (qvu14); Interpreting the Qur'an: Towards a Contemporary Approach (qvu20); Reading current research (qvu24).
+
 ## Film
 
 - **Size:** 6 stages, 24 works, 96 quiz questions.
