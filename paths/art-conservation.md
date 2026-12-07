@@ -369,7 +369,7 @@ A free online guide to historical pigments, from lapis lazuli ultramarine to lea
 - Museum membership only
 
 ## Science for Conservators
-- id: kr12 · type: read · creator: Conservation Unit of the Museums and Galleries Commission · year: 1987 · length: about 20 hours for the three volumes
+- id: kr12 · type: read · creator: Crafts Council (later reissued by the Museums and Galleries Commission) · year: 1982 · length: about 20 hours for the three volumes
 - access: paid | buy, or borrow from a library
 
 ### Introduction
@@ -391,7 +391,7 @@ A three-volume course in basic chemistry for conservators: materials, cleaning, 
 - How to sell them
 - Their history in cooking
 
-**Fill in the blank.** *Science for Conservators* was first published in ___. [answer: 1987]
+**Fill in the blank.** *Science for Conservators* was first published in ___. [answer: 1982]
 
 ### Scholar challenge (optional)
 Choose one, at least 1,500 words. Required for the Mastery certificate.

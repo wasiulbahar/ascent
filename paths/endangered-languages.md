@@ -468,7 +468,7 @@ An archive that rescues and preserves recordings of the languages and music of t
 - 2010
 
 ## AILLA: Archive of the Indigenous Languages of Latin America
-- id: oq14 · type: read · creator: University of Texas at Austin · year: 2001 · length: about 2 hours
+- id: oq14 · type: read · creator: University of Texas at Austin · year: 2000 · length: about 2 hours
 - access: free | free online
 
 ### Introduction
@@ -491,7 +491,7 @@ A digital archive of recordings and texts in Indigenous languages of Latin Ameri
 - Oxford University
 
 **Multiple choice.** Which year was AILLA founded?
-- 2001 ✓
+- 2000 ✓
 - 2003
 - 1992
 

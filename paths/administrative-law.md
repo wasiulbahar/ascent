@@ -20,7 +20,7 @@ This path starts with a comedy about civil servants, a study of front-line offic
 
 **Trivia**
 - Sweden created a parliamentary ombudsman in 1809, and the Swedish word 'ombudsman' is now used around the world.
-- The *Wednesbury* case of 1948 began with a condition that no children under 15 could attend a cinema on Sundays.
+- The *Wednesbury* case, decided in 1947, began with a condition that no children under 15 could attend a cinema on Sundays.
 - France's whole system of separate administrative courts traces a key moment to *Blanco* (1873), the case of a girl hit by a wagon from a state tobacco factory.
 - Australia's Robodebt scheme wrongly raised welfare debts against hundreds of thousands of people using an automated income-averaging method.
 
@@ -28,8 +28,8 @@ This path starts with a comedy about civil servants, a study of front-line offic
 - **1809 · Sweden** creates the first parliamentary ombudsman.
 - **1873 · *Blanco*** sets France's rules on state liability apart from private law.
 - **1946 · The US Administrative Procedure Act** sets rules for federal agencies.
-- **1948 · *Wednesbury*** gives its name to the test of unreasonableness.
-- **1964 · *Ridge v Baldwin*** revives the right to a fair hearing in England.
+- **1947 · *Wednesbury*** gives its name to the test of unreasonableness.
+- **1963 · *Ridge v Baldwin*** revives the right to a fair hearing in England.
 - **1978 · *Maneka Gandhi*** requires fair procedure before liberty is restricted in India.
 - **1984 · The GCHQ case** sets out three grounds of judicial review.
 - **1984 · *Chevron*** tells US courts to defer to agencies' reasonable readings.
@@ -146,7 +146,7 @@ A free guide written for civil servants on how to make lawful, fair and reasonab
 - Only a fee for lawyers
 
 ## *Associated Provincial Picture Houses v Wednesbury Corporation*
-- id: ab4 · type: read · creator: English Court of Appeal, with free case summaries · year: 1948 · length: about 2 hours
+- id: ab4 · type: read · creator: English Court of Appeal, with free case summaries · year: 1947 · length: about 2 hours
 - access: free | free online
 
 ### Introduction
@@ -169,9 +169,9 @@ A council let a cinema open on Sundays if no children under 15 attended; the cou
 - Never
 
 **Multiple choice.** Which year was *Wednesbury* decided?
-- 1948 ✓
-- 1938
-- 1958
+- 1947 ✓
+- 1937
+- 1957
 
 ---
 
@@ -184,7 +184,7 @@ covers: administrative-law, public-law
 This stage covers a chief constable sacked without a hearing, a clause that tried to stop the courts, a ban on trade unions at an intelligence agency and a prisoner's letters searched.
 
 ## *Ridge v Baldwin*
-- id: ab5 · type: read · creator: UK House of Lords, with free case summaries · year: 1964 · length: about 2 hours
+- id: ab5 · type: read · creator: UK House of Lords, with free case summaries · year: 1963 · length: about 2 hours
 - access: free | free online
 
 ### Introduction
@@ -207,12 +207,12 @@ Brighton's chief constable was dismissed without being heard, and the Lords held
 - Fair use
 
 **Multiple choice.** Which year did the House of Lords decide *Ridge v Baldwin*?
-- 1964 ✓
-- 1954
-- 1974
+- 1963 ✓
+- 1953
+- 1973
 
 ## *Anisminic v Foreign Compensation Commission*
-- id: ab6 · type: read · creator: UK House of Lords, with free case summaries · year: 1969 · length: about 2 hours
+- id: ab6 · type: read · creator: UK House of Lords, with free case summaries · year: 1968 · length: about 2 hours
 - access: free | free online
 
 ### Introduction
@@ -235,9 +235,9 @@ A clause saying the commission's decisions 'shall not be called in question' did
 - Japan
 
 **Multiple choice.** Which year did the House of Lords decide *Anisminic*?
-- 1969 ✓
-- 1959
-- 1979
+- 1968 ✓
+- 1958
+- 1978
 
 ## *Council of Civil Service Unions v Minister for the Civil Service* (GCHQ)
 - id: ab7 · type: read · creator: UK House of Lords, with free case summaries · year: 1984 · length: about 2 hours

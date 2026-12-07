@@ -25,7 +25,6 @@ export const DOMAINS = [
 // fields: the taxonomy entities the path teaches (ids in data/taxonomy.json); doms: its domains.
 export const PATHS = [
   { slug: "dostoevsky", title: "Dostoevsky", color: "peach", icon: "book", fields: ["russian-literature", "world-literature"], pois: ["fyodor-dostoevsky"], doms: ["languages-literature-and-linguistic-studies"] },
-  { slug: "classical-music", title: "Classical music", color: "lilac", icon: "music", fields: ["music"], doms: ["arts-design-and-creative-practice"] },
   { slug: "geopolitics", title: "Geopolitics", color: "sky", icon: "globe", fields: ["geopolitics", "international-relations"], doms: ["social-and-behavioural-sciences"] },
   { slug: "philosophy", title: "Philosophy", color: "butter", icon: "bulb", fields: ["philosophy"], doms: ["humanities-and-historical-studies"] },
   { slug: "economics", title: "Economics", color: "mint", icon: "chart", fields: ["economics"], doms: ["social-and-behavioural-sciences", "economics-business-finance-and-management"] },
@@ -114,7 +113,7 @@ export const PATHS = [
   { slug: "robotics", title: "Robotics", color: "lilac", icon: "robot", fields: ["robotics-and-automation"], doms: ["engineering-and-technology"] },
   { slug: "womens-history", title: "Women's history", color: "rose", icon: "figure", fields: ["gender-history"], doms: ["humanities-and-historical-studies"] },
   { slug: "indigenous-studies", title: "Indigenous studies", color: "peach", icon: "canoe", fields: ["indigenous-studies"], doms: ["social-and-behavioural-sciences", "languages-literature-and-linguistic-studies"] },
-  { slug: "classical-music", title: "Classical music", color: "lilac", icon: "violin", fields: ["musicology"], doms: ["arts-design-and-creative-practice"] },
+  { slug: "classical-music", title: "Classical music", color: "lilac", icon: "violin", fields: ["music", "musicology"], doms: ["arts-design-and-creative-practice"] },
   { slug: "jazz", title: "Jazz", color: "butter", icon: "sax", fields: ["music-history"], doms: ["arts-design-and-creative-practice"] },
   { slug: "fashion", title: "Fashion", color: "rose", icon: "hanger", fields: ["fashion-design"], doms: ["arts-design-and-creative-practice"] },
   { slug: "food-science", title: "Food science", color: "peach", icon: "whisk", fields: ["food-sciences"], doms: ["agricultural-food-forestry-and-veterinary-sciences"] },

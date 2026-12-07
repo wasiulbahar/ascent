@@ -33,7 +33,7 @@ This path starts with how exhibitions are made and a famous science exhibition, 
 - **1976 · Brian O'Doherty** describes the ideal white gallery as a “white cube”.
 - **1992 · Fred Wilson** reinstalls a historical society's collection in *Mining the Museum*.
 - **1996 · The Smithsonian Institution** publishes guidelines for accessible exhibition design.
-- **2014 · Cooper Hewitt** gives every visitor an interactive pen.
+- **2015 · Cooper Hewitt** gives every visitor an interactive pen.
 - **2018 · teamLab** opens a digital art museum without borders in Tokyo.
 
 # What you will be able to do
@@ -696,7 +696,7 @@ covers: exhibition-design, interaction-design
 The final stage covers a museum's interactive pen, a digital art museum without walls, research on handheld guides and current research.
 
 ## The Cooper Hewitt Pen
-- id: vi21 · type: read · creator: Cooper Hewitt, Smithsonian Design Museum · year: 2014 · length: about 1 hour
+- id: vi21 · type: read · creator: Cooper Hewitt, Smithsonian Design Museum · year: 2015 · length: about 1 hour
 - access: free | free online
 
 ### Introduction
@@ -719,7 +719,7 @@ Every visitor gets a pen to collect objects by touching labels and to draw desig
 - Only in a printed catalogue
 
 **Multiple choice.** Which year did the Cooper Hewitt Pen launch?
-- 2014 ✓
+- 2015 ✓
 - 2018
 - 2008
 

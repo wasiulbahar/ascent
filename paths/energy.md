@@ -20,7 +20,7 @@ This path begins with lively books on energy's role in history, teaches the phys
 
 **Trivia**
 - About 80% of the world's primary energy still came from fossil fuels in the early 2020s.
-- In 2023, around 685 million people still lived without electricity, most of them in sub-Saharan Africa.
+- In 2022, around 685 million people still lived without electricity, most of them in sub-Saharan Africa.
 - The price of solar panels fell by about 90% in the 2010s.
 - One kilogram of uranium in a nuclear reactor can release roughly as much energy as tens of tonnes of coal.
 
@@ -491,7 +491,7 @@ A detailed history of the 1986 Chernobyl disaster: a flawed reactor design, a bo
 - Russia
 - Poland
 
-**Fill in the blank.** The disaster happened in ___. [answer: 1986]
+**Fill in the blank.** *Midnight in Chernobyl* was published in ___. [answer: 2019]
 
 ## Nuclear power: two views
 - id: en16 · type: read · creator: World Nuclear Association; critics such as Mycle Schneider's World Nuclear Industry Status Report · length: about 4 hours

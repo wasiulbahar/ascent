@@ -30,7 +30,7 @@ This path begins with the founding principle that every contact leaves a trace, 
 - **1901 · Scotland Yard** adopts the Henry fingerprint system.
 - **1910 · Edmond Locard** opens a forensic laboratory in Lyon.
 - **1984 · Alec Jeffreys** discovers DNA fingerprinting; the Argentine Forensic Anthropology Team is founded.
-- **1988 · Colin Pitchfork** becomes the first person convicted using DNA evidence.
+- **1988 · Colin Pitchfork** becomes the first person convicted of murder using DNA evidence.
 - **1992 · The Innocence Project** is founded.
 - **2009 · The US National Academy of Sciences** criticises the scientific basis of many forensic methods.
 - **2016 · The Minnesota Protocol** sets standards for investigating unlawful deaths.

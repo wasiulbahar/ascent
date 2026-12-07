@@ -650,11 +650,11 @@ Evidence that forests on Indigenous and tribal lands often have lower deforestat
 - Only for foresters
 
 ## Mismeasuring Our Lives
-- id: sd20 · type: read · creator: Joseph Stiglitz, Amartya Sen and Jean-Paul Fitoussi · year: 2009 · length: about 5 hours
-- access: free | free online
+- id: sd20 · type: read · creator: Joseph Stiglitz, Amartya Sen and Jean-Paul Fitoussi · year: 2010 · length: about 5 hours
+- access: free-and-paid | the 2009 commission report it is based on is free online; the book is paid
 
 ### Introduction
-A commission's report arguing GDP is a poor guide to wellbeing and sustainability, and proposing better measures.
+The book of a 2009 commission's report arguing GDP is a poor guide to wellbeing and sustainability, and proposing better measures.
 
 ### Quiz
 **Multiple choice.** What does the report say GDP is a poor guide to?
@@ -673,7 +673,7 @@ A commission's report arguing GDP is a poor guide to wellbeing and sustainabilit
 - Hans Rosling
 
 **Multiple choice.** When was “Mismeasuring Our Lives” published?
-- 2009 ✓
+- 2010 ✓
 - 1990
 - 2023
 

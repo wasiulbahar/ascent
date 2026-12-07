@@ -159,7 +159,7 @@ dict(title="Contemporary Voices", intent="Poetry now, on the page and on stage."
    ("Whose epics does it reimagine?", "Homer's", "Shakespeare's", "Dante's"),
    ("Which prize did Walcott win?", "The Nobel Prize in Literature", "An Oscar", "None"),
    ("*Omeros* was published in ___.", "1990")]),
- ("po18", "African Poetry Book Fund and new African poets", "read", "African Poetry Book Fund", "2014 onwards", "about 5 hours", "free-and-paid", "many poems are free online; chapbooks are paid",
+ ("po18", "African Poetry Book Fund and new African poets", "read", "African Poetry Book Fund", "2012 onwards", "about 5 hours", "free-and-paid", "many poems are free online; chapbooks are paid",
   "Read new poets from across Africa published through the African Poetry Book Fund's chapbook series and prizes.",
   [("Which continent's poets does the Fund publish?", "Africa", "Europe", "Asia"),
    ("What is a chapbook?", "A short, small collection of poems", "A history book", "A diary"),

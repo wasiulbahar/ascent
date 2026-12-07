@@ -24,13 +24,6 @@ Time: about 10 minutes per work to skim the introduction and quiz, so 4 to 5 hou
 - **Also check:** Rubric applied to one sample essay per Scholar challenge
 - **Look first at:** White Nights (d1); The Gambler (d2); The Dream of a Ridiculous Man (d3); Crime and Punishment (d4); Notes from Underground (d6); The Idiot (d7); Demons (d8); The Brothers Karamazov (d10); Poor Folk (d12); The Double (d13); The Adolescent (d14); A Writer's Diary (selections) (d17); Problems of Dostoevsky's Poetics (d19); Dostoevsky (Joseph Frank) (d20); Lectures on Russian Literature (the Dostoevsky lecture) (d25).
 
-## Classical music
-
-- **Size:** 6 stages, 24 works, 96 quiz questions.
-- **Ideal reviewers:** musicians and musicologists from more than one tradition.
-- **Link:** https://wasiulbahar.com/ascent/#/path/classical-music
-- **Look first at:** The Rest Is Noise (cm13); Shostakovich and Soviet music (cm15).
-
 ## Geopolitics
 
 - **Size:** 6 stages, 32 works, 128 quiz questions.

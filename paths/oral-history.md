@@ -467,7 +467,7 @@ A practical guide to planning projects, conducting interviews, preserving record
 - 1978
 - 2012
 
-## Capturing the Living Past: An Oral History Interviewing Guide
+## The Smithsonian Folklife and Oral History Interviewing Guide
 - id: ol14 · type: read · creator: Smithsonian Center for Folklife and Cultural Heritage · length: about 2 hours
 - access: free | free online
 

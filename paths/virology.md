@@ -19,7 +19,7 @@ Viruses are tiny packages of genetic material that can only reproduce inside liv
 This path starts with friendly introductions, a lecture course and a podcast, follows the discovery of viruses, learns how they copy themselves, studies viruses behind major diseases and cancers, examines outbreak tracking and pandemic rules, and ends with gene therapy, laboratory safety debates and current research.
 
 **Trivia**
-- There are about 10 times more virus particles in the oceans than there are stars in the observable universe.
+- There are millions of times more virus particles in the oceans than there are stars in the observable universe.
 - About 8% of the human genome is made of the remains of ancient viruses.
 - Some giant viruses are larger than small bacteria and were first mistaken for them.
 - Bacteriophages, viruses that infect bacteria, were used to treat infections before antibiotics existed.

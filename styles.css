@@ -555,3 +555,23 @@ details.fold.trivia{border:2px solid var(--butter-ink)}
   .qprog i{transition:width .4s cubic-bezier(.2,.8,.2,1)}
 }
 .streakchip[hidden]{display:none}
+
+/* newcomer redesign: review-status dots, key, topic tiles, how-a-path-works card */
+.sdot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;flex:none}
+.s-ready{background:#2F8F5B}.s-checking{background:#E0A526}.s-draft{border:2px solid currentColor;opacity:.6}.s-soon{background:var(--line);border:2px solid var(--muted);opacity:.5}
+.stag{font-size:12px;font-weight:700;display:inline-flex;align-items:center}
+.stcount{display:inline-flex;gap:10px;flex-wrap:wrap}.stcount>span{display:inline-flex;align-items:center}
+.legend{display:grid;gap:4px;font-size:13px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px 14px}
+.legend>span{display:flex;align-items:center;gap:2px}
+.lvl{display:block;font-size:10.5px!important;font-weight:800;text-transform:uppercase;letter-spacing:.05em;opacity:.7}
+.disc .lvl,.subs .lvl{display:inline}
+.subs a.soonl{opacity:.55}
+.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.topic{display:flex;gap:10px;align-items:center;border-radius:16px;padding:12px 14px;text-decoration:none;color:inherit}
+.topic svg.i{width:24px;height:24px;flex:none}.topic span{display:grid}.topic small{font-weight:700;opacity:.8}
+details.more>summary{cursor:pointer;font-weight:700;color:var(--muted);padding:10px 0;list-style:none}
+details.more>summary::before{content:"+ "}details.more[open]>summary::before{content:"− "}
+.popular .pick{text-decoration:none;font-size:14px;padding:8px 12px}
+.howto{border-radius:18px;padding:14px 16px;display:grid;gap:4px;font-size:14px}
+.seg .linkbtn.on{color:var(--ink);text-decoration:none}
+.small{font-size:13px}

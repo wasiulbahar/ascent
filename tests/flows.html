@@ -20,8 +20,8 @@
 <ol id="out"></ol>
 <iframe id="app" title="App under test"></iframe>
 <script type="module">
-import { parsePath } from "../src/content.js?v=31";
-import { PATHS } from "../src/paths.js?v=31";
+import { parsePath } from "../src/content.js?v=32";
+import { PATHS } from "../src/paths.js?v=32";
 
 const frame = document.getElementById("app"), out = document.getElementById("out");
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -129,12 +129,14 @@ const TESTS = {
     await until(() => $(".qfoot.fb"), "feedback");
     ok($(".qfoot.fb.no"), "1 should be marked wrong when the answer is -1");
   },
-  async "welcome page on a first visit, then pick interests and level, then see picked paths"() {
+  async "first visit lands on Home, then the welcome page, interests and level, then see picked paths"() {
     localStorage.removeItem("ascent-prefs");
     await fresh(); localStorage.removeItem("ascent-welcomed");
     const loaded = new Promise(r => frame.addEventListener("load", r, { once: true })); frame.contentWindow.location.reload(); await loaded;
-    await until(() => $(".welcome .wl-steps"), "the welcome page on a first visit");
-    ok(frame.contentWindow.location.hash === "#/welcome", "first visit should land on #/welcome");
+    await until(() => $("h1")?.textContent === "What do you want to learn?", "the newcomer home page on a first visit");
+    ok($$(".label").some(l => l.textContent === "Good first paths") && $$(".popular a").length >= 4, "good first paths and popular subjects");
+    $(".stack > div [data-welcome]").click();
+    await until(() => $(".welcome .wl-steps"), "the welcome page from the New here link");
     $("[data-welcome='2']").click();
     (await until(() => $("[data-tarea='natural-sciences']"), "interest choices")).click();
     ok($("[data-tarea='natural-sciences']").getAttribute("aria-pressed") === "true", "interest should toggle on");
@@ -171,7 +173,14 @@ const TESTS = {
     await go("#/area/natural-sciences");
     await until(() => $("a.card[href='#/path/physics']") && $("a.card[href='#/path/biology']"), "both natural-science paths on the domain page");
     await go("#/");
-    ok($$("a.card[href^='#/area/']").length === 17, "17 domain cards on the home page");
+    ok($$("a.topic[href^='#/area/']").length === 17, "17 topics on the home page");
+    await go("#/area/natural-sciences");
+    (await until(() => $("[data-dfilt='az']"), "the A-Z filter")).click();
+    const ts = $$("#dompaths a.card").map(a => a.dataset.title); ok(ts.join() === [...ts].sort((a, b) => a.localeCompare(b)).join(), "A-Z sorts the paths");
+    const dq = $("#domq"); dq.value = "physics"; dq.dispatchEvent(new Event("input", { bubbles: true }));
+    ok(!$("#dompaths a.card[href='#/path/physics']").hidden && $("#dompaths a.card[href='#/path/biology']").hidden, "the filter box narrows the list");
+    await go("#/path/physics");
+    await until(() => $$(".label").some(l => /^If you like/.test(l.textContent)), "related paths on the path page");
   },
   async "points of interest: on field pages, searchable, with their own page"() {
     await fresh("#/field/physics");

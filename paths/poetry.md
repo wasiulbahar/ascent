@@ -570,7 +570,7 @@ A Caribbean epic poem set on the island of St Lucia that reimagines Homer among 
 **Fill in the blank.** *Omeros* was published in ___. [answer: 1990]
 
 ## African Poetry Book Fund and new African poets
-- id: po18 · type: read · creator: African Poetry Book Fund · year: 2014 onwards · length: about 5 hours
+- id: po18 · type: read · creator: African Poetry Book Fund · year: 2012 onwards · length: about 5 hours
 - access: free-and-paid | many poems are free online; chapbooks are paid
 
 ### Introduction

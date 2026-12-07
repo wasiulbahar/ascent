@@ -4,7 +4,7 @@ lede="The science of viruses: how they were discovered, how they copy themselves
 access="**Access and balance.** Every title is labelled **Free**, **Free + paid** or **Paid**. A free university lecture course, a free podcast, Nobel Prize materials, WHO resources and original papers cover the core. You need school biology; some chemistry helps. A laptop is all you need.",
 about=["Viruses are tiny packages of genetic material that can only reproduce inside living cells. They cause diseases from the common cold to AIDS and COVID-19, shape the evolution of every living thing, and are now engineered to deliver gene therapies and vaccines.",
 "This path starts with friendly introductions, a lecture course and a podcast, follows the discovery of viruses, learns how they copy themselves, studies viruses behind major diseases and cancers, examines outbreak tracking and pandemic rules, and ends with gene therapy, laboratory safety debates and current research."],
-trivia=["There are about 10 times more virus particles in the oceans than there are stars in the observable universe.",
+trivia=["There are millions of times more virus particles in the oceans than there are stars in the observable universe.",
 "About 8% of the human genome is made of the remains of ancient viruses.",
 "Some giant viruses are larger than small bacteria and were first mistaken for them.",
 "Bacteriophages, viruses that infect bacteria, were used to treat infections before antibiotics existed."],

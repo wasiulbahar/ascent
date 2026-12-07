@@ -624,7 +624,7 @@ A global review of the fruits, nuts, medicines, fibres and resins people gather 
 - 2005
 
 ## Riches of the Forest: Food, Spices, Crafts and Resins of Asia
-- id: xq19 · type: read · creator: Citlalli López and Patricia Shanley (editors), CIFOR · year: 2005 · length: about 4 hours
+- id: xq19 · type: read · creator: Citlalli López and Patricia Shanley (editors), CIFOR · year: 2004 · length: about 4 hours
 - access: free | free online
 
 ### Introduction
@@ -647,7 +647,7 @@ Short illustrated stories of forest products in Asia and the people who gather, 
 - FAO
 
 **Multiple choice.** Which year was the Asian “Riches of the Forest” volume published?
-- 2005 ✓
+- 2004 ✓
 - 2011
 - 1989
 

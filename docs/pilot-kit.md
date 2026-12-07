@@ -7,7 +7,7 @@ Everything you need to invite your first experts and learners. Edit the drafts i
 - [ ] Email service connected in Supabase (Resend or Brevo), and the email rate limit raised. Without it, sign-in emails stop after about 2 an hour.
 - [ ] Sign-in email given the Ascent look (text below).
 - [ ] Your name and affiliation added on your Ascent account page.
-- [ ] Each path set to the right status in Admin › Paths (all 26 start as "Draft").
+- [ ] The pilot paths set to the right status in Admin › Paths (new paths start as "Draft").
 - [ ] Pick 3–5 paths for the pilot, so feedback isn't spread too thin. Suggested: one each from the humanities, sciences and professions, plus whatever your pilot learners asked for.
 - [ ] For each pilot path, two reviewers found, ideally from different countries or traditions (see docs/reviewer-briefs.md for who suits each path).
 
@@ -34,7 +34,7 @@ Everything you need to invite your first experts and learners. Edit the drafts i
 >
 > Hi [name],
 >
-> I've built Ascent, a free site that takes you through a subject one small step at a time, like Duolingo for books, music and big ideas. There are 26 paths so far, from Philosophy and Physics to Medicine, Film and Engineering, plus a map of all knowledge and starter guides for 48 fields.
+> I've built Ascent, a free site that takes you through a subject one small step at a time, like Duolingo for books, music and big ideas. There are almost 800 paths so far, from Philosophy and Physics to Medicine, Film and Engineering, plus a map of all knowledge.
 >
 > Could you try it for the next two or three weeks? Pick one path and do the first stage at your own pace. Each work is a short lesson: a story, the work itself, a guide, and a quick quiz.
 >
@@ -57,6 +57,23 @@ Everything you need to invite your first experts and learners. Edit the drafts i
 - **Admin › Insights:** the overview at the top shows learners active this week and month, survey answers, and **who's stuck**: people who started a path but haven't ticked anything in 14 days, with the stage they stopped at. Below it, each path shows how far people get and which quizzes are failed most.
 - **Admin › Reports:** problems and feedback. Feedback appears as "App feedback".
 - **Admin › Paths:** endorsements and reviewers' suggestions.
+
+## First-visit test (do this before inviting 10–20 people)
+
+Sit with 3–5 people who have never seen Ascent, ideally on their own phones. Say only: "This is a site for learning a subject step by step. Have a go." Then stay quiet and write down where they pause, scroll back, or ask a question.
+
+Ask them, one at a time:
+1. Find something you'd like to learn.
+2. Start it, and finish the first work (story, work, guide, quiz).
+3. Find your way back to what you were learning.
+4. Show me another subject you might try next.
+
+After each person, note: how long task 1 took, whether they found it alone, and the first thing that confused them. If two people trip on the same thing, fix it before the wider pilot. Five people find most of the big problems; more than that mostly repeats them.
+
+## Search engines and link previews
+
+- Each path has its own share page at `https://wasiulbahar.com/ascent/p/<path>.html` (for example `p/evolution.html`). Share those links: they show the path's name and description in WhatsApp, Facebook, X and the like, then open the path.
+- `sitemap.xml` lists them all. Add it once in Google Search Console (and Bing Webmaster Tools): add the property `https://wasiulbahar.com/`, then Sitemaps › `ascent/sitemap.xml`.
 
 ## Running the pilot, week by week
 

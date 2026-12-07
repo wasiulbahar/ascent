@@ -311,8 +311,8 @@ covers: science-journalism, science-communication
 
 This stage covers a guide to statistics for writers, criteria for judging health news, a centre that connects journalists with scientists and a free editing handbook.
 
-## News and Numbers: A Writer's Guide to Statistics
-- id: qoi9 · type: read · creator: Victor Cohn and Lewis Cope · year: 1989 · length: about 6 hours
+## News and Numbers
+- id: qoi9 · type: read · creator: Victor Cohn (later editions with Lewis Cope) · year: 1989 · length: about 6 hours
 - access: paid | buy, or borrow from a library
 
 ### Introduction
@@ -329,8 +329,8 @@ A guide for reporters on samples, risk, probability and the questions to ask abo
 - Nothing
 - For bigger numbers
 
-**Multiple choice.** Who wrote “News and Numbers”?
-- Victor Cohn and Lewis Cope ✓
+**Multiple choice.** Who first wrote “News and Numbers”?
+- Victor Cohn ✓
 - Sumner and Yavchitz
 - Hayden and Nijhuis
 
