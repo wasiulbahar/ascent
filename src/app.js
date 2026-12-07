@@ -1,15 +1,15 @@
 // Ascent app: hash router and screens. Content comes from paths/*.md (parsed by content.js).
-import { parsePath, blankOk, parseGuide } from "./content.js?v=32";
-import { PATHS, DOMAINS } from "./paths.js?v=32";
-import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=32";
+import { parsePath, blankOk, parseGuide } from "./content.js?v=33";
+import { PATHS, DOMAINS } from "./paths.js?v=33";
+import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=33";
 // approved map edits (supabase/week7.sql) are applied on top of the published map for everyone
 hooks.changes = async () => { if (!sb) return []; const { data, error } = await sb.from("tax_changes").select("id,kind,target,payload,note").eq("status", "approved").order("id"); return error ? [] : data; };
-import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=32";
+import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=33";
 // Admin and reviewer screens load only when someone opens them (most visitors never do).
 let adminMod = null;
-const admin = () => adminMod ||= import("./admin.js?v=32").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
-import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=32";
-import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=32";
+const admin = () => adminMod ||= import("./admin.js?v=33").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
+import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=33";
+import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=33";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -55,7 +55,7 @@ function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; 
 const cache = new Map();
 async function getPath(slug) {
   if (!cache.has(slug)) {
-    cache.set(slug, fetch(`paths/${slug}.md?v=32`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath));
+    cache.set(slug, fetch(`paths/${slug}.md?v=33`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath));
   }
   return cache.get(slug);
 }
@@ -307,7 +307,7 @@ const legend = () => `<div class="legend" aria-label="What the dots mean">
   <span>${sdot("draft")}<b>Draft</b> · usable, not yet checked</span><span>${sdot("soon")}<b>Coming soon</b> · no path yet</span></div>`;
 // data/index.json (tools/build_index.mjs): every path's stages, works and free-work count
 let ixP = null;
-const loadIx = () => ixP ||= fetch("data/index.json?v=32").then(r => r.json()).catch(() => ({}));
+const loadIx = () => ixP ||= fetch("data/index.json?v=33").then(r => r.json()).catch(() => ({}));
 const freeLine = (ix, slug) => ix[slug] ? `${ix[slug].s.length} stages · ${ix[slug].f} of ${ix[slug].w.length} works free` : "6 stages";
 const touched = () => { const s = new Set(); for (const k of [...progress.done, ...progress.best.keys(), ...progress.skips]) s.add(k.split(":")[0]); return s; };
 async function liveStats() {
@@ -368,14 +368,21 @@ function atlasBody() {
       <span><small class="lvl">Area</small><b>${esc(D.title)}</b><small>${ps.length ? `${stCounts(ps)} · ${ps.length} path${ps.length > 1 ? "s" : ""}` : "Paths coming soon"}</small></span>${ico("chev", "i chev")}</button>
       ${ex ? `<ul>${ds.map(f => fieldRow(f)).join("") || `<li class="muted">No ready paths here yet.</li>`}<li><a class="linkbtn" href="#/area/${D.slug}">Open ${esc(D.short)}: start-here picks and filters ›</a></li></ul>` : ""}</li>`; }).join("")}</ul>`;
 }
-// a subject row: its topics as links (with path counts), and the paths filed directly under it
+// a subject row: first the paths you can start (cards with a Start button), then its topics as a plain list
+const pathRow = slug => { const L = atlas.live[slug]; if (!L) return "";
+  const prog = L.mastered ? "Mastery earned" : L.passed ? `${L.passed} of ${L.stages} stages passed` : L.started ? "Started" : "6 stages";
+  return `<a class="prow" href="#/path/${slug}" style="${C(L.m.color)}"><span class="ni">${ico(L.m.icon)}</span><span class="pt"><b>${esc(L.m.title)}</b><small>${stTag(slug)} · ${prog}</small></span><span class="go">${L.started ? "Continue" : "Start"} ›</span></a>`; };
 function fieldRow(id) {
-  const t = atlas.t, kids = children(t, id).filter(showsField), ex = atlas.open.has(id), homes = (t.ups[id] || []).length, ps = pathsFor(id), k = atlas.lit.get(id) || 0;
+  const t = atlas.t, kids = children(t, id).filter(showsField), ex = atlas.open.has(id), homes = (t.ups[id] || []).length, k = atlas.lit.get(id) || 0;
+  const ps = pathsFor(id).filter(p => !atlas.ready || stOf(p.slug) === "ready"), N = 8;
   return `<li><div class="disc${k ? "" : " soon"}">
-    <span class="row" style="align-items:center;gap:8px"><small class="lvl">Subject</small><a href="#/field/${id}"><b>${esc(nameOf(t, id))}</b></a><small>${k ? `${k} path${k > 1 ? "s" : ""}` : `${sdot("soon")}Coming soon`}</small>${homes > 1 ? `<small class="also">also in ${homes - 1} other area${homes > 2 ? "s" : ""}</small>` : ""}</span>
-    ${kids.length ? `<div class="subs"><small class="lvl">Topics</small>${kids.slice(0, ex ? kids.length : 12).map(c => { const n = atlas.lit.get(c) || 0; return `<a href="#/field/${c}"${n ? "" : ' class="soonl"'}>${esc(nameOf(t, c))}${n ? ` <i title="paths">${n}</i>` : ""}</a>`; }).join("")}
-      ${kids.length > 12 ? `<button class="linkbtn" type="button" data-atlas="${id}" aria-expanded="${ex}">${ex ? "Show fewer" : `Show all ${kids.length}`}</button>` : ""}</div>` : ""}</div>
-    ${ps.length ? `<ul>${ps.filter(p => !atlas.ready || stOf(p.slug) === "ready").map(p => `<li>${pathNode(p.slug)}</li>`).join("")}</ul>` : ""}</li>`;
+    <small class="lvl">Subject</small>
+    <span class="row" style="align-items:baseline;gap:8px"><a href="#/field/${id}"><b>${esc(nameOf(t, id))}</b></a><small>${k ? `${k} path${k > 1 ? "s" : ""} in all` : `${sdot("soon")}Coming soon`}</small>${homes > 1 ? `<small class="also">also in ${homes - 1} other area${homes > 2 ? "s" : ""}</small>` : ""}</span>
+    ${ps.length ? `<p class="sec">${ps.length > 1 ? "Paths you can start" : "Path you can start"}</p><div class="prows">${ps.map(p => pathRow(p.slug)).join("")}</div>` : ""}
+    ${kids.length ? `<p class="sec">Topics in this subject (${kids.length})</p><ul class="tlist">${kids.slice(0, ex ? kids.length : N).map(c => { const n = atlas.lit.get(c) || 0;
+      return `<li><a href="#/field/${c}"${n ? "" : ' class="soonl"'}><b>${esc(nameOf(t, c))}</b><span>${n ? `${n} path${n > 1 ? "s" : ""}` : "coming soon"} ›</span></a></li>`; }).join("")}</ul>
+      ${kids.length > N ? `<button class="linkbtn" type="button" data-atlas="${id}" aria-expanded="${ex}">${ex ? "Show fewer topics" : `Show all ${kids.length} topics`}</button>` : ""}` : ""}
+  </div></li>`;
 }
 const poiResults = q => { const r = atlas.p ? searchPoi(atlas.p, q) : []; return r.length ? `<p class="label" style="margin-top:14px">Points of interest</p><ul class="results">${r.map(it =>
   `<li><a href="#/poi/${it.id}"><b>${markQ(it.n, q)}</b><small>${esc(POI_LABEL[it.ty] || it.ty)} · studied in ${it.h.slice(0, 2).map(h => esc(nameOf(atlas.t, h))).join(", ")}</small></a></li>`).join("")}</ul>` : ""; };
@@ -504,9 +511,9 @@ let guideIndex = null;
 const LEVEL_TEXT = { beginner: "Start here", intermediate: "Next", advanced: "Go deeper" };
 async function mountGuide(id) {
   const box = $("#guidesec"); if (!box) return;
-  guideIndex ||= await fetch("guides/index.json?v=32").then(r => r.json()).catch(() => ({}));
+  guideIndex ||= await fetch("guides/index.json?v=33").then(r => r.json()).catch(() => ({}));
   if (!guideIndex[id]) return box.remove();
-  const g = parseGuide(await fetch(`guides/${id}.md?v=32`).then(r => r.text()));
+  const g = parseGuide(await fetch(`guides/${id}.md?v=33`).then(r => r.text()));
   box.innerHTML = `<h2>Starter guide <span class="pill draft">Draft</span></h2>
     <div class="txt">${md(g.intro)}</div>
     <ol class="guideworks">${g.works.map(w => `<li><span class="chip">${esc(LEVEL_TEXT[w.level] || w.level)}</span> <b>${inline(w.title)}</b>${accessBadge({ key: w.access })}<br><small class="muted">${esc([w.creator, w.year].filter(Boolean).join(" · "))}</small><br>${inline(w.why)}</li>`).join("")}</ol>
@@ -664,7 +671,7 @@ const centuryText = c => c === -1e9 ? "Before 3000 BCE" : c < -500 ? `${ordinal(
 function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function exploreData() {
   const [t, p] = await Promise.all([loadTax(), loadPoi()]);
-  ex.ww ||= await fetch("data/poi/when-where.json?v=32").then(r => r.json()).catch(() => ({}));
+  ex.ww ||= await fetch("data/poi/when-where.json?v=33").then(r => r.json()).catch(() => ({}));
   let items = ex.field ? poisUnder(t, p, ex.field) : p.items;
   if (ex.type) items = items.filter(i => i.ty === ex.type);
   return { t, p, items: items.map(i => ({ i, w: ex.ww[i.id] })).filter(x => x.w) };
@@ -987,7 +994,7 @@ async function domainView(slug) {
       <input type="search" id="domq" placeholder="Filter these paths…" aria-label="Filter these paths" autocomplete="off" style="margin:10px 0">
       <div class="grid" id="dompaths">${cards.join("")}</div><p class="muted" id="domnone" hidden>No paths match. Try “All”.</p></section>`
       : `<p class="soon">Paths in this area are being written. See its subjects below in the meantime.</p>`}
-    <section><p class="label">What's in this area</p><p class="muted small">Subjects, and the topics under each. Numbers are how many paths there are.</p>${treeFilters()}<ul class="tree atlas">${ds.map(f => fieldRow(f)).join("") || `<li class="muted">No ready paths here yet.</li>`}</ul></section>
+    <section><p class="label">What's in this area</p><p class="muted small">Each subject shows the paths you can start, then the topics inside it.</p>${treeFilters()}<ul class="tree atlas">${ds.map(f => fieldRow(f)).join("") || `<li class="muted">No ready paths here yet.</li>`}</ul></section>
     ${legend()}
   </div>`;
 }
