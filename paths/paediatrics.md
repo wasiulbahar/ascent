@@ -120,6 +120,7 @@ A free paediatric education site and podcast by children's doctors and nurses, w
 ## OPENPediatrics
 - id: av3 · type: watch · creator: Boston Children's Hospital and partners · length: about 10 hours
 - access: free | free with registration
+- link: https://www.openpediatrics.org/
 
 ### Introduction
 Free videos for clinicians worldwide on assessing children, procedures and critical care.
@@ -148,6 +149,7 @@ Free videos for clinicians worldwide on assessing children, procedures and criti
 ## How childhood trauma affects health across a lifetime
 - id: av4 · type: watch · creator: Nadine Burke Harris, TED · year: 2014 · length: about 16 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/nadine_burke_harris_how_childhood_trauma_affects_health_across_a_lifetime
 
 ### Introduction
 A paediatrician explains how adversity in childhood, such as abuse or neglect, raises the risk of illness decades later.

@@ -208,6 +208,7 @@ A free introductory logic textbook used in many universities. Read the chapters 
 ## Think Again: How to Reason and Argue
 - id: lg6 · type: course · creator: Walter Sinnott-Armstrong and Ram Neta (Duke University, Coursera) · year: 2013 onwards · length: about 30 hours
 - access: free | free to audit on Coursera
+- link: https://www.coursera.org/specializations/logic-critical-thinking-duke
 
 ### Introduction
 A popular free course on analysing arguments in everyday life: how to reconstruct them, evaluate deductive and inductive reasoning, and avoid fallacies.
@@ -236,6 +237,7 @@ A popular free course on analysing arguments in everyday life: how to reconstruc
 ## Sophistical Refutations
 - id: lg7 · type: read · creator: Aristotle · year: c. 350 BCE · length: about 4 hours
 - access: free | free online (out of copyright translations)
+- link: https://classics.mit.edu/Aristotle/sophist_refut.html
 
 ### Introduction
 Aristotle's catalogue of tricks that make bad arguments look good, the first study of fallacies, including equivocation (shifting meanings) and begging the question.
@@ -336,6 +338,7 @@ Continue *forall x* with truth tables, natural deduction proofs, and predicate l
 ## The Laws of Thought
 - id: lg10 · type: read · creator: George Boole · year: 1854 · length: about 4 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/15114/pg15114-images.html
 
 ### Introduction
 Boole showed that logic could be written as algebra, using 1 and 0 for true and false. His “Boolean algebra” later became the basis of every digital computer.
@@ -361,6 +364,7 @@ Boole showed that logic could be written as algebra, using 1 and 0 for true and 
 ## Symbolic Logic
 - id: lg11 · type: read · creator: Lewis Carroll · year: 1896 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/28696/pg28696-images.html
 
 ### Introduction
 The author of *Alice in Wonderland*, a mathematician, wrote playful logic puzzles with diagrams, such as syllogisms about babies, crocodiles and pigs. A fun way to practise.
@@ -483,6 +487,7 @@ Tetlock's research found that some ordinary people, “superforecasters”, pred
 ## Bayes's theorem, the geometry of changing beliefs
 - id: lg15 · type: watch · creator: Grant Sanderson (3Blue1Brown) · year: 2019 · length: about 1 hour
 - access: free | free on YouTube
+- link: https://www.3blue1brown.com/lessons/bayes-theorem/
 
 ### Introduction
 A visual explanation of Bayes's rule: how to update a belief when new evidence arrives, and why a positive test for a rare condition may still mean you probably don't have it.
@@ -727,6 +732,7 @@ Two cognitive scientists argue that human reasoning evolved mainly to produce an
 ## Civic Online Reasoning
 - id: lg23 · type: course · creator: Stanford History Education Group (Digital Inquiry Group) · year: 2019 onwards · length: about 5 hours
 - access: free | free online
+- link: https://cor.inquirygroup.org/about/
 
 ### Introduction
 A free curriculum teaching how professional fact-checkers evaluate online information: “lateral reading”, leaving a site to check who is behind it, rather than reading it closely.

@@ -92,6 +92,7 @@ A documentary on the risks posed by nuclear weapons, from accidents and miscalcu
 ## On War
 - id: sv2 · type: read · creator: Carl von Clausewitz · year: 1832 · length: about 20 hours (selected books)
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1946/pg1946-images.html
 
 ### Introduction
 A Prussian general's theory of war as the continuation of politics by other means, shaped by chance, passion and friction.

@@ -114,6 +114,7 @@ A popular science book arguing that parasites are among the most successful livi
 ## This Week in Parasitism
 - id: uj3 · type: listen · creator: Vincent Racaniello, Dickson Despommier and Daniel Griffin · year: 2010 · length: about 5 hours (selected episodes)
 - access: free | free online
+- link: https://www.microbe.tv/twip/
 
 ### Introduction
 A free podcast in which scientists discuss parasite cases and new research, from tapeworms to malaria, in a friendly, conversational style.

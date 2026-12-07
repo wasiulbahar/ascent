@@ -64,6 +64,7 @@ Begin with a novel about the first department stores, the memoir of Walmart's fo
 ## The Ladies' Paradise
 - id: xa1 · type: read · creator: Émile Zola · year: 1883 · length: about 14 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/54687/pg54687-images.html
 
 ### Introduction
 A novel set in a vast new Paris department store that shows bargains, displays and seasonal sales overwhelming small shops.

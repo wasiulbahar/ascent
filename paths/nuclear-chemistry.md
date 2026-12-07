@@ -64,6 +64,7 @@ Begin with Marie Curie's own thesis, a history of radioactivity, a book about th
 ## Radioactive substances
 - id: yy1 · type: read · creator: Marie Curie (doctoral thesis) · year: 1903 · length: about 4 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/60564/pg60564-images.html
 
 ### Introduction
 Curie's thesis describes how she measured radioactivity and separated polonium and radium from uranium ore.
@@ -186,6 +187,7 @@ This stage covers Rutherford and Soddy's theory of decay, Soddy's isotopes, the 
 ## The cause and nature of radioactivity
 - id: yy5 · type: read · creator: Ernest Rutherford and Frederick Soddy, *Philosophical Magazine* · year: 1902 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1080/14786440209462856
 
 ### Introduction
 Working in Montreal, Rutherford and Soddy showed that radioactive atoms turn into atoms of other elements.
@@ -214,6 +216,7 @@ Working in Montreal, Rutherford and Soddy showed that radioactive atoms turn int
 ## The origins of the conceptions of isotopes
 - id: yy6 · type: read · creator: Frederick Soddy, Nobel lecture · year: 1922 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1921/soddy/lecture/
 
 ### Introduction
 Soddy explains how chemically identical atoms with different masses led him to the idea and the name of isotopes.

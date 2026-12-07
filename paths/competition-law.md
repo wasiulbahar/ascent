@@ -92,6 +92,7 @@ A short, lively argument that antitrust has grown too weak and should again limi
 ## The Informant!
 - id: do2 · type: watch · creator: Steven Soderbergh · year: 2009 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/the-informant/umc.cmc.9qpnxyzhez35qrdljvp797cn
 
 ### Introduction
 A comic film based on the true story of an executive who secretly helped the FBI record a global price-fixing cartel for lysine.
@@ -120,6 +121,7 @@ A comic film based on the true story of an executive who secretly helped the FBI
 ## The Sherman Antitrust Act
 - id: do3 · type: read · creator: US Congress, with free guides · year: 1890 · length: about 2 hours
 - access: free | free online
+- link: https://www.archives.gov/milestone-documents/sherman-anti-trust-act
 
 ### Introduction
 A short statute banning contracts in restraint of trade and attempts to monopolise, still the core of US antitrust law.
@@ -148,6 +150,7 @@ A short statute banning contracts in restraint of trade and attempts to monopoli
 ## The History of the Standard Oil Company
 - id: do4 · type: read · creator: Ida Tarbell · year: 1904 · length: about 15 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/60692/pg60692-images.html
 
 ### Introduction
 A pioneering investigation of how John D. Rockefeller's company crushed rivals through secret railway deals and price cutting.

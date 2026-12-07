@@ -120,6 +120,7 @@ Clear pages on the four forces of flight (lift, weight, thrust and drag), airfoi
 ## Introduction to Aeronautical Engineering
 - id: ae3 · type: course · creator: TU Delft on edX · length: about 30 hours
 - access: free | free to audit
+- link: https://ocw.tudelft.nl/courses/introduction-aeronautical-engineering/
 
 ### Introduction
 A university course on the atmosphere, aerodynamics, aircraft performance, propulsion and structures.
@@ -148,6 +149,7 @@ A university course on the atmosphere, aerodynamics, aircraft performance, propu
 ## FoilSim
 - id: ae4 · type: course · creator: NASA Glenn Research Center · length: about 2 hours
 - access: free | free online
+- link: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilsimstudent/
 
 ### Introduction
 An interactive simulator where you change an airfoil's shape, angle and speed and watch lift and drag change.
@@ -570,6 +572,7 @@ This stage covers flight stability and control, fly-by-wire, the classic orbital
 ## Aircraft stability and control
 - id: ae17 · type: watch · creator: MIT OpenCourseWare · length: about 20 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/
 
 ### Introduction
 How aircraft stay stable in pitch, roll and yaw, and how control surfaces such as elevators, ailerons and rudders steer them.

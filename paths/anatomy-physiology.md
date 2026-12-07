@@ -92,6 +92,7 @@ A witty tour of the human body, system by system, full of surprising facts and s
 ## Anatomy and Physiology 2e
 - id: ap2 · type: read · creator: OpenStax · year: 2022 · length: used throughout this path
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction
 
 ### Introduction
 A free, full university textbook. Start with chapter 1 on levels of organisation, anatomical terms and homeostasis.
@@ -120,6 +121,7 @@ A free, full university textbook. Start with chapter 1 on levels of organisation
 ## Crash Course Anatomy and Physiology
 - id: ap3 · type: watch · creator: Hank Green (Crash Course) · year: 2015 · length: about 10 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PL8dPuuaLjXtOAKed_MxxWBNaPno5h3Zs8
 
 ### Introduction
 A free video series covering every body system in short, lively episodes.
@@ -148,6 +150,7 @@ A free video series covering every body system in short, lively episodes.
 ## 3D anatomy explorers
 - id: ap4 · type: course · creator: BioDigital Human (free tier), Zygote Body and Visible Body trials · length: about 4 hours
 - access: free-and-paid | free tiers exist
+- link: https://www.biodigital.com/
 
 ### Introduction
 Rotate, peel back and label 3D models of the body to learn where structures are.

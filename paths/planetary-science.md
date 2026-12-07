@@ -120,6 +120,7 @@ The inside story of the decades-long effort to send a spacecraft to Pluto, told 
 ## The Planets
 - id: pz3 · type: watch · creator: BBC, presented by Brian Cox · year: 2019 · length: about 5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.bbc.co.uk/programmes/p07922lr
 
 ### Introduction
 A documentary series telling the life stories of the planets, from the rocky worlds to the giants and their moons.
@@ -148,6 +149,7 @@ A documentary series telling the life stories of the planets, from the rocky wor
 ## Eyes on the Solar System
 - id: pz4 · type: course · creator: NASA Jet Propulsion Laboratory · length: about 2 hours
 - access: free | free online
+- link: https://science.nasa.gov/eyes/
 
 ### Introduction
 A free 3D model in the web browser that shows the planets, moons and spacecraft in their real positions, past and future.
@@ -442,6 +444,7 @@ This stage covers a film about Voyager, the evidence for an ocean in Europa, the
 ## The Farthest
 - id: pz13 · type: watch · creator: Emer Reynolds · year: 2017 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/the-farthest/
 
 ### Introduction
 A documentary about the two Voyager spacecraft, the people who built them and the giant planets they revealed.

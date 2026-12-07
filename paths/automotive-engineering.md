@@ -64,6 +64,7 @@ Automotive engineering begins with the machine you see every day. This stage giv
 ## The Benz Patent-Motorwagen
 - id: bg1 · type: read · creator: Mercedes-Benz Museum and free histories · year: 1886 · length: about 2 hours
 - access: free | free online
+- link: https://group.mercedes-benz.com/company/tradition/company-history/1885-1886.html
 
 ### Introduction
 Karl Benz's three-wheeled motor car, patented in 1886, and Bertha Benz's daring 1888 drive that proved it worked.
@@ -120,6 +121,7 @@ Free illustrated articles on every system in a car: engine, cooling, fuel, clutc
 ## Formula Student and Formula SAE
 - id: bg3 · type: course · creator: Institution of Mechanical Engineers and SAE International · length: about 5 hours
 - access: free | free rules and resources online
+- link: https://imeche.org/events/formula-student
 
 ### Introduction
 University teams around the world design, build and race small single-seat cars. The free rules and design reports show how a whole vehicle is engineered.
@@ -214,6 +216,7 @@ The standard textbook on engine cycles, combustion, fuel injection, emissions fo
 ## Internal Combustion Engines (2.61)
 - id: bg6 · type: course · creator: Wai K. Cheng, MIT OpenCourseWare · year: 2017 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/
 
 ### Introduction
 Free MIT lecture notes on engine thermodynamics, combustion in spark and diesel engines, emissions and their control.
@@ -342,6 +345,7 @@ A classic book on tyres, weight transfer, understeer and oversteer, and suspensi
 ## NPTEL vehicle dynamics lectures
 - id: bg10 · type: course · creator: NPTEL (Indian Institutes of Technology) · length: about 25 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/107106080
 
 ### Introduction
 Free recorded lectures from India on tyre mechanics, longitudinal and lateral dynamics, ride comfort and suspension.

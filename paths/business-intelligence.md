@@ -120,6 +120,7 @@ Davenport and Harris describe firms that make analytics the centre of their stra
 ## Get started with Microsoft Power BI
 - id: ul3 · type: course · creator: Microsoft Learn · length: about 6 hours
 - access: free | free online
+- link: https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/
 
 ### Introduction
 Free modules on loading data, building a model, creating visuals and sharing reports in Power BI.
@@ -498,6 +499,7 @@ Amazon's engineers explain how matching similar items, rather than similar custo
 ## SQL tutorial for data analysis
 - id: ul15 · type: course · creator: Mode Analytics · length: about 10 hours
 - access: free | free online
+- link: https://www.thoughtspot.com/sql-tutorial/introduction-to-sql
 
 ### Introduction
 A free hands-on tutorial that teaches SQL from basic SELECT queries to joins, window functions and performance.

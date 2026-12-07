@@ -92,6 +92,7 @@ An introduction to positioning, yield monitors, soil sampling, sensors and the e
 ## Hands Free Hectare
 - id: zt2 · type: watch · creator: Harper Adams University and Precision Decisions · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://www.harper-adams.ac.uk/research/project/196/hands-free-hectare
 
 ### Introduction
 Videos of a project that drilled, sprayed and harvested a field of barley using only robots and drones.
@@ -120,6 +121,7 @@ Videos of a project that drilled, sprayed and harvested a field of barley using 
 ## FarmBot
 - id: zt3 · type: course · creator: Rory Aronson and FarmBot · length: about 6 hours
 - access: free | free open-source designs and software
+- link: https://farm.bot/
 
 ### Introduction
 An open-source robot that plants, waters and weeds a garden bed, a hands-on way to learn precision farming ideas.
@@ -314,6 +316,7 @@ This stage covers free NASA training, a cloud platform for satellite images, dro
 ## ARSET agricultural monitoring trainings
 - id: zt9 · type: course · creator: NASA Applied Remote Sensing Training Program · length: about 10 hours
 - access: free | free online
+- link: https://www.earthdata.nasa.gov/learn/trainings/satellite-remote-sensing-agricultural-applications
 
 ### Introduction
 Free online trainings on using satellite data to monitor crops, drought and food security.

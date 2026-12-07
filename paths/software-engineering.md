@@ -148,6 +148,7 @@ The free book on Git: commits, branches, merging, rebasing and collaborating thr
 ## The Joel Test
 - id: se4 · type: read · creator: Joel Spolsky · year: 2000 · length: about 30 minutes
 - access: free | free online
+- link: https://www.joelonsoftware.com/2000/08/09/the-joel-test-12-steps-to-better-code/
 
 ### Introduction
 Twelve quick yes-or-no questions about a team's practices, such as using version control and fixing bugs before writing new code.

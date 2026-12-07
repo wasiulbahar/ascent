@@ -120,6 +120,7 @@ A free FAA handbook for pilots on glass cockpits, moving maps, autopilots and th
 ## Aircraft Systems Engineering (16.885J)
 - id: ht3 · type: course · creator: MIT OpenCourseWare · year: 2005 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/16-885j-aircraft-systems-engineering-fall-2004
 
 ### Introduction
 Lectures by engineers and astronauts on how aircraft and the Space Shuttle were designed as systems, including their avionics.
@@ -654,6 +655,7 @@ The final report on Qantas Flight 72, where false spikes from an air data unit m
 ## Downfall: The Case Against Boeing
 - id: ht20 · type: watch · creator: Rory Kennedy · year: 2022 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/81272421
 
 ### Introduction
 A documentary on the two Boeing 737 MAX crashes and the flight control software, MCAS, that relied on a single sensor.

@@ -120,6 +120,7 @@ A Samoan novel of a girl growing up in a village, told in a voice shaped by Samo
 ## Voyaging documentaries
 - id: pc3 · type: watch · creator: Polynesian Voyaging Society films and *Wayfinders* (PBS) · year: 2000s · length: about 3 hours
 - access: free-and-paid | some films are free online
+- link: https://www.pbs.org/wayfinders/
 
 ### Introduction
 Films about the revival of traditional navigation with the canoe Hōkūleʻa and navigator Mau Piailug of Satawal.
@@ -314,6 +315,7 @@ This stage studies societies: chiefs and kinship in Polynesia, exchange in Melan
 ## Argonauts of the Western Pacific
 - id: pc9 · type: read · creator: Bronisław Malinowski · year: 1922 · length: about 10 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/55822/pg55822-images.html
 
 ### Introduction
 A classic study of the kula ring in the Trobriand Islands, where shell valuables circulate in long exchange voyages, building relationships and status.

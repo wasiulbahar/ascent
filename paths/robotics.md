@@ -64,6 +64,7 @@ Robotics hooks people with machines that move. This stage gives you the play tha
 ## R.U.R. (Rossum's Universal Robots)
 - id: rb1 · type: read · creator: Karel Čapek · year: 1920 · length: about 3 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/59112/pg59112-images.html
 
 ### Introduction
 The Czech play that coined the word “robot”: artificial workers built in a factory rise up against their makers.
@@ -89,6 +90,7 @@ The Czech play that coined the word “robot”: artificial workers built in a f
 ## Introduction to Robotics
 - id: rb2 · type: course · creator: QUT Robot Academy (Peter Corke) · length: about 15 hours
 - access: free | free online
+- link: https://www.robotacademy.net.au/
 
 ### Introduction
 Free short video lessons on robot arms, mobile robots, vision and control by a leading robotics professor.
@@ -145,6 +147,7 @@ A free illustrated guide to hundreds of real robots, from industrial arms to hum
 ## Program a robot in your browser
 - id: rb4 · type: course · creator: Open Roberta Lab or Webots online · length: about 6 hours
 - access: free | free online
+- link: https://lab.open-roberta.org/
 
 ### Introduction
 Program a simulated robot with blocks or Python: move, turn, follow a line and avoid obstacles.
@@ -211,6 +214,7 @@ A university textbook with free videos on configuration space, rigid-body motion
 ## Rotations and transformations
 - id: rb6 · type: course · creator: 3Blue1Brown linear algebra and Khan Academy · length: about 8 hours
 - access: free | free online
+- link: https://3blue1brown.com/topics/linear-algebra
 
 ### Introduction
 Robots describe positions and orientations with vectors and matrices. Learn linear transformations and rotation matrices.
@@ -264,6 +268,7 @@ How wheeled and legged robots move: wheel configurations, differential drive, an
 ## Robot dynamics and why legs are hard
 - id: rb8 · type: watch · creator: MIT OpenCourseWare Underactuated Robotics (Russ Tedrake) · length: about 10 hours for selected lectures
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-832-underactuated-robotics-spring-2009/
 
 ### Introduction
 Free lectures on dynamics: forces, torques and balance, and why walking and running robots are so difficult to control.
@@ -392,6 +397,7 @@ DC motors, servos and stepper motors: how they work and when to use each. Hydrau
 ## Build with Arduino
 - id: rb12 · type: course · creator: Arduino Project Hub and Tinkercad Circuits (simulated) · length: about 10 hours
 - access: free-and-paid | Tinkercad simulation is free; hardware is paid
+- link: https://www.tinkercad.com/circuits
 
 ### Introduction
 Build a simple robot, in simulation or with cheap hardware: read a sensor, drive a motor, and close the loop.
@@ -461,6 +467,7 @@ The classic text on handling uncertainty: robots never know exactly where they a
 ## SLAM: simultaneous localisation and mapping
 - id: rb14 · type: course · creator: Cyrill Stachniss's free lectures (University of Bonn) · length: about 10 hours
 - access: free | free online
+- link: https://www.ipb.uni-bonn.de/online-training-robotics/
 
 ### Introduction
 How a robot builds a map of an unknown place while working out where it is on that map, the key problem for robot vacuum cleaners and self-driving cars.
@@ -517,6 +524,7 @@ How robots plan routes around obstacles: grid search such as A*, and sampling-ba
 ## Computer vision for robots
 - id: rb16 · type: course · creator: OpenCV tutorials and First Principles of Computer Vision (Shree Nayar) · length: about 12 hours
 - access: free | free online
+- link: https://fpcv.cs.columbia.edu/
 
 ### Introduction
 How robots find edges, features and objects in images, and estimate depth from two cameras.
@@ -561,6 +569,7 @@ This stage studies robot software: ROS, simulation, reinforcement learning, and 
 ## ROS 2 tutorials
 - id: rb17 · type: course · creator: Open Robotics (docs.ros.org) · year: 2007 onwards · length: about 20 hours
 - access: free | free online
+- link: https://docs.ros.org/en/jazzy/Tutorials.html
 
 ### Introduction
 The Robot Operating System is free software used by researchers and companies worldwide. Learn nodes, topics and messages in simulation.
@@ -589,6 +598,7 @@ The Robot Operating System is free software used by researchers and companies wo
 ## Gazebo and Webots simulation
 - id: rb18 · type: course · creator: Open Robotics and Cyberbotics · length: about 8 hours
 - access: free | free online
+- link: https://gazebosim.org/docs/
 
 ### Introduction
 Physics simulators let you test robots safely before building them. Many real robots are first developed entirely in simulation.
@@ -617,6 +627,7 @@ Physics simulators let you test robots safely before building them. Many real ro
 ## Reinforcement learning for robots
 - id: rb19 · type: course · creator: Hugging Face Deep RL course and OpenAI Spinning Up · length: about 20 hours
 - access: free | free online
+- link: https://huggingface.co/learn/deep-rl-course/unit0/introduction
 
 ### Introduction
 In reinforcement learning, a robot learns by trial and error, earning rewards for good actions. It has taught robots to walk and manipulate objects, mostly in simulation.

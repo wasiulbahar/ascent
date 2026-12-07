@@ -120,6 +120,7 @@ UNICEF's first global report on pre-primary education, showing who misses out an
 ## The Beginning of Life
 - id: io3 · type: watch · creator: Estela Renner · year: 2016 · length: about 1.5 hours
 - access: free-and-paid | free on some services
+- link: https://mff.com.br/en/films/the-beggining-of-life/
 
 ### Introduction
 A documentary filmed with families in many countries about how care, play and relationships in the first years shape a child's future.
@@ -186,6 +187,7 @@ This stage covers the inventor of the kindergarten, the founder of the open-air 
 ## The Education of Man
 - id: io5 · type: read · creator: Friedrich Froebel · year: 1826 · length: about 10 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/educationofman00fr
 
 ### Introduction
 Froebel describes education as helping a child's inner nature unfold through play, activity and contact with nature.
@@ -214,6 +216,7 @@ Froebel describes education as helping a child's inner nature unfold through pla
 ## The Nursery School
 - id: io6 · type: read · creator: Margaret McMillan · year: 1919 · length: about 6 hours
 - access: free | free online (public domain)
+- link: https://digitalcollections.mcmaster.ca/node/1890
 
 ### Introduction
 McMillan explains her open-air nursery for poor children in London, joining health, fresh air, nourishment and learning.

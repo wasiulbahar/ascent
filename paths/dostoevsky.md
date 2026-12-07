@@ -71,6 +71,7 @@ Every great writer has a way in. For Dostoevsky it is not the thousand-page nove
 - id: d1 · type: read · year: 1848 · length: novella, about 2 hours
 - edition: Garnett, in *White Nights and Other Stories*. Any modern translation also works.
 - access: free | Garnett's translation on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/36034/pg36034-images.html
 
 ### Introduction
 A lonely young man who calls himself the Dreamer meets a young woman crying beside a St Petersburg canal. Over four summer nights, while the sky never quite gets dark, they tell each other their lives. It is the gentlest thing Dostoevsky wrote, published a year before his arrest changed everything.
@@ -119,6 +120,7 @@ A lonely young man who calls himself the Dreamer meets a young woman crying besi
 - id: d2 · type: read · year: 1866 · length: short novel, about 5 hours
 - edition: Garnett. For a modern translation, Ronald Meyer's (*The Gambler and Other Stories*, Penguin Classics).
 - access: free-and-paid | Garnett's translation is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/2197/pg2197-images.html
 
 ### Introduction
 In 1866 Dostoevsky signed a contract that said: deliver a new novel by 1 November, or the publisher Fyodor Stellovsky may print all your work for nine years without paying you. With weeks left and nothing written, he hired a young stenographer and dictated *The Gambler* in 26 days. It is a fast, funny, feverish book about roulette, debt and a love that feels like a bet, and he knew all three from the inside.
@@ -167,6 +169,7 @@ In 1866 Dostoevsky signed a contract that said: deliver a new novel by 1 Novembe
 - id: d3 · type: read · year: 1877 · length: short story, about 1 hour
 - edition: Garnett. Also in most modern collections of his short fiction.
 - access: free | Garnett's translation on Project Gutenberg
+- link: https://en.wikisource.org/wiki/The_Dream_of_a_Ridiculous_Man
 
 ### Introduction
 A man who has decided that nothing matters plans to shoot himself tonight. On the way home he ignores a little girl begging for help, and that small cruelty bothers him more than it should. He falls asleep and dreams of an earth where no one has ever sinned. Twenty pages hold most of Dostoevsky's big questions: why evil starts, and whether love is still possible once you know it.
@@ -223,6 +226,7 @@ covers: russian-literature
 - id: d4 · type: read · year: 1866 · length: novel, about 25 hours
 - edition: Oliver Ready (Penguin, 2014) for readability, or Richard Pevear and Larissa Volokhonsky (1992) for closeness to the Russian.
 - access: free-and-paid | Garnett's translation is free on Project Gutenberg; Ready and Pevear-Volokhonsky are paid
+- link: https://www.gutenberg.org/cache/epub/2554/pg2554-images.html
 
 ### Introduction
 A poor former student believes some people are extraordinary enough to step over the moral law. He decides to test it on himself and kills a pawnbroker with an axe. Everything after the murder is the punishment, long before any court: fever, fear, a detective who never hurries, and a young woman, Sonya, who offers him a way back.
@@ -272,6 +276,7 @@ A poor former student believes some people are extraordinary enough to step over
 - id: d5 · type: watch · year: 2002 · length: two episodes
 - note: watch after reading, not instead. Compare what a screen version must cut.
 - access: paid | availability varies by country and streaming service
+- link: https://www.primevideo.com/detail/0MBTOY782N7OB4ZCSFDJ5MA23V
 
 ### Introduction
 A British television adaptation with John Simm as Raskolnikov. Watching after you finish the book shows you how much of the novel happens inside a head, and how hard that is to film.
@@ -312,6 +317,7 @@ Now you know his voice, it's time to see how far it reaches. This stage covers a
 - id: d6 · type: read · year: 1864 · length: about 5 hours
 - edition: Pevear and Volokhonsky (1993), or Michael R. Katz (Norton Critical Edition), whose notes and essays are valuable here.
 - access: free-and-paid | Garnett's translation is free on Project Gutenberg; annotated editions are paid
+- link: https://www.gutenberg.org/cache/epub/600/pg600-images.html
 
 ### Introduction
 "I am a sick man." A retired clerk, alone in his room, argues with everyone who believes people act in their own interest. He insists humans will do something self-destructive simply to prove they are free. It is short, bitter and often very funny, and it is the book most often called the start of existentialism.
@@ -357,6 +363,7 @@ Now you know his voice, it's time to see how far it reaches. This stage covers a
 - id: d7 · type: read · year: 1868–69 · length: about 25 hours
 - edition: Pevear and Volokhonsky (2001).
 - access: free-and-paid | Garnett's translation is free on Project Gutenberg; Pevear-Volokhonsky is paid
+- link: https://www.gutenberg.org/cache/epub/2638/pg2638-images.html
 
 ### Introduction
 Dostoevsky set himself the hardest task he could imagine: to portray a "positively beautiful" man. Prince Myshkin returns to Russia from a Swiss clinic, honest, kind and unable to lie. Society calls him an idiot, two women love him, and a jealous merchant shadows him. The novel asks whether pure goodness can survive among people, and its ending is one of the most shocking in Russian literature.
@@ -403,6 +410,7 @@ Dostoevsky set himself the hardest task he could imagine: to portray a "positive
 - id: d8 · type: read · year: 1871–72 · length: about 30 hours
 - edition: Pevear and Volokhonsky (1994), or Michael R. Katz (Oxford World's Classics). Older translations call it *The Possessed* or *The Devils*.
 - access: free-and-paid | Garnett's translation, as *The Possessed*, is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/8117/pg8117-images.html
 
 ### Introduction
 In 1869 a revolutionary cell led by Sergei Nechayev murdered one of its own members, a student named Ivan Ivanov, in Moscow. Dostoevsky turned the case into a dark comedy that becomes a tragedy: a quiet provincial town where fashionable ideas possess people one by one until they end in murder. Twentieth-century readers saw it as a prophecy of revolutionary terror.
@@ -451,6 +459,7 @@ In 1869 a revolutionary cell led by Sergei Nechayev murdered one of its own memb
 - id: d9 · type: read · year: 1860–62 · length: about 12 hours
 - edition: Garnett, or a modern translation.
 - access: free-and-paid | Garnett's translation, as *The House of the Dead*, is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/37536/pg37536-images.html
 
 ### Introduction
 A semi-fictional account of the four years Dostoevsky spent in the prison camp at Omsk, told through a narrator convicted of murdering his wife. It is a portrait of murderers, thieves and ordinary peasants that changed how Russians thought about prison, and it is where his faith in the Russian people began.
@@ -494,6 +503,7 @@ covers: russian-literature, philosophy-of-religion
 - id: d10 · type: read · year: 1879–80 · length: about 40 hours
 - edition: Pevear and Volokhonsky (1990), or Ignat Avsey (Oxford World's Classics).
 - access: free-and-paid | Garnett's translation is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/28054/pg28054-images.html
 
 ### Introduction
 A dissolute father, three very different sons and a fourth who may also be his son. Then the father is murdered. One brother believes in God, one rebels against him, one lives by passion, and the novel lets each make his strongest case. Inside it is "The Grand Inquisitor", a story told by one brother to another that philosophers still teach on its own.
@@ -586,6 +596,7 @@ Most readers stop after *Karamazov*. Specialists don't. This stage fills in the 
 - id: d12 · type: read · year: 1846 · length: about 5 hours
 - edition: C. J. Hogarth's translation (1915), or a modern one.
 - access: free-and-paid | Hogarth's translation is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/2302/pg2302-images.html
 
 ### Introduction
 His first novel: letters between a poor copying clerk and a young woman he quietly loves. It is tender, sad and full of the humiliations of poverty, and it made the 24-year-old Dostoevsky famous overnight.
@@ -680,6 +691,7 @@ The least read of his five great novels, narrated by a 20-year-old illegitimate 
 - id: d15 · type: read · year: 1870 · length: about 4 hours
 - edition: Pevear and Volokhonsky, in *The Eternal Husband and Other Stories* (1997).
 - access: free-and-paid | Garnett's translation is free on Project Gutenberg; Pevear-Volokhonsky is paid
+- link: https://www.gutenberg.org/cache/epub/38241/pg38241-images.html
 
 ### Introduction
 A man discovers that his old lover's widowed husband has come looking for him, polite, drunk and possibly murderous. A tight psychological duel and Dostoevsky's most perfectly shaped short novel.

@@ -64,6 +64,7 @@ Literature begins with stories. This stage gives you the oldest adventure story 
 - id: l1 · type: read · creator: Homer · year: c. 8th century BCE · length: about 12 hours
 - edition: Emily Wilson's translation (2017) is fast and clear; Samuel Butler's 1900 prose translation is free.
 - access: free-and-paid | Butler's translation is free on Project Gutenberg; Wilson's is paid
+- link: https://www.gutenberg.org/cache/epub/1727/pg1727-images.html
 
 ### Introduction
 After the Trojan War, Odysseus takes ten years to sail home, past the Cyclops, the Sirens and the witch Circe, while at home his wife Penelope holds off a hall full of suitors. One of the oldest stories in the Western tradition, and still one of the most exciting.
@@ -236,6 +237,7 @@ A leading critic teaches close reading: openings, character, narrative, interpre
 ## Introduction to Theory of Literature (Yale ENGL 300)
 - id: l7 · type: course · creator: Paul H. Fry, Open Yale Courses · year: 2009 · length: 26 lectures, about 26 hours
 - access: free | free on Open Yale Courses and YouTube
+- link: https://oyc.yale.edu/english/engl-300
 
 ### Introduction
 A free university course on literary theory: interpretation, formalism, structuralism, deconstruction, psychoanalytic, Marxist, feminist and postcolonial criticism. Fry is clear and fair to every approach.
@@ -332,6 +334,7 @@ The loves and losses of Prince Genji at the Heian court of Japan, written by a w
 - id: l10 · type: read · creator: Dante Alighieri · year: c. 1314 · length: about 9 hours
 - edition: Henry Wadsworth Longfellow's translation is free; modern verse translations are paid.
 - access: free-and-paid | Longfellow's translation is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/1001/pg1001-images.html
 
 ### Introduction
 The first part of *The Divine Comedy*: guided by the Roman poet Virgil, Dante descends through nine circles of hell, meeting sinners whose punishments fit their crimes. Written in Italian, not Latin, it helped make Italian a literary language.
@@ -361,6 +364,7 @@ The first part of *The Divine Comedy*: guided by the Roman poet Virgil, Dante de
 - id: l11 · type: read · creator: William Shakespeare · year: c. 1600 · length: about 5 hours, or watch a performance
 - edition: the Folger Shakespeare edition is free online.
 - access: free | free on the Folger Shakespeare Library website
+- link: https://www.gutenberg.org/cache/epub/1122/pg1122-images.html
 
 ### Introduction
 A prince's father is murdered by his uncle, who then marries his mother. Hamlet must decide whether and how to take revenge. The play's doubt, wit and grief have made it perhaps the most performed and discussed play in the world.
@@ -431,6 +435,7 @@ The novel became the great form of the modern world. This stage follows it from 
 ## Pride and Prejudice
 - id: l13 · type: read · creator: Jane Austen · year: 1813 · length: about 10 hours
 - access: free-and-paid | free on Project Gutenberg; annotated editions are paid
+- link: https://www.gutenberg.org/cache/epub/1342/pg1342-images.html
 
 ### Introduction
 Elizabeth Bennet and Mr Darcy misjudge each other, then slowly learn better. Austen's ironic narrator, sharp dialogue and close view of money, marriage and class made her one of the most loved novelists in any language.
@@ -457,6 +462,7 @@ Elizabeth Bennet and Mr Darcy misjudge each other, then slowly learn better. Aus
 - id: l14 · type: read · creator: Leo Tolstoy · year: 1878 · length: about 35 hours
 - edition: Constance Garnett's translation is free; modern translations are paid.
 - access: free-and-paid | Garnett's translation is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/1399/pg1399-images.html
 
 ### Introduction
 Anna leaves her husband for the officer Vronsky and is destroyed by the society that judges her, while in a parallel story the landowner Levin searches for a meaningful life. A masterpiece of realism, full of ordinary life observed with total attention.
@@ -485,6 +491,7 @@ Anna leaves her husband for the officer Vronsky and is destroyed by the society 
 ## Mrs Dalloway
 - id: l15 · type: read · creator: Virginia Woolf · year: 1925 · length: about 6 hours
 - access: free-and-paid | free online in countries where it is out of copyright; annotated editions are paid
+- link: https://www.gutenberg.org/cache/epub/71865/pg71865-images.html
 
 ### Introduction
 A single day in June 1923, as Clarissa Dalloway prepares a party in London and a shell-shocked veteran, Septimus Smith, struggles with the war's aftermath. Woolf follows her characters' thoughts as they flow, a technique called stream of consciousness.

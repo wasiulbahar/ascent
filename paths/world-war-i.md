@@ -148,6 +148,7 @@ A free video series that followed the war week by week, one hundred years after 
 ## They Shall Not Grow Old
 - id: wa4 · type: watch · creator: Peter Jackson · year: 2018 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/gb/movie/they-shall-not-grow-old/umc.cmc.k58ojvk07q1xrktjt80ppcpd
 
 ### Introduction
 A documentary that restores and colours wartime film of British soldiers, with veterans' recorded voices.
@@ -214,6 +215,7 @@ Clark argues that leaders across Europe stumbled into war in 1914, sharing respo
 ## The Austro-Hungarian ultimatum to Serbia
 - id: wa6 · type: read · creator: Austro-Hungarian government · year: 1914 · length: about 1 hour
 - access: free | free online
+- link: https://alphahistory.com/worldwar1/austro-hungarian-ultimatum-1914/
 
 ### Introduction
 After the Sarajevo assassination, Austria-Hungary sent Serbia demands designed to be hard to accept, with a 48-hour deadline.
@@ -242,6 +244,7 @@ After the Sarajevo assassination, Austria-Hungary sent Serbia demands designed t
 ## The Willy–Nicky telegrams
 - id: wa7 · type: read · creator: Kaiser Wilhelm II and Tsar Nicholas II · year: 1914 · length: about 1 hour
 - access: free | free online
+- link: https://alphahistory.com/worldwar1/nicky-and-willy-telegrams-1914/
 
 ### Introduction
 Telegrams in English between the German Kaiser and the Russian Tsar, cousins, in the last days of peace in July and August 1914.
@@ -342,6 +345,7 @@ A German officer's memoir of four years at the front, written with cool fascinat
 ## Poems
 - id: wa10 · type: read · creator: Wilfred Owen · year: 1920 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1034/pg1034-images.html
 
 ### Introduction
 Owen's poems, published after his death a week before the armistice, including Dulce et Decorum Est and Anthem for Doomed Youth.
@@ -598,6 +602,7 @@ Watson tells the war from Germany and Austria-Hungary, showing how blockade and 
 ## The Fourteen Points
 - id: wa18 · type: read · creator: Woodrow Wilson · year: 1918 · length: about 1 hour
 - access: free | free online
+- link: https://avalon.law.yale.edu/20th_century/wilson14.asp
 
 ### Introduction
 The US president's plan for peace: open diplomacy, free seas, reduced arms, self-determination for some peoples and a league of nations.
@@ -626,6 +631,7 @@ The US president's plan for peace: open diplomacy, free seas, reduced arms, self
 ## The Treaty of Versailles
 - id: wa19 · type: read · creator: Allied and Associated Powers and Germany · year: 1919 · length: about 3 hours
 - access: free | free online
+- link: https://sourcebooks.web.fordham.edu/mod/1919versailles.asp
 
 ### Introduction
 The peace treaty with Germany, including the war-guilt article, reparations, lost territory and the Covenant of the League of Nations.
@@ -654,6 +660,7 @@ The peace treaty with Germany, including the war-guilt article, reparations, los
 ## The Economic Consequences of the Peace
 - id: wa20 · type: read · creator: John Maynard Keynes · year: 1919 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/15776/pg15776-images.html
 
 ### Introduction
 Keynes resigned from the British delegation and argued that heavy reparations would ruin Germany and harm all of Europe.

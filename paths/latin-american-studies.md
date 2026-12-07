@@ -185,6 +185,7 @@ This stage studies the encounter: the Maya book of creation, the conquest of Mex
 ## Popol Vuh
 - id: lt5 · type: read · creator: K'iche' Maya authors (translated by Dennis Tedlock) · year: 16th-century text from older traditions (translation 1985) · length: about 6 hours
 - access: free-and-paid | older translations are free online; Tedlock's is paid
+- link: https://www.gutenberg.org/cache/epub/56550/pg56550-images.html
 
 ### Introduction
 The sacred book of the K'iche' Maya of Guatemala: the creation of the world and of people from maize, and the adventures of the Hero Twins in the underworld of Xibalba.
@@ -241,6 +242,7 @@ Accounts of the Spanish conquest of Mexico written by Nahua (Aztec) survivors, t
 ## A Short Account of the Destruction of the Indies
 - id: lt7 · type: read · creator: Bartolomé de las Casas · year: 1552 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/20321/pg20321-images.html
 
 ### Introduction
 A Spanish Dominican friar's furious report to the king on the cruelty of the conquest towards Indigenous peoples. It influenced Spain's laws, and was later used by Spain's rivals as propaganda.
@@ -385,6 +387,7 @@ An Argentine classic attacking the caudillo (strongman) Facundo Quiroga and fram
 ## Our America
 - id: lt12 · type: read · creator: José Martí · year: 1891 · length: about 1 hour
 - access: free | free online
+- link: https://cuny.manifoldapp.org/read/our-america-by-jose-marti
 
 ### Introduction
 A Cuban poet and independence leader's famous essay urging Latin Americans to know and govern themselves by their own realities, including Indigenous and mixed peoples, rather than copying Europe or the United States.

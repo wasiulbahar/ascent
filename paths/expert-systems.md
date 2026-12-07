@@ -64,6 +64,7 @@ Begin with a free MIT lecture, a book about Japan's bid to lead computing, a cla
 ## Reasoning: Goal Trees and Rule-Based Expert Systems
 - id: kza1 · type: watch · creator: Patrick Winston, MIT 6.034 · year: 2010 · length: about 1 hour
 - access: free | free online (MIT OpenCourseWare)
+- link: https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-3-reasoning-goal-trees-and-rule-based-expert-systems/index.html
 
 ### Introduction
 A lively lecture on goal trees and if–then rules, with a toy expert system that identifies animals.

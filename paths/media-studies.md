@@ -114,6 +114,7 @@ Postman argues television turned public discussion into entertainment, comparing
 ## Crash Course Media Literacy
 - id: md3 · type: watch · creator: Crash Course · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://thecrashcourse.com/courses/crash-course-media-literacy-preview/
 
 ### Introduction
 Free short videos on media literacy, history, ownership, advertising, propaganda and how to question what you see.
@@ -727,6 +728,7 @@ New laws require large platforms to tackle illegal content and systemic risks; c
 ## Media literacy and lateral reading
 - id: md23 · type: course · creator: Stanford History Education Group (Civic Online Reasoning) and News Literacy Project · length: about 6 hours
 - access: free | free online
+- link: https://cor.inquirygroup.org/
 
 ### Introduction
 Fact-checkers use “lateral reading”: leaving a website to see what others say about it, which works better than reading the site closely.

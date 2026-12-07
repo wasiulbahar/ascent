@@ -64,6 +64,7 @@ Begin with a podcast of true stories about crime, a neuroscientist on violence, 
 ## Criminal
 - id: wi1 · type: listen · creator: Phoebe Judge and Lauren Spohrer · year: 2014 · length: about 30 minutes an episode
 - access: free | free online
+- link: https://thisiscriminal.com/about/
 
 ### Introduction
 A calm, thoughtful podcast of short true stories about people who have done wrong, been wronged or got caught in the middle.
@@ -626,6 +627,7 @@ Finds that well-run cognitive-behavioural programmes reduce reoffending by about
 ## Blueprints for Healthy Youth Development
 - id: wi19 · type: read · creator: University of Colorado Boulder · year: 1996 · length: ongoing
 - access: free | free online
+- link: https://www.blueprintsprograms.org/what-is-blueprints/
 
 ### Introduction
 A free online register that rates programmes for preventing youth violence and crime by the strength of their evidence.

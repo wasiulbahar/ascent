@@ -92,6 +92,7 @@ A much-loved practical guide to finding your way around the sky with eyes, binoc
 ## Globe at Night
 - id: oi2 · type: course · creator: NSF NOIRLab · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://noirlab.edu/public/products/citizenscienceprograms/citizenscienceprogram002/
 
 ### Introduction
 A citizen-science campaign in which people worldwide count the stars they can see in a constellation to measure sky brightness.

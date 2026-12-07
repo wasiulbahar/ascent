@@ -148,6 +148,7 @@ An interactive map of every known nucleus by protons and neutrons, with half-liv
 ## Alpha Decay simulation
 - id: np4 · type: course · creator: PhET Interactive Simulations, University of Colorado Boulder · length: about 2 hours
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/alpha-decay
 
 ### Introduction
 Watch nuclei decay at random and see how half-life emerges from many atoms together.
@@ -186,6 +187,7 @@ This stage covers the discovery of radioactivity, the nucleus and the neutron, a
 ## The discovery of radioactivity
 - id: np5 · type: read · creator: Free histories and Nobel Prize materials · year: 1896 · length: about 2 hours
 - access: free | free online
+- link: https://www.aps.org/apsnews/2008/02/becquerel-discovers-radioactivity
 
 ### Introduction
 Uranium salts fogged a wrapped photographic plate, revealing rays coming from the atom itself.
@@ -214,6 +216,7 @@ Uranium salts fogged a wrapped photographic plate, revealing rays coming from th
 ## The gold foil experiment
 - id: np6 · type: read · creator: Free explainers and the PhET *Rutherford Scattering* simulation · year: 1911 · length: about 3 hours
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/rutherford-scattering
 
 ### Introduction
 A few alpha particles bounced back from thin gold foil, showing atoms have a tiny, dense, positive nucleus.
@@ -370,6 +373,7 @@ Protons and neutrons fill shells like electrons; magic numbers explain extra-sta
 ## Introduction to Applied Nuclear Physics (22.02)
 - id: np11 · type: watch · creator: MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/22-02-introduction-to-applied-nuclear-physics-spring-2012
 
 ### Introduction
 A free course on nuclear structure, decay, reactions and interactions of radiation with matter.

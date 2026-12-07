@@ -148,6 +148,7 @@ A lively introduction to five core tools: experiments, regression, instruments, 
 ## Introduction to Econometrics with R
 - id: ec4 · type: course · creator: Christoph Hanck, Martin Arnold, Alexander Gerber and Martin Schmelzer · length: about 30 hours
 - access: free | free online
+- link: https://www.econometrics-with-r.org/
 
 ### Introduction
 A free interactive book with code to reproduce standard econometric methods on real data.
@@ -270,6 +271,7 @@ Leaving out a variable linked to both cause and outcome biases a regression, lik
 ## Regression to the mean
 - id: ec8 · type: read · creator: Free explainers and histories · year: 1886 · length: about 2 hours
 - access: free | free online
+- link: https://galton.org/bib/JournalItem.aspx_action=view_id=157
 
 ### Introduction
 Extreme results tend to be followed by less extreme ones, which can fool people into seeing effects that are not there.
@@ -314,6 +316,7 @@ This stage covers instruments, discontinuities, synthetic controls and a recent 
 ## The first instrumental variable
 - id: ec9 · type: read · creator: Philip G. Wright, with free histories · year: 1928 · length: about 2 hours
 - access: free | free online
+- link: https://dspace.gipe.ac.in/xmlui/handle/10973/24323
 
 ### Introduction
 To separate supply from demand, Wright used factors that shifted only one side, inventing instrumental variables.

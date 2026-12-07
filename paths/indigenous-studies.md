@@ -142,6 +142,7 @@ UN reports on Indigenous peoples' health, education, land and rights worldwide.
 ## Indigenous cinema
 - id: is4 · type: watch · creator: Zacharias Kunuk (*Atanarjuat*); Niki Caro (*Whale Rider*, from Witi Ihimaera's novel) · year: 2001–2002 · length: about 5 hours
 - access: paid | on streaming services
+- link: https://tv.apple.com/us/movie/atanarjuat-the-fast-runner/umc.cmc.1co9m5b61l1hkihyksjodghe2
 
 ### Introduction
 *Atanarjuat*, the first feature film written, directed and acted in Inuktitut, retells an Inuit legend; *Whale Rider* tells a Māori girl's story.

@@ -64,6 +64,7 @@ Painting hooks people through watching and doing. This stage gives you a gentle 
 ## The joy of painting
 - id: fk1 · type: watch · creator: Bob Ross · year: 1983 · length: about 5 hours for selected episodes
 - access: free | free on the official Bob Ross YouTube channel
+- link: https://www.youtube.com/@bobross_thejoyofpainting
 
 ### Introduction
 A calm television painter finishes a landscape in each half-hour episode using the wet-on-wet method; ideal for painting along.
@@ -148,6 +149,7 @@ The painter's letters, mostly to his brother Theo, with sketches and his thought
 ## Simon Schama's Power of art
 - id: fk4 · type: watch · creator: Simon Schama, BBC · year: 2006 · length: about 8 hours (8 episodes)
 - access: paid | buy, or borrow from a library
+- link: https://www.primevideo.com/-/th/detail/0L4ASHLMM7RBSU54PC08X3TTPN
 
 ### Introduction
 A historian tells the stories behind single great works by Caravaggio, Rembrandt, Turner, Van Gogh, Picasso, Rothko and others.
@@ -242,6 +244,7 @@ A chemist's history of pigments and how new colours, from costly ultramarine to 
 ## Tim's Vermeer
 - id: fk7 · type: watch · creator: Teller, with Penn Jillette and Tim Jenison · year: 2013 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.sonyclassics.com/timsvermeer/
 
 ### Introduction
 An inventor with no painting training uses a mirror device to recreate a Vermeer, testing the idea that the Dutch master used optical aids.
@@ -442,6 +445,7 @@ This stage covers a pioneer of abstraction on colour and spirit, a free studio c
 ## Concerning the spiritual in art
 - id: fk13 · type: read · creator: Wassily Kandinsky · year: 1911 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/5321/pg5321-images.html
 
 ### Introduction
 A pioneer of abstract painting argues that colours and forms act directly on the soul, like music, and that painting should follow inner necessity.
@@ -470,6 +474,7 @@ A pioneer of abstract painting argues that colours and forms act directly on the
 ## In the studio: postwar abstract painting
 - id: fk14 · type: course · creator: Corey D'Augustine, Museum of Modern Art (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/painting
 
 ### Introduction
 A free course in which a painter and conservator recreates the techniques of abstract painters such as de Kooning, Pollock, Rothko and Agnes Martin.
@@ -598,6 +603,7 @@ A history of women painters told through their self-portraits over 500 years, fr
 ## Do women have to be naked to get into the Met. Museum?
 - id: fk18 · type: read · creator: Guerrilla Girls · year: 1989 · length: about 30 minutes
 - access: free | free online in museum collections
+- link: https://www.metmuseum.org/art/collection/search/849438
 
 ### Introduction
 A protest poster noting that few artists in the Met's modern sections were women, while most of the nudes were female.
@@ -754,6 +760,7 @@ A large open collection of high-quality images of Chinese paintings and calligra
 ## The artist project
 - id: fk23 · type: watch · creator: The Metropolitan Museum of Art · year: 2015 · length: about 3 hours for selected episodes
 - access: free | free online
+- link: https://www.metmuseum.org/perspectives/series/the-artist-project
 
 ### Introduction
 A free series of short films in which more than a hundred living artists each choose a work in the Met's collection and explain what it means to them.

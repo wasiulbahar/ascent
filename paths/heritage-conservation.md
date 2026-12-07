@@ -186,6 +186,7 @@ This stage reads Ruskin, Morris and Viollet-le-Duc in their own words, then foll
 ## The Seven Lamps of Architecture
 - id: qt5 · type: read · creator: John Ruskin · year: 1849 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/35898/pg35898-images.html
 
 ### Introduction
 In “The Lamp of Memory”, Ruskin argues that restoration destroys a building's true history and that old buildings belong partly to those who come after us.
@@ -242,6 +243,7 @@ Morris's founding manifesto asks people to put protection in the place of restor
 ## On Restoration
 - id: qt7 · type: read · creator: Eugène Viollet-le-Duc · year: 1875 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/onrestorationby00wethgoog
 
 ### Introduction
 The French architect who restored Notre-Dame and Carcassonne argues that to restore a building is to bring it to a complete state that may never have existed.

@@ -92,6 +92,7 @@ A 25-question quiz that guesses where in the US you are from by the words and pr
 ## Do You Speak American?
 - id: oo2 · type: watch · creator: Robert MacNeil, PBS · year: 2005 · length: about 3 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/speak/
 
 ### Introduction
 A documentary journey across the United States exploring regional dialects, change and attitudes to the way people speak.
@@ -186,6 +187,7 @@ This stage covers the German, French and English dialect surveys and the textboo
 ## Sprachatlas des Deutschen Reichs (Digital Wenker Atlas)
 - id: oo5 · type: read · creator: Georg Wenker; digital edition by the Research Centre Deutscher Sprachatlas, Marburg · year: 1876 · length: about 3 hours
 - access: free | free online
+- link: https://www.uni-marburg.de/en/fb09/dsa/projects/completed-projects/diwa
 
 ### Introduction
 Maps made from schoolteachers' translations of 40 sentences into local dialects across tens of thousands of German places.
@@ -214,6 +216,7 @@ Maps made from schoolteachers' translations of 40 sentences into local dialects 
 ## Atlas linguistique de la France
 - id: oo6 · type: read · creator: Jules Gilliéron and Edmond Edmont · year: 1902 · length: about 3 hours
 - access: free | free digital scans are available
+- link: https://archive.org/details/atlaslinguistiqu01gilluoft
 
 ### Introduction
 One trained fieldworker, Edmond Edmont, recorded the same questionnaire at more than 600 places in France and nearby.

@@ -92,6 +92,7 @@ Two solar astronomers explain how the Sun works, from nuclear fusion in the core
 ## Helioviewer
 - id: fq2 · type: course · creator: Helioviewer Project, with ESA and NASA · length: about 2 hours
 - access: free | free online
+- link: https://helioviewer.org/
 
 ### Introduction
 A free website for browsing and making films from millions of solar images taken by spacecraft such as SDO and SOHO.
@@ -148,6 +149,7 @@ A wide cultural and scientific history of the Sun, from sun gods and calendars a
 ## Thermonuclear Art: The Sun in Ultra-HD
 - id: fq4 · type: watch · creator: NASA Goddard Space Flight Center · year: 2015 · length: about 30 minutes
 - access: free | free online
+- link: https://svs.gsfc.nasa.gov/13057
 
 ### Introduction
 A calm half-hour film of the Sun in very high resolution, made from Solar Dynamics Observatory images.
@@ -186,6 +188,7 @@ This stage covers the dark lines in sunlight, the discovery of the sunspot cycle
 ## Fraunhofer lines
 - id: fq5 · type: read · creator: Joseph von Fraunhofer, with free explainers · year: 1814 · length: about 2 hours
 - access: free | free explainers online
+- link: https://www.britannica.com/topic/Fraunhofer-lines
 
 ### Introduction
 A Bavarian glassmaker mapped hundreds of dark lines in sunlight, later shown to be fingerprints of the Sun's chemical elements.
@@ -214,6 +217,7 @@ A Bavarian glassmaker mapped hundreds of dark lines in sunlight, later shown to 
 ## The sunspot cycle
 - id: fq6 · type: read · creator: Heinrich Schwabe, with free explainers · year: 1843 · length: about 2 hours
 - access: free | free explainers online
+- link: https://www.britannica.com/biography/Samuel-Heinrich-Schwabe
 
 ### Introduction
 After 17 years of daily counts, an amateur astronomer found that sunspot numbers rise and fall over about a decade.
@@ -242,6 +246,7 @@ After 17 years of daily counts, an amateur astronomer found that sunspot numbers
 ## On the probable existence of a magnetic field in sun-spots
 - id: fq7 · type: read · creator: George Ellery Hale, *The Astrophysical Journal* · year: 1908 · length: about 2 hours
 - access: free | free online
+- link: https://articles.adsabs.harvard.edu/pdf/1908ApJ....28..315H
 
 ### Introduction
 Using the splitting of spectral lines at Mount Wilson, Hale showed that sunspots hold strong magnetic fields.

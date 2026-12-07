@@ -64,6 +64,7 @@ Begin with a free MIT course, a free NASA guide for teachers, a history of space
 ## Rocket Propulsion (16.512)
 - id: rg1 · type: course · creator: Manuel Martinez-Sanchez, MIT OpenCourseWare · year: 2005 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/16-512-rocket-propulsion-fall-2005/
 
 ### Introduction
 Graduate lecture notes on rocket performance, nozzles, heat transfer, chemical, electric and nuclear propulsion.
@@ -186,6 +187,7 @@ This stage reads Goddard's founding paper, Oberth's book, a silent film that ins
 ## A Method of Reaching Extreme Altitudes
 - id: rg5 · type: read · creator: Robert Goddard · year: 1919 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://repository.si.edu/items/550bfed7-22df-42bf-b4b1-edbd7ae180dd
 
 ### Introduction
 A short Smithsonian report arguing that rockets could reach the upper atmosphere and even the Moon, backed by experiments.
@@ -342,6 +344,7 @@ A standard textbook treating jet and rocket engines with one set of tools: momen
 ## Rocket Propulsion
 - id: rg10 · type: course · creator: K. Ramamurthi, IIT Madras (NPTEL) · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/101106082
 
 ### Introduction
 A free video course from the Indian Institute of Technology Madras on the rocket equation, nozzles, and solid, liquid and hybrid rockets.

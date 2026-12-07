@@ -186,6 +186,7 @@ This stage covers two early dry-farming manuals, the salting of ancient Mesopota
 ## Campbell's Soil Culture Manual
 - id: yw5 · type: read · creator: Hardy Webster Campbell · year: 1902 · length: about 5 hours
 - access: free | free online
+- link: https://www.biodiversitylibrary.org/bibliography/69389
 
 ### Introduction
 A manual promoting deep ploughing, packing and dust mulch to store rain on the dry Great Plains; some of its methods later worsened erosion.
@@ -214,6 +215,7 @@ A manual promoting deep ploughing, packing and dust mulch to store rain on the d
 ## Dry-Farming: Its Principles and Practice
 - id: yw6 · type: read · creator: John Widtsoe · year: 1911 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/4924/pg4924-images.html
 
 ### Introduction
 A scientist's account of dry farming worldwide, explaining how to store water in soil with fallow, tillage and careful crop choice.

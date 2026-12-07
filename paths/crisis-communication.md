@@ -64,6 +64,7 @@ Begin with a musician's revenge on an airline, a classic book on planning for cr
 ## United Breaks Guitars
 - id: ni1 · type: watch · creator: Dave Carroll · year: 2009 · length: about 15 minutes
 - access: free | free to watch online
+- link: https://www.youtube.com/watch?v=5YGc4zOqozo
 
 ### Introduction
 A musician wrote a comic song after an airline broke his guitar and refused to pay, and it became a famous social media crisis.

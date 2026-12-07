@@ -120,6 +120,7 @@ A free online archive of photos, testimony and newspaper reports on the New York
 ## Germinal
 - id: lk3 · type: read · creator: Émile Zola · year: 1885 · length: about 18 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/56528/pg56528-images.html
 
 ### Introduction
 A novel of a coal miners' strike in northern France, based on Zola's research in mining towns.
@@ -148,6 +149,7 @@ A novel of a coal miners' strike in northern France, based on Zola's research in
 ## Harlan County, USA
 - id: lk4 · type: watch · creator: Barbara Kopple · year: 1976 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/777-harlan-county-usa
 
 ### Introduction
 An Oscar-winning documentary about a long coal miners' strike in Kentucky.
@@ -398,6 +400,7 @@ A history of indenture, which sent Indian workers to plantations in places such 
 ## Article 123 of Mexico's Constitution
 - id: lk12 · type: read · creator: Constituent Congress of Mexico, with free translations · year: 1917 · length: about 1 hour
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Mexico%27s_dilemma/Appendix_B
 
 ### Introduction
 One of the world's first constitutional charters of workers' rights, with an eight-hour day, the right to strike and protection for women and children.
@@ -470,6 +473,7 @@ Traces women's paid work from colonial times, showing how ideas about the home s
 ## Loom and Spindle, or Life among the Early Mill Girls
 - id: lk14 · type: read · creator: Harriet H. Robinson · year: 1898 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/72757/pg72757-images.html
 
 ### Introduction
 A memoir by a former Lowell mill worker of the young women who worked the New England cotton mills and went on strike in the 1830s.
@@ -570,6 +574,7 @@ This stage covers the founding of the International Labour Organization, the Gda
 ## The Constitution of the International Labour Organization
 - id: lk17 · type: read · creator: International Labour Organization · year: 1919 · length: about 2 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/imt/partxiii.asp
 
 ### Introduction
 Founded with the Treaty of Versailles, the ILO joins governments, employers and workers, believing that lasting peace needs social justice.

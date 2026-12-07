@@ -148,6 +148,7 @@ Follows BioNTech's founders as they design an mRNA vaccine and race to scale up 
 ## Fire in the Blood
 - id: yv4 · type: watch · creator: Dylan Mohan Gray · year: 2013 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.dartmouthfilms.com/fireintheblood
 
 ### Introduction
 A documentary about how Indian generic makers such as Cipla cut the price of AIDS medicines, and the patent fight that followed.

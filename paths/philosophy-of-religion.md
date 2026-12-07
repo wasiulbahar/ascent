@@ -120,6 +120,7 @@ A free survey of the field's history and debates, from the concept of God to rel
 ## Closer to Truth
 - id: pe3 · type: watch · creator: Robert Lawrence Kuhn · length: about 10 hours
 - access: free | free online
+- link: https://closertotruth.com/
 
 ### Introduction
 Short interviews with philosophers, scientists and theologians on God, consciousness and the cosmos; choose episodes for each stage.
@@ -214,6 +215,7 @@ Anselm argues that God, that than which nothing greater can be conceived, must e
 ## Natural Theology
 - id: pe6 · type: read · creator: William Paley · year: 1802 · length: about 8 hours
 - access: free | free online
+- link: https://quod.lib.umich.edu/g/genpub/paleynatur
 
 ### Introduction
 Paley argues that just as a watch found on a heath implies a watchmaker, the design of living things implies a designer.
@@ -342,6 +344,7 @@ A righteous man loses everything, rejects his friends' claim that he deserved it
 ## Theodicy
 - id: pe10 · type: read · creator: Gottfried Wilhelm Leibniz · year: 1710 · length: about 12 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/17147/pg17147-images.html
 
 ### Introduction
 Leibniz argues that God, being good and wise, created the best of all possible worlds, evil included.
@@ -442,6 +445,7 @@ This stage covers Pascal's wager, Clifford's ethics of belief, James's reply and
 ## Pensées
 - id: pe13 · type: read · creator: Blaise Pascal · year: 1670 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/18269/pg18269-images.html
 
 ### Introduction
 Fragments on faith, including the wager: if God exists, belief gains everything, and if not, it loses little.
@@ -470,6 +474,7 @@ Fragments on faith, including the wager: if God exists, belief gains everything,
 ## The Ethics of Belief
 - id: pe14 · type: read · creator: W. K. Clifford · year: 1877 · length: about 1 hour
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/50189/pg50189-images.html
 
 ### Introduction
 Clifford argues it is wrong always, everywhere and for anyone to believe anything on insufficient evidence, using a careless shipowner as example.
@@ -498,6 +503,7 @@ Clifford argues it is wrong always, everywhere and for anyone to believe anythin
 ## The Will to Believe
 - id: pe15 · type: read · creator: William James · year: 1896 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/26659/pg26659-images.html
 
 ### Introduction
 James replies to Clifford that when an option is live, forced and momentous, we may believe beyond the evidence.
@@ -698,6 +704,7 @@ The final stage covers Feuerbach's projection theory, Freud's psychology of reli
 ## The Essence of Christianity
 - id: pe21 · type: read · creator: Ludwig Feuerbach (translated by George Eliot) · year: 1841 · length: about 12 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/47025/pg47025-images.html
 
 ### Introduction
 Feuerbach argues that God is a projection of the best human qualities, so theology is really about humanity.

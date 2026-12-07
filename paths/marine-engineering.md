@@ -148,6 +148,7 @@ The museum explains how a top-heavy design, too little ballast and pressure to l
 ## Build a SeaPerch underwater robot
 - id: gx4 · type: course · creator: SeaPerch (RoboNation, first developed with MIT Sea Grant) · length: about 10 hours
 - access: free-and-paid | the curriculum is free; kits are paid
+- link: https://seaperch.org/build/
 
 ### Introduction
 Build a small remotely operated underwater vehicle from pipes, motors and a controller, and learn about buoyancy, thrust and waterproofing.
@@ -214,6 +215,7 @@ A classic naval architecture textbook covering flotation, stability, strength, r
 ## Marine Hydrodynamics (2.20)
 - id: gx6 · type: course · creator: MIT OpenCourseWare · length: about 30 hours
 - access: free | free to study online
+- link: https://ocw.mit.edu/courses/2-20-marine-hydrodynamics-13-021-spring-2005
 
 ### Introduction
 Free MIT lecture notes and problem sets on fluid flow around ships and offshore structures: potential flow, waves, added mass and drag.

@@ -652,6 +652,7 @@ Rehabilitation delivered in communities with disabled people's participation, co
 ## Wheelchair Service Training Package
 - id: pt20 · type: course · creator: World Health Organization · length: about 6 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241503471
 
 ### Introduction
 Training on assessing, fitting and maintaining appropriate wheelchairs, which many people who need them lack.

@@ -120,6 +120,7 @@ A free online encyclopedia written by coastal scientists and engineers, explaini
 ## Coastal Risk Screening Tool
 - id: gr3 · type: course · creator: Climate Central · length: about 2 hours
 - access: free | free online
+- link: https://coastal.climatecentral.org/
 
 ### Introduction
 An interactive world map showing which land could lie below flood levels as seas rise, under different emissions and years.
@@ -148,6 +149,7 @@ An interactive world map showing which land could lie below flood levels as seas
 ## Monitor a beach with CoastSnap
 - id: gr4 · type: course · creator: CoastSnap (UNSW Sydney and partners) · length: about 2 hours
 - access: free | free online
+- link: https://www.unsw.edu.au/research/wrl/projects-and-research/coastsnap
 
 ### Introduction
 A citizen science project with photo stations on beaches in many countries. Visitors take a phone photo from a fixed cradle, and scientists use the pictures to track how the shoreline moves.

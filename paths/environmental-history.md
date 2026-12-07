@@ -120,6 +120,7 @@ A short essay in *Science* arguing that Western Christian attitudes of human mas
 ## Nature's Past
 - id: ff3 · type: listen · creator: Sean Kheraj · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/natures-past-a-podcast-of-the-network-in/id300588593
 
 ### Introduction
 A long-running podcast of interviews with environmental historians about their research on animals, cities, energy, disease and more.
@@ -186,6 +187,7 @@ This stage reads a seventeenth-century attack on city smoke, a founding book on 
 ## Man and nature
 - id: ff5 · type: read · creator: George Perkins Marsh · year: 1864 · length: about 12 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/37957/pg37957-images.html
 
 ### Introduction
 An American diplomat draws on travels around the Mediterranean to show how clearing forests and draining land had dried rivers and eroded soils.
@@ -214,6 +216,7 @@ An American diplomat draws on travels around the Mediterranean to show how clear
 ## Fumifugium
 - id: ff6 · type: read · creator: John Evelyn · year: 1661 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/fumifugium00eveluoft
 
 ### Introduction
 A short pamphlet to the king of England complaining that coal smoke was choking London and proposing to move smoky trades outside the city.
@@ -570,6 +573,7 @@ This stage covers a Victorian warning about coal, the energy history of a great 
 ## The coal question
 - id: ff17 · type: read · creator: William Stanley Jevons · year: 1865 · length: about 8 hours
 - access: free | free online
+- link: https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ.html
 
 ### Introduction
 Jevons warned that Britain's coal would run out and argued that more efficient engines would increase coal use, an idea now called the Jevons paradox.

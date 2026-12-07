@@ -120,6 +120,7 @@ A business reporter traces how Boeing's culture shifted from engineering to cost
 ## Sully
 - id: tl3 · type: watch · creator: Clint Eastwood · year: 2016 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/sully/umc.cmc.6ckg0tqx60cazw0ukaiwgzk4i
 
 ### Introduction
 A film about the 2009 landing of US Airways Flight 1549 on the Hudson River and the investigation that followed.

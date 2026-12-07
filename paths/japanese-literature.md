@@ -92,6 +92,7 @@ A short book of lectures by a leading translator, covering poetry, theatre, the 
 ## Botchan
 - id: ja2 · type: read · creator: Natsume Sōseki · year: 1906 · length: about 5 hours
 - access: free | free online in an older translation
+- link: https://archive.org/details/botchanmasterdar08868gut
 
 ### Introduction
 A comic novel about a hot-headed young man from Tokyo who takes a teaching job in a provincial town and clashes with his colleagues.
@@ -120,6 +121,7 @@ A comic novel about a hot-headed young man from Tokyo who takes a teaching job i
 ## Kwaidan
 - id: ja3 · type: read · creator: Lafcadio Hearn (Koizumi Yakumo) · year: 1904 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/kwaidanstories00hearrich
 
 ### Introduction
 Japanese ghost stories retold in English, including the blind musician Hōichi who loses his ears and the snow woman Yuki-onna.
@@ -242,6 +244,7 @@ Some 125 short episodes, each built around a poem, following a courtly lover oft
 ## The Tosa diary
 - id: ja7 · type: read · creator: Ki no Tsurayuki, translated by William N. Porter · year: 935 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/bwb_KV-029-399
 
 ### Introduction
 The record of a sea journey home from Tosa province to the capital, written by a male official in the voice of a woman in his party.
@@ -270,6 +273,7 @@ The record of a sea journey home from Tosa province to the capital, written by a
 ## One hundred poets, one poem each (Hyakunin isshu)
 - id: ja8 · type: read · creator: compiled by Fujiwara no Teika, translated by William N. Porter · year: c. 1235 · length: about 2 hours
 - access: free | free online
+- link: https://sacred-texts.com/shi/hvj/
 
 ### Introduction
 A famous anthology of a hundred short waka poems by a hundred poets, still played as a card game at New Year.
@@ -370,6 +374,7 @@ A short essay by a man who left society to live in a tiny hut, after describing 
 ## The Nō plays of Japan
 - id: ja11 · type: read · creator: Zeami and others, translated by Arthur Waley · year: 1921 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/noplaysofjapan00waleuoft
 
 ### Introduction
 Translations of Noh plays, masked dramas of ghosts, warriors and women in which a spirit often returns to relive the past.

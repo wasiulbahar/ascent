@@ -302,6 +302,7 @@ This stage reads the region's literature: Dostoevsky, Ukrainian and Polish poetr
 ## Crime and Punishment
 - id: re9 · type: read · creator: Fyodor Dostoevsky · year: 1866 · length: about 20 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/2554/pg2554-images.html
 
 ### Introduction
 A young man in St Petersburg murders a pawnbroker to prove he is above morality, and is undone by guilt and the love of Sonya.

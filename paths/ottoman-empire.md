@@ -120,6 +120,7 @@ Imber explains how the early empire was run: the dynasty, the palace, the army, 
 ## Ottoman History Podcast
 - id: om3 · type: listen · creator: Chris Gratien, Emrah Safa Gürkan and many contributors · length: about 15 hours
 - access: free | free online
+- link: https://www.ottomanhistorypodcast.com/
 
 ### Introduction
 Hundreds of free conversations with historians on Ottoman and Middle Eastern history; choose episodes linked to each stage.
@@ -470,6 +471,7 @@ A sociologist explains how the Ottomans ruled diverse peoples through bargaining
 ## Turkish Embassy Letters
 - id: om14 · type: read · creator: Lady Mary Wortley Montagu · year: 1763 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/17520/pg17520-images.html
 
 ### Introduction
 Letters by the wife of the British ambassador, describing women's baths, homes and smallpox inoculation in Istanbul.
@@ -570,6 +572,7 @@ This stage covers the edict that began the Tanzimat, the first constitution, a h
 ## The Edict of Gülhane
 - id: om17 · type: read · creator: Sultan Abdülmecid I and Mustafa Reşid Pasha · year: 1839 · length: about 1 hour
 - access: free | free online
+- link: https://chnm.gmu.edu/worldhistorysources/analyzing/documents/gulhane.html
 
 ### Introduction
 The decree that opened the Tanzimat reforms, promising security of life and property, fair taxes and orderly army service to all subjects.
@@ -598,6 +601,7 @@ The decree that opened the Tanzimat reforms, promising security of life and prop
 ## The Ottoman Constitution of 1876
 - id: om18 · type: read · creator: Ottoman government, with free translations · year: 1876 · length: about 2 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Ottoman_constitution_of_1876
 
 ### Introduction
 The empire's first constitution, creating a parliament; Sultan Abdülhamid II suspended it in 1878.

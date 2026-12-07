@@ -120,6 +120,7 @@ A bestselling novel about the residents of a once-grand Cairo apartment block, f
 ## The Prophet
 - id: ou3 · type: read · creator: Kahlil Gibran · year: 1923 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/58585/pg58585-images.html
 
 ### Introduction
 Prose poems in which a departing sage answers the questions of townspeople about love, work, children and death; Gibran wrote in Arabic and English as part of the émigré literary movement in New York.
@@ -148,6 +149,7 @@ Prose poems in which a departing sage answers the questions of townspeople about
 ## ArabLit and ArabLit Quarterly
 - id: ou4 · type: read · creator: Marcia Lynx Qualey and contributors · year: 2009 · length: ongoing
 - access: free-and-paid | the website is free
+- link: https://arablit.org/
 
 ### Introduction
 A website and magazine with news, reviews, translations and interviews about Arabic literature, founded as a blog in 2009.
@@ -186,6 +188,7 @@ Read the famous pre-Islamic odes in an older free translation and a modern one, 
 ## The seven golden odes of pagan Arabia
 - id: ou5 · type: read · creator: translated by Lady Anne Blunt and Wilfrid Scawen Blunt · year: 1903 · length: about 3 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/001229726
 
 ### Introduction
 An early English verse translation of the seven 'suspended odes', the best known poems from before Islam.
@@ -314,6 +317,7 @@ Read the most famous book of animal fables in Arabic, the witty tales of a silve
 ## Kalila and Dimna
 - id: ou9 · type: read · creator: Ibn al-Muqaffa', translated by Wyndham Knatchbull · year: c. 750 · length: about 6 hours
 - access: free | free online in an older translation
+- link: https://catalog.hathitrust.org/Record/000731321
 
 ### Introduction
 Animal fables about two jackals at a lion's court, teaching rulers and readers about friendship, trickery and good government.
@@ -342,6 +346,7 @@ Animal fables about two jackals at a lion's court, teaching rulers and readers a
 ## The assemblies of al-Hariri
 - id: ou10 · type: read · creator: al-Hariri, translated by Thomas Chenery and F. Steingass · year: c. 1100 · length: about 8 hours
 - access: free | free online
+- link: https://archive.org/details/assembliesalhar00alhgoog
 
 ### Introduction
 Fifty short episodes in rhymed prose, the maqamat, in which a narrator keeps meeting the eloquent trickster Abu Zayd in disguise.
@@ -398,6 +403,7 @@ A treatise on love by a scholar of Córdoba, mixing analysis of its signs and st
 ## Hayy ibn Yaqzan
 - id: ou12 · type: read · creator: Ibn Tufayl · year: c. 1175 · length: about 3 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/16831/pg16831-images.html
 
 ### Introduction
 A philosophical tale of a boy raised by a gazelle on a desert island who works out the truths of nature and God by reason alone.
@@ -442,6 +448,7 @@ Read a twelfth-century warrior's memoir, a wild nineteenth-century novel of trav
 ## An Arab-Syrian gentleman and warrior in the period of the Crusades
 - id: ou13 · type: read · creator: Usama ibn Munqidh, translated by Philip K. Hitti · year: 1929 · length: about 6 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/007124125
 
 ### Introduction
 The memoirs of a Syrian nobleman, full of hunting, battles, medicine and sharp observations of the Crusaders he met.
@@ -782,6 +789,7 @@ An annual prize for the Arabic novel; its website gives free extracts, author in
 ## Reading current research
 - id: ou24 · type: read · creator: *Journal of Arabic Literature* and open-access journals · length: ongoing
 - access: free-and-paid | some articles are open access
+- link: https://brill.com/view/journals/jal/jal-overview.xml
 
 ### Introduction
 Choose a question from this path and read a recent article, noting the texts studied, the translations used and how the writer handles Arabic terms.

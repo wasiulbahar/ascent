@@ -64,6 +64,7 @@ Begin by noticing design everywhere. This stage gives you a documentary about a 
 ## Helvetica
 - id: gd1 · type: watch · creator: Gary Hustwit (director) · year: 2007 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/helvetica/umc.cmc.2vs99taj0z04h9n000lt0facr
 
 ### Introduction
 A documentary about one typeface and the designers who love and hate it, showing how type shapes everyday life.
@@ -120,6 +121,7 @@ Free lessons on how type works, from anatomy and readability to choosing and pai
 ## Design Matters
 - id: gd3 · type: watch · creator: Debbie Millman · year: 2005 onwards · length: about 5 hours
 - access: free | free online
+- link: https://www.ted.com/podcasts/design-matters
 
 ### Introduction
 A long-running podcast of conversations with designers and creative people about how they think and work.
@@ -148,6 +150,7 @@ A long-running podcast of conversations with designers and creative people about
 ## Inkscape
 - id: gd4 · type: course · creator: Inkscape project · length: about 8 hours
 - access: free | free online
+- link: https://inkscape.org/learn/tutorials
 
 ### Introduction
 A free, open-source vector design tool with tutorials for making logos, icons and layouts.
@@ -782,6 +785,7 @@ A free font family covering many of the world's writing systems, showing how muc
 ## Portfolio and critique
 - id: gd24 · type: read · creator: AIGA Eye on Design and Behance · length: ongoing
 - access: free | free online
+- link: https://eyeondesign.aiga.org/
 
 ### Introduction
 Study contemporary work and critique, then build a portfolio that shows your process as well as finished pieces.

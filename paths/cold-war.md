@@ -142,6 +142,7 @@ A bleak spy novel set around the Berlin Wall by a former British intelligence of
 ## CNN Cold War series and Wilson Center Digital Archive
 - id: cw4 · type: watch · creator: CNN (1998) and the Wilson Center · year: 1998 onwards · length: about 12 hours
 - access: free-and-paid | the archive is free; the series is on DVD and some free platforms
+- link: https://www.reaganlibrary.gov/archives/video/cnn-cold-war-24-parts
 
 ### Introduction
 A 24-episode documentary series with interviews from both sides, and a free archive of declassified documents from many countries.
@@ -327,6 +328,7 @@ A minute-by-minute history of the most dangerous days of the 1962 Cuban Missile 
 ## Dr. Strangelove
 - id: cw10 · type: watch · creator: Stanley Kubrick · year: 1964 · length: about 1.5 hours
 - access: paid | on streaming services
+- link: https://tv.apple.com/lu/movie/umc.cmc.5ljuxkgsnadlgpbjkpyb39zhf
 
 ### Introduction
 A black comedy in which a mad general launches a nuclear attack and leaders cannot stop the doomsday machine, satirising the logic of deterrence.

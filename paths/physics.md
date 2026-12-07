@@ -141,6 +141,7 @@ In the early 1960s Richard Feynman taught first-year physics at Caltech, and the
 ## Crash Course Physics
 - id: ph3 · type: watch · creator: Shini Somara and Crash Course · year: 2016 · length: short episodes, about 10 minutes each
 - access: free | free on YouTube
+- link: https://www.youtube.com/playlist?list=PL8dPuuaLjXtN0ge7yDk_UA0ldZJdhwkoV
 
 ### Introduction
 A brisk, friendly video tour of introductory physics: motion, forces, energy, electricity, light and the quantum. Watch the episode that matches each topic as you reach it in Stages 2 and 3; it is the quickest way to see the big picture before the details.
@@ -208,6 +209,7 @@ Physics is a language, and its grammar is mathematics. This stage builds both at
 ## Khan Academy: algebra and physics
 - id: ph5 · type: course · creator: Khan Academy · length: about 20 hours, as needed
 - access: free | free online
+- link: https://www.khanacademy.org/math/algebra
 
 ### Introduction
 Short videos and practice exercises for the maths and physics in this stage. Do the algebra units you need (equations, powers, scientific notation), then the units on one-dimensional motion and forces. Use it as a gym: come back whenever a later problem feels shaky.
@@ -255,6 +257,7 @@ A complete university textbook, free and openly licensed. Work through chapters 
 ## Classical Mechanics (MIT 8.01)
 - id: ph7 · type: course · creator: MIT OpenCourseWare · length: about 30 hours, selected lectures and problem sets
 - access: free | free on MIT OpenCourseWare
+- link: https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/
 
 ### Introduction
 MIT's first-year mechanics course, with video lessons, worked examples and problem sets with solutions. Use it alongside the OpenStax chapters: watch the lesson, try the problems, then check the solutions. It goes a little further than the textbook, into momentum, rotation and gravitation.
@@ -281,6 +284,7 @@ MIT's first-year mechanics course, with video lessons, worked examples and probl
 ## Essence of Calculus
 - id: ph8 · type: watch · creator: Grant Sanderson (3Blue1Brown) · year: 2017 · length: about 3 hours
 - access: free | free on YouTube
+- link: https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr
 
 ### Introduction
 Calculus is the mathematics of change, and Newton invented much of it to do physics. Sanderson's animated series shows what derivatives and integrals really mean, visually, before you meet the rules. Watch it all, then return to the motion chapters: velocity is the derivative of position, and acceleration is the derivative of velocity.
@@ -438,6 +442,7 @@ In the early 1900s classical physics broke in two places: at very high speeds, a
 ## Relativity: The Special and the General Theory
 - id: ph13 · type: read · creator: Albert Einstein · year: 1916 (English 1920) · length: about 5 hours
 - access: free-and-paid | Robert Lawson's 1920 translation is free on Project Gutenberg; modern editions are paid
+- link: https://www.gutenberg.org/cache/epub/5001/pg5001-images.html
 
 ### Introduction
 Einstein's own explanation of relativity for readers with school mathematics. Trains, lightning strikes and clocks show why simultaneity depends on who is watching, why moving clocks run slow, and why gravity bends space and time. It is short, and every step is careful.

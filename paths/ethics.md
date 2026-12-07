@@ -142,6 +142,7 @@ A short, witty introduction to how we think about ethics, threats to morality su
 ## The Good Place
 - id: et4 · type: watch · creator: Michael Schur (creator) · year: 2016–2020 · length: about 20 hours (four seasons), or a few episodes
 - access: paid | streaming
+- link: https://www.nbc.com/the-good-place/about
 
 ### Introduction
 A comedy about people trying to become better in the afterlife, guided by a moral philosophy professor, Chidi, who teaches them Aristotle, Kant, utilitarianism and Scanlon's *What We Owe to Each Other*.
@@ -180,6 +181,7 @@ This stage reads the theories themselves: Mill's utilitarianism, Kant's categori
 ## Utilitarianism
 - id: et5 · type: read · creator: John Stuart Mill · year: 1861 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/11224/pg11224-images.html
 
 ### Introduction
 Mill argues that actions are right as they tend to promote happiness and wrong as they tend to produce the reverse, and distinguishes “higher” and “lower” pleasures.
@@ -205,6 +207,7 @@ Mill argues that actions are right as they tend to promote happiness and wrong a
 ## Groundwork of the Metaphysics of Morals
 - id: et6 · type: read · creator: Immanuel Kant · year: 1785 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/5682/pg5682-images.html
 
 ### Introduction
 Kant argues that morality rests on the categorical imperative: act only on rules you could will everyone to follow, and treat people always as ends, never merely as means.
@@ -230,6 +233,7 @@ Kant argues that morality rests on the categorical imperative: act only on rules
 ## Nicomachean Ethics
 - id: et7 · type: read · creator: Aristotle · year: c. 340 BCE · length: about 10 hours for selected books
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/8438/pg8438-images.html
 
 ### Introduction
 Aristotle argues that the good life, eudaimonia (flourishing), comes from developing virtues of character, such as courage, found in a “mean” between excess and deficiency, through practice and practical wisdom.

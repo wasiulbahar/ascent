@@ -92,6 +92,7 @@ An American writer spends a year at France's national circus school, learning to
 ## Circus
 - id: lm2 · type: watch · creator: Maro Chermayeff (PBS) · year: 2010 · length: about 6 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/show/circus/
 
 ### Introduction
 A six-part documentary following the Big Apple Circus on the road for a season, from rehearsals to life on the lot.
@@ -186,6 +187,7 @@ This stage reads the most famous showman's own story, the age of the American ra
 ## The Life of P. T. Barnum, Written by Himself
 - id: lm5 · type: read · creator: P. T. Barnum · year: 1855 · length: about 8 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/lifeofptbarnum00barnuoft
 
 ### Introduction
 The great American showman's boastful autobiography, full of hoaxes, museums and publicity tricks, written before he started his circus.
@@ -398,6 +400,7 @@ A manual on trapeze, rope and fabric skills, with progressions, conditioning and
 ## Library of Juggling
 - id: lm12 · type: course · creator: Library of Juggling · length: about 6 hours
 - access: free | free online
+- link: https://libraryofjuggling.com/
 
 ### Introduction
 A free online collection of juggling tricks with animations and step-by-step instructions, from the three-ball cascade upwards.
@@ -526,6 +529,7 @@ Chaplin's Tramp is chased into a circus ring and becomes a star clown by acciden
 ## Slava's Snowshow
 - id: lm16 · type: watch · creator: Slava Polunin · year: 1993 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://slavasnowshow.com/en/
 
 ### Introduction
 A wordless clown show by a Russian clown that ends with a blizzard of paper snow blowing over the audience.
@@ -626,6 +630,7 @@ Essays on how a small province in Canada became a world centre of circus, with C
 ## Circus Oz Living Archive
 - id: lm19 · type: watch · creator: Circus Oz and RMIT University · length: about 4 hours
 - access: free | free online
+- link: https://researchdata.edu.au/circus-oz-living-archive-collection/939530
 
 ### Introduction
 An open online archive of videos of shows by Circus Oz, an Australian company known for humour, politics and no animal acts.
@@ -654,6 +659,7 @@ An open online archive of videos of shows by Circus Oz, an Australian company kn
 ## Cirque du Soleil: Worlds Away
 - id: lm20 · type: watch · creator: Andrew Adamson · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/fi/movie/cirque-du-soleil-worlds-away/umc.cmc.70pdjb76t30x9b64plzx85hz4
 
 ### Introduction
 A film that weaves acts from several Las Vegas Cirque du Soleil shows into a dreamlike story of two young lovers.
@@ -726,6 +732,7 @@ A free guide for youth and social workers on using circus with young people at r
 ## Phare Ponleu Selpak
 - id: lm22 · type: watch · creator: Phare Ponleu Selpak, Battambang · year: 1994 onwards · length: about 2 hours
 - access: free | free online
+- link: https://phareps.org/
 
 ### Introduction
 Films and pages of a Cambodian arts school founded by returning refugees, whose students now perform in Phare, the Cambodian Circus.

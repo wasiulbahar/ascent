@@ -117,6 +117,7 @@ Free plain-language pages written by specialist vet surgeons on common condition
 ## EDIVET: Do You Have What It Takes to Be a Veterinarian?
 - id: wx3 · type: course · creator: University of Edinburgh (Coursera) · year: 2014 · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/becoming-a-veterinarian
 
 ### Introduction
 A free course from a historic vet school that introduces the work of vets, including a first look at anatomy, surgery and animal welfare.
@@ -142,6 +143,7 @@ A free course from a historic vet school that introduces the work of vets, inclu
 ## The Supervet
 - id: wx4 · type: watch · creator: Noel Fitzpatrick (Channel 4) · year: 2014 · length: about 5 hours (selected episodes)
 - access: paid | buy, or borrow from a library
+- link: https://www.channel4.com/programmes/the-supervet-noel-fitzpatrick
 
 ### Introduction
 A television series following an orthopaedic and nerve surgeon as he treats injured pets with new implants, and talks openly about cost, risk and when not to operate.

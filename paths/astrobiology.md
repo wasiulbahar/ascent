@@ -64,6 +64,7 @@ Begin with a free university course, a very short introduction, NASA's plan for 
 ## Astrobiology and the Search for Extraterrestrial Life
 - id: ao1 · type: course · creator: Charles Cockell, University of Edinburgh (Coursera) · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/astrobiology
 
 ### Introduction
 A free course on the origin of life, extreme life on Earth, Mars, icy moons, exoplanets and the search for intelligence.
@@ -186,6 +187,7 @@ This stage covers Oparin's and Haldane's early ideas, the Miller–Urey experime
 ## The origin of life (Oparin)
 - id: ao5 · type: read · creator: Alexander Oparin · year: 1924 · length: about 4 hours
 - access: free | free online
+- link: https://www.uv.es/orilife/textos/The%20Origin%20of%20Life.pdf
 
 ### Introduction
 The Soviet biochemist argued that life arose gradually from simple chemicals in the early Earth's atmosphere and oceans.
@@ -214,6 +216,7 @@ The Soviet biochemist argued that life arose gradually from simple chemicals in 
 ## The origin of life (Haldane)
 - id: ao6 · type: read · creator: J. B. S. Haldane · year: 1929 · length: about 1 hour
 - access: free | free online
+- link: https://www.uv.es/orilife/textos/Haldane.pdf
 
 ### Introduction
 In a short essay, Haldane independently imagined the early ocean as a “hot dilute soup” of organic chemicals.

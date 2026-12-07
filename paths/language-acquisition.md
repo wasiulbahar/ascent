@@ -64,6 +64,7 @@ Begin with a talk about one child's first words, a free guide to milestones, a w
 ## The birth of a word
 - id: ny1 · type: watch · creator: Deb Roy, TED · year: 2011 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/deb_roy_the_birth_of_a_word
 
 ### Introduction
 A researcher recorded his home for years and traces how his son's “gaga” became “water”, linked to where and how words were heard.

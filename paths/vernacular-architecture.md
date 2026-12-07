@@ -214,6 +214,7 @@ Rapoport argues that culture and ways of life shape houses most, while climate, 
 ## Japanese Homes and Their Surroundings
 - id: vc6 · type: read · creator: Edward S. Morse · year: 1886 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/52868/pg52868-images.html
 
 ### Introduction
 An American zoologist's careful drawings and notes on ordinary Japanese houses, gardens and joinery, which later influenced Western architects.

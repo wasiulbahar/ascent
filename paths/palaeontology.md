@@ -120,6 +120,7 @@ Vivid portraits of ancient ecosystems, travelling back through sixteen lost worl
 ## PBS Eons
 - id: pn3 · type: watch · creator: PBS Digital Studios · year: 2017 · length: about 5 hours
 - access: free | free online
+- link: https://www.youtube.com/channel/UCzR-rom72PHN9Zg7RML9EbA
 
 ### Introduction
 Short documentary videos on the history of life, from the first cells to Ice Age giants.
@@ -186,6 +187,7 @@ This stage covers a pioneering collector, the discovery of extinction, a short i
 ## Mary Anning and the ichthyosaur
 - id: pn5 · type: read · creator: Natural History Museum and free histories · year: 1811 · length: about 2 hours
 - access: free | free online
+- link: https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html
 
 ### Introduction
 A working-class collector found marine reptiles on the English coast but was long excluded from scientific societies.
@@ -214,6 +216,7 @@ A working-class collector found marine reptiles on the English coast but was lon
 ## Cuvier and the reality of extinction
 - id: pn6 · type: read · creator: Free histories and explainers · year: 1796 · length: about 2 hours
 - access: free | free online
+- link: https://evolution.berkeley.edu/the-history-of-evolutionary-thought/1800s/extinctions-georges-cuvier
 
 ### Introduction
 By comparing mammoth and elephant bones, Georges Cuvier argued that whole species had vanished from the Earth.
@@ -370,6 +373,7 @@ Soft-bodied organisms more than 540 million years old, found in Australian hills
 ## *Archaeopteryx*
 - id: pn11 · type: read · creator: Free histories and museum resources · year: 1861 · length: about 2 hours
 - access: free | free online
+- link: https://www.nhm.ac.uk/discover/dino-directory/Archaeopteryx.html
 
 ### Introduction
 A fossil with feathers, teeth and a bony tail, found soon after Darwin's *Origin*, linking reptiles and birds.

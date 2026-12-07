@@ -148,6 +148,7 @@ Free teaching articles on plant diseases and pathogens, including the disease tr
 ## PlantVillage
 - id: fx4 · type: course · creator: Penn State University (David Hughes and colleagues) · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.psu.edu/news/research/story/plantvillage-solves-crop-problems-democratizing-science-based-knowledge
 
 ### Introduction
 A free knowledge base and phone app that uses artificial intelligence to help farmers, especially in Africa, diagnose crop diseases.
@@ -270,6 +271,7 @@ The classic textbook covering every group of plant pathogens, how they infect, h
 ## Millardet and Bordeaux mixture
 - id: fx8 · type: read · creator: Pierre-Marie-Alexis Millardet, with free histories · year: 1885 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/download/reportonfungusdi02lams/reportonfungusdi02lams.pdf
 
 ### Introduction
 Vines sprayed with copper and lime to put off grape thieves stayed free of downy mildew, leading to one of the first fungicides.

@@ -120,6 +120,7 @@ A free book teaching good principles and hands-on chart making in R with ggplot2
 ## Gapminder Tools
 - id: dv3 · type: course · creator: Gapminder Foundation · length: about 2 hours
 - access: free | free online
+- link: https://www.gapminder.org/tools/
 
 ### Introduction
 Animated bubble charts of health and wealth across countries over time, the tool behind Hans Rosling's famous talks.
@@ -370,6 +371,7 @@ Hundreds of chart examples with code in Matplotlib, Seaborn and Plotly, organise
 ## D3.js and Observable
 - id: dv11 · type: course · creator: Mike Bostock and the Observable community · year: 2011 · length: about 15 hours
 - access: free | free online
+- link: https://observablehq.com/@d3/learn-d3
 
 ### Introduction
 D3 binds data to web page elements to build custom, interactive graphics; Observable notebooks let you learn by editing examples.
@@ -498,6 +500,7 @@ How projections, scales, colours and boundaries can distort maps, by accident or
 ## Nightingale's rose diagrams
 - id: dv15 · type: read · creator: Free reproductions and the Royal Statistical Society · year: 1858 · length: about 1 hour
 - access: free | free online
+- link: https://www.york.ac.uk/depts/maths/histstat/small.htm
 
 ### Introduction
 Nightingale's diagrams showed most soldiers in the Crimean War died from preventable disease, not wounds, persuading officials to act.
@@ -526,6 +529,7 @@ Nightingale's diagrams showed most soldiers in the Crimean War died from prevent
 ## W. E. B. Du Bois's data portraits
 - id: dv16 · type: read · creator: Library of Congress collection and the 2018 book edition · year: 1900 · length: about 2 hours
 - access: free-and-paid | originals free online
+- link: https://www.loc.gov/pictures/collection/anedub/background.html
 
 ### Introduction
 Bold, hand-drawn charts made for the 1900 Paris Exposition to show the progress and conditions of Black Americans.
@@ -698,6 +702,7 @@ The final stage builds a habit and a portfolio: weekly datasets, hand-drawn data
 ## #TidyTuesday
 - id: dv21 · type: course · creator: R for Data Science community · year: 2018 onwards · length: ongoing
 - access: free | free online
+- link: https://github.com/rfordatascience/tidytuesday
 
 ### Introduction
 A new dataset every week for anyone to visualise and share, with others' code to learn from.

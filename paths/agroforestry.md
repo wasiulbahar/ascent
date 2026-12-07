@@ -270,6 +270,7 @@ Studies of home gardens from Kerala to Java and Central America, where many usef
 ## Taungya in Burma
 - id: zq8 · type: read · creator: Free histories and forestry explainers · year: 1856 · length: about 1 hour
 - access: free | free online
+- link: https://apps.worldagroforestry.org/Units/Library/Books/Book%2007/agroforestry%20a%20decade%20of%20development/html/1_the%20history.htm?n=7
 
 ### Introduction
 Farmers grew food crops between young teak trees in return for planting and tending them, a system later spread across the tropics.

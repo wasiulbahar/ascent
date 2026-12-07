@@ -186,6 +186,7 @@ This stage covers the first plant experiment, the founding rules of biological c
 ## De Mairan's mimosa
 - id: am5 · type: read · creator: Free histories and explainers · year: 1729 · length: about 1 hour
 - access: free | free online
+- link: https://www.scientificamerican.com/blog/a-blog-around-the-clock/clock-classics-it-all-started-with-the-plants/
 
 ### Introduction
 A French astronomer kept a mimosa in darkness and saw its leaves still open and close each day: the first sign of an internal clock.
@@ -526,6 +527,7 @@ A dermatologist isolated melatonin from the pineal gland; it rises in darkness a
 ## Why do we sleep?
 - id: am16 · type: watch · creator: Russell Foster, TED · year: 2013 · length: about 25 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/russell_foster_why_do_we_sleep
 
 ### Introduction
 A circadian neuroscientist explains why sleep matters, how light sets the clock and what goes wrong with shift work.

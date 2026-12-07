@@ -120,6 +120,7 @@ A short open textbook that defines an information system as hardware, software, 
 ## Information Systems Specialization
 - id: wf3 · type: course · creator: University of Minnesota on Coursera · length: about 40 hours
 - access: free | free to audit
+- link: https://www.coursera.org/specializations/information-systems
 
 ### Introduction
 A free online series on analysing business needs, designing systems, managing IT projects and enterprise architecture.
@@ -242,6 +243,7 @@ Ackoff argues that managers suffer from too much irrelevant information, not too
 ## The Santiago Boys
 - id: wf7 · type: listen · creator: Evgeny Morozov · year: 2023 · length: about 8 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-santiago-boys/id1698329658
 
 ### Introduction
 A podcast series on Project Cybersyn, Chile's attempt in the early 1970s to use telex networks and models to manage the economy.

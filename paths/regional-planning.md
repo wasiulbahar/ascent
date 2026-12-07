@@ -64,6 +64,7 @@ Begin with a biologist who saw cities as part of regions, a 1939 documentary fil
 ## Cities in Evolution
 - id: yn1 · type: read · creator: Patrick Geddes · year: 1915 · length: about 10 hours
 - access: free | free online
+- link: https://archive.org/details/citiesinevolutio00gedduoft
 
 ### Introduction
 A biologist argues that cities must be planned with their surrounding region, after careful survey of place, work and people.
@@ -120,6 +121,7 @@ Argues that the metropolitan region, not the single town, is the right scale to 
 ## The City (1939 film)
 - id: yn3 · type: watch · creator: Ralph Steiner and Willard Van Dyke, commentary by Lewis Mumford · year: 1939 · length: about 45 minutes
 - access: free | free online
+- link: https://archive.org/details/0545_City_The
 
 ### Introduction
 A documentary made for the New York World's Fair contrasting crowded industrial cities with planned green towns.

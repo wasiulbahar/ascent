@@ -186,6 +186,7 @@ This stage covers the oldest Jain scripture, Mahavira's last teaching, a text ac
 ## Acaranga Sutra
 - id: yo5 · type: read · creator: Translated by Hermann Jacobi, *Sacred Books of the East* · year: 1884 · length: about 5 hours
 - access: free | free online
+- link: https://www.sacred-texts.com/jai/sbe22/
 
 ### Introduction
 Among the oldest Jain scriptures, it describes the conduct of monks and the hard ascetic life of Mahavira.
@@ -214,6 +215,7 @@ Among the oldest Jain scriptures, it describes the conduct of monks and the hard
 ## Uttaradhyayana Sutra
 - id: yo6 · type: read · creator: Translated by Hermann Jacobi, *Sacred Books of the East* · year: 1895 · length: about 6 hours
 - access: free | free online
+- link: https://sacred-texts.com/jai/sbe45/
 
 ### Introduction
 Verses and stories said to be Mahavira's final teaching, on discipline, karma and the path to liberation.
@@ -498,6 +500,7 @@ An ethnography of Jain nuns of the Terapanthi order and how they live out ideals
 ## Bahubali at Shravanabelagola
 - id: yo15 · type: read · creator: Free histories and pilgrimage guides · year: 981 · length: about 2 hours
 - access: free | free online
+- link: https://karnatakatourism.org/attractions/shravanabelagola/
 
 ### Introduction
 A huge stone statue of the saint Bahubali, bathed in milk and other offerings every twelve years in a great festival.

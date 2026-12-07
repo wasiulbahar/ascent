@@ -120,6 +120,7 @@ An illustrated, friendly introduction to binary search, recursion, quicksort, ha
 ## VisuAlgo
 - id: ad3 · type: course · creator: Steven Halim, National University of Singapore · length: about 4 hours
 - access: free | free online
+- link: https://visualgo.net/en
 
 ### Introduction
 Animations of sorting, linked lists, heaps, hash tables, graphs and more, step by step with your own inputs.
@@ -148,6 +149,7 @@ Animations of sorting, linked lists, heaps, hash tables, graphs and more, step b
 ## CS50x: algorithms lecture
 - id: ad4 · type: watch · creator: David J. Malan, Harvard University · length: about 3 hours
 - access: free | free online
+- link: https://cs50.harvard.edu/x/
 
 ### Introduction
 Harvard's famous introduction to computer science, including searching and sorting with volunteers and phone books on stage.
@@ -214,6 +216,7 @@ A free textbook on lists, queues, hash tables, binary search trees, heaps and gr
 ## Algorithms, Part I
 - id: ad6 · type: course · creator: Robert Sedgewick and Kevin Wayne, Princeton University on Coursera · year: 2012 · length: about 30 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/algorithms-part1
 
 ### Introduction
 Princeton's course on union–find, stacks and queues, sorting, priority queues and symbol tables, with programming assignments.
@@ -270,6 +273,7 @@ Hash tables store key–value pairs and find them in constant average time by co
 ## MIT 6.006 Introduction to Algorithms
 - id: ad8 · type: watch · creator: Erik Demaine, Jason Ku and Justin Solomon, MIT OpenCourseWare · year: 2020 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/
 
 ### Introduction
 MIT lectures on sequences, sets, binary trees, balanced trees, heaps, hashing and graph algorithms.
@@ -314,6 +318,7 @@ This stage teaches big-O analysis, the classic sorting algorithms, the standard 
 ## Asymptotic notation
 - id: ad9 · type: course · creator: Thomas Cormen and Devin Balkcom, Khan Academy · length: about 4 hours
 - access: free | free online
+- link: https://www.khanacademy.org/computing/computer-science/algorithms/asymptotic-notation/a/asymptotic-notation
 
 ### Introduction
 Big-O notation describes how running time grows with input size, ignoring constants, so algorithms can be compared fairly.
@@ -726,6 +731,7 @@ A free book on techniques for programming contests: complete search, greedy, dyn
 ## Online judges
 - id: ad22 · type: course · creator: Codeforces, AtCoder and LeetCode · length: ongoing
 - access: free-and-paid | core practice is free
+- link: https://codeforces.com/
 
 ### Introduction
 Sites that test your code on hidden cases; regular contests and problem sets build speed and accuracy.
@@ -782,6 +788,7 @@ A practical guide with “war stories” from real projects and a catalogue of p
 ## The Art of Computer Programming
 - id: ad24 · type: read · creator: Donald E. Knuth · year: 1968 · length: a lifetime
 - access: paid | buy, or borrow from a library
+- link: https://www-cs-faculty.stanford.edu/~knuth/taocp.html
 
 ### Introduction
 Knuth's monumental, still-unfinished series analyses algorithms in depth; dip into volume 3 on sorting and searching.

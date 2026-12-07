@@ -92,6 +92,7 @@ A short free guide to making a two-to-three-minute personal digital story in sev
 ## Powerful Tools for Teaching and Learning: Digital Storytelling
 - id: ts2 · type: course · creator: Bernard Robin and Sara McNeil (University of Houston, Coursera) · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/digital-storytelling
 
 ### Introduction
 A free online course on planning, scripting, recording and editing digital stories, especially for teachers and students.
@@ -214,6 +215,7 @@ Chapters on digital storytelling projects in many countries, from Australia and 
 ## Patient Voices
 - id: ts6 · type: watch · creator: Pip Hardy and Tony Sumner · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://www.patientvoices.org.uk/stories-htm
 
 ### Introduction
 Short digital stories made by patients, carers and health workers, used to teach compassion and safety in health care.
@@ -242,6 +244,7 @@ Short digital stories made by patients, carers and health workers, used to teach
 ## IsumaTV
 - id: ts7 · type: watch · creator: Isuma (Igloolik Isuma Productions) · year: 2008 · length: about 4 hours
 - access: free | free online
+- link: https://www.isuma.tv/
 
 ### Introduction
 An online platform for Inuit and Indigenous films and stories in many Indigenous languages, run from the Arctic.
@@ -314,6 +317,7 @@ This stage covers a lost mining town, a grizzly bear seen through trail cameras,
 ## Welcome to Pine Point
 - id: ts9 · type: watch · creator: The Goggles (Michael Simons and Paul Shoebridge), National Film Board of Canada · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://collection.nfb.ca/interactive/welcome_to_pine_point
 
 ### Introduction
 An interactive story about a mining town that was closed and demolished, told like a scrapbook of photos, sound and memories.
@@ -342,6 +346,7 @@ An interactive story about a mining town that was closed and demolished, told li
 ## Bear 71
 - id: ts10 · type: watch · creator: Leanne Allison and Jeremy Mendes, National Film Board of Canada · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://bear71vr.nfb.ca/
 
 ### Introduction
 The life of a female grizzly bear in a national park, told through trail camera images as an interactive map of wildlife and people.
@@ -498,6 +503,7 @@ A study of data stories in the news that sorts them into seven genres and contra
 ## StoryMapJS and TimelineJS
 - id: ts15 · type: course · creator: Northwestern University Knight Lab · length: about 3 hours
 - access: free | free online
+- link: https://storymap.knightlab.com/
 
 ### Introduction
 Free tools for telling stories along a map or a timeline, using a simple spreadsheet or editor and no coding.
@@ -698,6 +704,7 @@ The final stage covers a free language for writing branching stories, a detectiv
 ## ink
 - id: ts21 · type: course · creator: inkle · year: 2016 · length: about 6 hours
 - access: free | free online
+- link: https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md
 
 ### Introduction
 A free, open-source scripting language for writing branching stories, used in professional narrative games.

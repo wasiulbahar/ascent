@@ -173,6 +173,7 @@ This stage teaches the core tools: a free video series and a free textbook, the 
 ## Crash Course Linguistics
 - id: li5 · type: watch · creator: Taylor Behnke · year: 2020 · length: about 2 hours (16 episodes)
 - access: free | free on YouTube
+- link: https://www.pbs.org/show/crash-course-linguistics/
 
 ### Introduction
 Short, clear videos on every part of linguistics: sounds, words, sentences, meaning, sign languages, language change and more. Watch them first: they give the rest of the path a map.
@@ -702,6 +703,7 @@ An online atlas mapping about 190 grammatical features across more than 2,600 la
 ## Speech and Language Processing
 - id: li23 · type: read · creator: Daniel Jurafsky and James H. Martin · year: 3rd edition draft, ongoing · length: about 15 hours for selected chapters
 - access: free | the draft third edition is free online
+- link: https://web.stanford.edu/~jurafsky/slp3/
 
 ### Introduction
 The standard textbook on computational linguistics and natural language processing: from words and grammar to the neural language models behind chatbots and translation. Read the introductory chapters and the chapter on large language models.

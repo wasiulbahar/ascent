@@ -120,6 +120,7 @@ The field's handbook, with chapters by leading researchers on foundations, metho
 ## NAPLeS webinar series
 - id: ql3 · type: watch · creator: Network of Academic Programs in the Learning Sciences, International Society of the Learning Sciences · length: about 15 hours
 - access: free | free online
+- link: https://www.isls-naples.psy.lmu.de/intro/index.html
 
 ### Introduction
 Free recorded webinars and interviews in which leading learning scientists introduce their topics and methods.
@@ -148,6 +149,7 @@ Free recorded webinars and interviews in which leading learning scientists intro
 ## Learning Creative Learning
 - id: ql4 · type: course · creator: Mitchel Resnick and colleagues, MIT Media Lab · year: 2013 · length: about 20 hours
 - access: free | free online
+- link: https://lcl.media.mit.edu/
 
 ### Introduction
 A free online course on creative learning built around projects, passion, peers and play, from the team behind the Scratch programming language.

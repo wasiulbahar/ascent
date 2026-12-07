@@ -148,6 +148,7 @@ A story about the famous fish collector David Starr Jordan that ends with the su
 ## Great Transitions: The Origin of Tetrapods
 - id: kha4 · type: watch · creator: HHMI BioInteractive, with Neil Shubin · length: about 20 minutes
 - access: free | free online
+- link: https://www.biointeractive.org/classroom-resources/great-transitions-origin-tetrapods
 
 ### Introduction
 A short film following the search in the Canadian Arctic for a fossil fish with features of the first four-legged animals.
@@ -526,6 +527,7 @@ Groupers shake their heads to recruit giant moray eels, and the two hunt togethe
 ## The breeding places of the eel
 - id: kha16 · type: read · creator: Johannes Schmidt, *Philosophical Transactions of the Royal Society B* · year: 1922 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1098/rstb.1923.0004
 
 ### Introduction
 By catching ever smaller eel larvae across the Atlantic, Schmidt traced European eels' breeding grounds to the Sargasso Sea.

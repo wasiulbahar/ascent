@@ -92,6 +92,7 @@ A woman claimed she was made ill by a snail in a bottle of ginger beer, and the 
 ## Hot Coffee
 - id: tt2 · type: watch · creator: Susan Saladoff · year: 2011 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/hot-coffee/umc.cmc.13rcmr2b03g6nrvdqthzn9hxj
 
 ### Introduction
 A documentary about the McDonald's coffee case and how it was used in campaigns to limit lawsuits.
@@ -186,6 +187,7 @@ This stage covers the limits of duty, an economic test of care, the modern duty 
 ## *Palsgraf v Long Island Rail Road*
 - id: tt5 · type: read · creator: New York Court of Appeals, with free case summaries · year: 1928 · length: about 2 hours
 - access: free | free online
+- link: https://www.nycourts.gov/reporter/archives/palsgraf_lirr.htm
 
 ### Introduction
 Railway staff dislodged a passenger's package of fireworks, and a woman injured far away was held to be owed no duty.
@@ -442,6 +444,7 @@ This stage covers escaping reservoirs, a famous opinion on exploding bottles, Eu
 ## *Rylands v Fletcher*
 - id: tt13 · type: read · creator: English courts, with free case summaries · year: 1868 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1868/1.html
 
 ### Introduction
 Water from a new reservoir flooded a neighbouring mine, and the builder was liable without proof of carelessness.

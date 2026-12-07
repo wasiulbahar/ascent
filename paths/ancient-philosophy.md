@@ -92,6 +92,7 @@ A brief, lively guide that starts from a few real ancient questions, such as how
 ## Phaedo
 - id: dz2 · type: read · creator: Plato · year: c. 360 BCE · length: about 4 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/1658/pg1658-images.html
 
 ### Introduction
 Plato's account of Socrates' last day in prison, arguing that the soul is immortal before drinking the hemlock.
@@ -120,6 +121,7 @@ Plato's account of Socrates' last day in prison, arguing that the soul is immort
 ## Ancient philosophy: Plato and his predecessors
 - id: dz3 · type: course · creator: Susan Sauvé Meyer, University of Pennsylvania (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/plato
 
 ### Introduction
 A free course on the early Greek thinkers, Socrates and Plato, built around short lectures and the original texts.
@@ -214,6 +216,7 @@ The surviving fragments of the thinkers before Socrates, from Thales to Democrit
 ## Symposium
 - id: dz6 · type: read · creator: Plato · year: c. 385 BCE · length: about 4 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/1600/pg1600-images.html
 
 ### Introduction
 Guests at a drinking party give speeches in praise of love; Socrates reports the teaching of the priestess Diotima on love's ascent to beauty itself.
@@ -242,6 +245,7 @@ Guests at a drinking party give speeches in praise of love; Socrates reports the
 ## Meno
 - id: dz7 · type: read · creator: Plato · year: c. 385 BCE · length: about 2 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/1643/pg1643-images.html
 
 ### Introduction
 Socrates asks whether virtue can be taught and helps an enslaved boy work out a geometry problem to suggest that learning is recollection.
@@ -314,6 +318,7 @@ This stage reads Aristotle on nature and on the soul, a modern guide to his thou
 ## Physics
 - id: dz9 · type: read · creator: Aristotle · year: c. 330 BCE · length: about 6 hours for books 1 and 2
 - access: free | free online in older translations
+- link: https://classics.mit.edu/Aristotle/physics.html
 
 ### Introduction
 Aristotle's study of nature, change and the four causes: what a thing is made of, its form, what made it and what it is for.
@@ -342,6 +347,7 @@ Aristotle's study of nature, change and the four causes: what a thing is made of
 ## De anima (On the soul)
 - id: dz10 · type: read · creator: Aristotle · year: c. 330 BCE · length: about 5 hours
 - access: free | free online in older translations
+- link: https://classics.mit.edu/Aristotle/soul.html
 
 ### Introduction
 Aristotle treats the soul as the form of a living body, explaining nutrition, perception and thought in plants, animals and people.
@@ -442,6 +448,7 @@ This stage reads a Roman poem about atoms, Epicurus's short letter on happiness,
 ## On the nature of things
 - id: dz13 · type: read · creator: Lucretius · year: c. 55 BCE · length: about 10 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/785/pg785-images.html
 
 ### Introduction
 A long Latin poem setting out Epicurean physics: everything is atoms and void, the gods do not interfere, and death is nothing to fear.
@@ -470,6 +477,7 @@ A long Latin poem setting out Epicurean physics: everything is atoms and void, t
 ## Letter to Menoeceus
 - id: dz14 · type: read · creator: Epicurus · year: c. 300 BCE · length: about 1 hour
 - access: free | free online
+- link: https://classics.mit.edu/Epicurus/menoec.html
 
 ### Introduction
 A short letter explaining that pleasure, understood as freedom from pain and anxiety, is the goal of life, best reached by simple living.
@@ -498,6 +506,7 @@ A short letter explaining that pleasure, understood as freedom from pain and anx
 ## Letters on ethics (Letters to Lucilius)
 - id: dz15 · type: read · creator: Seneca · year: c. 65 CE · length: about 8 hours for selected letters
 - access: free | free online in older translations
+- link: https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere
 
 ### Introduction
 Practical Stoic letters to a friend on time, anger, friendship, wealth and facing death calmly.
@@ -526,6 +535,7 @@ Practical Stoic letters to a friend on time, anger, friendship, wealth and facin
 ## Handbook (Enchiridion)
 - id: dz16 · type: read · creator: Epictetus, recorded by Arrian · year: c. 125 CE · length: about 2 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/45109/pg45109-images.html
 
 ### Introduction
 A short manual of Stoic practice that begins by separating what is up to us, our judgements and choices, from what is not.
@@ -598,6 +608,7 @@ A short guide to the main Indian schools, Hindu, Buddhist and Jain, and their sh
 ## Yoga Sutras
 - id: dz18 · type: read · creator: attributed to Patanjali · year: c. 400 CE · length: about 3 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/2526/pg2526-images.html
 
 ### Introduction
 Short sayings that define yoga as the stilling of the mind's fluctuations and set out eight limbs of practice, linked to Samkhya philosophy.
@@ -626,6 +637,7 @@ Short sayings that define yoga as the stilling of the mind's fluctuations and se
 ## Kalama Sutta
 - id: dz19 · type: read · creator: The Buddha, in the Pali Canon (Access to Insight translations) · year: c. 400 BCE · length: about 1 hour
 - access: free | free online
+- link: https://accesstoinsight.org/tipitaka/an/an03/an03.065.than.html
 
 ### Introduction
 The Buddha advises villagers confused by rival teachers not to accept claims on tradition or authority alone, but to test them by their results.
@@ -726,6 +738,7 @@ A history of the arguments between Confucians, Mohists, Daoists, logicians and L
 ## The Great Learning (Daxue)
 - id: dz22 · type: read · creator: Confucian tradition, translated by James Legge · year: c. 300 BCE · length: about 1 hour
 - access: free | free online
+- link: https://ctext.org/liji/da-xue
 
 ### Introduction
 A short Confucian text linking the investigation of things and personal cultivation to an ordered family, state and world.

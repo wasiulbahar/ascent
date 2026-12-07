@@ -64,6 +64,7 @@ Begin with a satire of everyday rituals, Hamlet told to West African elders, a t
 ## Body ritual among the Nacirema
 - id: bv1 · type: read · creator: Horace Miner, *American Anthropologist* · year: 1956 · length: about 30 minutes
 - access: free | free online
+- link: https://doi.org/10.1525/aa.1956.58.3.02a00080
 
 ### Introduction
 A short satire describing American bathroom and medical habits as if they were the strange rituals of a distant tribe.
@@ -92,6 +93,7 @@ A short satire describing American bathroom and medical habits as if they were t
 ## Shakespeare in the Bush
 - id: bv2 · type: read · creator: Laura Bohannan, *Natural History* · year: 1966 · length: about 30 minutes
 - access: free | free online
+- link: https://nhmag.com/editors_pick/1966_08-09_pick.html
 
 ### Introduction
 An anthropologist tells the story of Hamlet to Tiv elders in Nigeria, who reinterpret it according to their own ideas of family and the dead.
@@ -120,6 +122,7 @@ An anthropologist tells the story of Hamlet to Tiv elders in Nigeria, who reinte
 ## Dreams from endangered cultures
 - id: bv3 · type: watch · creator: Wade Davis (TED) · year: 2003 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/wade_davis_dreams_from_endangered_cultures
 
 ### Introduction
 Davis describes the “ethnosphere”, the world's web of cultures, and warns that many languages and ways of life are disappearing.
@@ -186,6 +189,7 @@ This stage reads Tylor's definition of culture, Boas's attack on racial ranking,
 ## Primitive Culture
 - id: bv5 · type: read · creator: Edward Burnett Tylor · year: 1871 · length: about 20 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/70458/pg70458-images.html
 
 ### Introduction
 Tylor defines culture as the “complex whole” of knowledge, belief, art, law and custom, within an evolutionary scheme later rejected.
@@ -214,6 +218,7 @@ Tylor defines culture as the “complex whole” of knowledge, belief, art, law 
 ## The Mind of Primitive Man
 - id: bv6 · type: read · creator: Franz Boas · year: 1911 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/71630/pg71630-images.html
 
 ### Introduction
 Boas argues that differences between peoples come from history and culture, not race, attacking the scientific racism of his time.
@@ -314,6 +319,7 @@ This stage covers an early field manual, rites of passage among the Ndembu, Bedo
 ## Notes and Queries on Anthropology
 - id: bv9 · type: read · creator: British Association for the Advancement of Science (later the Royal Anthropological Institute) · year: 1874 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/notesqueriesonan00brit
 
 ### Introduction
 A field manual first written for travellers and missionaries to collect information, revised over a century as trained fieldwork replaced it.

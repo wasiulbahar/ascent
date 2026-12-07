@@ -270,6 +270,7 @@ Ruben Rausing's Swedish company folded a paper tube into a tetrahedron to carry 
 ## The Coca-Cola contour bottle
 - id: ue8 · type: read · creator: Root Glass Company (Earl R. Dean), with free histories · year: 1915 · length: about 1 hour
 - access: free | free online
+- link: https://www.coca-colacompany.com/about-us/history/the-history-of-the-coca-cola-contour-bottle
 
 ### Introduction
 A glass company in Indiana designed a fluted bottle so distinctive it could be recognised by touch, now one of the most famous packages in the world.

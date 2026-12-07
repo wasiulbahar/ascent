@@ -242,6 +242,7 @@ Feigenbaum explains his discovery that period doubling on the road to chaos happ
 ## Introduction to Dynamical Systems and Chaos
 - id: ik7 · type: course · creator: David P. Feldman, Santa Fe Institute Complexity Explorer · length: about 30 hours
 - access: free | free online
+- link: https://www.complexityexplorer.org/courses/166-introduction-to-dynamical-systems-and-chaos
 
 ### Introduction
 A free course on iterated functions, bifurcation diagrams, strange attractors and the butterfly effect, with simple computer tools.
@@ -626,6 +627,7 @@ Agents gather sugar on a simulated landscape, and trade, migration, inequality a
 ## NetLogo and its models library
 - id: ik19 · type: course · creator: Uri Wilensky, Northwestern University · year: 1999 · length: about 20 hours
 - access: free | free download
+- link: https://ccl.northwestern.edu/netlogo/models
 
 ### Introduction
 Free software for agent-based modelling, with hundreds of ready models of flocks, epidemics, traffic and segregation to run and change.

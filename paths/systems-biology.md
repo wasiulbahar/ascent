@@ -120,6 +120,7 @@ Shows how networks of proteins inside single cells sense, remember and decide, a
 ## Introduction to Systems Biology lectures
 - id: si3 · type: watch · creator: Uri Alon, Weizmann Institute of Science · year: 2014 · length: about 15 hours
 - access: free | free online
+- link: https://www.weizmann.ac.il/mcb/UriAlon/node/671
 
 ### Introduction
 A free video lecture series on the design principles of biological circuits, from autoregulation to robustness.
@@ -148,6 +149,7 @@ A free video lecture series on the design principles of biological circuits, fro
 ## BioNumbers
 - id: si4 · type: read · creator: Ron Milo and colleagues · year: 2010 · length: as long as you like
 - access: free | free online
+- link: https://bionumbers.hms.harvard.edu/aboutus.aspx
 
 ### Introduction
 A free database of key numbers in biology, such as how many proteins are in a cell or how fast enzymes work, each with a source.
@@ -270,6 +272,7 @@ In yeast, proteins with many partners, the hubs, were more likely to be essentia
 ## STRING
 - id: si8 · type: read · creator: STRING consortium (SIB, CPR and EMBL) · year: 2000 onwards · length: as long as you like
 - access: free | free online
+- link: https://string-db.org/
 
 ### Introduction
 A free database of known and predicted protein–protein interactions for thousands of organisms, with network pictures.
@@ -398,6 +401,7 @@ The repressilator: three genes that switch each other off in a ring, making bact
 ## Systems Biology (8.591J)
 - id: si12 · type: course · creator: Jeff Gore, MIT OpenCourseWare · year: 2014 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/
 
 ### Introduction
 Free video lectures and problems on gene circuits, noise, oscillators, robustness and population dynamics.
@@ -626,6 +630,7 @@ A model including every known gene of *Mycoplasma genitalium* simulated its whol
 ## BioModels
 - id: si19 · type: read · creator: European Bioinformatics Institute (EMBL-EBI) · year: 2005 onwards · length: as long as you like
 - access: free | free online
+- link: https://www.biomodels.org/
 
 ### Introduction
 A free archive of published mathematical models of biological systems, checked so they can be downloaded and re-run.

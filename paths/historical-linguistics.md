@@ -148,6 +148,7 @@ A free dictionary of English word histories, tracing words back through French, 
 ## The History of English in Ten Minutes
 - id: hn4 · type: watch · creator: The Open University · year: 2011 · length: about 10 minutes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-history-of-english-in-ten-minutes-for-ipod-iphone/id446081667
 
 ### Introduction
 A funny animated series in ten short episodes, from the Anglo-Saxons and Vikings to Shakespeare, dictionaries and global English.
@@ -186,6 +187,7 @@ This stage reads four founding texts: a speech in Calcutta, Grimm's sound shift,
 ## The Third Anniversary Discourse
 - id: hn5 · type: read · creator: Sir William Jones · year: 1786 · length: about 1 hour
 - access: free | free online
+- link: https://lrc.la.utexas.edu/books/reader/1-wm-jones
 
 ### Introduction
 A speech to the Asiatic Society in Calcutta noting that Sanskrit, Greek and Latin are so alike they must come from a common source.
@@ -214,6 +216,7 @@ A speech to the Asiatic Society in Calcutta noting that Sanskrit, Greek and Lati
 ## Deutsche Grammatik
 - id: hn6 · type: read · creator: Jacob Grimm · year: 1822 · length: about 4 hours (selections)
 - access: free | free online
+- link: https://clarin.bbaw.de/en/objects/dta%3A380/
 
 ### Introduction
 The second edition of Grimm's German grammar set out a regular shift of consonants from Indo-European to Germanic, such as Latin *pater* and English *father*.
@@ -242,6 +245,7 @@ The second edition of Grimm's German grammar set out a regular shift of consonan
 ## An Exception to the First Sound Shift
 - id: hn7 · type: read · creator: Karl Verner · year: 1877 · length: about 2 hours
 - access: free | free online
+- link: https://lrc.la.utexas.edu/books/reader/11-k-verner
 
 ### Introduction
 Verner showed that apparent exceptions to Grimm's law depended on where the stress fell in the older language, supporting the idea that sound laws are regular.

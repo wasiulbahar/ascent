@@ -314,6 +314,7 @@ This stage covers Onnes's discovery, the BCS theory, superfluid helium and high-
 ## The discovery of superconductivity
 - id: kp9 · type: read · creator: Heike Kamerlingh Onnes, with Nobel Prize materials · year: 1911 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1913/onnes/lecture/
 
 ### Introduction
 Cooling mercury with liquid helium, Onnes's lab saw its resistance vanish suddenly a few degrees above absolute zero.

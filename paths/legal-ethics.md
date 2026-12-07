@@ -64,6 +64,7 @@ Begin with a classic courtroom film, Gandhi's account of his years as a lawyer, 
 ## Anatomy of a Murder
 - id: vx1 · type: watch · creator: Otto Preminger · year: 1959 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/27901-anatomy-of-a-murder
 
 ### Introduction
 A courtroom drama in which a defence lawyer explains the law to his client in a way that steers him towards a defence.
@@ -92,6 +93,7 @@ A courtroom drama in which a defence lawyer explains the law to his client in a 
 ## An Autobiography: The Story of My Experiments with Truth
 - id: vx2 · type: read · creator: Mohandas K. Gandhi · year: 1927 · length: about 15 hours
 - access: free | free online
+- link: https://standardebooks.org/ebooks/mahatma-gandhi/the-story-of-my-experiments-with-truth
 
 ### Introduction
 Gandhi describes his years as a lawyer in South Africa, refusing to lie for clients and settling disputes out of court.
@@ -782,6 +784,7 @@ Guidance on how lawyers' duties of competence, confidentiality and reasonable fe
 ## Reading current research
 - id: vx24 · type: read · creator: *Legal Ethics* and the *Georgetown Journal of Legal Ethics* · length: ongoing
 - access: free-and-paid | many articles are free
+- link: https://www.tandfonline.com/journals/rlet20/about-this-journal
 
 ### Introduction
 Choose a question from this path and read a recent article, noting the rules discussed, the countries covered and any evidence about practice.

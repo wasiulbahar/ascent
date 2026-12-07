@@ -92,6 +92,7 @@ A clear textbook that walks through metals, ceramics, polymers and composites us
 ## Materials for Biomedical Applications (3.051J)
 - id: hm2 · type: course · creator: Darrell Irvine and Anne Mayes, MIT OpenCourseWare · year: 2006 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/3-051j-materials-for-biomedical-applications-spring-2006
 
 ### Introduction
 MIT lecture notes and problem sets on how proteins and cells meet material surfaces, and how to design implants and drug carriers.
@@ -120,6 +121,7 @@ MIT lecture notes and problem sets on how proteins and cells meet material surfa
 ## Printing a human kidney
 - id: hm3 · type: watch · creator: Anthony Atala, TED · year: 2011 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/anthony_atala_printing_a_human_kidney
 
 ### Introduction
 A surgeon shows early experiments printing living tissue and introduces a young man who received a lab-grown bladder years before.
@@ -726,6 +728,7 @@ A review of how thin, wavy and mesh-like circuits can bend and stretch with skin
 ## The Bleeding Edge
 - id: hm22 · type: watch · creator: Kirby Dick and Amy Ziering · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80170862
 
 ### Introduction
 A documentary about implanted devices, such as hip implants and contraceptive coils, that harmed patients after weak approval checks.

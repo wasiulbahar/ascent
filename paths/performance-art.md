@@ -92,6 +92,7 @@ The classic history of performance art, from Futurist evenings and Dada cabarets
 ## Hemispheric Institute Digital Video Library
 - id: yj2 · type: watch · creator: Hemispheric Institute of Performance and Politics (New York University) · length: about 6 hours
 - access: free | free online
+- link: https://search.library.nyu.edu/discovery/search?query=any,contains,"Hemispheric+Institute+Digital+Video+Library"&tab=HIDVL&search_scope=HIDVL&vid=01NYU_INST:HIDVL&offset=0
 
 ### Introduction
 A free library of videos of performance and politics across the Americas, from Mexico and Brazil to Canada.
@@ -186,6 +187,7 @@ This stage covers the Futurist praise of variety theatre, the Dada manifesto, Ka
 ## The Variety Theatre
 - id: yj5 · type: read · creator: Filippo Tommaso Marinetti · year: 1913 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/f.t.-marinetti-il-teatro-di-varieta.-manifesto-futurista-1913
 
 ### Introduction
 A Futurist manifesto praising music halls and cabarets for their speed, surprise and audience involvement, even suggesting glue on the seats.
@@ -214,6 +216,7 @@ A Futurist manifesto praising music halls and cabarets for their speed, surprise
 ## Dada Manifesto
 - id: yj6 · type: read · creator: Hugo Ball · year: 1916 · length: about 1 hour
 - access: free | free online
+- link: https://theanarchistlibrary.org/library/hugo-ball-dada-manifesto
 
 ### Introduction
 Ball read this manifesto at the first public Dada evening in Zurich, mocking meaning and celebrating nonsense words.

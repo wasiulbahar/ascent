@@ -92,6 +92,7 @@ Gerson interviewed young Americans raised in changing families and found most wa
 ## One Child Nation
 - id: jf2 · type: watch · creator: Nanfu Wang and Jialing Zhang · year: 2019 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.primevideo.com/detail/One-Child-Nation/0SGK86KDUEIFDHTD5WU7PQTWIY
 
 ### Introduction
 Nanfu Wang returns to her Chinese village to ask how the one-child policy was enforced, including forced sterilisations and abandoned babies.
@@ -186,6 +187,7 @@ This stage reads Engels on the family and property, Parsons and Bales on the nuc
 ## The Origin of the Family, Private Property and the State
 - id: jf5 · type: read · creator: Friedrich Engels · year: 1884 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/33111/pg33111-images.html
 
 ### Introduction
 Engels argues that the monogamous family arose with private property and inheritance, and called this the “world historical defeat of the female sex”.
@@ -782,6 +784,7 @@ A report on men's share of care work around the world, with survey data from man
 ## Reading current research
 - id: jf24 · type: read · creator: *Journal of Marriage and Family*, *Journal of Family Theory & Review* and *Demographic Research* · length: ongoing
 - access: free-and-paid | *Demographic Research* is open access
+- link: https://onlinelibrary.wiley.com/journal/17413737
 
 ### Introduction
 Choose a question from this path and read a recent paper, noting the country, the kind of families studied and the data used.

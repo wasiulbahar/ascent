@@ -90,6 +90,7 @@ Argues designing for mobile first forces focus on what matters most, because sma
 ## Android Basics with Compose
 - id: ma2 · type: course · creator: Google · year: 2022 · length: about 40 hours
 - access: free | free online
+- link: https://developer.android.com/courses/android-basics-compose/course
 
 ### Introduction
 A free course for beginners that teaches Kotlin and builds a series of Android apps with Jetpack Compose.
@@ -118,6 +119,7 @@ A free course for beginners that teaches Kotlin and builds a series of Android a
 ## Swift Playgrounds and Develop in Swift
 - id: ma3 · type: course · creator: Apple · length: about 20 hours
 - access: free | free online
+- link: https://developer.apple.com/swift-playground/
 
 ### Introduction
 Free Apple resources for learning Swift interactively and building iOS apps with SwiftUI.
@@ -146,6 +148,7 @@ Free Apple resources for learning Swift interactively and building iOS apps with
 ## Flutter: get started
 - id: ma4 · type: course · creator: Google Flutter team · length: about 10 hours
 - access: free | free online
+- link: https://docs.flutter.dev/get-started
 
 ### Introduction
 Build one app that runs on Android and iOS from a single Dart codebase, with step-by-step codelabs.
@@ -240,6 +243,7 @@ Kotlin's official docs cover null safety, data classes, coroutines for concurren
 ## CS193p: Developing Apps for iOS
 - id: ma7 · type: watch · creator: Paul Hegarty, Stanford University · length: about 30 hours
 - access: free | free online
+- link: https://cs193p.stanford.edu/
 
 ### Introduction
 Stanford's long-running iOS course, building apps with SwiftUI and explaining the ideas behind it.

@@ -64,6 +64,7 @@ Begin with a satire about how outsiders write about Africa, a novel in letters f
 ## How to write about Africa
 - id: fj1 · type: read · creator: Binyavanga Wainaina · year: 2005 · length: about 30 minutes
 - access: free | free online
+- link: https://granta.com/how-to-write-about-africa/
 
 ### Introduction
 A satirical essay giving mock advice to outsiders, such as always using the word Africa or darkness in the title, exposing tired clichés.
@@ -242,6 +243,7 @@ A tragic novel about the rise and fall of the Zulu king Shaka, written in Sesoth
 ## Native life in South Africa
 - id: fj7 · type: read · creator: Sol Plaatje · year: 1916 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1452/pg1452-images.html
 
 ### Introduction
 A powerful protest against the 1913 Natives Land Act, which barred Black South Africans from owning most of the land, by a founder of the ANC.
@@ -270,6 +272,7 @@ A powerful protest against the 1913 Natives Land Act, which barred Black South A
 ## The story of an African farm
 - id: fj8 · type: read · creator: Olive Schreiner · year: 1883 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1441/pg1441-images.html
 
 ### Introduction
 A novel set on a lonely farm in the Karoo, following a fiercely independent young woman, Lyndall, who questions religion and women's place.

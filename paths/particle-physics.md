@@ -92,6 +92,7 @@ An accessible account of the hunt for the Higgs boson and why it matters for mas
 ## Particle Fever
 - id: px2 · type: watch · creator: Mark Levinson · year: 2013 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/wnet/particle-fever/
 
 ### Introduction
 A documentary following physicists at CERN from the start of the Large Hadron Collider to the Higgs discovery.
@@ -148,6 +149,7 @@ A brief tour of quarks, leptons, forces and accelerators by a leading physicist 
 ## CERN Open Data portal
 - id: px4 · type: course · creator: CERN · length: about 10 hours
 - access: free | free online
+- link: https://opendata.cern.ch/
 
 ### Introduction
 Real collision data from the Large Hadron Collider, with guides and exercises for students to look for particles themselves.
@@ -186,6 +188,7 @@ This stage covers Hess's balloon flights, Anderson's positron, Yukawa's meson an
 ## The discovery of cosmic rays
 - id: px5 · type: read · creator: Victor Hess, with Nobel Prize materials · year: 1912 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1936/hess/facts/
 
 ### Introduction
 Hess carried detectors up in balloons and found radiation increased with height, so it came from space.

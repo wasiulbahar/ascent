@@ -120,6 +120,7 @@ A leading British playwright explains the tools of the craft, from actions and s
 ## Trifles
 - id: kz3 · type: read · creator: Susan Glaspell · year: 1916 · length: about 1 hour
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/59432/pg59432-images.html
 
 ### Introduction
 A one-act play in which two women solve a murder through small kitchen details the men overlook, a model of tight structure.
@@ -186,6 +187,7 @@ This stage reads the famous pyramid of dramatic structure, an eighteenth-century
 ## Technique of the Drama
 - id: kz5 · type: read · creator: Gustav Freytag · year: 1863 · length: about 8 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/freytagstechniqu00freyuoft
 
 ### Introduction
 The source of “Freytag's pyramid”: exposition, rising action, climax, falling action and catastrophe.

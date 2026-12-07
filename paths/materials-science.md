@@ -117,6 +117,7 @@ A classic, witty explanation of why materials are strong or weak, how cracks spr
 ## Introduction to Solid-State Chemistry
 - id: ms3 · type: course · creator: MIT OpenCourseWare (3.091) · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/
 
 ### Introduction
 A free MIT course on atoms, bonding, crystals, defects, and how chemistry explains material properties.
@@ -268,6 +269,7 @@ In 1912–13 the Braggs showed X-rays diffract from crystals, revealing atomic s
 ## Phase diagrams and alloys
 - id: ms8 · type: course · creator: DoITPoMS and NPTEL lectures · length: about 6 hours
 - access: free | free online
+- link: https://www.doitpoms.ac.uk/tlplib/phase-diagrams/index.php
 
 ### Introduction
 Alloys mix elements to improve properties; phase diagrams, such as the iron–carbon diagram, show how steel's structure depends on carbon and temperature.
@@ -440,6 +442,7 @@ This stage studies mechanical behaviour: stress and strain, fracture, fatigue an
 ## Stress, strain and the tensile test
 - id: ms13 · type: course · creator: DoITPoMS and MIT OCW mechanics lessons · length: about 6 hours
 - access: free | free online
+- link: https://www.doitpoms.ac.uk/tlplib/mechanical_testing_metals/index.php
 
 ### Introduction
 A tensile test pulls a sample until it breaks, measuring stiffness (Young's modulus), yield strength and ductility.

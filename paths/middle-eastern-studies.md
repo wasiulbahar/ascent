@@ -355,6 +355,7 @@ Read the 1916 secret agreement dividing Arab lands into British and French zones
 ## The Battle of Algiers and A Savage War of Peace
 - id: me11 · type: watch · creator: Gillo Pontecorvo; Alistair Horne · year: 1966 / 1977 · length: about 20 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/248-the-battle-of-algiers
 
 ### Introduction
 A landmark film and a history of Algeria's war of independence from France (1954–62), in which hundreds of thousands died.

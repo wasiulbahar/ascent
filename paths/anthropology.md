@@ -180,6 +180,7 @@ This stage teaches the method: the founding fieldwork classic, a free textbook, 
 ## Argonauts of the Western Pacific
 - id: an5 · type: read · creator: Bronisław Malinowski · year: 1922 · length: about 10 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/55822/pg55822-images.html
 
 ### Introduction
 Malinowski's study of the Kula ring, a great circle of ceremonial exchange of shell necklaces and armbands between the Trobriand and other islands. Its introduction set out participant observation: living among people to grasp “the native's point of view”.

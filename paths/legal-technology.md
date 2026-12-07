@@ -148,6 +148,7 @@ An open-access book explaining law, data protection and the legal status of AI t
 ## LawNext
 - id: vp4 · type: listen · creator: Bob Ambrogi · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/lawnext/id1408859036
 
 ### Introduction
 A podcast of interviews with founders, lawyers and judges about innovation and technology in legal services.

@@ -92,6 +92,7 @@ A short, clear tour of scepticism, the analysis of knowledge, rationalism and em
 ## Theaetetus
 - id: ek2 · type: read · creator: Plato · year: c. 369 BCE · length: about 6 hours
 - access: free | public-domain translations
+- link: https://www.gutenberg.org/cache/epub/1726/pg1726-images.html
 
 ### Introduction
 Socrates and a young mathematician test three definitions of knowledge, including true belief with an account.
@@ -120,6 +121,7 @@ Socrates and a young mathematician test three definitions of knowledge, includin
 ## Wireless Philosophy: epistemology
 - id: ek3 · type: watch · creator: Wi-Phi · length: about 3 hours
 - access: free | free online
+- link: https://www.wi-phi.com/series/epistemology/
 
 ### Introduction
 Short animated lessons by philosophers on knowledge, scepticism, Gettier cases and evidence.
@@ -148,6 +150,7 @@ Short animated lessons by philosophers on knowledge, scepticism, Gettier cases a
 ## The Matrix
 - id: ek4 · type: watch · creator: Lana and Lilly Wachowski · year: 1999 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/tt/movie/the-matrix/umc.cmc.af8k9kcq9r1s1qmmdxpq4itn
 
 ### Introduction
 A science fiction film in which the world people experience is a simulation, a vivid version of radical scepticism.
@@ -442,6 +445,7 @@ This stage covers Locke's empiricism, Kant's middle way, debates about the struc
 ## An Essay Concerning Human Understanding (Book IV)
 - id: ek13 · type: read · creator: John Locke · year: 1689 · length: about 6 hours
 - access: free | public domain
+- link: https://www.earlymoderntexts.com/assets/pdfs/locke1690book4_1.pdf
 
 ### Introduction
 Locke's account of knowledge as the perception of agreement between ideas, and of probable belief beyond it.
@@ -470,6 +474,7 @@ Locke's account of knowledge as the perception of agreement between ideas, and o
 ## Prolegomena to Any Future Metaphysics
 - id: ek14 · type: read · creator: Immanuel Kant · year: 1783 · length: about 6 hours
 - access: free | public domain
+- link: https://www.gutenberg.org/cache/epub/52821/pg52821-images.html
 
 ### Introduction
 Kant's shorter guide to his idea that the mind contributes the structure of experience, such as space, time and cause.

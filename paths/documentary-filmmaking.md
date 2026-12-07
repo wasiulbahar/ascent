@@ -64,6 +64,7 @@ Begin with a founding film, a short guide to the kinds of documentary, free shor
 ## Nanook of the North
 - id: lp1 · type: watch · creator: Robert Flaherty · year: 1922 · length: about 1.25 hours
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/nanookOfTheNorth1922
 
 ### Introduction
 An Inuk hunter and his family in northern Canada. Often called the first feature documentary, it also staged scenes, raising questions the form still faces.
@@ -342,6 +343,7 @@ Investigates a police officer's murder in Texas, using stylised re-enactments an
 ## The House Is Black
 - id: lp10 · type: watch · creator: Forugh Farrokhzad · year: 1962 · length: about 20 minutes
 - access: free | free online
+- link: https://www.criterionchannel.com/the-house-is-black
 
 ### Introduction
 A great Iranian poet films life in a leper colony with tenderness, mixing images with her own poetry; a landmark for Iranian cinema.
@@ -754,6 +756,7 @@ A free statement, written by filmmakers with lawyers, describing when a document
 ## Witness
 - id: lp23 · type: watch · creator: Al Jazeera English · length: about 5 hours for selected films
 - access: free | free online
+- link: https://www.aljazeera.com/video/witness/
 
 ### Introduction
 A free series of documentaries by filmmakers from many countries, telling personal stories from places the news rarely visits.

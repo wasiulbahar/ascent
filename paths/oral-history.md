@@ -64,6 +64,7 @@ Begin with interviews recorded in a booth, a classic book of Depression-era voic
 ## StoryCorps
 - id: ol1 · type: listen · creator: Dave Isay and StoryCorps · year: 2003 · length: about 5 hours for selected stories
 - access: free | free online
+- link: https://archive.storycorps.org/
 
 ### Introduction
 Ordinary people interview each other about their lives, and the recordings are kept at the Library of Congress.
@@ -148,6 +149,7 @@ More than 2,300 life stories of formerly enslaved people, recorded by government
 ## Witness History
 - id: ol4 · type: listen · creator: BBC World Service · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/witness-history/id339986758
 
 ### Introduction
 Short programmes in which people who were there recall historic events, from wars to inventions.
@@ -598,6 +600,7 @@ Interviews with women, children and Dalits about the violence of the 1947 partit
 ## Visual History Archive
 - id: ol18 · type: watch · creator: USC Shoah Foundation · year: 1994 · length: about 5 hours for selected testimonies
 - access: free-and-paid | some testimonies are free online
+- link: https://sfi.usc.edu/vha
 
 ### Introduction
 More than 50,000 video testimonies, mostly from Holocaust survivors, with growing collections on other genocides.

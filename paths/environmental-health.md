@@ -120,6 +120,7 @@ A commission finding that pollution of air, water and soil is the largest enviro
 ## The Devil We Know
 - id: go3 · type: watch · creator: Stephanie Soechtig · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/the-devil-we-know/umc.cmc.1lx4ayxq2vnlbdwaziq2jn3u9
 
 ### Introduction
 A documentary about a chemical used to make non-stick pans, found in drinking water and in the blood of most people.

@@ -270,6 +270,7 @@ The standard textbook on step, radical, ionic, ring-opening and coordination pol
 ## Synthesis of Polymers (10.569)
 - id: al8 · type: course · creator: Paula Hammond, MIT OpenCourseWare · year: 2006 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/
 
 ### Introduction
 Free lecture notes on how polymers are made, from step growth to living and controlled methods.

@@ -92,6 +92,7 @@ A readable history from the first films to modern cinema, explaining how style, 
 ## The Great Train Robbery
 - id: lq2 · type: watch · creator: Edwin S. Porter · year: 1903 · length: about 12 minutes
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/TheGreatTrainRobbery_555
 
 ### Introduction
 Bandits rob a train and are chased down. One of the first popular story films, it cut between places and ends with a bandit firing at the audience.
@@ -186,6 +187,7 @@ This stage watches four free silent films: German expressionism, an American com
 ## The Cabinet of Dr. Caligari
 - id: lq5 · type: watch · creator: Robert Wiene · year: 1920 · length: about 1.25 hours
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/1919DasCabinetDesDr.Caligari
 
 ### Introduction
 A sinister doctor uses a sleepwalker to commit murders. Painted, twisted sets made it the key film of German expressionism.
@@ -214,6 +216,7 @@ A sinister doctor uses a sleepwalker to commit murders. Painted, twisted sets ma
 ## The General
 - id: lq6 · type: watch · creator: Buster Keaton and Clyde Bruckman · year: 1926 · length: about 1.25 hours
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/BusterKeatonTheGeneral1926
 
 ### Introduction
 A train driver chases his stolen locomotive through the American Civil War. Keaton did his own dangerous stunts, and a real train was wrecked for one scene.
@@ -242,6 +245,7 @@ A train driver chases his stolen locomotive through the American Civil War. Keat
 ## A Page of Madness
 - id: lq7 · type: watch · creator: Teinosuke Kinugasa · year: 1926 · length: about 1.25 hours
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/a-page-of-madness-1926-by-teinosuke-kinugasa
 
 ### Introduction
 A man works in an asylum to be near his wife, a patient there. This Japanese avant-garde film has no title cards and uses fast cutting and distorted images. It was lost for decades until Kinugasa found a print in 1971.
@@ -270,6 +274,7 @@ A man works in an asylum to be near his wife, a patient there. This Japanese ava
 ## Within Our Gates
 - id: lq8 · type: watch · creator: Oscar Micheaux · year: 1920 · length: about 1.25 hours
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/withinOurGates1920
 
 ### Introduction
 A young Black teacher raises money for a school in the South. Micheaux answered racist films of the time by showing lynching and racism directly.
@@ -470,6 +475,7 @@ Four people tell different versions of a crime in a forest. Its prize at Venice 
 ## The 400 Blows
 - id: lq14 · type: watch · creator: François Truffaut · year: 1959 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterionchannel.com/the-400-blows
 
 ### Introduction
 A troubled Paris boy, Antoine Doinel, runs away from home and school. Made by a former critic on real streets, it helped start the French New Wave and ends on a famous freeze frame.
@@ -498,6 +504,7 @@ A troubled Paris boy, Antoine Doinel, runs away from home and school. Made by a 
 ## Black God, White Devil
 - id: lq15 · type: watch · creator: Glauber Rocha · year: 1964 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/black-god-white-devil/umc.cmc.17z01xz3om1nilhn1uco0ld4z
 
 ### Introduction
 A poor cowherd in Brazil's dry north-east follows a violent preacher and then a bandit. A key film of Brazil's Cinema Novo.
@@ -526,6 +533,7 @@ A poor cowherd in Brazil's dry north-east follows a violent preacher and then a 
 ## Memories of Underdevelopment
 - id: lq16 · type: watch · creator: Tomás Gutiérrez Alea · year: 1968 · length: about 1.75 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/memories-of-underdevelopment/umc.cmc.6en7eyxj8wa6a7u1b1q3uw1os
 
 ### Introduction
 A wealthy writer stays in Havana after the revolution while his family leaves for Miami. The film mixes drama with documentary footage.
@@ -626,6 +634,7 @@ A young man with magical powers journeys across Mali to face his father. Based o
 ## A City of Sadness
 - id: lq19 · type: watch · creator: Hou Hsiao-hsien · year: 1989 · length: about 2.75 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.mplus.org.hk/en/cinema/rediscoveries/city-of-sadness/
 
 ### Introduction
 A family in Taiwan lives through the end of Japanese rule and the 1947 massacre known as the 228 Incident, a subject long forbidden on screen. It won the Golden Lion at Venice.
@@ -698,6 +707,7 @@ The final stage watches a film made from rediscovered reels, uses two free digit
 ## Dawson City: Frozen Time
 - id: lq21 · type: watch · creator: Bill Morrison · year: 2016 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/dawson-city-frozen-time/umc.cmc.3ynq07m1nzz7d2hiw1sleop54
 
 ### Introduction
 Tells the history of a Yukon gold-rush town through more than 500 reels of silent film found buried in its permafrost in 1978.

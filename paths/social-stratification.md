@@ -186,6 +186,7 @@ This stage reads Marx on wages and capital, Weber's three dimensions of inequali
 ## Wage Labour and Capital
 - id: iu5 · type: read · creator: Karl Marx · year: 1849 · length: about 2 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/marx/works/1847/wage-labour/intro.htm
 
 ### Introduction
 Marx explains that workers sell their capacity to work for a wage, and argues that the interests of wages and profits are opposed.

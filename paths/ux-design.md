@@ -434,6 +434,7 @@ A guide to working in short cycles: turn assumptions into testable hypotheses, b
 ## Why You Only Need to Test with 5 Users
 - id: ub14 · type: read · creator: Jakob Nielsen (Nielsen Norman Group) · year: 2000 · length: about 30 minutes
 - access: free | free online
+- link: https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/
 
 ### Introduction
 A famous short article arguing that small tests with about five users find most usability problems, and that it is better to run many small tests than one big one.
@@ -459,6 +460,7 @@ A famous short article arguing that small tests with about five users find most 
 ## Figma Learn
 - id: ub15 · type: course · creator: Figma · length: about 8 hours
 - access: free | free online, with a free starter plan
+- link: https://help.figma.com/hc/en-us/categories/23557013073047-Courses-tutorials-projects
 
 ### Introduction
 Free tutorials for a widely used design tool: frames, auto layout, components, prototyping links and sharing designs for feedback. Build a clickable prototype of a small app.

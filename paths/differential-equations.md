@@ -64,6 +64,7 @@ Start with pictures and stories. This stage gives you an animated introduction, 
 ## Differential equations series
 - id: de1 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.3blue1brown.com/topics/differential-equations
 
 ### Introduction
 Animated videos on what differential equations are, phase spaces, the heat equation and Fourier series.
@@ -186,6 +187,7 @@ This stage teaches first-order equations with MIT's classic course, two free tex
 ## MIT 18.03 Differential Equations
 - id: de5 · type: watch · creator: Arthur Mattuck, MIT OpenCourseWare · year: 2003 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/video_galleries/video-lectures/
 
 ### Introduction
 Lively lectures on first-order equations, oscillations, Laplace transforms, systems and nonlinear equations.
@@ -270,6 +272,7 @@ Clear notes and worked examples on separable, linear and exact equations, and mo
 ## Euler's method
 - id: de8 · type: read · creator: Lebl, *Notes on Diffy Qs*, section 1.7 · year: 1768 · length: about 3 hours
 - access: free | free online
+- link: https://jirka.org/diffyqs/html/numer_section.html
 
 ### Introduction
 Step forward along the slope a little at a time; smaller steps give better approximations, at more computing cost.
@@ -342,6 +345,7 @@ Springs, pendulums and circuits oscillate; damping makes vibrations die out, and
 ## Laplace transforms
 - id: de10 · type: watch · creator: MIT 18.03 lectures and Lebl, chapter 6 · length: about 8 hours
 - access: free | free online
+- link: https://www.ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/lecture-19-introduction-to-the-laplace-transform/
 
 ### Introduction
 The Laplace transform turns differential equations into algebra, making switched and impulsive inputs easy to handle.
@@ -526,6 +530,7 @@ The Lotka–Volterra equations make predator and prey numbers cycle, rising and 
 ## The SIR epidemic model
 - id: de16 · type: read · creator: Kermack and McKendrick (1927) and free explainers · year: 1927 · length: about 3 hours
 - access: free | free online
+- link: https://math.unm.edu/~sulsky/mathcamp/KermackMcKendrick1927.pdf
 
 ### Introduction
 Three equations for susceptible, infected and recovered people show epidemic waves and the herd immunity threshold.
@@ -570,6 +575,7 @@ This stage introduces PDEs: the heat equation and Fourier series, the wave equat
 ## But what is a Fourier series?
 - id: de17 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.3blue1brown.com/lessons/fourier-series
 
 ### Introduction
 Fourier series build any reasonable function from sines and cosines, the key to solving the heat equation.
@@ -782,6 +788,7 @@ Climate models solve equations for air, ocean, ice and land on a 3D grid, steppi
 ## The FEniCS tutorial
 - id: de24 · type: course · creator: FEniCS Project · length: about 10 hours
 - access: free | free online
+- link: https://link.springer.com/book/10.1007/978-3-319-52462-7
 
 ### Introduction
 Solve PDEs such as heat flow and elasticity on complex shapes with the finite element method in Python.

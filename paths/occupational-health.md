@@ -270,6 +270,7 @@ A study of insulation workers that showed asbestos causes lung cancer and mesoth
 ## The match workers' strike and “phossy jaw”
 - id: oj8 · type: read · creator: Free histories and museum collections · year: 1888 · length: about 2 hours
 - access: free | free online
+- link: https://www.nationalarchives.gov.uk/explore-the-collection/stories/1888-matchgirls-strike
 
 ### Introduction
 Young women at a London match factory struck over pay and fines; white phosphorus also caused a disfiguring jaw disease.

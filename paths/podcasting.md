@@ -92,6 +92,7 @@ A comic-book guide in which the makers of famous radio shows and podcasts explai
 ## 99% Invisible
 - id: lv2 · type: listen · creator: Roman Mars · year: 2010 · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://99percentinvisible.org/about/the-show/
 
 ### Introduction
 A show about the hidden design of everyday things, from flags to traffic lights, famous for its rich sound and tight editing.
@@ -120,6 +121,7 @@ A show about the hidden design of everyday things, from flags to traffic lights,
 ## Radio Ambulante
 - id: lv3 · type: listen · creator: Daniel Alarcón and Carolina Guerrero · year: 2012 · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://www.npr.org/podcasts/510315/radio-ambulante
 
 ### Introduction
 Long-form stories from across Latin America and its diasporas, told in Spanish, with transcripts and a language-learning app.
@@ -148,6 +150,7 @@ Long-form stories from across Latin America and its diasporas, told in Spanish, 
 ## Have You Heard George's Podcast?
 - id: lv4 · type: listen · creator: George the Poet (George Mpanga), BBC Sounds · length: about 4 hours
 - access: free | free online
+- link: https://podcasts.apple.com/gb/podcast/have-you-heard-georges-podcast/id1436036246
 
 ### Introduction
 A London spoken-word poet mixes poetry, music, drama and true stories about growing up in the city; it won a Peabody Award.
@@ -270,6 +273,7 @@ A free site of essays, guides and equipment reviews by audio makers, for anyone 
 ## HowSound
 - id: lv8 · type: listen · creator: Rob Rosenthal (Transom and PRX) · year: 2011 · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/sound-school-podcast/id453044527
 
 ### Introduction
 A podcast about audio storytelling that takes apart one story per episode to show how it was built.
@@ -342,6 +346,7 @@ A former radio and podcast executive explains how to find a show idea, define it
 ## NPR Training
 - id: lv10 · type: course · creator: NPR · length: about 8 hours
 - access: free | free online
+- link: https://www.npr.org/sections/npr-training/2025/06/01/g-s1-69027/about-npr-training
 
 ### Introduction
 Free guides from a public radio network on interviewing, audio editing, mixing, writing and podcast production.
@@ -442,6 +447,7 @@ This stage listens to four formats: a very long history show, a daily news show,
 ## Hardcore History
 - id: lv13 · type: listen · creator: Dan Carlin · length: about 6 hours for selected episodes
 - access: free | free online (recent episodes)
+- link: https://www.dancarlin.com/
 
 ### Introduction
 A history podcast with very long episodes, some over five hours, in which one passionate narrator tells stories such as the First World War.
@@ -470,6 +476,7 @@ A history podcast with very long episodes, some over five hours, in which one pa
 ## The Daily
 - id: lv14 · type: listen · creator: Michael Barbaro and colleagues, *The New York Times* · year: 2017 · length: about 4 hours for selected episodes
 - access: free | free online
+- link: https://www.nytimes.com/the-daily
 
 ### Introduction
 A short weekday news podcast that takes one story each day, using reporters' interviews and tape.
@@ -498,6 +505,7 @@ A short weekday news podcast that takes one story each day, using reporters' int
 ## S-Town
 - id: lv15 · type: listen · creator: Brian Reed (Serial and This American Life) · year: 2017 · length: about 7 hours (7 chapters)
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/s-town/id1212558767
 
 ### Introduction
 Begins as a murder tip from a small town in Alabama and becomes a portrait of one man's life, released all at once in chapters like a novel.
@@ -526,6 +534,7 @@ Begins as a murder tip from a small town in Alabama and becomes a portrait of on
 ## Welcome to Night Vale
 - id: lv16 · type: listen · creator: Joseph Fink and Jeffrey Cranor · year: 2012 · length: about 4 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/id/podcast/welcome-to-night-vale/id536258179
 
 ### Introduction
 A fiction podcast told as community radio from a strange desert town where odd and supernatural events are reported calmly.
@@ -598,6 +607,7 @@ A radio producer records himself starting a podcast company, Gimlet Media, inclu
 ## Caliphate
 - id: lv18 · type: listen · creator: *The New York Times* (with the paper's later editors' note) · year: 2018 · length: about 6 hours
 - access: free | free online
+- link: https://podcasts.apple.com/gb/podcast/caliphate/id1357657583
 
 ### Introduction
 An award-winning series about the Islamic State that relied on a source whose story could not be confirmed; in 2020 the newspaper said key parts did not meet its standards and returned a Peabody Award.

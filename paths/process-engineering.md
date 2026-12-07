@@ -148,6 +148,7 @@ A design textbook that teaches how to read process flow diagrams, estimate costs
 ## COCO simulator with ChemSep
 - id: hu4 · type: course · creator: AmsterCHEM (Jasper van Baten) and the ChemSep developers · length: about 15 hours
 - access: free | free download
+- link: https://cocosimulator.org/
 
 ### Introduction
 A free process simulator built on the CAPE-OPEN standard, with which you can draw a flowsheet and simulate columns, reactors and heat exchangers.
@@ -214,6 +215,7 @@ How a polluting route to soda ash was replaced by Solvay's cleaner ammonia–sod
 ## A Handbook of Chemical Engineering
 - id: hu6 · type: read · creator: George E. Davis · year: 1901 · length: about 10 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/ahandbookchemic00davigoog
 
 ### Introduction
 The first handbook to treat chemical industry as shared operations, such as heating, drying and distilling, rather than separate trades.
@@ -242,6 +244,7 @@ The first handbook to treat chemical industry as shared operations, such as heat
 ## Principles of Chemical Engineering
 - id: hu7 · type: read · creator: William Walker, Warren Lewis and William McAdams · year: 1923 · length: about 15 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/principles_of_chemical_engineering_1927
 
 ### Introduction
 The MIT textbook that built chemical engineering on unit operations backed by physics and mathematics.

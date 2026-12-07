@@ -92,6 +92,7 @@ The agreed international definition: social work promotes social change, develop
 ## Twenty Years at Hull-House
 - id: sw2 · type: read · creator: Jane Addams · year: 1910 · length: about 8 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/1325/pg1325-images.html
 
 ### Introduction
 Addams's memoir of the settlement house she co-founded in a poor immigrant neighbourhood of Chicago, combining services with research and reform.
@@ -148,6 +149,7 @@ First-hand stories from social workers in child protection, hospitals, mental he
 ## Social Work Podcast and Social Work Stories
 - id: sw4 · type: listen · creator: Jonathan Singer (Social Work Podcast) and others · year: 2007 onwards · length: about 6 hours
 - access: free | free on podcast apps
+- link: https://podcasts.apple.com/us/podcast/the-social-work-podcast/id216662405
 
 ### Introduction
 Podcasts interviewing practitioners and researchers on theories, practice areas and ethics.

@@ -120,6 +120,7 @@ A practical guide for families caring for a person with dementia, covering daily
 ## The Father
 - id: gb3 · type: watch · creator: Florian Zeller · year: 2020 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.sonyclassics.com/film/thefather
 
 ### Introduction
 A film that shows dementia from the inside, as an older man's flat, family and sense of time keep shifting around him.
@@ -148,6 +149,7 @@ A film that shows dementia from the inside, as an older man's flat, family and s
 ## GeriPal
 - id: gb4 · type: listen · creator: Alex Smith and Eric Widera · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/geripal-a-geriatrics-and-palliative-medicine-podcast/id1164272877
 
 ### Introduction
 A podcast in which two physicians talk with researchers and clinicians about geriatrics and palliative care.

@@ -64,6 +64,7 @@ Begin with the book that inspired the Red Cross, a free ICRC textbook, historian
 ## A Memory of Solferino
 - id: ie1 · type: read · creator: Henry Dunant · year: 1862 · length: about 3 hours
 - access: free | free online
+- link: https://www.icrc.org/en/doc/assets/files/publications/icrc-002-0361.pdf
 
 ### Introduction
 A Swiss businessman describes the thousands of wounded left after a battle in Italy and proposes relief societies, leading to the Red Cross.
@@ -148,6 +149,7 @@ Historians trace how rules for fighting developed from medieval chivalry to the 
 ## The Lieber Code
 - id: ie4 · type: read · creator: Francis Lieber, for the Union Army (General Orders No. 100) · year: 1863 · length: about 3 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/19th_century/lieber.asp
 
 ### Introduction
 The first written code of the laws of war for an army, issued during the American Civil War and copied by many countries.
@@ -186,6 +188,7 @@ This stage covers the Hague Regulations, the four Geneva Conventions, the 1977 A
 ## The Hague Regulations
 - id: ie5 · type: read · creator: Second Hague Peace Conference (annex to Hague Convention IV) · year: 1907 · length: about 3 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/20th_century/hague04.asp
 
 ### Introduction
 Rules on the means and methods of warfare, prisoners and military occupation, now treated as customary law binding all states.

@@ -92,6 +92,7 @@ A writer joins mushroom hunters, scientists and cooks to learn what fungi are an
 ## Fantastic Fungi
 - id: jvu2 · type: watch · creator: Louie Schwartzberg · year: 2019 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://watch.fantasticfungi.com/
 
 ### Introduction
 A documentary with time-lapse filming of mushrooms growing and interviews about fungi in nature, food and medicine.
@@ -148,6 +149,7 @@ A long-running free series of essays, each introducing one remarkable fungus wit
 ## Mushroom Observer
 - id: jvu4 · type: course · creator: Mushroom Observer community · length: as long as you like
 - access: free | free online
+- link: https://mushroomobserver.org/
 
 ### Introduction
 A free citizen-science site where people upload fungus sightings and experts help name them.
@@ -442,6 +444,7 @@ This stage covers the mould that gave us penicillin, the fungus behind the first
 ## On the antibacterial action of cultures of a penicillium, with special reference to their use in the isolation of *B. influenzae*
 - id: jvu13 · type: read · creator: Alexander Fleming, *British Journal of Experimental Pathology* · year: 1929 · length: about 1 hour
 - access: free | free online at PubMed Central
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2048009
 
 ### Introduction
 Fleming reports that a mould contaminating a plate killed nearby bacteria, and names the active substance penicillin.

@@ -120,6 +120,7 @@ A hands-on book that teaches by doing: building simple circuits with batteries, 
 ## Circuit simulators
 - id: el3 · type: course · creator: Falstad Circuit Simulator and Tinkercad Circuits · length: about 5 hours
 - access: free | free online
+- link: https://falstad.com/circuit/
 
 ### Introduction
 Free browser simulators that show current flowing through circuits, so you can experiment safely.
@@ -186,6 +187,7 @@ This stage teaches analysis: Ohm's and Kirchhoff's laws, series and parallel cir
 ## Circuits and electronics
 - id: el5 · type: course · creator: MIT OpenCourseWare 6.002 and Khan Academy electrical engineering · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/
 
 ### Introduction
 Free courses on Ohm's law, Kirchhoff's laws, node analysis, and Thévenin equivalents.
@@ -270,6 +272,7 @@ Capacitors store energy in electric fields and block steady DC; inductors store 
 ## AC circuits
 - id: el8 · type: course · creator: All About Circuits Volume II (AC) and Khan Academy · length: about 8 hours
 - access: free | free online
+- link: https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html
 
 ### Introduction
 Alternating current reverses direction many times per second (50 or 60 Hz in mains); impedance and phase describe how AC circuits behave.
@@ -470,6 +473,7 @@ The famous practical reference for designing real circuits, written with insight
 ## Operational amplifiers
 - id: el14 · type: course · creator: All About Circuits and Texas Instruments' free Precision Labs · length: about 8 hours
 - access: free | free online
+- link: https://www.ti.com/video/series/precision-labs/ti-precision-labs-op-amps.html
 
 ### Introduction
 Op-amps are versatile amplifier chips; with feedback they make amplifiers, comparators and filters with gains set by resistors.
@@ -598,6 +602,7 @@ Petzold builds up from Morse code and light switches to logic gates and a workin
 ## Nand2Tetris
 - id: el18 · type: course · creator: Noam Nisan and Shimon Schocken · year: 2005 onwards · length: about 40 hours
 - access: free | free online
+- link: https://www.nand2tetris.org/
 
 ### Introduction
 A free course in which you build a computer from NAND gates upwards in a simulator, then write software for it.
@@ -626,6 +631,7 @@ A free course in which you build a computer from NAND gates upwards in a simulat
 ## Arduino
 - id: el19 · type: course · creator: Arduino official tutorials and Paul McWhorter's lessons · year: 2005 onwards · length: about 15 hours
 - access: free-and-paid | tutorials are free; boards are cheap
+- link: https://www.youtube.com/@paulmcwhorter
 
 ### Introduction
 Arduino microcontroller boards let beginners read sensors and control LEDs and motors with simple code.
@@ -782,6 +788,7 @@ The world produced about 62 million tonnes of e-waste in 2022, with less than a 
 ## Reading current research
 - id: el24 · type: read · creator: IEEE Spectrum, arXiv (eess) and electronics news · length: ongoing
 - access: free-and-paid | IEEE Spectrum and arXiv are free
+- link: https://spectrum.ieee.org/type/news/
 
 ### Introduction
 Choose a question from this path and find three recent pieces: a research paper, an IEEE Spectrum article, and a company announcement. Check claims about performance against independent tests.

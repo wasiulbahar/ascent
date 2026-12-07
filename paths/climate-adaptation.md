@@ -64,6 +64,7 @@ Begin with a Kenyan farmer's own film, a yearly UN report on the adaptation gap,
 ## Thank You for the Rain
 - id: qy1 · type: watch · creator: Julia Dahr and Kisilu Musya · year: 2017 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://thankyoufortherain.com/about
 
 ### Introduction
 A Kenyan farmer films five years of floods, droughts and organising in his village, and takes his story to a UN climate summit.
@@ -654,6 +655,7 @@ Argues that the true value of climate finance from rich countries is far lower t
 ## Anote's Ark
 - id: qy20 · type: watch · creator: Matthieu Rytz · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.eyesteelfilm.com/distribution/anotes-ark/?lang=en
 
 ### Introduction
 A documentary following Kiribati's president Anote Tong as he seeks a future for a low-lying Pacific nation threatened by rising seas.

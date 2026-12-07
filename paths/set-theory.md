@@ -186,6 +186,7 @@ This stage covers Dedekind's construction of the numbers, Cantor's own account o
 ## What Are Numbers and What Should They Be?
 - id: sr5 · type: read · creator: Richard Dedekind · year: 1888 · length: about 5 hours
 - access: free | free online
+- link: https://archive.org/details/wassindundwasso00dedegoog
 
 ### Introduction
 Dedekind builds the natural numbers from sets and chains and defines an infinite set as one that matches part of itself.
@@ -214,6 +215,7 @@ Dedekind builds the natural numbers from sets and chains and defines an infinite
 ## Contributions to the Founding of the Theory of Transfinite Numbers
 - id: sr6 · type: read · creator: Georg Cantor · year: 1895 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/contributionstof00cant
 
 ### Introduction
 Cantor's mature account of cardinal and ordinal numbers, introducing aleph-null and the arithmetic of infinite sizes.
@@ -470,6 +472,7 @@ A clear textbook on ordinals, cardinals, the axiom of choice and fixed points, w
 ## The Banach–Tarski Paradox
 - id: sr14 · type: watch · creator: Vsauce (Michael Stevens) · year: 2015 · length: about 25 minutes
 - access: free | free online
+- link: https://www.youtube.com/watch?v=s86-Z-CbaHA
 
 ### Introduction
 A popular video showing how the axiom of choice lets a ball be cut into pieces and rebuilt as two identical balls.
@@ -498,6 +501,7 @@ A popular video showing how the axiom of choice lets a ball be cut into pieces a
 ## Foundations of Set Theory (Grundzüge der Mengenlehre)
 - id: sr15 · type: read · creator: Felix Hausdorff · year: 1914 · length: about 20 hours
 - access: free | free online in German
+- link: https://archive.org/details/grundzgedermen00hausuoft
 
 ### Introduction
 The first great textbook of set theory, which also founded the study of topological spaces.

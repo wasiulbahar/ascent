@@ -120,6 +120,7 @@ A free online collection of Roman legal sources, from early statutes to Justinia
 ## The French Civil Code (Code civil)
 - id: zw3 · type: read · creator: French Republic, on Légifrance, with free English translations · year: 1804 · length: about 6 hours to explore
 - access: free | free online
+- link: https://oll.libertyfund.org/title/bonaparte-the-code-napoleon-or-the-french-civil-code
 
 ### Introduction
 Napoleon's code of private law, clear and short, which became the model for codes across Europe, Latin America and the Middle East.
@@ -186,6 +187,7 @@ This stage reads a Roman law textbook and Justinian's Digest, studies Roman root
 ## The Institutes of Gaius
 - id: zw5 · type: read · creator: Gaius, with free translations · year: 161 · length: about 8 hours
 - access: free | free online
+- link: https://droitromain.univ-grenoble-alpes.fr/Anglica/Gaius_Poste.html
 
 ### Introduction
 A Roman law textbook for students, the only classical legal work to survive almost whole, divided into persons, things and actions.
@@ -214,6 +216,7 @@ A Roman law textbook for students, the only classical legal work to survive almo
 ## The Digest of Justinian
 - id: zw6 · type: read · creator: Emperor Justinian's commission led by Tribonian, with free translations · year: 533 · length: about 30 hours to explore
 - access: free | free online
+- link: https://droitromain.univ-grenoble-alpes.fr/Anglica/digest_Scott.htm
 
 ### Introduction
 Fifty books of extracts from Roman jurists such as Ulpian and Paul, the main source later studied in medieval universities.
@@ -314,6 +317,7 @@ This stage covers the main drafter's speech on the French code, Austria's code, 
 ## Preliminary Discourse on the Draft Civil Code
 - id: zw9 · type: read · creator: Jean-Étienne-Marie Portalis · year: 1801 · length: about 2 hours
 - access: free | free online
+- link: https://justice.gc.ca/eng/rp-pr/csj-sjc/ilp-pji/code/index.html
 
 ### Introduction
 The leading drafter of the French code explains that a code cannot foresee everything and that judges must apply its broad principles.

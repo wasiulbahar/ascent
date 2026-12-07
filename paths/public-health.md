@@ -257,6 +257,7 @@ An interactive tool showing which diseases and risk factors cause the most death
 ## Epidemiology: The Basic Science of Public Health
 - id: pu8 · type: course · creator: University of North Carolina at Chapel Hill (Coursera) · length: about 20 hours
 - access: free | free to audit on Coursera
+- link: https://www.coursera.org/learn/epidemiology
 
 ### Introduction
 A free university course on measuring disease, study designs, screening and outbreak investigation, with real examples.

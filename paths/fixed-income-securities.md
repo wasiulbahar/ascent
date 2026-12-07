@@ -120,6 +120,7 @@ The rise and fall of Bill Gross, who built the bond firm PIMCO into one of the w
 ## Financial Theory (Yale ECON 251)
 - id: kqu3 · type: course · creator: John Geanakoplos, Open Yale Courses · year: 2009 · length: about 26 hours
 - access: free | free online
+- link: https://oyc.yale.edu/economics/econ-251
 
 ### Introduction
 Recorded lectures on present value, bonds, mortgages and the leverage cycle, from an economist who also worked in bond markets.
@@ -148,6 +149,7 @@ Recorded lectures on present value, bonds, mortgages and the leverage cycle, fro
 ## Odd Lots
 - id: kqu4 · type: listen · creator: Joe Weisenthal and Tracy Alloway, Bloomberg · year: 2015 · length: about 6 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/odd-lots/id1056200096
 
 ### Introduction
 A podcast that explores markets, including bond and money markets, by interviewing traders, economists and central bankers.

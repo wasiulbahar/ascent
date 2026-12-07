@@ -64,6 +64,7 @@ Begin with free lectures that teach economics through code, a free course on age
 ## Quantitative Economics with Python
 - id: uh1 · type: course · creator: Thomas J. Sargent and John Stachurski (QuantEcon) · length: about 40 hours (selected lectures)
 - access: free | free online
+- link: https://python.quantecon.org/intro.html
 
 ### Introduction
 Free online lectures that teach economic modelling through Python code, from simple models of savings and jobs to dynamic programming and macroeconomics.
@@ -117,6 +118,7 @@ A physicist-turned-economist argues for building economic models from simulated 
 ## Introduction to Agent-Based Modeling
 - id: uh3 · type: course · creator: William Rand (Santa Fe Institute Complexity Explorer) · length: about 25 hours
 - access: free | free online
+- link: https://www.complexityexplorer.org/courses/171-introduction-to-agent-based-modeling
 
 ### Introduction
 A free course on building simulations of many interacting agents, with examples from markets, traffic and disease, using the NetLogo software.
@@ -321,6 +323,7 @@ The paper that built a model economy, solved it by computer and asked whether sh
 ## Dynare
 - id: uh10 · type: course · creator: Michel Juillard and the Dynare team (CEPREMAP) · length: about 15 hours (manual and examples)
 - access: free | free online
+- link: https://www.dynare.org/manual/
 
 ### Introduction
 Free software used by central banks and researchers to solve, simulate and estimate macroeconomic models from a short description of their equations.

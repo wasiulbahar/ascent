@@ -115,6 +115,7 @@ Two historians argue the European Middle Ages were not a “Dark Age” but a ti
 ## In Our Time: medieval history episodes
 - id: md3 · type: listen · creator: BBC Radio 4 · year: 1998 onwards · length: about 8 hours
 - access: free | free on BBC Sounds and podcast apps
+- link: https://www.bbc.co.uk/programmes/p01hb3y1
 
 ### Introduction
 Experts discuss topics such as the Abbasid caliphate, the Mali Empire, the Song dynasty and the Black Death in 45-minute episodes.
@@ -560,6 +561,7 @@ A popular history arguing the Mongol Empire, the largest land empire in history,
 ## The Travels of Ibn Battuta
 - id: md18 · type: read · creator: Ibn Battuta · year: 1355 · length: about 10 hours for selected parts
 - access: free-and-paid | older translations are free online
+- link: https://wellcomecollection.org/works/vvpem8g6
 
 ### Introduction
 A Moroccan scholar's account of nearly 30 years of travels, about 120,000 km, through Africa, the Middle East, India, Southeast Asia and China.
@@ -585,6 +587,7 @@ A Moroccan scholar's account of nearly 30 years of travels, about 120,000 km, th
 ## The Travels of Marco Polo
 - id: md19 · type: read · creator: Marco Polo and Rustichello da Pisa · year: c. 1300 · length: about 8 hours for selected parts
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/10636/pg10636-images.html
 
 ### Introduction
 A Venetian merchant's account of travels to the court of Kublai Khan. Some details are exaggerated or borrowed, but historians accept that he went to China.
@@ -682,6 +685,7 @@ Essays arguing for a global approach to the medieval period, comparing and conne
 ## The Anglo-Saxon Chronicle and other chronicles
 - id: md22 · type: read · creator: Various authors · year: 9th–12th centuries · length: about 4 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/657/pg657-images.html
 
 ### Introduction
 Read entries from medieval chronicles and ask who wrote them, for whom, and what they leave out.

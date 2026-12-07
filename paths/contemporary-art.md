@@ -89,6 +89,7 @@ A brief, critical introduction to art since the end of the Cold War, arguing tha
 ## Art in the Twenty-First Century
 - id: kq2 · type: watch · creator: Art21 · year: 2001 · length: about 10 hours (selected episodes)
 - access: free | free online
+- link: https://art21.org/series/art-in-the-twenty-first-century/
 
 ### Introduction
 A long-running film series in which living artists show their studios and explain their work in their own words, from painters to performance and video artists around the world.
@@ -114,6 +115,7 @@ A long-running film series in which living artists show their studios and explai
 ## Playing to the Gallery (Reith Lectures)
 - id: kq3 · type: listen · creator: Grayson Perry · year: 2013 · length: about 4 hours (4 lectures)
 - access: free | free on BBC Sounds
+- link: https://www.bbc.co.uk/programmes/b03969vt
 
 ### Introduction
 A potter and Turner Prize winner gives four funny, thoughtful radio lectures on how we decide what is art, who decides what is good, and how to enjoy contemporary art without feeling foolish.
@@ -177,6 +179,7 @@ Much contemporary art grew from the idea that art could be a choice, an idea or 
 ## Fountain (Duchamp)
 - id: kq5 · type: read · creator: Marcel Duchamp (Tate online) · year: 1917 · length: about 1 hour
 - access: free | free online
+- link: https://www.tate.org.uk/art/artworks/duchamp-fountain-t07573
 
 ### Introduction
 A mass-produced urinal, turned on its side and signed ‘R. Mutt’, that Duchamp submitted as art. Read Tate's page on this readymade, which made the artist's choice more important than the artist's hand.
@@ -252,6 +255,7 @@ A critic's scrapbook of conceptual art: statements, documents, events and works 
 ## Marina Abramović: The Artist Is Present
 - id: kq8 · type: watch · creator: Matthew Akers · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/marina-abramovic-the-artist-is-present/umc.cmc.5la9v3o3h4acqahdzz5h6xfey
 
 ### Introduction
 A documentary following the performance artist as she prepares a MoMA retrospective, in which she sat silently facing visitors one by one for over 700 hours.
@@ -368,6 +372,7 @@ The founder of the Gutai group in Japan calls for art that lets materials speak 
 ## Ai Weiwei: Never Sorry
 - id: kq12 · type: watch · creator: Alison Klayman · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/independentlens/documentaries/ai-weiwei/
 
 ### Introduction
 A documentary following the Chinese artist as he makes art, uses social media and investigates deaths in the 2008 Sichuan earthquake, leading to his arrest and detention.
@@ -603,6 +608,7 @@ Essays on the large recurring exhibitions that shape contemporary art, from Veni
 ## History of La Biennale di Venezia
 - id: kq20 · type: read · creator: La Biennale di Venezia · year: 1895 · length: about 2 hours
 - access: free | free online
+- link: https://www.labiennale.org/en/history-biennale-arte
 
 ### Introduction
 The Venice Biennale's own history of its exhibitions, national pavilions and prizes since 1895. Read about the pavilions system and ask what it means for artists to represent a country.

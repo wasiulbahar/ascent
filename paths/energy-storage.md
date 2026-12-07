@@ -148,6 +148,7 @@ The story of a pumped-storage plant built inside a mountain in Wales, which pump
 ## Make a fruit battery
 - id: gz4 · type: course · creator: Science Buddies · length: about 2 hours
 - access: free | free online
+- link: https://www.sciencebuddies.org/stem-activities/lemon-battery
 
 ### Introduction
 Push copper and zinc into lemons or potatoes, connect several in series and measure the voltage with a multimeter. See how two different metals and an electrolyte make a cell.
@@ -314,6 +315,7 @@ A battery pack is far more than its cells. This stage covers battery management,
 ## Algorithms for Battery Management Systems
 - id: gz9 · type: course · creator: Gregory Plett, University of Colorado Boulder on Coursera · length: about 40 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/specializations/algorithms-for-battery-management-systems
 
 ### Introduction
 A course series on modelling cells and estimating their state of charge and state of health, the core jobs of a battery management system.

@@ -114,6 +114,7 @@ How to make AI systems do what we actually want: the story of bias in data, syst
 ## Elements of AI
 - id: ai3 · type: course · creator: University of Helsinki and Reaktor · year: 2018 · length: about 30 hours
 - access: free | free online, in many languages
+- link: https://course.elementsofai.com/
 
 ### Introduction
 A free course for everyone, taken by over a million people, explaining what AI is, what it can and can't do, and how machine learning and neural networks work, with no programming needed.
@@ -177,6 +178,7 @@ This stage builds the foundations: visual explanations of neural networks, a fre
 ## Neural networks (video series)
 - id: ai5 · type: watch · creator: Grant Sanderson (3Blue1Brown) · year: 2017 onwards · length: about 3 hours
 - access: free | free on YouTube
+- link: https://www.3blue1brown.com/lessons/neural-networks/
 
 ### Introduction
 Beautiful animated videos explaining how a neural network recognises handwritten digits, how it learns by gradient descent and backpropagation, and, in later chapters, how transformers work.
@@ -205,6 +207,7 @@ Beautiful animated videos explaining how a neural network recognises handwritten
 ## Machine Learning Specialization
 - id: ai6 · type: course · creator: Andrew Ng (DeepLearning.AI and Stanford Online) · year: 2022 · length: about 60 hours
 - access: free | free to audit on Coursera
+- link: https://www.coursera.org/specializations/machine-learning-introduction
 
 ### Introduction
 A famous beginner course in machine learning: regression, classification, neural networks, decision trees, and recommender systems, with practical advice on making models work.
@@ -296,6 +299,7 @@ This stage goes inside modern AI: a free hands-on course, the paper that introdu
 ## Practical Deep Learning for Coders
 - id: ai9 · type: course · creator: Jeremy Howard and fast.ai · year: 2022 edition · length: about 40 hours
 - access: free | free online
+- link: https://course.fast.ai/
 
 ### Introduction
 A free, top-down course: you train working image and text models in the first lessons, then learn how they work. Needs basic Python.
@@ -374,6 +378,7 @@ The standard deep-learning textbook: the maths background, feedforward and convo
 ## Neural Networks: Zero to Hero
 - id: ai12 · type: watch · creator: Andrej Karpathy · year: 2022 onwards · length: about 15 hours
 - access: free | free on YouTube
+- link: https://karpathy.ai/zero-to-hero.html
 
 ### Introduction
 A former AI research leader writes neural networks from scratch on screen, ending by building a small GPT-style language model, so you see every step of how language models are trained.
@@ -446,6 +451,7 @@ The standard textbook on reinforcement learning: agents that learn by trial and 
 ## AlphaGo (documentary)
 - id: ai14 · type: watch · creator: Greg Kohs · year: 2017 · length: about 1.5 hours
 - access: free | free on YouTube
+- link: https://www.youtube.com/watch?v=WXuK6gekU1Y
 
 ### Introduction
 A documentary of the 2016 match in Seoul in which DeepMind's AlphaGo beat the Go champion Lee Sedol four games to one, including the famous “move 37” and Lee's brilliant win in game four.
@@ -565,6 +571,7 @@ Crawford argues that AI is not immaterial: it depends on mined minerals, energy,
 ## Coded Bias
 - id: ai18 · type: watch · creator: Shalini Kantayya · year: 2020 · length: about 1.5 hours
 - access: paid | streaming
+- link: https://www.pbs.org/independentlens/documentaries/coded-bias/
 
 ### Introduction
 A documentary following Joy Buolamwini, an MIT researcher who found that face-recognition systems were far less accurate for darker-skinned women, and the campaign for fair and accountable AI.

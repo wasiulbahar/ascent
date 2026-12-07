@@ -91,6 +91,7 @@ Babies learn like scientists, testing ideas about people, objects and language f
 ## InBrief videos
 - id: cd2 · type: watch · creator: Harvard Center on the Developing Child · length: about 2 hours
 - access: free | free online
+- link: https://developingchild.harvard.edu/inbrief-series
 
 ### Introduction
 Short videos on early brain development, toxic stress and executive function, summarising research for everyone.
@@ -369,6 +370,7 @@ Children learn best at tasks just beyond what they can do alone, with support (s
 ## The linguistic genius of babies
 - id: cd11 · type: watch · creator: Patricia Kuhl, TED · year: 2010 · length: about 15 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/patricia_kuhl_the_linguistic_genius_of_babies
 
 ### Introduction
 Babies learn language sounds from live people, not from screens, and tune into their own languages within the first year.

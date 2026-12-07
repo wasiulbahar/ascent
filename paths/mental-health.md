@@ -119,6 +119,7 @@ A short, honest memoir of a young man's severe depression and anxiety, and how h
 ## Crash Course Psychology: psychological disorders
 - id: mh3 · type: watch · creator: Hank Green, Crash Course · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://thecrashcourse.com/courses/psychological-disorders-crash-course-psychology-28/
 
 ### Introduction
 Short episodes on what makes something a disorder, and on anxiety, depression, bipolar disorder, schizophrenia and their treatment.
@@ -341,6 +342,7 @@ A self-help book based on cognitive behavioural therapy, teaching readers to spo
 ## The Science of Well-Being
 - id: mh10 · type: course · creator: Laurie Santos, Yale University on Coursera · year: 2018 · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/the-science-of-well-being
 
 ### Introduction
 One of Yale's most popular courses, explaining why our intuitions about happiness mislead us and practising habits such as gratitude and social connection.
@@ -597,6 +599,7 @@ The WHO's review of mental health worldwide, showing how few people with conditi
 ## The Friendship Bench
 - id: mh18 · type: watch · creator: Dixon Chibanda's TED talk and the 2016 JAMA trial · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.ted.com/talks/dixon_chibanda_why_i_train_grandmothers_to_treat_depression
 
 ### Introduction
 In Zimbabwe, trained lay health workers deliver problem-solving therapy on park benches; a randomised trial found it reduced depression symptoms.
@@ -781,6 +784,7 @@ Thousands of apps promise better mental health, but few have strong evidence; in
 ## QualityRights and lived experience
 - id: mh24 · type: course · creator: WHO QualityRights e-training · year: 2019 · length: about 8 hours
 - access: free | free online
+- link: https://www.who.int/teams/mental-health-and-substance-use/policy-law-rights/qr-e-training
 
 ### Introduction
 Training on human rights in mental health care and recovery, built with people who have lived experience of mental health conditions.

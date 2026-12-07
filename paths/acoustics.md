@@ -92,6 +92,7 @@ A short book on what sound is, how it travels, how we hear it and how it is used
 ## Twenty Thousand Hertz
 - id: au2 · type: listen · creator: Dallas Taylor · year: 2016 · length: about 10 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/twenty-thousand-hertz/id1171270672
 
 ### Introduction
 A podcast telling the stories behind famous and everyday sounds, from film effects to alarms and national anthems.
@@ -214,6 +215,7 @@ A Ming dynasty prince calculated the twelfth root of two to many digits, giving 
 ## Entdeckungen über die Theorie des Klanges
 - id: au6 · type: read · creator: Ernst Chladni · year: 1787 · length: about 3 hours
 - access: free | free online in German
+- link: https://archive.org/details/10908815bsb
 
 ### Introduction
 Chladni bowed metal plates covered with sand and showed the beautiful patterns of still lines, now called Chladni figures.
@@ -242,6 +244,7 @@ Chladni bowed metal plates covered with sand and showed the beautiful patterns o
 ## On the Sensations of Tone
 - id: au7 · type: read · creator: Hermann von Helmholtz · year: 1863 · length: about 20 hours
 - access: free | free online
+- link: https://archive.org/details/onsensationsofto00helmrich
 
 ### Introduction
 Helmholtz explained tone quality through overtones and used glass resonators to pick out individual frequencies from a sound.
@@ -442,6 +445,7 @@ This stage covers Sabine's founding papers, a survey of the world's concert hall
 ## Collected Papers on Acoustics
 - id: au13 · type: read · creator: Wallace Clement Sabine · year: 1922 · length: about 10 hours
 - access: free | free online
+- link: https://archive.org/details/collectedpaperso00sabiuoft
 
 ### Introduction
 Sabine measured how long sound lingers in rooms using cushions and a stopwatch, and found the reverberation formula used ever since.

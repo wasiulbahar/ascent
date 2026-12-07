@@ -342,6 +342,7 @@ An open letter to Christian leaders arguing that love of God and love of neighbo
 ## Dabru Emet
 - id: xi10 · type: read · creator: Jewish scholars and rabbis · year: 2000 · length: about 30 minutes
 - access: free | free online
+- link: https://www.ccjr.us/dialogika-resources/documents-and-statements/jewish/dabru-emet
 
 ### Introduction
 A Jewish statement noting that Christians worship the God of Israel and calling for a new relationship after centuries of hostility.

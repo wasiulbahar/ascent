@@ -92,6 +92,7 @@ A journalist tells how genetically engineered crops were developed and sold, and
 ## Seed: The Untold Story
 - id: fy2 · type: watch · creator: Taggart Siegel and Jon Betz · year: 2016 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/independentlens/documentaries/seed-the-untold-story/
 
 ### Introduction
 A documentary about seed keepers, farmers and scientists working to save crop varieties that have disappeared from fields.
@@ -148,6 +149,7 @@ The life of a celebrated breeder who created hundreds of fruits, flowers and pot
 ## Plant Breeding E-Learning in Africa
 - id: fy4 · type: course · creator: Iowa State University with African universities · length: about 20 hours
 - access: free | free online
+- link: https://pbea.agron.iastate.edu/
 
 ### Introduction
 Free online lessons on breeding methods, genetics and field trials, made for students and breeders in Africa.
@@ -214,6 +216,7 @@ Selecting large and small beans within self-pollinated pure lines changed nothin
 ## The composition of a field of maize
 - id: fy6 · type: read · creator: George Harrison Shull · year: 1908 · length: about 2 hours
 - access: free | free online
+- link: https://zenodo.org/records/1825179
 
 ### Introduction
 Shull showed that inbred maize lines lose vigour but crosses between them regain it, laying the basis for hybrid maize.

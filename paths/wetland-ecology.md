@@ -398,6 +398,7 @@ Long-term counts show that shorebirds which refuel on vanishing tidal flats in E
 ## Global Mangrove Watch
 - id: wb12 · type: course · creator: Aberystwyth University, JAXA and partners · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.wetlands.org/tools/global-mangrove-watch/
 
 ### Introduction
 A free online platform that maps the world's mangroves from satellite radar and shows where they are lost or gained.

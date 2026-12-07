@@ -64,6 +64,7 @@ Calculus begins with intuition. This stage gives you a famous video series, a fr
 ## Essence of Calculus
 - id: cc1 · type: watch · creator: 3Blue1Brown (Grant Sanderson) · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr
 
 ### Introduction
 Animated videos that make derivatives, integrals and the fundamental theorem feel obvious before you learn the rules.
@@ -92,6 +93,7 @@ Animated videos that make derivatives, integrals and the fundamental theorem fee
 ## Calculus Made Easy
 - id: cc2 · type: read · creator: Silvanus P. Thompson (updated by Martin Gardner) · year: 1910 · length: about 10 hours
 - access: free-and-paid | the original is free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/33283/pg33283-images.html
 
 ### Introduction
 A classic, friendly book whose motto is “what one fool can do, another can”, explaining calculus with “little bits”.
@@ -214,6 +216,7 @@ A free textbook. Read the chapters on functions, limits and continuity.
 ## Functions and graphs
 - id: cc6 · type: course · creator: Desmos graphing calculator and Khan Academy · length: about 6 hours
 - access: free | free online
+- link: https://www.desmos.com/calculator
 
 ### Introduction
 Use Desmos to graph and explore functions: linear, quadratic, exponential and trigonometric.
@@ -242,6 +245,7 @@ Use Desmos to graph and explore functions: linear, quadratic, exponential and tr
 ## Limits
 - id: cc7 · type: course · creator: Paul's Online Math Notes (Lamar University) · length: about 8 hours
 - access: free | free online
+- link: https://tutorial.math.lamar.edu/Classes/CalcI/LimitsIntro.aspx
 
 ### Introduction
 Clear free notes and practice problems on limits, one-sided limits, limits at infinity and continuity.
@@ -314,6 +318,7 @@ This stage teaches differentiation: the rules, the chain rule, related rates, an
 ## Differentiation rules
 - id: cc9 · type: course · creator: Khan Academy and Paul's Online Math Notes · length: about 12 hours
 - access: free | free online
+- link: https://www.khanacademy.org/math/ap-calculus-ab/ab-differentiation-1-new
 
 ### Introduction
 The power, product, quotient and chain rules, and derivatives of exponential, logarithmic and trigonometric functions.
@@ -339,6 +344,7 @@ The power, product, quotient and chain rules, and derivatives of exponential, lo
 ## The chain rule
 - id: cc10 · type: watch · creator: 3Blue1Brown *Essence of Calculus* chapter 4 and practice · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr
 
 ### Introduction
 The chain rule differentiates functions inside functions: multiply the outer derivative by the inner derivative.
@@ -395,6 +401,7 @@ Maxima and minima occur where the derivative is zero or undefined; use this to f
 ## Related rates and motion
 - id: cc12 · type: course · creator: MIT OpenCourseWare 18.01 (single variable calculus) · length: about 10 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/
 
 ### Introduction
 If position is s(t), velocity is the derivative s′(t) and acceleration is s″(t). Related rates link changing quantities, like a growing balloon's radius and volume.
@@ -467,6 +474,7 @@ Approximate the area under a curve with rectangles; as they get thinner, the sum
 ## The fundamental theorem of calculus
 - id: cc14 · type: watch · creator: 3Blue1Brown *Essence of Calculus* chapter 8 and Khan Academy · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.youtube.com/watch?v=rfG8ce4nNh0
 
 ### Introduction
 Differentiation and integration are inverse processes: to find an area, find an antiderivative and subtract its values at the ends.
@@ -495,6 +503,7 @@ Differentiation and integration are inverse processes: to find an area, find an 
 ## Techniques of integration
 - id: cc15 · type: course · creator: Paul's Online Math Notes and Calculus Volume 2 (OpenStax) · length: about 15 hours
 - access: free | free online
+- link: https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx
 
 ### Introduction
 Substitution, integration by parts and partial fractions turn hard integrals into easier ones.
@@ -595,6 +604,7 @@ When do infinite sums add up to a finite number? 1 + 1/2 + 1/4 + … converges t
 ## Taylor series
 - id: cc18 · type: watch · creator: 3Blue1Brown *Essence of Calculus* chapter 11 · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr
 
 ### Introduction
 Taylor series approximate functions like sin x and eˣ with polynomials, the idea behind how calculators compute them.
@@ -623,6 +633,7 @@ Taylor series approximate functions like sin x and eˣ with polynomials, the ide
 ## Differential equations
 - id: cc19 · type: course · creator: MIT OCW 18.03 and 3Blue1Brown's differential equations series · length: about 15 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/
 
 ### Introduction
 Equations involving derivatives model change: dy/dt = ky describes exponential growth and decay, from populations to radioactivity.
@@ -695,6 +706,7 @@ The final stage extends calculus: partial derivatives and gradients, multiple in
 ## Multivariable calculus
 - id: cc21 · type: course · creator: Khan Academy and MIT OCW 18.02 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/
 
 ### Introduction
 Partial derivatives, gradients, multiple integrals and vector calculus for functions of several variables.
@@ -751,6 +763,7 @@ Marginal cost and marginal revenue are derivatives; profit is maximised where th
 ## Calculus in machine learning
 - id: cc23 · type: watch · creator: 3Blue1Brown neural networks series (gradient descent and backpropagation) · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.youtube.com/watch?v=IHZwWFHWa-w
 
 ### Introduction
 Machine learning trains models by gradient descent: following the derivative downhill to reduce error. Backpropagation is the chain rule applied many times.

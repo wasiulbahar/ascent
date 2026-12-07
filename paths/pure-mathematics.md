@@ -120,6 +120,7 @@ A classic tour of numbers, geometry, topology and calculus that shows how mathem
 ## Introduction to Mathematical Thinking
 - id: zj3 · type: course · creator: Keith Devlin, Stanford University on Coursera · length: about 30 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/mathematical-thinking
 
 ### Introduction
 A free course that moves learners from school-style calculation to the language of proof, logic and precise definitions.
@@ -186,6 +187,7 @@ This stage covers Euclid's model of proof, an attempt to build all mathematics f
 ## Euclid's Elements
 - id: zj5 · type: read · creator: Euclid, with David Joyce's free online edition · year: c. 300 BCE · length: about 15 hours
 - access: free | free online
+- link: https://mathcs.clarku.edu/~djoyce/java/elements/
 
 ### Introduction
 Thirteen books that build geometry and number theory from definitions and axioms, the model of proof for two thousand years.
@@ -214,6 +216,7 @@ Thirteen books that build geometry and number theory from definitions and axioms
 ## Principia Mathematica
 - id: zj6 · type: read · creator: Alfred North Whitehead and Bertrand Russell · year: 1910 · length: about 6 hours (selections)
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/78050/pg78050-images.html
 
 ### Introduction
 A huge attempt to derive mathematics from pure logic, famous for how long it takes to prove that 1 + 1 = 2.
@@ -370,6 +373,7 @@ A readable tour of Leonhard Euler's work in number theory, series, geometry and 
 ## Ideal theory in rings
 - id: zj11 · type: read · creator: Emmy Noether, with a free English translation · year: 1921 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1401.2577
 
 ### Introduction
 Noether's paper on chains of ideals created the abstract, structural style of algebra used everywhere today.
@@ -442,6 +446,7 @@ This stage covers the Kerala school's infinite series, Cauchy's rigorous calculu
 ## Madhava and the Kerala school
 - id: zj13 · type: read · creator: Free histories and explainers · year: c. 1400 · length: about 3 hours
 - access: free | free online
+- link: https://www.britannica.com/science/Indian-mathematics/The-school-of-Madhava-in-Kerala
 
 ### Introduction
 Madhava of Sangamagrama and his followers in Kerala, India, found infinite series for π, sine and cosine centuries before Europe.
@@ -470,6 +475,7 @@ Madhava of Sangamagrama and his followers in Kerala, India, found infinite serie
 ## Cours d'analyse
 - id: zj14 · type: read · creator: Augustin-Louis Cauchy · year: 1821 · length: about 8 hours
 - access: free-and-paid | a free online edition is available
+- link: https://archive.org/details/coursdanalysedel00cauc
 
 ### Introduction
 Cauchy's textbook for the École Polytechnique rebuilt calculus on careful definitions of limits and continuity.
@@ -498,6 +504,7 @@ Cauchy's textbook for the École Polytechnique rebuilt calculus on careful defin
 ## A Course of Pure Mathematics
 - id: zj15 · type: read · creator: G. H. Hardy · year: 1908 · length: about 40 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/38769/pg38769-images.html
 
 ### Introduction
 The book that brought rigorous analysis to English-language students: real numbers, limits, series and functions.
@@ -570,6 +577,7 @@ This stage covers Poincaré's founding paper on topology, a short classic by Mil
 ## Analysis Situs
 - id: zj17 · type: read · creator: Henri Poincaré, with John Stillwell's free translation · year: 1895 · length: about 6 hours
 - access: free | free online
+- link: https://webhomes.maths.ed.ac.uk/~aar/papers/poincare2009.pdf
 
 ### Introduction
 Poincaré's paper invented the fundamental group and homology, founding algebraic topology.
@@ -654,6 +662,7 @@ A visual tour of curves, surfaces, lattices and topology that aims to build intu
 ## Secrets of the Surface: The Mathematical Vision of Maryam Mirzakhani
 - id: zj20 · type: watch · creator: George Csicsery · year: 2020 · length: about 1 hour
 - access: free-and-paid | free on some services
+- link: https://zalafilms.com/secrets
 
 ### Introduction
 A documentary about the Iranian mathematician who studied curved surfaces and became the first woman to win the Fields Medal.
@@ -698,6 +707,7 @@ The final stage covers Hilbert's problems, a modern reference to the whole subje
 ## Mathematical Problems
 - id: zj21 · type: read · creator: David Hilbert · year: 1900 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/71655/pg71655-images.html
 
 ### Introduction
 Hilbert's Paris lecture set out 23 problems that shaped twentieth-century mathematics; some remain open.

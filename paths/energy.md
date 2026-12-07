@@ -205,6 +205,7 @@ A physicist does the sums on energy use and supply, in kilowatt-hours per person
 ## Energy and power (physics lessons)
 - id: en6 · type: course · creator: Khan Academy and OpenStax College Physics · length: about 8 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/ap-college-physics-1/xf557a762645cccc5:work-energy-and-power
 
 ### Introduction
 Free lessons on energy, work, power and efficiency, and the laws of thermodynamics.

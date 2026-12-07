@@ -498,6 +498,7 @@ A full history of the concentration camp system from 1933 to 1945, from early ca
 ## Shoah
 - id: ho15 · type: watch · creator: Claude Lanzmann · year: 1985 · length: about 9 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/27968-shoah
 
 ### Introduction
 A film of more than nine hours built only from interviews with survivors, witnesses and perpetrators, with no archival footage.
@@ -698,6 +699,7 @@ The final stage covers an archive of survivors' video testimony, the court case 
 ## Fortunoff Video Archive for Holocaust Testimonies
 - id: ho21 · type: watch · creator: Yale University Library · length: about 10 hours
 - access: free | free online with registration
+- link: https://fortunoff.library.yale.edu/
 
 ### Introduction
 Thousands of videotaped testimonies of survivors and witnesses, begun in 1979; choose several and listen to whole interviews.

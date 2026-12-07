@@ -148,6 +148,7 @@ A doctor and anthropologist picks berries and crosses the border with Indigenous
 ## Global Health: Case Studies from a Biosocial Perspective
 - id: mx4 · type: course · creator: Paul Farmer, Arthur Kleinman, Anne Becker and Salmaan Keshavjee (HarvardX) · year: 2014 · length: about 30 hours
 - access: free | free to audit
+- link: https://pll.harvard.edu/course/global-health-case-studies-biosocial-perspective
 
 ### Introduction
 A free online course using cases such as AIDS, tuberculosis and mental illness to show how biology and social forces combine in global health.
@@ -214,6 +215,7 @@ Evans-Pritchard shows that Azande ideas of witchcraft answer why misfortune stri
 ## Medicine, Magic and Religion
 - id: mx6 · type: read · creator: W. H. R. Rivers · year: 1924 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/b29824977
 
 ### Introduction
 A physician-anthropologist argues that healing practices in many societies follow logically from their ideas about what causes disease.
@@ -242,6 +244,7 @@ A physician-anthropologist argues that healing practices in many societies follo
 ## Report on the typhus epidemic in Upper Silesia
 - id: mx7 · type: read · creator: Rudolf Virchow · year: 1848 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1515/9783111683898
 
 ### Introduction
 A young doctor sent to investigate typhus blamed poverty, poor housing and political neglect, and called for democracy, education and freedom.

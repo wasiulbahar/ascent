@@ -120,6 +120,7 @@ A lively history of childbirth, from secret forceps and twilight sleep to sperm 
 ## Call the Midwife
 - id: og3 · type: watch · creator: Heidi Thomas (from Jennifer Worth's memoirs) · year: 2012 · length: about 10 hours for a first series
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/gb/show/call-the-midwife/umc.cmc.6f30byk8irj415q467mjppidr
 
 ### Introduction
 A television drama about midwives and nuns caring for women in a poor district of East London in the 1950s and 1960s.
@@ -214,6 +215,7 @@ A family of barber-surgeons invented obstetric forceps and kept them secret for 
 ## James Young Simpson and chloroform
 - id: og6 · type: read · creator: Free histories and explainers · year: 1847 · length: about 2 hours
 - access: free | free online
+- link: https://wellcomecollection.org/works/s3esnpu9
 
 ### Introduction
 An Edinburgh obstetrician introduced chloroform for pain relief in labour, despite religious and medical objections.

@@ -214,6 +214,7 @@ Pressure increases with depth, and the buoyant force equals the weight of fluid 
 ## Bernoulli's principle, and how not to use it
 - id: fm6 · type: read · creator: NASA Glenn explainers and university notes · year: 1738 · length: about 3 hours
 - access: free | free online
+- link: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton
 
 ### Introduction
 Faster flow has lower pressure along a streamline, but popular explanations of lift often misuse it.
@@ -342,6 +343,7 @@ Viscosity is a fluid's resistance to flow; in slow pipe flow the speed profile i
 ## Reynolds's experiment
 - id: fm10 · type: read · creator: Free histories and explainers · year: 1883 · length: about 2 hours
 - access: free | free online
+- link: https://www.aps.org/apsnews/2020/03/this-month-in-physics-history
 
 ### Introduction
 Dye in a glass pipe showed flow turns turbulent above a critical value of what is now called the Reynolds number.
@@ -370,6 +372,7 @@ Dye in a glass pipe showed flow turns turbulent above a critical value of what i
 ## Prandtl's boundary layer
 - id: fm11 · type: read · creator: Free explainers and histories · year: 1904 · length: about 3 hours
 - access: free | free online
+- link: https://physicstoday.aip.org/features/ludwig-prandtls-boundary-layer
 
 ### Introduction
 A thin layer near surfaces, where viscosity matters, explains skin-friction drag and flow separation.
@@ -442,6 +445,7 @@ This stage covers the Navier–Stokes equations, the energy cascade, the unsolve
 ## The Navier–Stokes equations
 - id: fm13 · type: read · creator: Free university notes and NASA Glenn explainers · year: 1845 · length: about 5 hours
 - access: free | free online
+- link: https://www.grc.nasa.gov/www/BGH/nseqs.html
 
 ### Introduction
 Newton's laws for fluids: equations for velocity and pressure that describe almost all everyday flows.
@@ -526,6 +530,7 @@ Do smooth solutions always exist in three dimensions? Nobody knows, and the answ
 ## Leonardo's turbulence and modern flow imaging
 - id: fm16 · type: read · creator: Royal Collection Trust and research articles · year: c. 1500 · length: about 2 hours
 - access: free | free online
+- link: https://rct.uk/collection/912660/studies-of-water
 
 ### Introduction
 Leonardo's drawings of swirling water anticipated modern ideas about eddies, now studied with lasers and high-speed cameras.
@@ -726,6 +731,7 @@ CFD divides space into cells and solves the flow equations numerically, used to 
 ## OpenFOAM
 - id: fm22 · type: course · creator: OpenFOAM Foundation · length: about 10 hours
 - access: free | free online
+- link: https://doc.cfd.direct/openfoam/user-guide-v14
 
 ### Introduction
 A free, open-source CFD toolbox with tutorials for simulating flows from pipes to airfoils.

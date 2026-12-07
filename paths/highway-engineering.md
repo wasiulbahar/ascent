@@ -92,6 +92,7 @@ The Inca road network crossed deserts, mountains and rainforest with paved steps
 ## Remarks on the Present System of Road Making
 - id: jvo2 · type: read · creator: John Loudon McAdam · year: 1816 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/65022/pg65022-images.html
 
 ### Introduction
 A short book arguing that roads should be built of small, angular broken stone over well-drained native soil, rather than large foundation stones.
@@ -726,6 +727,7 @@ A World Bank study built from road measurements in Brazil, Kenya and other count
 ## Highway Development and Management (HDM-4)
 - id: jvo22 · type: course · creator: PIARC and partners · year: 2000 · length: about 10 hours
 - access: free-and-paid | free documentation online
+- link: https://trlsoftware.com/software/road-asset-management/hdm-4/
 
 ### Introduction
 Software and manuals used in over 100 countries to predict road condition, user costs and the economic returns of maintenance and new roads.

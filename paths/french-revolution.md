@@ -148,6 +148,7 @@ A free website with hundreds of documents, images and songs from the Revolution,
 ## Revolutions (season 3: The French Revolution)
 - id: fe4 · type: listen · creator: Mike Duncan · year: 2014 · length: about 30 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/revolutions/id703889772
 
 ### Introduction
 A popular podcast that narrates the Revolution episode by episode, from the debt crisis to Napoleon.
@@ -186,6 +187,7 @@ This stage covers a classic analysis of the old regime, the pamphlet that named 
 ## The Old Regime and the Revolution
 - id: fe5 · type: read · creator: Alexis de Tocqueville · year: 1856 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/54187/pg54187-images.html
 
 ### Introduction
 Tocqueville argues that the Revolution finished the work of the monarchy by centralising power, and that it came when conditions were improving.
@@ -214,6 +216,7 @@ Tocqueville argues that the Revolution finished the work of the monarchy by cent
 ## What Is the Third Estate?
 - id: fe6 · type: read · creator: Emmanuel-Joseph Sieyès · year: 1789 · length: about 2 hours
 - access: free | free online
+- link: https://library.oapen.org/bitstream/20.500.12657/54649/1/9789004273993.pdf
 
 ### Introduction
 The pamphlet asks what the Third Estate is (everything), what it has been (nothing) and what it wants (to be something).
@@ -314,6 +317,7 @@ This stage covers the declaration of 1789, a woman's reply to it, and the great 
 ## Declaration of the Rights of Man and of the Citizen
 - id: fe9 · type: read · creator: National Constituent Assembly · year: 1789 · length: about 1 hour
 - access: free | free online
+- link: https://avalon.law.yale.edu/18th_century/rightsof.asp
 
 ### Introduction
 Seventeen articles declaring that men are born free and equal in rights, that sovereignty rests with the nation and that law expresses the general will.
@@ -342,6 +346,7 @@ Seventeen articles declaring that men are born free and equal in rights, that so
 ## Declaration of the Rights of Woman and of the Female Citizen
 - id: fe10 · type: read · creator: Olympe de Gouges · year: 1791 · length: about 1 hour
 - access: free | free online
+- link: https://sourcebooks.web.fordham.edu/mod/1791degouge1.asp
 
 ### Introduction
 De Gouges rewrote the 1789 Declaration to include women, arguing that if a woman can mount the scaffold she can mount the speaker's platform.
@@ -370,6 +375,7 @@ De Gouges rewrote the 1789 Declaration to include women, arguing that if a woman
 ## Reflections on the Revolution in France
 - id: fe11 · type: read · creator: Edmund Burke · year: 1790 · length: about 10 hours
 - access: free | free online
+- link: https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france
 
 ### Introduction
 An Irish-born British politician warns that tearing down old institutions in the name of abstract rights will lead to disorder and tyranny.
@@ -398,6 +404,7 @@ An Irish-born British politician warns that tearing down old institutions in the
 ## Rights of Man
 - id: fe12 · type: read · creator: Thomas Paine · year: 1791 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/3742/pg3742-images.html
 
 ### Introduction
 Paine answers Burke, defending the Revolution and arguing that each generation has the right to choose its own government.
@@ -470,6 +477,7 @@ A classic study of the twelve men of the Committee of Public Safety who ran Fran
 ## On the Principles of Political Morality
 - id: fe14 · type: read · creator: Maximilien Robespierre · year: 1794 · length: about 1 hour
 - access: free | free online
+- link: https://sourcebooks.web.fordham.edu/mod/1794robespierre.asp
 
 ### Introduction
 Robespierre argues that a republic in danger needs both virtue and terror, terror being justice that is prompt, severe and inflexible.
@@ -526,6 +534,7 @@ Andress argues the Terror grew out of war, fear and civil conflict, including th
 ## Danton
 - id: fe16 · type: watch · creator: Andrzej Wajda · year: 1983 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/555-danton
 
 ### Introduction
 A Polish director's film about the clash between Danton and Robespierre, made under martial law in Poland and read as a comment on it.
@@ -598,6 +607,7 @@ The story of the Haitian Revolution, in which enslaved people in Saint-Domingue 
 ## Haitian Declaration of Independence
 - id: fe18 · type: read · creator: Jean-Jacques Dessalines and Louis Boisrond-Tonnerre · year: 1804 · length: about 1 hour
 - access: free | free online
+- link: https://encyclopediavirginia.org/primary-documents/the-haitian-declaration-of-independence-january-1-1804/
 
 ### Introduction
 The declaration that founded Haiti as the first state created by formerly enslaved people, vowing never to return to French rule.
@@ -654,6 +664,7 @@ Essays placing the French Revolution in a wave of revolutions from the Americas 
 ## The Civil Code (Napoleonic Code)
 - id: fe20 · type: read · creator: French Consulate under Napoleon Bonaparte · year: 1804 · length: about 3 hours
 - access: free | free online
+- link: https://oll.libertyfund.org/title/bonaparte-the-code-napoleon-or-the-french-civil-code
 
 ### Introduction
 The law code that ended feudal privilege and set equality before the law, but strengthened fathers' and husbands' power over women.

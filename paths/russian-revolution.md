@@ -148,6 +148,7 @@ A novelist tells the story of 1917 month by month, from February to October, as 
 ## October (film)
 - id: rv4 · type: watch · creator: Sergei Eisenstein · year: 1928 · length: about 2 hours
 - access: free | free online
+- link: https://www.openculture.com/sergei-eisensteins-ten-days-that-shook-the-world-1928
 
 ### Introduction
 A silent film made for the tenth anniversary of the revolution, whose staged storming of the Winter Palace became the event's famous image.
@@ -186,6 +187,7 @@ This stage covers the petition carried on Bloody Sunday, the tsar's promise of r
 ## The petition of 9 January 1905
 - id: rv5 · type: read · creator: Georgy Gapon and the Assembly of Russian Factory Workers · year: 1905 · length: about 1 hour
 - access: free | free online
+- link: https://pages.uoregon.edu/kimball/1905ja-Gapon.ptn.htm
 
 ### Introduction
 The petition workers carried to the tsar asking for fair hours, wages and an elected assembly, before troops fired on the march.
@@ -214,6 +216,7 @@ The petition workers carried to the tsar asking for fair hours, wages and an ele
 ## The October Manifesto
 - id: rv6 · type: read · creator: Tsar Nicholas II · year: 1905 · length: about 1 hour
 - access: free | free online
+- link: https://www.marxists.org/history/ussr/events/1905/october-manifesto.htm
 
 ### Introduction
 Under pressure from a general strike, the tsar promised civil liberties and an elected parliament, the Duma.
@@ -242,6 +245,7 @@ Under pressure from a general strike, the tsar promised civil liberties and an e
 ## What Is to Be Done?
 - id: rv7 · type: read · creator: Vladimir Lenin · year: 1902 · length: about 6 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/lenin/works/1901/witbd/index.htm
 
 ### Introduction
 Lenin argues for a tightly organised party of professional revolutionaries to lead the workers.
@@ -314,6 +318,7 @@ This stage covers an American reporter's eyewitness book, Lenin's call for sovie
 ## Ten Days That Shook the World
 - id: rv9 · type: read · creator: John Reed · year: 1919 · length: about 12 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/3076/pg3076-images.html
 
 ### Introduction
 An American socialist journalist's vivid eyewitness account of the October Revolution in Petrograd.
@@ -342,6 +347,7 @@ An American socialist journalist's vivid eyewitness account of the October Revol
 ## The April Theses
 - id: rv10 · type: read · creator: Vladimir Lenin · year: 1917 · length: about 1 hour
 - access: free | free online
+- link: https://www.marxists.org/archive/lenin/works/1917/apr/04.htm
 
 ### Introduction
 On returning from exile, Lenin called for no support for the Provisional Government and all power to the soviets.
@@ -498,6 +504,7 @@ Short, brutal stories based on Babel's time with the Red Cavalry in the 1920 war
 ## The Petropavlovsk Resolution
 - id: rv15 · type: read · creator: Sailors of the Kronstadt naval base · year: 1921 · length: about 1 hour
 - access: free | free online
+- link: https://www.marxists.org/history/ussr/events/kronstadt/1921/resolution.htm
 
 ### Introduction
 Sailors once called the pride of the revolution demanded free elections to the soviets and free speech; the Red Army crushed their revolt.
@@ -526,6 +533,7 @@ Sailors once called the pride of the revolution demanded free elections to the s
 ## The Russian Revolution (Luxemburg)
 - id: rv16 · type: read · creator: Rosa Luxemburg · year: 1918 · length: about 3 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/luxemburg/1918/russian-revolution/index.htm
 
 ### Introduction
 A Polish-German socialist praises the Bolsheviks' daring but warns that without free elections and press, public life will wither.
@@ -570,6 +578,7 @@ This stage covers Kollontai on the family, what happened to Soviet family policy
 ## Communism and the Family
 - id: rv17 · type: read · creator: Alexandra Kollontai · year: 1920 · length: about 1 hour
 - access: free | free online
+- link: https://www.marxists.org/archive/kollonta/1920/communism-family.htm
 
 ### Introduction
 A leading Bolshevik argues that housework and childcare should become public tasks, freeing women and changing the family.
@@ -626,6 +635,7 @@ Goldman shows how radical early Soviet family laws on divorce and marriage were 
 ## Declaration of the Rights of the Peoples of Russia
 - id: rv19 · type: read · creator: Soviet government (Lenin and Stalin) · year: 1917 · length: about 1 hour
 - access: free | free online
+- link: https://www.marxists.org/history/ussr/government/1917/11/02.htm
 
 ### Introduction
 A November 1917 decree promising the peoples of the old empire equality, sovereignty and the right to self-determination, even to secede.

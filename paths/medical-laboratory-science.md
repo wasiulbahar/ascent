@@ -92,6 +92,7 @@ A short guide to what biomedical scientists do, the laboratory disciplines they 
 ## Clinical Chemistry Podcast
 - id: gq2 · type: listen · creator: *Clinical Chemistry* journal, Association for Diagnostics and Laboratory Medicine · length: about 4 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/clinical-chemistry-podcast/id499883130
 
 ### Introduction
 Short interviews with authors of new papers on laboratory tests, from heart markers to genetic testing.
@@ -214,6 +215,7 @@ The standard reference of laboratory medicine, which grew from a 1908 manual of 
 ## Karl Landsteiner and the ABO blood groups
 - id: gq6 · type: read · creator: Nobel Prize materials and free histories · year: 1901 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts/
 
 ### Introduction
 A scientist in Vienna found that mixing blood from different people sometimes caused clumping, revealing blood groups.
@@ -242,6 +244,7 @@ A scientist in Vienna found that mixing blood from different people sometimes ca
 ## Hans Christian Gram and the Gram stain
 - id: gq7 · type: read · creator: Free histories and microbiology explainers · year: 1884 · length: about 1 hour
 - access: free | free online
+- link: https://www.lindahall.org/about/news/scientist-of-the-day/hans-christian-gram/
 
 ### Introduction
 A staining method that divides bacteria into two large groups by their cell walls, still the first step in many tests.

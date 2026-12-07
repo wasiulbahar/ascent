@@ -64,6 +64,7 @@ Begin with a classic plea against censorship, a film about the Pentagon Papers, 
 ## Areopagitica
 - id: mz1 · type: read · creator: John Milton · year: 1644 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/608/pg608-images.html
 
 ### Introduction
 A famous speech in print urging England's Parliament to end the licensing of books before publication.
@@ -92,6 +93,7 @@ A famous speech in print urging England's Parliament to end the licensing of boo
 ## The Post
 - id: mz2 · type: watch · creator: Steven Spielberg · year: 2017 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/the-post/umc.cmc.6pq6bqb6n35z9s455ai1h8wei
 
 ### Introduction
 A drama about the publisher Katharine Graham's decision to print the Pentagon Papers despite the government's efforts to stop it.

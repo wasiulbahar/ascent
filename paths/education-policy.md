@@ -148,6 +148,7 @@ A global commission's report calling for a large increase in education spending 
 ## Universal Declaration of Human Rights, Article 26
 - id: qj4 · type: read · creator: United Nations General Assembly · year: 1948 · length: about 30 minutes
 - access: free | free online
+- link: https://www.un.org/en/information-centre-caribbean/Universal%20Declaration%20of%20Human%20Rights
 
 ### Introduction
 The article declaring that everyone has the right to education, that elementary education shall be free and compulsory, and that parents may choose.

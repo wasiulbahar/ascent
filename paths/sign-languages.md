@@ -92,6 +92,7 @@ The history of Martha's Vineyard, where hereditary deafness was so common that h
 ## Through Deaf Eyes
 - id: sn2 · type: watch · creator: Lawrence Hott and Diane Garey (WETA and PBS) · year: 2007 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/weta/throughdeafeyes/
 
 ### Introduction
 A documentary on two hundred years of Deaf life in the United States, with interviews and short films by Deaf media artists.
@@ -120,6 +121,7 @@ A documentary on two hundred years of Deaf life in the United States, with inter
 ## ASL University (Lifeprint)
 - id: sn3 · type: course · creator: Bill Vicars · length: about 30 hours
 - access: free | free online
+- link: https://www.lifeprint.com/asl101/
 
 ### Introduction
 Free lessons in American Sign Language with videos, vocabulary and grammar notes, taught by a Deaf instructor.
@@ -148,6 +150,7 @@ Free lessons in American Sign Language with videos, vocabulary and grammar notes
 ## Spread the Sign
 - id: sn4 · type: watch · creator: European Sign Language Centre · length: about 3 hours
 - access: free | free online
+- link: https://www.spreadthesign.com/en.gb/search/
 
 ### Introduction
 A free video dictionary showing the same word signed in dozens of national sign languages. Compare signs for ten everyday words.
@@ -570,6 +573,7 @@ This stage covers the congress that banned signing in schools, a history told in
 ## Resolutions of the Milan Congress
 - id: sn17 · type: read · creator: Second International Congress on Education of the Deaf · year: 1880 · length: about 1 hour
 - access: free | free online
+- link: https://deafhistory.eu/index.php/component/zoo/item/milan-1880-the-resolutions
 
 ### Introduction
 Mostly hearing educators voted that speech should replace sign language in deaf schools, a decision that shaped deaf education for a century.

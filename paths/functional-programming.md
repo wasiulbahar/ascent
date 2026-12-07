@@ -148,6 +148,7 @@ A free textbook that teaches a step-by-step design recipe for programs, using te
 ## Functional Programming Principles in Scala
 - id: jii4 · type: course · creator: Martin Odersky, EPFL on Coursera · length: about 40 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/scala-functional-programming
 
 ### Introduction
 A course by the creator of Scala on recursion, higher-order functions, pattern matching and immutable collections.

@@ -186,6 +186,7 @@ This stage covers an early philosophy of adult education, andragogy, adults' sel
 ## The Meaning of Adult Education
 - id: qi5 · type: read · creator: Eduard C. Lindeman · year: 1926 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/meaningofadulted00lind
 
 ### Introduction
 A short classic arguing that adult education should start from life situations, not subjects, and that experience is the adult's living textbook.
@@ -370,6 +371,7 @@ A conversation between Freire and the founder of the Highlander Folk School, whi
 ## Maestra
 - id: qi11 · type: watch · creator: Catherine Murphy · year: 2012 · length: about 35 minutes
 - access: paid | buy, or borrow from a library
+- link: https://wmm.com/film/maestra-and-maestras-voluntarias
 
 ### Introduction
 A short documentary in which women who were young volunteer teachers recall Cuba's 1961 literacy campaign.

@@ -148,6 +148,7 @@ A free review of how parks and other green spaces in cities affect mental health
 ## How to transform apocalypse fatigue into action on global warming
 - id: jj4 · type: watch · creator: Per Espen Stoknes, TED · year: 2017 · length: about 14 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/per_espen_stoknes_how_to_transform_apocalypse_fatigue_into_action_on_global_warming
 
 ### Introduction
 A psychologist and economist explains why doom-laden climate messages backfire and how social, supportive and simple framing can work better.

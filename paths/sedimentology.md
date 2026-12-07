@@ -120,6 +120,7 @@ A free UN report on the huge global use of sand for concrete and land, its damag
 ## Introduction to Fluid Motions, Sediment Transport, and Current-Generated Sedimentary Structures (12.090)
 - id: kco3 · type: course · creator: John Southard, MIT OpenCourseWare · year: 2006 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/12-090-introduction-to-fluid-motions-sediment-transport-and-current-generated-sedimentary-structures-fall-2006/
 
 ### Introduction
 Free MIT notes by a leading flume experimenter on how currents move sediment and build ripples, dunes and other structures.
@@ -314,6 +315,7 @@ This stage covers Gilbert's flume experiments, Hjulström's diagram, Bagnold's p
 ## The Transportation of Débris by Running Water
 - id: kco9 · type: read · creator: Grove Karl Gilbert, US Geological Survey Professional Paper 86 · year: 1914 · length: about 6 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/pp/0086/report.pdf
 
 ### Introduction
 Gilbert measured in a laboratory flume how slope, depth and discharge control how much sediment a stream can carry.

@@ -120,6 +120,7 @@ New York's former transport commissioner tells how she used paint, planters and 
 ## A song of the city
 - id: tj3 · type: watch · creator: Jaime Lerner, TED · year: 2007 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/jaime_lerner_a_song_of_the_city
 
 ### Introduction
 The former mayor of Curitiba in Brazil explains how his city built a fast, cheap bus system that works like a surface subway, and other quick urban fixes.

@@ -64,6 +64,7 @@ Begin with the first scientific breeder, a free database of the world's livestoc
 ## Robert Bakewell and the Dishley sheep
 - id: qti1 · type: read · creator: Free histories and explainers · year: 1760 · length: about 2 hours
 - access: free | free online
+- link: https://www.lindahall.org/about/news/scientist-of-the-day/robert-bakewell
 
 ### Introduction
 An English farmer bred sheep and cattle by mating the best animals with their relatives and hiring out his rams, starting modern livestock breeding.

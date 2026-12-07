@@ -120,6 +120,7 @@ Essays that read strange old texts, like a printing workers' joke about killing 
 ## The Diary of Samuel Pepys
 - id: kh3 · type: read · creator: Samuel Pepys, with a free online edition · year: 1660 · length: about 6 hours for selected entries
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/3331/pg3331-images.html
 
 ### Introduction
 A London official's private diary of the 1660s, recording plague, the Great Fire, plays, food, music and his own failings.
@@ -186,6 +187,7 @@ This stage covers the Renaissance as the birth of the individual, the emotions o
 ## The Civilization of the Renaissance in Italy
 - id: kh5 · type: read · creator: Jacob Burckhardt · year: 1860 · length: about 15 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/2074/pg2074-images.html
 
 ### Introduction
 A founding classic that saw Renaissance Italy as the birth of the modern individual and of the state as a work of art.
@@ -526,6 +528,7 @@ Uses objects in Dutch paintings, like a beaver hat and Chinese porcelain, to sho
 ## The Bayeux Tapestry
 - id: kh16 · type: watch · creator: Bayeux Museum, with a free online zoomable version · year: c. 1070 · length: about 2 hours
 - access: free | free online
+- link: https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/explore-online/
 
 ### Introduction
 A 70-metre embroidered story of the Norman conquest of England, full of details of clothes, food, ships and warfare.
@@ -598,6 +601,7 @@ A free online edition of an Aztec manuscript made for Spanish rulers around 1541
 ## Digital Dunhuang
 - id: kh18 · type: watch · creator: Dunhuang Academy · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.e-dunhuang.com/
 
 ### Introduction
 High-resolution images of Buddhist cave murals at Dunhuang, an oasis on the Silk Road, letting anyone tour the caves online.

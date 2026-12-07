@@ -186,6 +186,7 @@ This stage covers Tocqueville's America, Moore's routes to modern politics, the 
 ## Democracy in America
 - id: bq5 · type: read · creator: Alexis de Tocqueville · year: 1835 · length: about 15 hours (selected chapters)
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/815/pg815-images.html
 
 ### Introduction
 A French visitor's study of American society, praising voluntary associations and warning of the tyranny of the majority.

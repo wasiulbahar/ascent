@@ -92,6 +92,7 @@ A compact overview of the whole field, from supervised learning to neural networ
 ## Machine Learning Crash Course
 - id: ml2 · type: course · creator: Google · year: 2018 · length: about 15 hours
 - access: free | free online
+- link: https://developers.google.com/machine-learning/crash-course
 
 ### Introduction
 A free course with videos, interactive visualisations and exercises on regression, classification, embeddings and responsible AI.
@@ -148,6 +149,7 @@ A scrolling animation shows a decision tree learning to tell homes in New York f
 ## Teachable Machine
 - id: ml4 · type: course · creator: Google · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://teachablemachine.withgoogle.com/
 
 ### Introduction
 Train an image, sound or pose classifier in your browser with your own webcam examples, without code.
@@ -214,6 +216,7 @@ The linear algebra, calculus, probability and optimisation behind machine learni
 ## StatQuest
 - id: ml6 · type: watch · creator: Josh Starmer · length: about 15 hours
 - access: free | free online
+- link: https://www.youtube.com/@statquest
 
 ### Introduction
 Clear, friendly videos on statistics and machine learning methods, from p-values to gradient boosting.
@@ -270,6 +273,7 @@ A classic, readable textbook on regression, classification, resampling, trees, S
 ## Stanford CS229: Machine Learning
 - id: ml8 · type: watch · creator: Andrew Ng and colleagues, Stanford Online · year: 2018 · length: about 30 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU
 
 ### Introduction
 Recorded lectures deriving key algorithms mathematically: linear models, generative models, SVMs, neural networks and reinforcement learning.
@@ -570,6 +574,7 @@ Models are only part of real systems. This stage teaches PyTorch, competitions, 
 ## PyTorch tutorials
 - id: ml17 · type: course · creator: PyTorch Foundation · length: about 15 hours
 - access: free | free online
+- link: https://pytorch.org/tutorials/
 
 ### Introduction
 Official tutorials on tensors, automatic differentiation, building and training models, and saving and loading them.
@@ -598,6 +603,7 @@ Official tutorials on tensors, automatic differentiation, building and training 
 ## Kaggle competitions
 - id: ml18 · type: course · creator: Kaggle · length: about 20 hours
 - access: free | free online
+- link: https://www.kaggle.com/competitions
 
 ### Introduction
 Practise on real datasets, compare with others and read winners' write-ups; beware of leaderboard overfitting.

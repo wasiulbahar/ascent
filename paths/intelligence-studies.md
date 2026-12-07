@@ -120,6 +120,7 @@ A history of intelligence from the Bible and ancient China to the twentieth cent
 ## Citizenfour
 - id: ib3 · type: watch · creator: Laura Poitras · year: 2014 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://praxisfilms.org/films/citizenfour
 
 ### Introduction
 A documentary filmed in a Hong Kong hotel room as Edward Snowden passes documents on mass surveillance to journalists.

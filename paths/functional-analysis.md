@@ -92,6 +92,7 @@ A gentle textbook that needs only linear algebra and calculus, with many example
 ## MIT 18.102 Introduction to Functional Analysis
 - id: kni2 · type: course · creator: Casey Rodriguez, MIT OpenCourseWare · year: 2021 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/
 
 ### Introduction
 Recorded lectures and notes covering normed spaces, Lebesgue integration, Hilbert spaces and compact operators.
@@ -186,6 +187,7 @@ This stage covers Fredholm's integral equations, Hilbert's spectral theory, Fré
 ## On a class of functional equations
 - id: kni5 · type: read · creator: Ivar Fredholm, with free explainers · year: 1903 · length: about 3 hours
 - access: free | free explainers online
+- link: https://projecteuclid.org/journals/acta-mathematica/volume-27/issue-none/Sur-une-classe-d%c3%a9quations-fonctionnelles/10.1007/BF02421317.pdf
 
 ### Introduction
 Fredholm solved integral equations by treating them as limits of linear systems, inspiring Hilbert and the whole subject.
@@ -214,6 +216,7 @@ Fredholm solved integral equations by treating them as limits of linear systems,
 ## Hilbert's work on integral equations
 - id: kni6 · type: read · creator: David Hilbert, with free explainers · year: 1904 · length: about 3 hours
 - access: free | free explainers online
+- link: https://eudml.org/doc/58572
 
 ### Introduction
 In papers from 1904 to 1910, Hilbert developed spectral theory for integral equations and the space now named after him.
@@ -242,6 +245,7 @@ In papers from 1904 to 1910, Hilbert developed spectral theory for integral equa
 ## On some points of functional calculus
 - id: kni7 · type: read · creator: Maurice Fréchet, with free explainers · year: 1906 · length: about 3 hours
 - access: free | free explainers online
+- link: https://zenodo.org/records/1428464
 
 ### Introduction
 Fréchet's thesis studied abstract sets with a notion of distance, laying the foundation for metric spaces.

@@ -186,6 +186,7 @@ This stage covers Steno's principles, Smith's fossil strata, Oppel's fossil zone
 ## Prodromus
 - id: qzu5 · type: read · creator: Nicolas Steno (translated by John Garrett Winter) · year: 1669 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/cu31924012131458
 
 ### Introduction
 Steno's short work sets out that lower layers are older, that layers form flat and continuous, and that fossils are remains of living things.
@@ -214,6 +215,7 @@ Steno's short work sets out that lower layers are older, that layers form flat a
 ## Strata Identified by Organized Fossils
 - id: qzu6 · type: read · creator: William Smith · year: 1816 · length: about 3 hours
 - access: free | free online
+- link: https://www.biodiversitylibrary.org/bibliography/106808
 
 ### Introduction
 Smith showed with fine illustrations that each layer of rock in England holds its own set of fossils, so fossils can match layers between places.
@@ -242,6 +244,7 @@ Smith showed with fine illustrations that each layer of rock in England holds it
 ## Die Juraformation Englands, Frankreichs und des südwestlichen Deutschlands
 - id: qzu7 · type: read · creator: Albert Oppel · year: 1856 · length: about 10 hours
 - access: free | free online (public domain)
+- link: https://www.deutsche-digitale-bibliothek.de/item/AJA3EWDDW4KQ7HA6EMD4D7W7VT4VJETZ
 
 ### Introduction
 Oppel divided Jurassic rocks across three countries into zones defined by ammonite fossils, founding the modern idea of the biozone.
@@ -314,6 +317,7 @@ This stage covers the first radiometric time scale, magnetic reversals, astronom
 ## The Age of the Earth
 - id: qzu9 · type: read · creator: Arthur Holmes · year: 1913 · length: about 5 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/78241/pg78241-images.html
 
 ### Introduction
 Holmes used radioactive decay to date rocks and argued the Earth is far older than physicists of the time believed.

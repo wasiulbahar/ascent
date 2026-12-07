@@ -61,6 +61,7 @@ function parseWork(chunk, stage) {
   const work = {
     id: m.id, title: titleLine.trim(), type: m.type || "read", creator: m.creator || "", year: m.year || "", length: m.length || "",
     edition: m.edition || "", note: m.note || m.why || "", english: m.English || "", access: { key: accKey, note: accNote },
+    link: /^https:\/\/\S+$/.test(m.link || "") ? m.link : "", // a verified direct link (data/links.tsv), https only
     layers: [], quiz: [], stage,
   };
   const extras = [];

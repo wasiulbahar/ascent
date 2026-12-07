@@ -64,6 +64,7 @@ Begin with a film about music and memory, a journalist's tour of music and the b
 ## Alive Inside
 - id: kv1 · type: watch · creator: Michael Rossato-Bennett · year: 2014 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/alive-inside/umc.cmc.645z82hohafoz9fym5ysstadn
 
 ### Introduction
 A documentary following a social worker who gives people with dementia personal music players loaded with songs from their past, and the responses it unlocks.

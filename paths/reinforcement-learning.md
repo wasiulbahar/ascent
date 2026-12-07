@@ -148,6 +148,7 @@ An honest essay on why deep reinforcement learning is hard: it needs huge amount
 ## Animal Intelligence
 - id: jeo4 · type: read · creator: Edward Thorndike · year: 1898 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/69904/pg69904-images.html
 
 ### Introduction
 Hungry cats learned to escape puzzle boxes faster with practice, leading Thorndike to his law of effect.
@@ -270,6 +271,7 @@ The standard reference on Markov decision processes, covering value iteration, p
 ## Reinforcement Learning lecture series
 - id: jeo8 · type: watch · creator: David Silver (UCL and DeepMind) · year: 2015 · length: about 15 hours
 - access: free | free online
+- link: https://www.youtube.com/watch?v=2pWv7GOvuf0
 
 ### Introduction
 Ten free lectures by AlphaGo's lead researcher, from Markov decision processes to games, widely used as a first course.
@@ -526,6 +528,7 @@ A control theorist's view of reinforcement learning as approximate dynamic progr
 ## CS234: Reinforcement Learning
 - id: jeo16 · type: course · creator: Emma Brunskill, Stanford University · length: about 30 hours
 - access: free | free lecture videos online
+- link: https://web.stanford.edu/class/cs234/
 
 ### Introduction
 A free Stanford course covering value methods, policy search, exploration and offline evaluation.

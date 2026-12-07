@@ -148,6 +148,7 @@ Short animated videos from ancient signal fires and the alphabet to the bit, ent
 ## Information Theory, Pattern Recognition and Neural Networks
 - id: iy4 · type: course · creator: David MacKay, University of Cambridge · year: 2012 · length: about 25 hours
 - access: free | free online
+- link: https://videolectures.net/events/course_information_theory_pattern_recognition
 
 ### Introduction
 Recorded lectures linking compression, noisy channels and inference, taught with humour and many puzzles.
@@ -186,6 +187,7 @@ This stage covers an early measure of information, Shannon's experiment on Engli
 ## Transmission of Information
 - id: iy5 · type: read · creator: Ralph Hartley · year: 1928 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/bstj7-3-535
 
 ### Introduction
 Hartley measured information by the logarithm of the number of possible messages, an early step toward Shannon.
@@ -570,6 +572,7 @@ This stage covers Nyquist's limit, Shannon's capacity formula, information in st
 ## Certain Topics in Telegraph Transmission Theory
 - id: iy17 · type: read · creator: Harry Nyquist · year: 1928 · length: about 3 hours
 - access: free | free online
+- link: https://monoskop.org/images/2/2e/Nyquist_Harry_1928_Certain_Topics_in_Telegraph_Transmission_Theory.pdf
 
 ### Introduction
 Nyquist showed how many independent pulses a channel of given bandwidth can carry, a root of the sampling theorem.

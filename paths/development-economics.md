@@ -92,6 +92,7 @@ Two Nobel-winning economists use evidence to discuss migration, trade, growth, i
 ## The Challenges of World Poverty (MIT 14.73)
 - id: df2 · type: course · creator: Abhijit Banerjee and Esther Duflo, MIT OpenCourseWare · year: 2011 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/14-73-the-challenge-of-world-poverty-spring-2011/
 
 ### Introduction
 A free MIT course on hunger, health, schooling, credit and corruption, built around evidence from field studies.
@@ -120,6 +121,7 @@ A free MIT course on hunger, health, schooling, credit and corruption, built aro
 ## Poverty, Inc.
 - id: df3 · type: watch · creator: Michael Matheson Miller · year: 2014 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://povertyinc.org/about
 
 ### Introduction
 A documentary in which entrepreneurs in Haiti, Kenya and elsewhere criticise aid that treats them as charity cases rather than trading partners.

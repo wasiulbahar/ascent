@@ -94,6 +94,7 @@ Argues that modern science was invented between 1572 and 1704, with new words li
 ## Crash Course History of Science
 - id: hs2 · type: watch · creator: Hank Green, Crash Course · year: 2018 · length: about 12 hours
 - access: free | free online
+- link: https://thecrashcourse.com/topic/historyofscience/
 
 ### Introduction
 Episodes tracing science from ancient Egypt and Mesopotamia through China, India and the Islamic world to the modern era.
@@ -150,6 +151,7 @@ Hundreds of thousands of objects online, from early instruments to computers and
 ## Philosophical Transactions archive
 - id: hs4 · type: read · creator: The Royal Society · year: 1665 onwards · length: about 3 hours
 - access: free | free online
+- link: https://royalsocietypublishing.org/loi/rstl
 
 ### Introduction
 The oldest continuously published scientific journal, with free historical papers from Newton, Franklin and many others.
@@ -188,6 +190,7 @@ This stage covers Babylonian mathematics, Chinese science and technology, Indian
 ## Babylonian mathematics and Plimpton 322
 - id: hs5 · type: read · creator: Museum and university explainers · year: c. 1800 BCE · length: about 2 hours
 - access: free | free online
+- link: https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/
 
 ### Introduction
 Babylonian scribes used a base-60 number system, still seen in our minutes and degrees, and recorded advanced calculations on clay.
@@ -272,6 +275,7 @@ Scholars writing in Arabic, such as al-Khwarizmi and Ibn al-Haytham, translated,
 ## Indian mathematics and zero
 - id: hs8 · type: read · creator: University and museum explainers · year: 628 · length: about 2 hours
 - access: free | free online
+- link: https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/
 
 ### Introduction
 Indian mathematicians developed place-value numerals and treated zero as a number, ideas that spread through the Islamic world to Europe.
@@ -316,6 +320,7 @@ This stage covers Copernicus and Vesalius, Newton's Principia, a short classic o
 ## 1543: Copernicus and Vesalius
 - id: hs9 · type: read · creator: Digitised first editions and library exhibitions · year: 1543 · length: about 2 hours
 - access: free | free online
+- link: https://www.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/revolutionsinastronomy/copernicusderevolutionibus
 
 ### Introduction
 In one year, Copernicus put the Sun at the centre of the cosmos and Vesalius published accurate anatomy based on dissection.
@@ -344,6 +349,7 @@ In one year, Copernicus put the Sun at the centre of the cosmos and Vesalius pub
 ## Newton's Principia
 - id: hs10 · type: read · creator: Cambridge Digital Library (Newton's own annotated copy) · year: 1687 · length: about 3 hours
 - access: free | free online
+- link: https://cudl.lib.cam.ac.uk/view/PR-ADV-B-00039-00001
 
 ### Introduction
 Newton's laws of motion and universal gravitation explained both falling apples and planetary orbits.
@@ -472,6 +478,7 @@ Thousands of Darwin's letters show how he gathered evidence from correspondents 
 ## Mendeleev and the periodic table
 - id: hs14 · type: read · creator: Royal Society of Chemistry and museum resources · year: 1869 · length: about 2 hours
 - access: free | free online
+- link: https://www.rsc.org/news-events/features/2019/jan/finding-the-periodic-table
 
 ### Introduction
 Mendeleev arranged elements by properties and left gaps for undiscovered ones, whose properties he predicted correctly.

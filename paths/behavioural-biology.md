@@ -120,6 +120,7 @@ A long-running textbook that asks both how behaviour works in the body and why i
 ## The Expression of the Emotions in Man and Animals
 - id: xr3 · type: read · creator: Charles Darwin · year: 1872 · length: about 10 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/1227/pg1227-images.html
 
 ### Introduction
 Darwin compares faces and postures in people and animals and argues that emotional expressions evolved.
@@ -148,6 +149,7 @@ Darwin compares faces and postures in people and animals and argues that emotion
 ## Moral behavior in animals
 - id: xr4 · type: watch · creator: Frans de Waal, TED · year: 2011 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/frans_de_waal_do_animals_have_morals
 
 ### Introduction
 De Waal shows experiments in which monkeys reject unfair pay and elephants cooperate, suggesting roots of fairness and empathy.

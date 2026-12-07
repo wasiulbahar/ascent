@@ -120,6 +120,7 @@ A lively history of electricity from the telegraph and telephone to radar and co
 ## Franklin's kite and the Leyden jar
 - id: em3 · type: read · creator: Free histories and explainers · year: 1752 · length: about 2 hours
 - access: free | free online
+- link: https://www.fi.edu/en/benjamin-franklin/kite-key-experiment
 
 ### Introduction
 Early experimenters stored charge in Leyden jars, and Franklin argued that lightning is electricity.
@@ -186,6 +187,7 @@ This stage covers Coulomb's law, a classic textbook, a full lecture course and a
 ## Coulomb's torsion balance
 - id: em5 · type: read · creator: Free histories and explainers · year: 1785 · length: about 2 hours
 - access: free | free online
+- link: https://www.aps.org/apsnews/2016/06/coulomb-measures-electric-force
 
 ### Introduction
 A delicate twisting wire measured how the force between charges falls with the square of distance.
@@ -242,6 +244,7 @@ A celebrated textbook that explains magnetism as a consequence of electricity pl
 ## Fundamentals of Physics II (PHYS 201)
 - id: em7 · type: course · creator: Ramamurti Shankar, Open Yale Courses · year: 2010 · length: about 35 hours
 - access: free | free online
+- link: https://oyc.yale.edu/physics/phys-201
 
 ### Introduction
 A recorded lecture course on electrostatics, circuits, magnetism, Maxwell's equations and optics.
@@ -314,6 +317,7 @@ This stage covers the discovery that currents make magnetism, the force between 
 ## Ørsted's compass needle
 - id: em9 · type: read · creator: Free histories and explainers · year: 1820 · length: about 2 hours
 - access: free | free online
+- link: https://aps.org/apsnews/2008/07/1820-oersted-electromagnetism
 
 ### Introduction
 A compass needle swung when placed near a wire carrying current, the first link between electricity and magnetism.
@@ -342,6 +346,7 @@ A compass needle swung when placed near a wire carrying current, the first link 
 ## Ampère and the force between currents
 - id: em10 · type: read · creator: Free histories and explainers · year: 1820 · length: about 2 hours
 - access: free | free online
+- link: https://www.nist.gov/si-redefinition/ampere/ampere-history
 
 ### Introduction
 André-Marie Ampère showed that parallel currents attract and opposite currents repel, founding electrodynamics.
@@ -370,6 +375,7 @@ André-Marie Ampère showed that parallel currents attract and opposite currents
 ## Faraday and electromagnetic induction
 - id: em11 · type: read · creator: Royal Institution and free histories · year: 1831 · length: about 2 hours
 - access: free | free online
+- link: https://www.aps.org/apsnews/2001/08/faraday-electromagnetism
 
 ### Introduction
 A changing magnetic field drives a current in a coil, the principle behind every generator and transformer.
@@ -442,6 +448,7 @@ This stage covers Maxwell's paper, a biography of Maxwell, the four equations in
 ## A Dynamical Theory of the Electromagnetic Field (selections)
 - id: em13 · type: read · creator: James Clerk Maxwell · year: 1865 · length: about 5 hours
 - access: free | free online
+- link: https://archive.org/details/dynamicaltheoryo00maxw
 
 ### Introduction
 Maxwell's paper predicting electromagnetic waves that travel at the speed of light.
@@ -498,6 +505,7 @@ A biography of James Clerk Maxwell, covering electromagnetism, colour photograph
 ## Heaviside and the four equations
 - id: em15 · type: read · creator: Free histories and explainers · year: 1884 · length: about 2 hours
 - access: free | free online
+- link: https://physicstoday.aip.org/features/oliver-heaviside-a-first-rate-oddity
 
 ### Introduction
 Oliver Heaviside rewrote Maxwell's many equations as the four compact vector equations used today.
@@ -570,6 +578,7 @@ This stage covers Einstein's relativity paper, free lecture notes, the standard 
 ## On the Electrodynamics of Moving Bodies
 - id: em17 · type: read · creator: Albert Einstein · year: 1905 · length: about 4 hours
 - access: free | free online
+- link: https://sites.pitt.edu/~jdnorton/teaching/HPS_0410/chapters/origins_pathway/On-the_electrodynamics/index.html
 
 ### Introduction
 The paper that introduced special relativity, starting from a puzzle about magnets and moving conductors.
@@ -698,6 +707,7 @@ The final stage covers the greatest recorded solar storm, space weather forecast
 ## The Carrington Event
 - id: em21 · type: read · creator: Free histories and explainers · year: 1859 · length: about 2 hours
 - access: free | free online
+- link: https://www.nesdis.noaa.gov/about/k-12-education/space-weather/what-was-the-carrington-event
 
 ### Introduction
 A huge solar storm made telegraph lines spark and lit aurorae far from the poles.

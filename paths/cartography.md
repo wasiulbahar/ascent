@@ -148,6 +148,7 @@ Over 150,000 historic maps online, zoomable and free. Explore maps from five con
 ## Why all world maps are wrong
 - id: ct4 · type: watch · creator: Vox and other short explainers on projections · length: about 1 hour
 - access: free | free online
+- link: https://www.youtube.com/watch?v=kIID5FDi2JQ
 
 ### Introduction
 Short videos showing why flattening a sphere always distorts, and how the Mercator projection enlarges places far from the equator.
@@ -654,6 +655,7 @@ Data maps revealing hidden patterns: migration, inequality, pollution and histor
 ## Make a thematic map
 - id: ct20 · type: course · creator: Datawrapper (free) and QGIS tutorials · length: about 8 hours
 - access: free | free online
+- link: https://www.datawrapper.de/docs/category/getting-started
 
 ### Introduction
 Make your own thematic map from open data, choosing classification, colours and projection carefully.
@@ -698,6 +700,7 @@ The final stage studies digital mapping: GIS, satellite imagery, OpenStreetMap a
 ## Introduction to GIS with QGIS
 - id: ct21 · type: course · creator: QGIS training manual and free university courses · length: about 20 hours
 - access: free | free online
+- link: https://docs.qgis.org/latest/en/docs/training_manual/
 
 ### Introduction
 Geographic information systems store, analyse and map spatial data in layers; QGIS is free and open source.
@@ -754,6 +757,7 @@ Landsat has imaged Earth since 1972; free satellite data now track deforestation
 ## OpenStreetMap and humanitarian mapping
 - id: ct23 · type: course · creator: OpenStreetMap, the Humanitarian OpenStreetMap Team (HOT) and Missing Maps · year: 2004 onwards · length: about 6 hours
 - access: free | free online
+- link: https://missingmaps.org/
 
 ### Introduction
 Volunteers map roads and buildings from satellite images to help disaster responders, as after the 2010 Haiti earthquake. You can join.

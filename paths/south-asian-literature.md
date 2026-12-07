@@ -64,6 +64,7 @@ Begin with Tagore's prize-winning songs, a schoolboy in an imagined small town, 
 ## Gitanjali
 - id: oy1 · type: read · creator: Rabindranath Tagore · year: 1912 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/7164/pg7164-images.html
 
 ### Introduction
 Short prose poems of devotion and longing, translated by Tagore himself from Bengali, with an introduction by W. B. Yeats.
@@ -120,6 +121,7 @@ A gentle comic novel about a schoolboy, Swaminathan, and his friends in Malgudi,
 ## Sultana's dream
 - id: oy3 · type: read · creator: Rokeya Sakhawat Hossain · year: 1905 · length: about 1 hour
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Sultana%27s_Dream
 
 ### Introduction
 A short feminist utopia in which women run Ladyland with science and solar power while the men stay at home in seclusion.
@@ -186,6 +188,7 @@ Read songs of the first Buddhist nuns, Kalidasa's poem of a cloud carrying a mes
 ## Psalms of the sisters (Therigatha)
 - id: oy5 · type: read · creator: the first Buddhist nuns, translated by C. A. F. Rhys Davids · year: 1909 · length: about 3 hours
 - access: free | free online
+- link: https://sacred-texts.com/bud/pos/index.htm
 
 ### Introduction
 Verses attributed to early Buddhist nuns, telling of the lives they left behind and the freedom they found.
@@ -214,6 +217,7 @@ Verses attributed to early Buddhist nuns, telling of the lives they left behind 
 ## The cloud messenger (Meghaduta)
 - id: oy6 · type: read · creator: Kalidasa, translated by H. H. Wilson and others · year: c. 400 · length: about 2 hours
 - access: free | free online in older translations
+- link: https://wellcomecollection.org/works/zu6mt2vw
 
 ### Introduction
 An exiled spirit asks a passing monsoon cloud to carry a message of love to his wife in the Himalayas, describing the land it will cross.
@@ -270,6 +274,7 @@ A Tamil epic in which Kannagi's husband is wrongly executed for stealing a queen
 ## The Indian song of songs (Gita Govinda)
 - id: oy8 · type: read · creator: Jayadeva, translated by Edwin Arnold · year: c. 1170 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/25965/pg25965-images.html
 
 ### Introduction
 Sanskrit songs of the love, separation and reunion of the god Krishna and the cowherd Radha, still sung and danced today.
@@ -314,6 +319,7 @@ Read the Hindi Ramayana of Tulsidas, the songs of the Kashmiri mystic Lalla, War
 ## The Ramayana of Tulsidas (Ramcharitmanas)
 - id: oy9 · type: read · creator: Tulsidas, translated by F. S. Growse · year: 1574 · length: about 20 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/000469361
 
 ### Introduction
 A devotional retelling of the Ramayana in Awadhi, a form of Hindi, still recited across North India.
@@ -442,6 +448,7 @@ Read a Bengali novel of rebel monks, the first great Malayalam novel, poems in E
 ## The abbey of bliss (Anandamath)
 - id: oy13 · type: read · creator: Bankim Chandra Chatterjee, translated by Nares Chandra Sen-Gupta · year: 1882 · length: about 5 hours
 - access: free | free online
+- link: https://archive.org/details/AnadamathTheAbbeyOfBlissChatterjee02
 
 ### Introduction
 A Bengali novel of monks who rebel during a famine; its song "Vande Mataram" became a hymn of Indian nationalism.
@@ -498,6 +505,7 @@ One of the first novels in Malayalam, about an educated young woman who chooses 
 ## The golden threshold
 - id: oy15 · type: read · creator: Sarojini Naidu · year: 1905 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/680/pg680-images.html
 
 ### Introduction
 Musical lyric poems in English about Indian life, festivals and street sellers, by a poet who became a leader of the independence movement.

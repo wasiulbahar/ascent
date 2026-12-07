@@ -92,6 +92,7 @@ A biochemist argues that energy, and the way cells make it across membranes, exp
 ## The Inner Life of the Cell and molecular animations
 - id: bc2 · type: watch · creator: Harvard BioVisions; Drew Berry (WEHI.tv) · year: 2006 onwards · length: about 2 hours
 - access: free | free online
+- link: https://www.wehi.edu.au/wehitv
 
 ### Introduction
 Animations showing molecular machines at work: motor proteins walking, DNA being copied and proteins being built.
@@ -120,6 +121,7 @@ Animations showing molecular machines at work: motor proteins walking, DNA being
 ## Biochemistry (free textbook)
 - id: bc3 · type: read · creator: Kevin Ahern, Indira Rajagopal and Taralyn Tan, *Biochemistry Free For All* (LibreTexts) · year: 2018 · length: used throughout this path
 - access: free | free online
+- link: https://bio.libretexts.org/Bookshelves/Biochemistry/Book:_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)
 
 ### Introduction
 A complete free biochemistry textbook with videos and mnemonics.
@@ -148,6 +150,7 @@ A complete free biochemistry textbook with videos and mnemonics.
 ## Molecular viewers
 - id: bc4 · type: course · creator: RCSB Protein Data Bank (PDB-101, Molecule of the Month) and Mol* · length: about 3 hours
 - access: free | free online
+- link: https://pdb101.rcsb.org/motm/motm-by-date
 
 ### Introduction
 Explore 3D structures of real proteins and DNA; the Molecule of the Month series explains one each month.
@@ -186,6 +189,7 @@ This stage revises the chemistry behind life: water and pH, bonds and energy, ca
 ## Water, pH and buffers
 - id: bc5 · type: course · creator: Khan Academy and *Biochemistry Free For All* chapter 1 · length: about 5 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/biology/water-acids-and-bases
 
 ### Introduction
 Water's polarity and hydrogen bonds shape all biochemistry; buffers keep blood pH near 7.4.
@@ -267,6 +271,7 @@ Twenty common amino acids build proteins; nucleotides build DNA and RNA, and ATP
 ## Bonds and energy in biology
 - id: bc8 · type: course · creator: Khan Academy (thermodynamics in biology) · length: about 4 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/biology/energy-and-enzymes
 
 ### Introduction
 Free energy determines whether reactions happen; cells couple energy-releasing reactions, like ATP hydrolysis, to drive others.
@@ -339,6 +344,7 @@ Proteins have four levels of structure: the amino-acid sequence, local folds (he
 ## Enzymes
 - id: bc10 · type: course · creator: Khan Academy enzymes and *Biochemistry Free For All* · length: about 6 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/biology/energy-and-enzymes/introduction-to-enzymes/a/hs-enzymes-review
 
 ### Introduction
 Enzymes are catalysts that lower activation energy; their active sites bind substrates with great specificity.
@@ -439,6 +445,7 @@ This stage studies metabolism: glycolysis, the citric acid cycle, oxidative phos
 ## Glycolysis
 - id: bc13 · type: course · creator: Khan Academy and *Biochemistry Free For All* · length: about 5 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/biology/cellular-respiration-and-fermentation/glycolysis/v/glycolysis
 
 ### Introduction
 Glycolysis splits glucose into two pyruvate molecules in the cytoplasm, making a little ATP, with or without oxygen.
@@ -651,6 +658,7 @@ Cells switch genes on and off with transcription factors and epigenetic marks; t
 ## PCR and lab techniques
 - id: bc20 · type: course · creator: Khan Academy biotechnology and lab technique videos (e.g. LabXchange) · length: about 5 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/ap-biology/gene-expression-and-regulation/biotechnology/a/polymerase-chain-reaction-pcr
 
 ### Introduction
 PCR copies DNA millions of times; gel electrophoresis separates molecules by size; these techniques underpin COVID tests and forensics.

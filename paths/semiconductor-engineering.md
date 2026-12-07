@@ -92,6 +92,7 @@ The story of Jack Kilby and Robert Noyce, who each invented the integrated circu
 ## Asianometry
 - id: hl2 · type: watch · creator: Jon Y (YouTube) · length: about 10 hours
 - access: free | free online
+- link: https://www.youtube.com/c/Asianometry/videos
 
 ### Introduction
 A free video channel explaining the history and business of the semiconductor industry, especially in Taiwan, Japan, South Korea and China.
@@ -148,6 +149,7 @@ The Nobel lecture of one of the transistor's inventors, explaining electrons and
 ## Look inside real chips with Ken Shirriff
 - id: hl4 · type: course · creator: Ken Shirriff (righto.com) · length: about 5 hours
 - access: free | free online
+- link: https://www.righto.com/
 
 ### Introduction
 A free blog that reverse-engineers chips from microscope photos of the silicon die, showing transistors, wires and logic gates you can see.
@@ -214,6 +216,7 @@ A clear, widely used textbook on carriers, doping, drift and diffusion, p–n ju
 ## Microelectronic Devices and Circuits (6.012)
 - id: hl6 · type: course · creator: MIT OpenCourseWare · length: about 40 hours
 - access: free | free to study online
+- link: https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/
 
 ### Introduction
 Free MIT lectures and problem sets on semiconductor physics, diodes, MOSFETs and the circuits built from them.
@@ -470,6 +473,7 @@ A standard textbook on the process steps of chip making: crystal growth, oxidati
 ## Micro/Nano Processing Technology (6.152J)
 - id: hl14 · type: course · creator: MIT OpenCourseWare · length: about 30 hours
 - access: free | free to study online
+- link: https://ocw.mit.edu/courses/6-152j-micro-nano-processing-technology-fall-2005
 
 ### Introduction
 Free MIT lecture notes and labs on cleanroom fabrication: oxidation, photolithography, etching, thin films and device testing.
@@ -598,6 +602,7 @@ The book that let thousands of students design chips, with simple design rules t
 ## Tiny Tapeout
 - id: hl18 · type: course · creator: Matt Venn and the Tiny Tapeout community · length: about 15 hours
 - access: free-and-paid | the lessons and tools are free; making a chip is paid
+- link: https://tinytapeout.com/
 
 ### Introduction
 A project that lets beginners design a small digital circuit with free tools and have it made on a shared real chip.

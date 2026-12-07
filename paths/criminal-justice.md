@@ -64,6 +64,7 @@ Begin with a documentary on mass incarceration, a short introduction, the foundi
 ## 13th
 - id: dw1 · type: watch · creator: Ava DuVernay · year: 2016 · length: about 1.7 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80091741
 
 ### Introduction
 A documentary tracing mass incarceration in the United States back to a loophole in the amendment that abolished slavery.
@@ -120,6 +121,7 @@ A clear guide to how criminal justice systems work, from policing and prosecutio
 ## Peel's principles of policing
 - id: dw3 · type: read · creator: Attributed to Sir Robert Peel and the first Metropolitan Police commissioners, with free histories · year: 1829 · length: about 1 hour
 - access: free | free online
+- link: https://www.gov.uk/government/publications/policing-by-consent/definition-of-policing-by-consent
 
 ### Introduction
 Nine principles of policing by consent, including that the police depend on public approval and that the public are the police.
@@ -148,6 +150,7 @@ Nine principles of policing by consent, including that the police depend on publ
 ## Ear Hustle
 - id: dw4 · type: listen · creator: Earlonne Woods and Nigel Poor, with Radiotopia · year: 2017 · length: ongoing
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/ear-hustle/id1240841298
 
 ### Introduction
 A podcast made inside San Quentin prison, telling the daily stories of incarcerated people and life after release.

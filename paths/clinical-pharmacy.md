@@ -186,6 +186,7 @@ This stage covers careful dosing of foxglove, the project that put pharmacists o
 ## An Account of the Foxglove and Some of Its Medical Uses
 - id: qai5 · type: read · creator: William Withering · year: 1785 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/24886/pg24886-images.html
 
 ### Introduction
 A doctor recorded 163 cases treated with foxglove, showing how to raise the dose slowly and stop at signs of poisoning.

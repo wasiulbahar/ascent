@@ -120,6 +120,7 @@ An anonymous criminal barrister describes how the courts work in practice, and h
 ## *R v Dudley and Stephens*
 - id: cm3 · type: read · creator: Free case reports and explainers · year: 1884 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/ew/cases/EWHC/QB/1884/2.html
 
 ### Introduction
 Shipwrecked sailors killed and ate a cabin boy to survive; the court held necessity is no defence to murder.
@@ -148,6 +149,7 @@ Shipwrecked sailors killed and ate a cabin boy to survive; the court held necess
 ## The Code of Hammurabi
 - id: cm4 · type: read · creator: Free translations and museum explainers · year: c. 1754 BCE · length: about 2 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/ancient/hamcode.asp
 
 ### Introduction
 One of the oldest written law codes, setting penalties that varied with the social rank of victim and offender.
@@ -342,6 +344,7 @@ Killings are graded by fault: intention for murder, and lesser fault or partial 
 ## The M'Naghten Rules
 - id: cm10 · type: read · creator: Free histories and explainers · year: 1843 · length: about 2 hours
 - access: free | free online
+- link: https://lawlibrarycollections.umn.edu/classic-cases-criminal-mnaghten-rule
 
 ### Introduction
 A defendant is not guilty by reason of insanity if a mental disease stopped them knowing what they did or that it was wrong.

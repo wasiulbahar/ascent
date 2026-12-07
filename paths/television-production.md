@@ -242,6 +242,7 @@ A sitcom filmed with three film cameras in front of a live audience, which made 
 ## Doctor Who: An Unearthly Child
 - id: ti7 · type: watch · creator: BBC (produced by Verity Lambert, directed by Waris Hussein) · year: 1963 · length: about 25 minutes
 - access: paid | buy, or borrow from a library
+- link: https://www.doctorwho.tv/stories/an-unearthly-child
 
 ### Introduction
 The first episode of the long-running science fiction series, recorded almost as live in a small studio with very few cuts.
@@ -342,6 +343,7 @@ Showrunners explain how they create a series and run its writers' room, budget a
 ## The Wire
 - id: ti10 · type: watch · creator: David Simon · year: 2002 · length: about 6 hours for selected episodes
 - access: paid | buy, or borrow from a library
+- link: https://www.hbo.com/the-wire
 
 ### Introduction
 A drama about drugs, police, unions, schools and newspapers in Baltimore, each season widening the view of one city's institutions.
@@ -398,6 +400,7 @@ A clever, plain-looking assistant at a fashion company becomes its leader. This 
 ## Squid Game
 - id: ti12 · type: watch · creator: Hwang Dong-hyuk · year: 2021 · length: about 4 hours for selected episodes
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/squidgame
 
 ### Introduction
 Players in debt compete in deadly children's games for a huge prize. The Korean series, years in development, became one of the most-watched streaming series.

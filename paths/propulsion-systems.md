@@ -148,6 +148,7 @@ A young German physicist designed a jet engine on his own, and in 1939 it powere
 ## Jet Aircraft Propulsion
 - id: tw4 · type: course · creator: Bhaskar Roy, IIT Bombay (NPTEL) · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/101101002
 
 ### Introduction
 A free video lecture course from India covering jet engine cycles, components and performance from the basics.
@@ -242,6 +243,7 @@ A short, practical guide to the aerodynamic and thermodynamic design of jet engi
 ## Introduction to Propulsion Systems (16.50)
 - id: tw7 · type: course · creator: MIT OpenCourseWare · year: 2012 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/
 
 ### Introduction
 Free lecture notes and problems covering jet engines, their parts and their performance, with an introduction to rockets.
@@ -270,6 +272,7 @@ Free lecture notes and problems covering jet engines, their parts and their perf
 ## Rankine and Froude's actuator disc theory
 - id: tw8 · type: read · creator: Free university notes and explainers · year: 1865 · length: about 2 hours
 - access: free | free online
+- link: https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/cvanalysis/node50.html
 
 ### Introduction
 A simple model treats a propeller as a thin disc that speeds up the air, showing why bigger, slower propellers and fans waste less energy.
@@ -598,6 +601,7 @@ A standard reference on ship propellers, including cavitation, noise, vibration 
 ## Charlie Taylor and the Wright Flyer engine
 - id: tw18 · type: read · creator: Free histories and museum explainers · year: 1903 · length: about 2 hours
 - access: free | free online
+- link: https://www.wright-brothers.org/Information_Desk/Just_the_Facts/Engines_&_Props/1903_Engine.htm
 
 ### Introduction
 The Wrights' mechanic built a light aluminium petrol engine in weeks when no maker could supply one light enough.

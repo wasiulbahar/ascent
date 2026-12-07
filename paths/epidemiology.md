@@ -185,6 +185,7 @@ This stage teaches the measures of epidemiology: a free CDC course, a classic sh
 ## Principles of Epidemiology in Public Health Practice
 - id: ep5 · type: course · creator: US Centers for Disease Control and Prevention · length: about 20 hours
 - access: free | free online
+- link: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html
 
 ### Introduction
 A free self-study course on rates, measures of risk, displaying data, surveillance and investigating outbreaks.
@@ -569,6 +570,7 @@ This stage studies infectious disease: transmission models, outbreak investigati
 ## Infectious Disease Modelling
 - id: ep17 · type: course · creator: Imperial College London on Coursera · length: about 25 hours
 - access: free | free to audit
+- link: https://www.coursera.org/specializations/infectious-disease-modelling
 
 ### Introduction
 Build SIR models in R, estimate R0, and explore how vaccination and other interventions change transmission.

@@ -92,6 +92,7 @@ A Japanese farmer describes growing rice and barley without ploughing or chemica
 ## Farmers of Forty Centuries
 - id: bd2 · type: read · creator: F. H. King · year: 1911 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/5350/pg5350-images.html
 
 ### Introduction
 An American soil scientist travels through China, Korea and Japan and describes farms that had kept soils fertile for thousands of years by recycling.
@@ -120,6 +121,7 @@ An American soil scientist travels through China, Korea and Japan and describes 
 ## The Biggest Little Farm
 - id: bd3 · type: watch · creator: John Chester · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/au/movie/the-biggest-little-farm/umc.cmc.6bg19twjgke2kqqmhxe48ytj6
 
 ### Introduction
 A documentary following a couple who turn worn-out land into a diverse farm, and the pests and predators they learn to balance.
@@ -242,6 +244,7 @@ A British botanist who worked in India argues for returning organic matter to th
 ## Basil Bensin and the first use of “agroecology”
 - id: bd7 · type: read · creator: Free histories and review articles · year: 1928 · length: about 1 hour
 - access: free | free online
+- link: https://dx.doi.org/10.1051/AGRO/2009004
 
 ### Introduction
 A Russian agronomist first used the word, and later scientists slowly built it into a field linking ecology and agriculture.

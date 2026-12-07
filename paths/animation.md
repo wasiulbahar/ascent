@@ -92,6 +92,7 @@ Two Disney animators set out the twelve principles of animation, from squash and
 ## Pencil2D
 - id: an2 · type: course · creator: Pencil2D project · length: about 4 hours
 - access: free | free online
+- link: https://www.pencil2d.org/
 
 ### Introduction
 A free, open-source program for hand-drawn 2D animation, simple enough to start in minutes.
@@ -148,6 +149,7 @@ A short animated video demonstrating each principle with a simple character.
 ## Blender
 - id: an4 · type: course · creator: Blender Foundation · length: about 8 hours
 - access: free | free online
+- link: https://studio.blender.org/training/
 
 ### Introduction
 Free, open-source 3D software for modelling, animation, rendering and even 2D animation with Grease Pencil.
@@ -270,6 +272,7 @@ How the number of drawings and their spacing make movement feel heavy, light, fa
 ## Pixar in a Box: storytelling and storyboarding
 - id: an8 · type: course · creator: Pixar and Khan Academy · length: about 4 hours
 - access: free | free online
+- link: https://www.khanacademy.org/computing/pixar
 
 ### Introduction
 Lessons on storyboarding and story structure from Pixar artists, with exercises.
@@ -442,6 +445,7 @@ This stage covers open movies made with free software, the first computer-animat
 ## Blender Studio open movies
 - id: an13 · type: watch · creator: Blender Foundation · year: 2008 onwards · length: about 2 hours
 - access: free | free online
+- link: https://studio.blender.org/films/
 
 ### Introduction
 Short films such as *Big Buck Bunny* and *Sintel*, made with Blender and shared with their production files.
@@ -498,6 +502,7 @@ The first fully computer-animated feature, made after years of research into ren
 ## Rigging and character animation in Blender
 - id: an15 · type: watch · creator: Blender Studio and free tutorials · length: about 8 hours
 - access: free | free online
+- link: https://studio.blender.org/training/
 
 ### Introduction
 A rig is a digital skeleton with controls; animators pose it on keyframes and refine motion with graph editors.
@@ -726,6 +731,7 @@ Studios worldwide collaborate on productions; animation jobs include story, layo
 ## Synfig
 - id: an22 · type: course · creator: Synfig project · length: about 6 hours
 - access: free | free online
+- link: https://www.synfig.org/
 
 ### Introduction
 A free vector animation tool for motion graphics and cut-out style animation with bones.

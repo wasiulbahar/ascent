@@ -92,6 +92,7 @@ A lively question-and-answer guide to recessions, unemployment, inflation and wh
 ## Principles of Macroeconomics
 - id: mac2 · type: course · creator: Marginal Revolution University · length: about 15 hours
 - access: free | free online
+- link: https://learn.mru.org/courses/principles-of-macroeconomics
 
 ### Introduction
 Short videos on growth, inflation, money, business cycles and policy, with practice questions.
@@ -214,6 +215,7 @@ How GDP was invented, what it measures well, and what it misses, such as unpaid 
 ## The Solow growth model
 - id: mac6 · type: watch · creator: Marginal Revolution University and Solow's 1956 paper · year: 1956 · length: about 4 hours
 - access: free | free online
+- link: https://learn.mru.org/lessons/solow-model-economic-growth
 
 ### Introduction
 More capital raises output, but with diminishing returns; in the long run, growth in living standards comes from technology.

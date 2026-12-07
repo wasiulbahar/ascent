@@ -148,6 +148,7 @@ The engineers' society's free education site explaining how oil and gas form, ho
 ## Explore real fields with the Norwegian FactPages
 - id: gw4 · type: course · creator: Norwegian Offshore Directorate · length: about 3 hours
 - access: free | free online
+- link: https://factpages.sodir.no/
 
 ### Introduction
 Open official data on every Norwegian oil and gas field: discovery year, reserves, production history and wells. Pick a field and chart its rise and decline.

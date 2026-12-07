@@ -87,6 +87,7 @@ A nurse's memoir of twenty years of care, from newborns to the dying, showing th
 ## Notes on Nursing
 - id: nr2 · type: read · creator: Florence Nightingale · year: 1859 · length: about 3 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/12439/pg12439-images.html
 
 ### Introduction
 The founding text of modern nursing, written for everyone caring for the sick at home: fresh air, light, warmth, cleanliness, quiet, good food and careful observation.
@@ -112,6 +113,7 @@ The founding text of modern nursing, written for everyone caring for the sick at
 ## Wonderful Adventures of Mrs Seacole in Many Lands
 - id: nr3 · type: read · creator: Mary Seacole · year: 1857 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/23031/pg23031-images.html
 
 ### Introduction
 The memoir of a Jamaican nurse and businesswoman who, refused by the official nursing service, travelled to the Crimean War at her own expense and set up the “British Hotel” to care for soldiers.

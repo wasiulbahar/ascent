@@ -92,6 +92,7 @@ A guided tour of ten schools of strategic thinking, from planning and positionin
 ## Foundations of Business Strategy
 - id: sg2 · type: course · creator: University of Virginia Darden School on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/uva-darden-foundations-business-strategy
 
 ### Introduction
 A free introductory course on analysing industries and firms and developing a strategy, taught through cases.
@@ -148,6 +149,7 @@ A free open textbook covering the strategy process, competitive analysis, busine
 ## Acquired
 - id: sg4 · type: listen · creator: Ben Gilbert and David Rosenthal · year: 2015 · length: about 40 hours
 - access: free | free online
+- link: https://www.acquired.fm/
 
 ### Introduction
 A podcast telling the long histories and strategies of companies from Nintendo and TSMC to LVMH and Costco.

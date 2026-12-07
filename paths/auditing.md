@@ -148,6 +148,7 @@ A history of Deloitte, PwC, EY and KPMG, from Victorian bookkeepers to global gi
 ## Auditing I: Conceptual Foundations of Auditing
 - id: dn4 · type: course · creator: University of Illinois on Coursera · length: about 15 hours
 - access: free-and-paid | free to audit; certificates are paid
+- link: https://www.coursera.org/learn/auditing-part1-conceptual-foundations
 
 ### Introduction
 An introductory course on why audits exist, the audit process, professional judgement, risk and the auditor's report.

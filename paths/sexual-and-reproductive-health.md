@@ -270,6 +270,7 @@ A legal scholar shows how Black women's reproductive choices were controlled, fr
 ## The first birth control clinics
 - id: gn8 · type: read · creator: Free histories and museum collections · year: 1916 · length: about 2 hours
 - access: free | free online
+- link: https://sanger.hosting.nyu.edu/aboutms/organization_brownsville_clinic/
 
 ### Introduction
 Margaret Sanger in New York and Marie Stopes in London opened early clinics; both campaigners also held eugenic views now widely rejected.

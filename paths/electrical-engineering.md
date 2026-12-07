@@ -91,6 +91,7 @@ The story of Edison, Tesla and Westinghouse and the “war of the currents” be
 ## How electricity works
 - id: ee2 · type: watch · creator: The Engineering Mindset · length: about 4 hours
 - access: free | free online
+- link: https://theengineeringmindset.com/tag/how-electricity-works
 
 ### Introduction
 Animated videos on voltage, current, resistance, AC and DC, three-phase power, transformers and motors.
@@ -213,6 +214,7 @@ A free textbook linking circuits to signals and information: Kirchhoff's laws, i
 ## MIT 8.02 Electricity and Magnetism
 - id: ee6 · type: watch · creator: Walter Lewin, MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2007/
 
 ### Introduction
 Famous lectures with dramatic demonstrations, building up to Faraday's law and Maxwell's equations.
@@ -369,6 +371,7 @@ A standard textbook on DC machines, induction motors and synchronous generators,
 ## Introduction to Power Electronics
 - id: ee11 · type: course · creator: Robert Erickson, University of Colorado Boulder on Coursera · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/power-electronics
 
 ### Introduction
 How switching converters change voltage efficiently, used in phone chargers, solar inverters and electric vehicles.
@@ -441,6 +444,7 @@ The grid is one of the largest machines ever built. This stage explains how it w
 ## How the grid works
 - id: ee13 · type: watch · creator: Grady Hillhouse, Practical Engineering · length: about 4 hours
 - access: free | free online
+- link: https://practical.engineering/blog/2019/6/24/how-does-the-power-grid-work
 
 ### Introduction
 Videos on generation, transmission, substations and distribution, and why supply and demand must balance every second.
@@ -569,6 +573,7 @@ This stage teaches signals and systems, feedback and PID control, a free control
 ## MIT 6.003 Signals and Systems
 - id: ee17 · type: watch · creator: Alan V. Oppenheim, MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/
 
 ### Introduction
 Classic lectures on convolution, Fourier analysis, Laplace and z-transforms, and filtering.
@@ -597,6 +602,7 @@ Classic lectures on convolution, Fourier analysis, Laplace and z-transforms, and
 ## Control systems lectures
 - id: ee18 · type: watch · creator: Brian Douglas, MATLAB Tech Talks · length: about 8 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PLn8PRpmsu08pFBqgd_6Bi7msgkWFKL33b
 
 ### Introduction
 Clear videos on feedback, PID controllers, stability and state-space control.

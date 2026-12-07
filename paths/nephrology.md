@@ -148,6 +148,7 @@ A yearly global campaign with free materials on kidney health, prevention and fa
 ## Freely Filtered
 - id: qwe4 · type: listen · creator: NephJC (Joel Topf, Swapnil Hiremath and colleagues) · year: 2019 · length: about 5 hours
 - access: free | free online
+- link: https://www.nephjc.com/freelyfiltered
 
 ### Introduction
 A podcast from an online nephrology journal club, discussing new kidney trials and how to read them.
@@ -186,6 +187,7 @@ This stage covers the first link between kidneys and disease, the anatomy of the
 ## Reports of Medical Cases
 - id: qwe5 · type: read · creator: Richard Bright · year: 1827 · length: about 4 hours
 - access: free | free online
+- link: https://digital.library.emory.edu/purl/24947d7zxf-cor
 
 ### Introduction
 A London physician linked swelling and protein in the urine to diseased kidneys found after death.
@@ -214,6 +216,7 @@ A London physician linked swelling and protein in the urine to diseased kidneys 
 ## On the structure and use of the Malpighian bodies of the kidney
 - id: qwe6 · type: read · creator: William Bowman · year: 1842 · length: about 2 hours
 - access: free | free online
+- link: https://core.ac.uk/download/14522669.pdf
 
 ### Introduction
 A young surgeon described the capsule around each tiny filter and suggested that urine starts as a filtrate of blood.

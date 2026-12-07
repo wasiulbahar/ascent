@@ -148,6 +148,7 @@ A free open textbook that tours the world's regions, linking physical settings t
 ## Manufactured Landscapes
 - id: he4 · type: watch · creator: Jennifer Baichwal · year: 2006 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://zeitgeistfilms.com/film/manufacturedlandscapes
 
 ### Introduction
 A documentary following photographer Edward Burtynsky through Chinese factories, mines and dams that reshape the land.
@@ -570,6 +571,7 @@ This stage covers the heartland theory, a viceroy's lecture on frontiers, the hi
 ## The Geographical Pivot of History
 - id: he17 · type: read · creator: Halford Mackinder · year: 1904 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/geographical-pivot-of-history-1904
 
 ### Introduction
 Mackinder argued that whoever controlled the Eurasian heartland could dominate the world, an idea that shaped later strategy.
@@ -598,6 +600,7 @@ Mackinder argued that whoever controlled the Eurasian heartland could dominate t
 ## Frontiers
 - id: he18 · type: read · creator: Lord Curzon of Kedleston (Romanes Lecture) · year: 1907 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://en.wikisource.org/wiki/Frontiers
 
 ### Introduction
 A former viceroy of India surveys how frontiers are drawn and defended, from natural barriers to straight lines across deserts.

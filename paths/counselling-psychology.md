@@ -92,6 +92,7 @@ Ten stories from a psychiatrist's practice, showing how therapy grapples with de
 ## Where Should We Begin?
 - id: jh2 · type: listen · creator: Esther Perel · year: 2017 · length: about 10 hours (selected episodes)
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/where-should-we-begin-with-esther-perel/id1237931798
 
 ### Introduction
 A podcast in which anonymous couples let listeners hear a single, real therapy session with the psychotherapist Esther Perel.

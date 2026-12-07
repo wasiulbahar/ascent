@@ -64,6 +64,7 @@ Begin with a documentary on the world's failure in Rwanda, a film about women wh
 ## Ghosts of Rwanda
 - id: tn1 · type: watch · creator: Greg Barker, PBS *Frontline* · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://www.pbs.org/wgbh/pages/frontline/shows/ghosts/
 
 ### Introduction
 A documentary on the 1994 genocide, told by peacekeepers, diplomats and survivors, and on why the world did not stop it.

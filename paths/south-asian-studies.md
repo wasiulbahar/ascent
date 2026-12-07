@@ -142,6 +142,7 @@ Explore sculpture, paintings, textiles and manuscripts from across South Asia, a
 ## Pather Panchali
 - id: sa4 · type: watch · creator: Satyajit Ray · year: 1955 · length: about 2 hours
 - access: paid | on streaming services
+- link: https://www.criterionchannel.com/pather-panchali
 
 ### Introduction
 The first film of Ray's Apu trilogy, following a poor family in a Bengali village, one of the most celebrated films ever made.
@@ -330,6 +331,7 @@ Eaton's history of 1000–1765 shows South Asia within a wider Persian-speaking 
 ## Akbarnama and Mughal painting
 - id: sa10 · type: read · creator: Abu'l-Fazl; museum collections of Mughal miniature painting · year: 1590s · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/download/in.ernet.dli.2015.82733/2015.82733.Akbar-Nama-Vol-Ii_text.pdf
 
 ### Introduction
 The official history of the emperor Akbar, famous for religious debate at his court, and the brilliant illustrated manuscripts made for it.
@@ -386,6 +388,7 @@ The Chola dynasty's bronzes, temples and naval expeditions to Southeast Asia, th
 ## Songs of Kabir and the bhakti poets
 - id: sa12 · type: read · creator: Kabir (translated by Arvind Krishna Mehrotra) and other bhakti and Sufi poets · year: 15th century onwards · length: about 4 hours
 - access: free-and-paid | older translations are free online
+- link: https://www.gutenberg.org/cache/epub/6519/pg6519-images.html
 
 ### Introduction
 Kabir, a weaver-poet, mocked rigid ritual in both Hindu and Muslim practice; bhakti and Sufi poets wrote devotional poetry in regional languages.

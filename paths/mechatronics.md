@@ -92,6 +92,7 @@ Tetsuro Mori at Yaskawa Electric joined mechanism and electronics into one word.
 ## The Jacquard loom
 - id: mu2 · type: read · creator: Science and Industry Museum, Manchester, and free histories · year: 1804 · length: about 2 hours
 - access: free | free online
+- link: https://blog.scienceandindustrymuseum.org.uk/jacquard-loom/
 
 ### Introduction
 Jacquard's loom read chains of punched cards to lift threads and weave complex patterns, inspiring Babbage and later computer punched cards.
@@ -120,6 +121,7 @@ Jacquard's loom read chains of punched cards to lift threads and weave complex p
 ## BBC micro:bit with MakeCode
 - id: mu3 · type: course · creator: Micro:bit Educational Foundation and Microsoft MakeCode · year: 2016 · length: about 6 hours
 - access: free | free online, with a low-cost board
+- link: https://microbit.org/teach/lessons/first-lessons-with-makecode-and-the-microbit/
 
 ### Introduction
 Program a tiny board with buttons, lights, an accelerometer and a compass, using blocks or Python in your browser, even without the hardware.
@@ -314,6 +316,7 @@ This stage puts control into hardware: a university mechatronics course, an open
 ## Mechatronics (2.737)
 - id: mu9 · type: course · creator: David Trumper, MIT OpenCourseWare · year: 2014 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-737-mechatronics-fall-2014/
 
 ### Introduction
 Free MIT lectures and labs on modelling, feedback control and motor drives for real electromechanical systems.
@@ -342,6 +345,7 @@ Free MIT lectures and labs on modelling, feedback control and motor drives for r
 ## OpenPLC
 - id: mu10 · type: course · creator: Thiago Alves and the OpenPLC project · length: about 6 hours
 - access: free | free online
+- link: https://edge.autonomylogic.com/docs/
 
 ### Introduction
 A free, open-source programmable logic controller that runs ladder logic and other IEC 61131-3 languages on cheap boards or a computer.
@@ -398,6 +402,7 @@ The free official guide to programming Espressif's popular ESP32 chips, which ad
 ## SimpleFOC
 - id: mu12 · type: course · creator: Antun Skuric and the SimpleFOC community · length: about 6 hours
 - access: free | free online
+- link: https://docs.simplefoc.com/
 
 ### Introduction
 An open-source library for field-oriented control of brushless motors on hobby boards, used in gimbals, robots and small vehicles.
@@ -570,6 +575,7 @@ This stage explores mechatronics at its most exciting: bionic limbs, soft robots
 ## The new bionics that let us run, climb and dance
 - id: mu17 · type: watch · creator: Hugh Herr (TED) · year: 2014 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/hugh_herr_the_new_bionics_that_let_us_run_climb_and_dance
 
 ### Introduction
 Hugh Herr, who lost both legs after a climbing accident, shows powered prosthetic limbs that sense and move like biological ones.
@@ -598,6 +604,7 @@ Hugh Herr, who lost both legs after a climbing accident, shows powered prostheti
 ## Soft Robotics Toolkit
 - id: mu18 · type: course · creator: Harvard University and partners · length: about 6 hours
 - access: free | free online
+- link: https://softroboticstoolkit.com/
 
 ### Introduction
 Free guides to designing, making and controlling soft actuators from silicone and air, used in gentle grippers and wearable assistive devices.
@@ -626,6 +633,7 @@ Free guides to designing, making and controlling soft actuators from silicone an
 ## OpenModelica
 - id: mu19 · type: course · creator: Open Source Modelica Consortium · length: about 8 hours
 - access: free | free download
+- link: https://openmodelica.org/useresresources/userdocumentation/
 
 ### Introduction
 Free software for simulating systems that mix mechanics, electronics, hydraulics and control in one model, using the Modelica language.

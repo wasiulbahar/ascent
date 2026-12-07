@@ -314,6 +314,7 @@ This stage covers the longest-running seed experiment, a 2,000-year-old date see
 ## Beal's buried seed experiment
 - id: qau9 · type: read · creator: William James Beal, with free histories · year: 1879 · length: about 1 hour
 - access: free | free online
+- link: https://bealbotanicalgarden.msu.edu/science/seed-experiment
 
 ### Introduction
 A botanist buried bottles of seeds in sand, and researchers still dig one up every 20 years to see which seeds still germinate.

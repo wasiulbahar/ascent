@@ -92,6 +92,7 @@ A widely used textbook that explains each spacecraft subsystem, from structures 
 ## Satellite Engineering (16.851)
 - id: hq2 · type: course · creator: MIT OpenCourseWare · year: 2003 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/16-851-satellite-engineering-fall-2003
 
 ### Introduction
 MIT lecture notes on orbits, the space environment, power, thermal control, attitude control and communications for satellites.
@@ -120,6 +121,7 @@ MIT lecture notes on orbits, the space environment, power, thermal control, atti
 ## Space Mission Design and Operations
 - id: hq3 · type: course · creator: Claude Nicollier, EPFL on edX · length: about 30 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/space-mission-design-and-operations
 
 ### Introduction
 A course by a former astronaut, who helped repair Hubble, on how space missions are planned, built and operated.
@@ -148,6 +150,7 @@ A course by a former astronaut, who helped repair Hubble, on how space missions 
 ## Main Engine Cut Off
 - id: hq4 · type: listen · creator: Anthony Colangelo · year: 2016 · length: about 1 hour per episode
 - access: free | free online
+- link: https://mainenginecutoff.com/about
 
 ### Introduction
 An independent podcast about spaceflight and the space industry, from launch news to satellite constellations and policy.

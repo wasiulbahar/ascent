@@ -64,6 +64,7 @@ Begin with a film about the best-known landscape photographer, a working photogr
 ## Ansel Adams: A Documentary Film
 - id: kzu1 · type: watch · creator: Ric Burns, PBS *American Experience* · year: 2002 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/wgbh/americanexperience/films/ansel/
 
 ### Introduction
 A film about Adams's life in Yosemite, his darkroom craft and his campaigns for wilderness, with many of his photographs.
@@ -92,6 +93,7 @@ A film about Adams's life in Yosemite, his darkroom craft and his campaigns for 
 ## Thomas Heaton
 - id: kzu2 · type: watch · creator: Thomas Heaton · length: about 5 hours for selected videos
 - access: free | free on YouTube
+- link: https://www.youtube.com/c/ThomasHeatonPhoto
 
 ### Introduction
 A British landscape photographer films his trips, including the failures, and talks through light, composition and patience in bad weather.

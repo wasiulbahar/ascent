@@ -148,6 +148,7 @@ A textbook of chapters by researchers on fog and edge architectures, management,
 ## Introduction to Embedded Machine Learning
 - id: kxi4 · type: course · creator: Shawn Hymel, Edge Impulse on Coursera · length: about 15 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/introduction-to-embedded-machine-learning
 
 ### Introduction
 A hands-on course on training small machine learning models and running them on microcontrollers.
@@ -570,6 +571,7 @@ This stage covers running code in lightweight isolates, a reference architecture
 ## Cloud Computing without Containers
 - id: kxi17 · type: read · creator: Zack Bloom (Cloudflare) · year: 2018 · length: about 30 minutes
 - access: free | free online
+- link: https://blog.cloudflare.com/cloud-computing-without-containers/
 
 ### Introduction
 A blog post explaining how running code in lightweight isolates, instead of containers, makes edge functions start almost instantly.

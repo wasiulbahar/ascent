@@ -698,6 +698,7 @@ The final stage covers news agency rules on generative AI, ethics for digital jo
 ## Standards around generative AI
 - id: nn21 · type: read · creator: The Associated Press · year: 2023 · length: about 30 minutes
 - access: free | free online
+- link: https://www.ap.org/the-definitive-source/behind-the-news/standards-around-generative-ai/
 
 ### Introduction
 A news agency's rules saying generative AI output must be treated as unvetted source material and not used to create publishable content or images.

@@ -92,6 +92,7 @@ A brief, lively introduction to the questions theology asks and how theologians 
 ## BibleProject
 - id: xj2 · type: watch · creator: Tim Mackie and Jon Collins · year: 2014 · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/bibleproject/id1050832450
 
 ### Introduction
 Free animated videos that explain the books and big themes of the Bible and how they fit together.
@@ -442,6 +443,7 @@ This stage covers how doctrine develops, a church's stand against Nazism, a mode
 ## An Essay on the Development of Christian Doctrine
 - id: xj13 · type: read · creator: John Henry Newman · year: 1845 · length: about 12 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/35110/pg35110-images.html
 
 ### Introduction
 Written as Newman moved from the Church of England to Catholicism, it argues that true doctrine grows like a living idea.

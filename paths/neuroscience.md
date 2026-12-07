@@ -204,6 +204,7 @@ A free online textbook used in medical schools. Read the chapters on the resting
 ## 2-Minute Neuroscience
 - id: ne6 · type: watch · creator: Marc Dingman (Neuroscientifically Challenged) · year: 2014 onwards · length: about 4 hours of selected videos
 - access: free | free on YouTube
+- link: https://neuroscientificallychallenged.com/posts/categories/2-minute-neuroscience
 
 ### Introduction
 Short, clear videos, each explaining one brain structure, neurotransmitter or disorder in about two minutes. Use them to learn the main brain regions.

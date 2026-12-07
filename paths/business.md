@@ -534,6 +534,7 @@ This stage reads the ideas the field still argues about: Taylor's scientific man
 ## The Principles of Scientific Management
 - id: bu17 · type: read · creator: Frederick Winslow Taylor · year: 1911 · length: about 3 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/6435/pg6435-images.html
 
 ### Introduction
 Taylor timed and measured each movement of a task to find the “one best way” to do it, then trained workers to follow it. Productivity soared, but critics said it treated workers like machines.

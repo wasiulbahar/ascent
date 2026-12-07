@@ -120,6 +120,7 @@ A documentary in which leading cinematographers discuss famous shots from the si
 ## Team Deakins
 - id: ln3 · type: listen · creator: Roger Deakins and James Ellis Deakins · year: 2020 · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/team-deakins/id1510638084
 
 ### Introduction
 A podcast in which the cinematographer of *Skyfall*, *Blade Runner 2049* and *1917* and his wife and collaborator talk to filmmakers about how they work.
@@ -336,6 +337,7 @@ A classic guide built on five ideas: camera angles, continuity, cutting, close-u
 ## Cinematographer Style
 - id: ln10 · type: watch · creator: Jon Fauer · year: 2006 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/cinematographer-style/umc.cmc.1wn8tsguoaofise2ibjwkajl0
 
 ### Introduction
 A documentary in which more than a hundred cinematographers talk about how their style was formed and how they choose shots.
@@ -364,6 +366,7 @@ A documentary in which more than a hundred cinematographers talk about how their
 ## Filmmaker IQ
 - id: ln11 · type: watch · creator: John P. Hess · length: about 5 hours for selected videos
 - access: free | free on YouTube
+- link: https://filmmakeriq.com/
 
 ### Introduction
 Free video lessons on the science and history of filmmaking, from how lenses and sensors work to aspect ratios and the history of colour film.
@@ -464,6 +467,7 @@ The cinematographer of *Days of Heaven* and many films for Éric Rohmer and Fran
 ## In the Mood for Love
 - id: ln14 · type: watch · creator: Wong Kar-wai (cinematography by Christopher Doyle and Mark Lee Ping-bing) · year: 2000 · length: about 1.5 hours, plus a guide
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/198-in-the-mood-for-love
 
 ### Introduction
 Two neighbours in 1960s Hong Kong suspect their spouses are having an affair. Narrow frames, doorways, rich colour and slow motion make loneliness visible.
@@ -492,6 +496,7 @@ Two neighbours in 1960s Hong Kong suspect their spouses are having an affair. Na
 ## Charulata
 - id: ln15 · type: watch · creator: Satyajit Ray (cinematography by Subrata Mitra) · year: 1964 · length: about 2 hours, plus a guide
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/28447-charulata
 
 ### Introduction
 A lonely wife in 19th-century Calcutta finds her voice as a writer. Subrata Mitra, who pioneered bouncing light off cloth to imitate daylight, gives the house a soft, natural glow.
@@ -520,6 +525,7 @@ A lonely wife in 19th-century Calcutta finds her voice as a writer. Subrata Mitr
 ## I Am Cuba
 - id: ln16 · type: watch · creator: Mikhail Kalatozov (cinematography by Sergei Urusevsky) · year: 1964 · length: about 2.5 hours, plus a guide
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/i-am-cuba/umc.cmc.2z3yodspvzi2jnntr153uq8od
 
 ### Introduction
 A Soviet–Cuban film about life before the Cuban revolution, famous for impossible-seeming long takes that float through crowds, over rooftops and down into a swimming pool.
@@ -620,6 +626,7 @@ Explains how digital cinema cameras turn light into data: sensors, dynamic range
 ## Side by Side
 - id: ln19 · type: watch · creator: Christopher Kenneally · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/side-by-side/umc.cmc.8u0se6zh8bsbc5o9t1b3wo0e
 
 ### Introduction
 Keanu Reeves interviews directors and cinematographers about the switch from photochemical film to digital cameras, and what was gained and lost.
@@ -720,6 +727,7 @@ The international standard for ultra-high-definition television, setting resolut
 ## 1917
 - id: ln22 · type: watch · creator: Sam Mendes (cinematography by Roger Deakins) · year: 2019 · length: about 2 hours, plus behind-the-scenes material
 - access: paid | buy, or borrow from a library
+- link: https://amblin.com/movie/1917/
 
 ### Introduction
 Two soldiers cross enemy ground in the First World War. The film was planned to look like one continuous shot, demanding precise camera moves and lighting.

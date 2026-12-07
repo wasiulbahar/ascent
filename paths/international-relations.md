@@ -206,6 +206,7 @@ A free textbook with a chapter on each theory: realism, liberalism, the English 
 ## The Melian Dialogue
 - id: ir6 · type: read · creator: Thucydides · year: c. 400 BCE · length: about 2 hours
 - access: free | free online (out of copyright translations)
+- link: https://man.fas.org/melian.htm
 
 ### Introduction
 From the *History of the Peloponnesian War*: Athenian envoys tell the small island of Melos to surrender, saying “the strong do what they can and the weak suffer what they must”. A founding text for realism.
@@ -234,6 +235,7 @@ From the *History of the Peloponnesian War*: Athenian envoys tell the small isla
 ## Perpetual Peace
 - id: ir7 · type: read · creator: Immanuel Kant · year: 1795 · length: about 3 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/50922/pg50922-images.html
 
 ### Introduction
 A short essay proposing how lasting peace could be achieved: republics with citizens who bear the costs of war, a federation of free states, and hospitality to strangers. An inspiration for liberal theory and the “democratic peace”.

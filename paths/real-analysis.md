@@ -91,6 +91,7 @@ A Fields Medallist explains abstraction, proof and limits, including why mathema
 ## Essence of Calculus: limits
 - id: ra2 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://www.3blue1brown.com/lessons/limits/
 
 ### Introduction
 An animated explanation of limits, including the formal epsilon–delta definition and L'Hôpital's rule.
@@ -241,6 +242,7 @@ A free textbook covering the real numbers, sequences, continuity, derivatives, i
 ## Continuity and Irrational Numbers
 - id: ra7 · type: read · creator: Richard Dedekind · year: 1872 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/21016/pg21016-images.html
 
 ### Introduction
 Dedekind defined each real number as a “cut” splitting the rational numbers in two, giving the real line no gaps.
@@ -269,6 +271,7 @@ Dedekind defined each real number as a “cut” splitting the rational numbers 
 ## Real Analysis lectures
 - id: ra8 · type: watch · creator: Francis Su, Harvey Mudd College · year: 2010 · length: about 35 hours
 - access: free | free online
+- link: https://math.hmc.edu/su/real-analysis-youtube/
 
 ### Introduction
 A full recorded course, warm and clear, covering completeness, sequences, compactness and continuity.
@@ -341,6 +344,7 @@ A function is continuous at a point if small enough changes in input keep output
 ## The Weierstrass function
 - id: ra10 · type: read · creator: Free explainers and historical accounts · year: 1872 · length: about 2 hours
 - access: free | free online
+- link: https://www2.math.upenn.edu/~gressman/analysis/09-nowhere.html
 
 ### Introduction
 A function continuous everywhere but differentiable nowhere, which shocked mathematicians who trusted geometric intuition.
@@ -441,6 +445,7 @@ This stage defines the integral rigorously, studies convergence of series, takes
 ## The Riemann integral
 - id: ra13 · type: read · creator: Lebl, *Basic Analysis*, chapter 5 · year: 1854 · length: about 10 hours
 - access: free | free online
+- link: https://www.jirka.org/ra/realanal.pdf
 
 ### Introduction
 Define the integral through upper and lower sums, prove the fundamental theorem of calculus, and see which functions can be integrated.
@@ -497,6 +502,7 @@ Tests for when infinite sums converge; the harmonic series diverges, and rearran
 ## MIT 18.100A Real Analysis
 - id: ra15 · type: watch · creator: Casey Rodriguez, MIT OpenCourseWare · year: 2020 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/
 
 ### Introduction
 A full recorded course ending with sequences of functions, uniform convergence and power series.
@@ -725,6 +731,7 @@ A Fields Medallist builds the number systems from scratch in *Analysis I*; his b
 ## The Natural Number Game and Lean
 - id: ra22 · type: course · creator: Kevin Buzzard and the Lean community · length: about 10 hours
 - access: free | free online
+- link: https://adam.math.hhu.de/#/g/leanprover-community/nng4
 
 ### Introduction
 Prove theorems in a browser game where a computer checks every step, an introduction to the Lean proof assistant.

@@ -440,6 +440,7 @@ The standard manual from the Tamarind workshop, which revived artists' lithograp
 ## Moulin Rouge: La Goulue
 - id: kj14 · type: read · creator: Henri de Toulouse-Lautrec (museum online collections) · year: 1891 · length: about 1 hour
 - access: free | free online
+- link: https://www.rijksmuseum.nl/en/collection/RP-P-1954-57
 
 ### Introduction
 Lautrec's first poster, a colour lithograph of a famous dancer at a Paris nightclub. Flat colour, strong silhouettes and bold lettering, influenced by Japanese prints, helped make the poster an art form.

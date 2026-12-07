@@ -342,6 +342,7 @@ How the scripture was compiled, and how it became the eternal Guru after Guru Go
 ## Bhagat bani: Hindu and Muslim saints in the scripture
 - id: sk10 · type: read · creator: Translations of Kabir, Farid and Ravidas's hymns in the Guru Granth Sahib · year: 15th–16th centuries · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/sikhreligion6_1909_librivox
 
 ### Introduction
 The scripture includes hymns by non-Sikh saints such as Kabir, the Sufi Shaikh Farid and Ravidas, showing an inclusive spiritual vision.

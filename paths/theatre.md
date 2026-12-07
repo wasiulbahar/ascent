@@ -115,6 +115,7 @@ Shakespeare's world in 1606, when he wrote *King Lear*, *Macbeth* and *Antony an
 ## Recorded productions
 - id: th3 · type: watch · creator: National Theatre at Home and other theatres · length: about 6 hours (three productions)
 - access: free-and-paid | some productions are free; many are by subscription or library access
+- link: https://www.ntathome.com/
 
 ### Introduction
 Many theatres now film their productions. Watch three: a Shakespeare play, a modern play, and a production from a theatre outside your own country. Note how the camera changes what you see compared with being in the room.
@@ -291,6 +292,7 @@ This stage travels through great traditions with their own theories: Aristotle o
 ## Poetics
 - id: th9 · type: read · creator: Aristotle · year: c. 335 BCE · length: about 3 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/1974/pg1974-images.html
 
 ### Introduction
 The first surviving work of dramatic theory. Aristotle defines tragedy as the imitation of an action, ranks plot first, and says tragedy arouses pity and fear to bring about catharsis.
@@ -419,6 +421,7 @@ This stage reads four plays that changed theatre, as scripts to be performed: *H
 ## Hamlet
 - id: th13 · type: read · creator: William Shakespeare · year: c. 1600 · length: about 5 hours to read, plus a production
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/1122/pg1122-images.html
 
 ### Introduction
 A prince who must avenge his father's murder but cannot bring himself to act. Read it as a script: how would you stage the ghost, the play within the play, and “To be, or not to be”?
@@ -447,6 +450,7 @@ A prince who must avenge his father's murder but cannot bring himself to act. Re
 ## A Doll's House
 - id: th14 · type: read · creator: Henrik Ibsen · year: 1879 · length: about 3 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/2542/pg2542-images.html
 
 ### Introduction
 Nora, who seems a happy wife, has secretly saved her husband's life by forging a signature. When the truth comes out she walks out of her marriage, and the slammed door shocked audiences across Europe.
@@ -669,6 +673,7 @@ The final stage reaches today's theatre: a musical that remade Broadway, the ide
 ## Hamilton
 - id: th21 · type: watch · creator: Lin-Manuel Miranda · year: 2015 (filmed 2020) · length: about 3 hours
 - access: paid | streaming
+- link: https://movies.disney.com/hamilton
 
 ### Introduction
 A musical about the American founding father Alexander Hamilton told through hip-hop, rap and R&B, with a deliberately diverse cast. It won the Pulitzer Prize for Drama and changed what a Broadway musical could sound like.

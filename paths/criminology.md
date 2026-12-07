@@ -173,6 +173,7 @@ This stage teaches the main theories: a discredited biological theory as a warni
 ## Criminal Man
 - id: cr5 · type: read · creator: Cesare Lombroso · year: 1876 · length: about 3 hours for selected parts
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/29895/pg29895-images.html
 
 ### Introduction
 Lombroso claimed criminals were “born”, identifiable by physical features. The theory was wrong and fed racism and eugenics. Read selections as a warning about bad science, and as the start of studying criminals scientifically.
@@ -289,6 +290,7 @@ This stage studies punishment: the Enlightenment case for reform, Foucault's his
 ## On Crimes and Punishments
 - id: cr9 · type: read · creator: Cesare Beccaria · year: 1764 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments
 
 ### Introduction
 A short Enlightenment classic arguing that punishment should be certain, prompt and proportionate rather than cruel, and against torture and the death penalty. It inspired reforms across Europe and the Americas.

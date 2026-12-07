@@ -120,6 +120,7 @@ Profiles of chemical engineers in energy, food, pharmaceuticals, water and the e
 ## Crash Course Engineering: chemical engineering
 - id: ce3 · type: watch · creator: Shini Somara, Crash Course · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://thecrashcourse.com/?p=1130
 
 ### Introduction
 Short episodes on what chemical engineers do, unit operations, and the balances at the heart of the field.
@@ -214,6 +215,7 @@ The standard first textbook: units, material balances with reactions and recycle
 ## LearnChemE screencasts
 - id: ce6 · type: watch · creator: University of Colorado Boulder · length: about 20 hours
 - access: free | free online
+- link: https://learncheme.com/
 
 ### Introduction
 Thousands of short worked examples and simulations covering balances, thermodynamics, fluids, heat transfer, kinetics and separations.
@@ -398,6 +400,7 @@ A free textbook on conduction, convection, radiation and heat exchanger design.
 ## Separations: distillation, absorption and extraction
 - id: ce12 · type: watch · creator: LearnChemE separations modules · length: about 10 hours
 - access: free | free online
+- link: https://learncheme.com/screencasts/separations-mass-transfer/
 
 ### Introduction
 Separations use differences in volatility, solubility or size; distillation columns are designed with stage-by-stage methods such as McCabe–Thiele.
@@ -470,6 +473,7 @@ The standard textbook on reactor design: batch, continuous stirred-tank and plug
 ## The Haber–Bosch process
 - id: ce14 · type: read · creator: Nobel Prize materials (Haber 1918, Bosch 1931) · year: 1913 · length: about 2 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/1918/haber/lecture
 
 ### Introduction
 Ammonia synthesis at high pressure over an iron catalyst, a triumph of reaction engineering that uses roughly 1–2% of the world's energy.
@@ -526,6 +530,7 @@ How plants are kept stable and on target with feedback control, PID controllers 
 ## DWSIM process simulator
 - id: ce16 · type: course · creator: DWSIM open-source project · length: about 10 hours
 - access: free | free online
+- link: https://dwsim.org/
 
 ### Introduction
 A free, open-source process simulator for building flowsheets with reactors, columns and heat exchangers.
@@ -598,6 +603,7 @@ A leak of methyl isocyanate from a pesticide plant in Bhopal, India, killed thou
 ## Chemical Safety Board investigation videos
 - id: ce18 · type: watch · creator: US Chemical Safety and Hazard Investigation Board · length: about 6 hours
 - access: free | free online
+- link: https://www.csb.gov/videos/
 
 ### Introduction
 Animated reconstructions of explosions and leaks, showing root causes and lessons for industry everywhere.

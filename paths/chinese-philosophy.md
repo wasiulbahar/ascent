@@ -186,6 +186,7 @@ This stage reads the Confucian tradition: the *Analects*, Mencius on human natur
 ## The Analects
 - id: cp5 · type: read · creator: Confucius (translated by Edward Slingerland, D. C. Lau or Annping Chin) · year: c. 5th–3rd centuries BCE · length: about 8 hours
 - access: free-and-paid | older translations are free online
+- link: https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
 
 ### Introduction
 Sayings of Confucius on ren (humaneness), li (ritual propriety), filial piety and the junzi, the exemplary person.
@@ -214,6 +215,7 @@ Sayings of Confucius on ren (humaneness), li (ritual propriety), filial piety an
 ## Mencius
 - id: cp6 · type: read · creator: Mencius (translated by Irene Bloom or D. C. Lau) · year: c. 4th century BCE · length: about 8 hours
 - access: free-and-paid | older translations are free online
+- link: https://ctext.org/mengzi/ens
 
 ### Introduction
 Mencius argued human nature is good, with “sprouts” of virtue, illustrated by anyone's alarm at seeing a child about to fall into a well.
@@ -314,6 +316,7 @@ This stage reads the Daoist classics: the *Daodejing*, the *Zhuangzi*, effortles
 ## Daodejing
 - id: cp9 · type: read · creator: Laozi (translated by Philip Ivanhoe, D. C. Lau or Ursula K. Le Guin) · year: c. 4th century BCE · length: about 4 hours
 - access: free-and-paid | older translations are free online
+- link: https://www.gutenberg.org/cache/epub/216/pg216-images.html
 
 ### Introduction
 Short, poetic chapters on the dao (the Way), wu wei (non-forcing action), and the power of softness and emptiness. Compare three translations.
@@ -342,6 +345,7 @@ Short, poetic chapters on the dao (the Way), wu wei (non-forcing action), and th
 ## Zhuangzi
 - id: cp10 · type: read · creator: Zhuangzi (translated by Brook Ziporyn or Burton Watson) · year: c. 4th–3rd centuries BCE · length: about 8 hours
 - access: free-and-paid | older translations are free online
+- link: https://www.gutenberg.org/cache/epub/59709/pg59709-images.html
 
 ### Introduction
 Playful stories and paradoxes, such as the butterfly dream and Cook Ding carving an ox effortlessly, questioning fixed perspectives.
@@ -526,6 +530,7 @@ Thinkers such as Gongsun Long posed paradoxes like “a white horse is not a hor
 ## The Yijing (Book of Changes)
 - id: cp16 · type: read · creator: Translated by Richard Rutt or Richard Wilhelm; Richard J. Smith, *The I Ching: A Biography* · year: c. 9th century BCE onwards · length: about 6 hours
 - access: free-and-paid | older translations are free online
+- link: https://sacred-texts.com/ich/
 
 ### Introduction
 A divination text of 64 hexagrams that became a philosophical classic on change, yin and yang, read by Confucians and Daoists alike.
@@ -598,6 +603,7 @@ Chinese schools such as Tiantai and Huayan developed original philosophies of in
 ## The Platform Sutra
 - id: cp18 · type: read · creator: Huineng (translated by Philip Yampolsky or John McRae) · year: c. 8th century · length: about 4 hours
 - access: free-and-paid | older translations are free online
+- link: https://www.wisdomlib.org/buddhism/book/the-6th-patriarch-platform-sutra
 
 ### Introduction
 The founding text of Chan (Zen), attributed to Huineng, teaching sudden enlightenment and seeing one's own nature.
@@ -626,6 +632,7 @@ The founding text of Chan (Zen), attributed to Huineng, teaching sudden enlighte
 ## Zhu Xi and Neo-Confucianism
 - id: cp19 · type: read · creator: Zhu Xi (translated by Daniel Gardner); Stanford Encyclopedia · year: 12th century · length: about 6 hours
 - access: free-and-paid | SEP entries are free
+- link: https://plato.stanford.edu/entries/zhu-xi/
 
 ### Introduction
 Zhu Xi combined Confucian ethics with a metaphysics of li (principle) and qi (vital stuff); his commentaries became the basis of imperial exams until 1905.
@@ -726,6 +733,7 @@ In 1919 students and writers rejected Confucian tradition as backward, calling f
 ## New Confucianism
 - id: cp22 · type: read · creator: Stanford Encyclopedia; Mou Zongsan and Tu Weiming (summaries) · year: 20th century · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/confucianism-modern/
 
 ### Introduction
 Twentieth-century thinkers such as Mou Zongsan and Tu Weiming argued Confucianism could be renewed and engage with Western philosophy and democracy.

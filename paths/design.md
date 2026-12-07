@@ -139,6 +139,7 @@ A short, clear book showing that everything made by people was designed by someo
 ## Abstract: The Art of Design
 - id: dg4 · type: watch · creator: Netflix (various directors) · year: 2017–2019 · length: about 6 hours (selected episodes)
 - access: paid | streaming
+- link: https://www.netflix.com/title/80057883
 
 ### Introduction
 A documentary series profiling designers in different fields, from illustration and typography to architecture, product design and stage design. Watch three episodes from different fields.

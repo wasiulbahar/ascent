@@ -724,6 +724,7 @@ Make HR decisions using the best available evidence from research, organisationa
 ## People Analytics
 - id: hr22 · type: course · creator: Wharton School on Coursera · length: about 10 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/wharton-people-analytics
 
 ### Introduction
 Using data on hiring, performance, collaboration and turnover to improve decisions, while respecting privacy.

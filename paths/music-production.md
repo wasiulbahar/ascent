@@ -91,6 +91,7 @@ A history of recorded music from Edison to digital, and the arguments over what 
 ## Song Exploder
 - id: mp2 · type: watch · creator: Hrishikesh Hirway · year: 2014 onwards · length: about 5 hours
 - access: free | free online
+- link: https://songexploder.net/podcast
 
 ### Introduction
 Musicians take apart one of their songs layer by layer and explain how it was made.
@@ -119,6 +120,7 @@ Musicians take apart one of their songs layer by layer and explain how it was ma
 ## BandLab
 - id: mp3 · type: course · creator: BandLab · length: about 5 hours
 - access: free | free online
+- link: https://www.bandlab.com/
 
 ### Introduction
 A free digital audio workstation that runs in a browser or on a phone, with loops, instruments and collaboration.
@@ -213,6 +215,7 @@ Sound is a pressure wave: frequency sets pitch, amplitude sets loudness, and the
 ## Audacity
 - id: mp6 · type: course · creator: Audacity project · length: about 4 hours
 - access: free | free online
+- link: https://www.audacityteam.org/
 
 ### Introduction
 A free, open-source audio editor for recording, cutting, cleaning up noise and exporting audio.
@@ -313,6 +316,7 @@ This stage covers synthesis, MIDI, sampling and beat-making, and a free open-sou
 ## Learning Synths
 - id: mp9 · type: course · creator: Ableton · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://learningsynths.ableton.com/
 
 ### Introduction
 An interactive website teaching how synthesisers make sound with oscillators, filters, envelopes and LFOs.
@@ -397,6 +401,7 @@ An ethnography of hip-hop producers and the art and ethics of sample-based beat-
 ## LMMS
 - id: mp12 · type: course · creator: LMMS project · length: about 6 hours
 - access: free | free online
+- link: https://lmms.io/
 
 ### Introduction
 A free, open-source DAW for composing with built-in synths, samplers, a beat editor and effects.

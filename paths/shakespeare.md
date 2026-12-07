@@ -120,6 +120,7 @@ A short, funny guide to how little we know for certain about Shakespeare's life,
 ## Shakespeare and His World
 - id: sh3 · type: course · creator: Jonathan Bate (University of Warwick, FutureLearn) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.futurelearn.com/courses/shakespeare-and-his-world
 
 ### Introduction
 A free online course that explores the plays through objects, places and people from Shakespeare's life and times.
@@ -242,6 +243,7 @@ Lovers, fairies and amateur actors collide in a wood near Athens, where magic tu
 ## The Sonnets
 - id: sh7 · type: read · creator: William Shakespeare · year: 1609 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1105/pg1105-images.html
 
 ### Introduction
 A sequence of 154 sonnets on love, time, beauty and death, addressed to a young man and a mysterious dark lady.
@@ -398,6 +400,7 @@ Spurred by witches' prophecies and his wife, a Scottish nobleman murders the kin
 ## Shakespearean Tragedy
 - id: sh12 · type: read · creator: A. C. Bradley · year: 1904 · length: about 15 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/16966/pg16966-images.html
 
 ### Introduction
 Classic lectures on Hamlet, Othello, King Lear and Macbeth that read the heroes as people whose character shapes their fate.
@@ -570,6 +573,7 @@ This stage covers Macbeth in feudal Japan and in Mumbai's underworld, a free arc
 ## Throne of Blood
 - id: sh17 · type: watch · creator: Akira Kurosawa · year: 1957 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://criterion.com/films/735-throne-of-blood
 
 ### Introduction
 Kurosawa moves Macbeth to feudal Japan, using the style of Noh theatre and a famous final storm of arrows.
@@ -598,6 +602,7 @@ Kurosawa moves Macbeth to feudal Japan, using the style of Noh theatre and a fam
 ## Maqbool
 - id: sh18 · type: watch · creator: Vishal Bhardwaj · year: 2003 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://globalshakespeares.mit.edu/maqbool-bharadwaj-vishal-2003/
 
 ### Introduction
 A Hindi film that sets Macbeth in the Mumbai underworld, with two corrupt policemen in place of the witches.
@@ -626,6 +631,7 @@ A Hindi film that sets Macbeth in the Mumbai underworld, with two corrupt police
 ## Global Shakespeares
 - id: sh19 · type: watch · creator: Peter S. Donaldson and Alexa Alice Joubin (MIT) · length: about 10 hours
 - access: free | free online
+- link: https://globalshakespeares.mit.edu/
 
 ### Introduction
 A free video archive of Shakespeare productions from around the world, with notes; choose three from different countries.

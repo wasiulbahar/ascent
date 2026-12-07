@@ -120,6 +120,7 @@ A short paper from a Cambridge aerodynamicist that shows why the equal-transit-t
 ## The Wright brothers' wind tunnel
 - id: bj3 · type: read · creator: Smithsonian National Air and Space Museum · year: 1901 · length: about 2 hours
 - access: free | free online
+- link: https://airandspace.si.edu/collection-objects/drag-balance-wright-reproduction/nasm_V20030122001
 
 ### Introduction
 Disappointed by their 1901 glider, the Wrights built a small wind tunnel, tested about 200 wing shapes and produced their own reliable data.
@@ -214,6 +215,7 @@ A former Boeing aerodynamicist explains lift, drag and boundary layers carefully
 ## Aerodynamics (16.100)
 - id: bj6 · type: course · creator: MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/
 
 ### Introduction
 Free MIT notes and problems on potential flow, circulation, thin airfoil theory, finite wings and boundary layers.
@@ -242,6 +244,7 @@ Free MIT notes and problems on potential flow, circulation, thin airfoil theory,
 ## Applications of Modern Hydrodynamics to Aeronautics (NACA Report 116)
 - id: bj7 · type: read · creator: Ludwig Prandtl · year: 1921 · length: about 5 hours
 - access: free | free online from NASA
+- link: https://ntrs.nasa.gov/citations/19930091180
 
 ### Introduction
 Prandtl's English summary of his wing theory: the lifting line, trailing vortices and induced drag, which explains why long thin wings are efficient.
@@ -314,6 +317,7 @@ This stage puts theory to work: free airfoil and wing design tools, wind tunnel 
 ## XFOIL
 - id: bj9 · type: course · creator: Mark Drela, MIT · year: 1986 · length: about 6 hours
 - access: free | free download
+- link: https://web.mit.edu/drela/Public/web/xfoil/
 
 ### Introduction
 A free program that predicts lift, drag and stall for airfoils by combining a panel method with a boundary layer model. Designers worldwide still use it.
@@ -342,6 +346,7 @@ A free program that predicts lift, drag and stall for airfoils by combining a pa
 ## AVL (Athena Vortex Lattice)
 - id: bj10 · type: course · creator: Mark Drela and Harold Youngren · length: about 5 hours
 - access: free | free download
+- link: https://web.mit.edu/drela/Public/web/avl/
 
 ### Introduction
 Free software that models whole wings and tails as sheets of vortices, to find lift distribution, induced drag and stability.
@@ -526,6 +531,7 @@ A German-born British aerodynamicist explains aircraft shapes for every speed, i
 ## Shock waves photographed in flight
 - id: bj16 · type: watch · creator: NASA Armstrong Flight Research Center (AirBOS) · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.nasa.gov/centers-and-facilities/armstrong/nasa-captures-first-air-to-air-images-of-supersonic-shockwave-interaction-in-flight/
 
 ### Introduction
 NASA used background-oriented schlieren photography from another aircraft to capture the shock waves of two supersonic jets flying in formation.
@@ -626,6 +632,7 @@ A Dutch meteorologist compares the flight of insects, birds and aircraft, using 
 ## QBlade
 - id: bj19 · type: course · creator: Technische Universität Berlin and the QBlade developers · length: about 6 hours
 - access: free | free download
+- link: https://qblade.org/
 
 ### Introduction
 Free software for designing and simulating wind turbine blades, using blade element momentum theory and airfoil data.

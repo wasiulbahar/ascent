@@ -214,6 +214,7 @@ Enamel, the hardest substance in the body, covers dentine and the living pulp; d
 ## How tooth decay happens
 - id: oh6 · type: read · creator: Free dental school and public health explainers · year: 1890 onwards · length: about 2 hours
 - access: free | free online
+- link: https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process
 
 ### Introduction
 Bacteria in plaque turn sugars into acids that dissolve enamel; saliva and fluoride help repair early damage.

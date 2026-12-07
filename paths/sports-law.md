@@ -120,6 +120,7 @@ A textbook covering sports governance, discipline, doping, contracts, violence o
 ## FIFA Uncovered
 - id: kd3 · type: watch · creator: Miles Coleman · year: 2022 · length: about 4 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80221113
 
 ### Introduction
 A documentary series about bribery and power inside football's world governing body, leading up to the arrests of officials in 2015.

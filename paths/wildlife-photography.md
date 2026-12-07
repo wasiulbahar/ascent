@@ -186,6 +186,7 @@ This stage covers two Victorian brothers who photographed birds' nests, a pionee
 ## British Birds' Nests
 - id: kei5 · type: read · creator: Richard and Cherry Kearton · year: 1895 · length: about 3 hours
 - access: free | free on the Internet Archive
+- link: https://www.biodiversitylibrary.org/item/227182
 
 ### Introduction
 One of the first bird books illustrated with photographs; the brothers built hides, including a stuffed ox, to get close.
@@ -370,6 +371,7 @@ A field manual on lenses, tripods, close-ups and working from cars and hides, wr
 ## Backcountry Gallery
 - id: kei11 · type: watch · creator: Steve Perry · length: about 5 hours for selected videos
 - access: free | free on YouTube
+- link: https://www.youtube.com/@BackcountryGallery
 
 ### Introduction
 Clear video lessons on autofocus modes, shutter speed for moving animals and exposure in snow and dark forests.
@@ -398,6 +400,7 @@ Clear video lessons on autofocus modes, shutter speed for moving animals and exp
 ## Macaulay Library
 - id: kei12 · type: listen · creator: Cornell Lab of Ornithology · year: 1929 · length: about 3 hours
 - access: free | free online
+- link: https://www.macaulaylibrary.org/
 
 ### Introduction
 A huge free archive of animal sounds, photographs and videos; studying behaviour here helps you predict what animals will do in the field.

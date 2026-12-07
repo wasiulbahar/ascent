@@ -91,6 +91,7 @@ A chemist's history of five poisonous elements, mercury, arsenic, antimony, lead
 ## Dose–response and the dose makes the poison
 - id: tx2 · type: read · creator: Free toxicology explainers and the Society of Toxicology · year: c. 1538 · length: about 2 hours
 - access: free | free online
+- link: https://www.vdh.virginia.gov/environmental-health/public-health-toxicology/toxicology-explained/
 
 ### Introduction
 Harm depends on how much, how often and by what route; even water and vitamins become toxic at high enough doses.

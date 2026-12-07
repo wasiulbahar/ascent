@@ -64,6 +64,7 @@ Begin with a film inside a presidential campaign, a free global survey of news h
 ## The War Room
 - id: jg1 · type: watch · creator: Chris Hegedus and D. A. Pennebaker · year: 1993 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/28029-the-war-room
 
 ### Introduction
 A documentary following Bill Clinton's 1992 campaign strategists, James Carville and George Stephanopoulos, as they shape messages and respond to attacks.
@@ -186,6 +187,7 @@ This stage reads an early study of war propaganda, the first major voting study,
 ## Propaganda Technique in the World War
 - id: jg5 · type: read · creator: Harold D. Lasswell · year: 1927 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/dli.ernet.6011
 
 ### Introduction
 Lasswell analyses how governments in the First World War managed public attitudes through symbols, stories of enemy atrocities and appeals to victory.

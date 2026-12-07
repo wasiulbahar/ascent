@@ -242,6 +242,7 @@ A textbook on smart grid architecture and the analysis tools behind it, includin
 ## Introduction to Electric Power Systems (6.061)
 - id: qve7 · type: course · creator: James Kirtley, MIT OpenCourseWare · length: about 30 hours
 - access: free | free to study online
+- link: https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/
 
 ### Introduction
 Free lecture notes and problem sets from MIT on phasors, three-phase power, transformers, transmission lines, power flow and electric machines.

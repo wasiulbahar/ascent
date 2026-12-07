@@ -120,6 +120,7 @@ A lively history of the problem of finding the shortest tour through many cities
 ## Optimization Methods in Management Science (15.053)
 - id: oa3 · type: course · creator: MIT OpenCourseWare · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/
 
 ### Introduction
 MIT's free course on linear, integer, network and nonlinear optimisation, with lecture notes, problem sets and spreadsheets.

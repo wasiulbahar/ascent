@@ -120,6 +120,7 @@ A novel about an interpreter at an international court in The Hague who must voi
 ## Speech Repository
 - id: ot3 · type: watch · creator: European Commission, Directorate-General for Interpretation · length: about 5 hours
 - access: free | free online
+- link: https://speech-repository.webcloud.ec.europa.eu/
 
 ### Introduction
 A free bank of real and practice speeches in many languages, graded by difficulty, for interpreting students to practise with.
@@ -214,6 +215,7 @@ Life stories of people who interpreted between cultures at moments of conquest a
 ## The Florentine Codex (Digital Florentine Codex)
 - id: ot6 · type: read · creator: Bernardino de Sahagún and Nahua scholars; digital edition by the Getty Research Institute · year: 1577 · length: about 3 hours
 - access: free | free online
+- link: https://www.getty.edu/projects/florentine-codex/
 
 ### Introduction
 A great encyclopedia of Nahua life, whose account of the conquest shows Malintzin interpreting between Cortés and Moctezuma.

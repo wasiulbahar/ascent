@@ -148,6 +148,7 @@ Short guides for the public on peer review, uncertainty, statistics and asking f
 ## Retraction Watch
 - id: rm4 · type: read · creator: Center for Scientific Integrity · year: 2010 onwards · length: ongoing
 - access: free | free online
+- link: https://retractionwatch.com/
 
 ### Introduction
 Tracks papers withdrawn for error or misconduct, showing how science corrects itself and where it fails to.

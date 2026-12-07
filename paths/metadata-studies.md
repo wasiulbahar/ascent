@@ -626,6 +626,7 @@ Essays by working cataloguers on how to describe gender, race, sexuality and pol
 ## Change the Subject
 - id: vg19 · type: watch · creator: Jill Baron and Sawyer Broadley, Dartmouth College · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.library.dartmouth.edu/digital/digital-collections/change-the-subject
 
 ### Introduction
 A documentary about students and librarians who campaigned to change the Library of Congress subject heading “Illegal aliens”.

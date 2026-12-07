@@ -92,6 +92,7 @@ A lawyer traces the lives of Hersch Lauterpacht and Raphael Lemkin, who shaped t
 ## The Reckoning: The Battle for the International Criminal Court
 - id: kf2 · type: watch · creator: Pamela Yates · year: 2009 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://archive.pov.org/reckoning/film-description/
 
 ### Introduction
 A documentary following the court's first prosecutor, Luis Moreno Ocampo, through cases in Uganda, Congo, Colombia and Darfur.
@@ -186,6 +187,7 @@ This stage covers the failed plan to try the Kaiser, why states choose trials ov
 ## Report of the Commission on the Responsibility of the Authors of the War
 - id: kf5 · type: read · creator: Paris Peace Conference commission, published in the *American Journal of International Law* · year: 1919 · length: about 3 hours
 - access: free | free online
+- link: https://www.cambridge.org/core/journals/american-journal-of-international-law/article/abs/commission-on-the-responsibility-of-the-authors-of-the-war-and-on-enforcement-of-penalties/5739A4EE6BBEF3C4CF345782AA197D56
 
 ### Introduction
 After the First World War this commission urged trials for war crimes and for the Kaiser, though few trials followed.
@@ -242,6 +244,7 @@ Asks why some states choose trials over revenge, finding that liberal states are
 ## Judgment at Nuremberg
 - id: kf7 · type: watch · creator: Stanley Kramer · year: 1961 · length: about 3 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/judgment-at-nuremberg/umc.cmc.581rrem8qg9bo9f920qxj30xa
 
 ### Introduction
 A drama based on the trial of Nazi-era judges, asking whether people who applied evil laws are guilty.

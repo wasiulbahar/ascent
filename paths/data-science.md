@@ -172,6 +172,7 @@ This stage teaches the tools: a free beginner Python course, free SQL lessons, a
 ## Python for Everybody
 - id: ds5 · type: course · creator: Charles Severance (University of Michigan) · year: 2016 onwards · length: about 40 hours
 - access: free | free online and as a free book
+- link: https://www.coursera.org/specializations/python
 
 ### Introduction
 A famous free course teaching Python from scratch: variables, loops, functions, files, lists and dictionaries, and working with web data and databases.
@@ -200,6 +201,7 @@ A famous free course teaching Python from scratch: variables, loops, functions, 
 ## SQLBolt
 - id: ds6 · type: course · creator: SQLBolt · length: about 6 hours
 - access: free | free online
+- link: https://sqlbolt.com/
 
 ### Introduction
 Free interactive lessons in SQL, the language for asking questions of databases: selecting, filtering, sorting, joining tables and summarising data.
@@ -256,6 +258,7 @@ A free handbook on the core Python libraries for data science: NumPy for arrays,
 ## Kaggle Learn
 - id: ds8 · type: course · creator: Kaggle · year: 2018 onwards · length: about 20 hours
 - access: free | free online
+- link: https://www.kaggle.com/learn
 
 ### Introduction
 Short free courses with exercises on Python, pandas, data visualisation, intro machine learning and SQL, using real data sets in the browser.

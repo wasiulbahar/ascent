@@ -142,6 +142,7 @@ An anthology of 20th-century poetry from around the world, arranged by region: A
 ## Poetry Unbound
 - id: po4 · type: listen · creator: Pádraig Ó Tuama (On Being) · year: 2020 onwards · length: about 6 hours
 - access: free | free on podcast apps
+- link: https://podcasts.apple.com/us/podcast/id1492928827
 
 ### Introduction
 A podcast in which a poet reads one poem, reflects on it closely, and reads it again, a model of slow, close reading.
@@ -230,6 +231,7 @@ A Pulitzer-winning poet's short guide to sound, the line, imagery, metre and rev
 ## Modern and Contemporary American Poetry (ModPo)
 - id: po7 · type: course · creator: Al Filreis, University of Pennsylvania (Coursera) · year: 2012 onwards · length: about 30 hours
 - access: free-and-paid | free to audit; an optional certificate is paid
+- link: https://www.coursera.org/learn/modpo
 
 ### Introduction
 A free course that reads poems closely in group discussions on video, from Emily Dickinson and Walt Whitman to experimental contemporary poets.
@@ -425,6 +427,7 @@ This stage reads modern poetry: the Romantics, the modernist revolution, Latin A
 ## Lyrical Ballads
 - id: po13 · type: read · creator: William Wordsworth and Samuel Taylor Coleridge · year: 1798 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/8905/pg8905-images.html
 
 ### Introduction
 The collection that launched English Romanticism, using “the language really used by men” and celebrating nature and feeling. Read the preface and a few poems.
@@ -450,6 +453,7 @@ The collection that launched English Romanticism, using “the language really u
 ## The Waste Land
 - id: po14 · type: read · creator: T. S. Eliot · year: 1922 · length: about 5 hours
 - access: free | free online where it is public domain, such as the US; still in copyright in some countries
+- link: https://www.gutenberg.org/cache/epub/1321/pg1321-images.html
 
 ### Introduction
 The landmark modernist poem: fragmented voices, quotations in several languages and images of a broken world after the First World War.

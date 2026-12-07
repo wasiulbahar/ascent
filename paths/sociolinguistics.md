@@ -92,6 +92,7 @@ A linguist explains how internet writing, from emoji to typed tone of voice, is 
 ## Lingthusiasm
 - id: sl2 · type: watch · creator: Gretchen McCulloch and Lauren Gawne (podcast) · year: 2016 onwards · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/lingthusiasm/id1186056137
 
 ### Introduction
 A podcast that explains linguistics, including accents, politeness and language change, with enthusiasm.

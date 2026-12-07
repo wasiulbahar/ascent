@@ -92,6 +92,7 @@ A thin concrete arch dam in southern France burst when the rock beneath one side
 ## The Frank Slide
 - id: jke2 · type: read · creator: Frank Slide Interpretive Centre and Alberta Geological Survey, free histories · year: 1903 · length: about 2 hours
 - access: free | free online
+- link: https://alberta.preserve.ucalgary.ca/sites/frank-slide-and-turtle-mountain/
 
 ### Introduction
 A huge mass of limestone fell from Turtle Mountain in Canada onto the mining town of Frank. Steep layers, cracks and underground coal mining all played a part.
@@ -148,6 +149,7 @@ A clear British textbook on stress, intact rock, discontinuities, rock masses an
 ## NPTEL rock mechanics lectures
 - id: jke4 · type: course · creator: NPTEL (Indian Institutes of Technology) · length: about 25 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/105105212
 
 ### Introduction
 Free recorded lectures from India's national programme covering rock testing, failure criteria, rock mass classification, slopes and tunnels.

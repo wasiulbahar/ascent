@@ -148,6 +148,7 @@ A free network of blogs and notes in which extension workers and researchers in 
 ## Shamba Shape Up
 - id: xy4 · type: watch · creator: Mediae · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://shambashapeup.com/
 
 ### Introduction
 A Kenyan television makeover show in which experts help a farming family solve problems with crops, animals and money.
@@ -242,6 +243,7 @@ A survey of why farmers in poorer countries adopt new seeds and methods, pointin
 ## The Smith-Lever Act
 - id: xy7 · type: read · creator: Free histories and the US Department of Agriculture · year: 1914 · length: about 2 hours
 - access: free | free online
+- link: https://www.nifa.usda.gov/about-nifa/what-we-do/extension/cooperative-extension-history
 
 ### Introduction
 A law that created a cooperative extension service, linking universities, government and county advisers.
@@ -570,6 +572,7 @@ This stage covers free farmer training videos, plant clinics, a sourcebook on in
 ## Access Agriculture
 - id: xy17 · type: watch · creator: Access Agriculture · length: about 3 hours
 - access: free | free online
+- link: https://www.accessagriculture.org/
 
 ### Introduction
 A free library of farmer training videos in many languages, made for showing in villages and on phones.

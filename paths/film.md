@@ -65,6 +65,7 @@ Film hooks people through the films themselves. This stage gives you a world his
 ## The Story of Film: An Odyssey
 - id: fi1 · type: watch · creator: Mark Cousins · year: 2011 · length: about 15 hours (15 episodes)
 - access: paid | streaming, DVD or a library
+- link: https://www.primevideo.com/detail/amzn1.dv.gti.e0a9f781-632a-2d01-1fa0-62c65d5b3ef8
 
 ### Introduction
 A filmmaker's history of world cinema, from the 1890s to the 2000s, that gives the films of Iran, India, Japan, Africa and Latin America the same weight as Hollywood. It shows how filmmakers invented new ways of telling stories with pictures.
@@ -90,6 +91,7 @@ A filmmaker's history of world cinema, from the 1890s to the 2000s, that gives t
 ## Every Frame a Painting
 - id: fi2 · type: watch · creator: Tony Zhou and Taylor Ramos · year: 2014–2016 · length: about 3 hours (28 videos)
 - access: free | free on YouTube
+- link: https://www.youtube.com/@everyframeapainting/videos
 
 ### Introduction
 Short, sharp video essays on film form: how Akira Kurosawa uses movement, how Jackie Chan stages action, how silence and editing tell stories. A model of how to analyse a scene.
@@ -292,6 +294,7 @@ This stage watches four landmark films with a guide to each: Italian neorealism,
 ## Bicycle Thieves
 - id: fi9 · type: watch · creator: Vittorio De Sica · year: 1948 · length: about 1.5 hours, plus a guide
 - access: paid | streaming, DVD or a library
+- link: https://www.criterion.com/films/210-bicycle-thieves
 
 ### Introduction
 A poor man in post-war Rome searches for his stolen bicycle, which he needs for work. A key film of Italian neorealism: real locations, non-professional actors and ordinary lives.
@@ -317,6 +320,7 @@ A poor man in post-war Rome searches for his stolen bicycle, which he needs for 
 ## Tokyo Story
 - id: fi10 · type: watch · creator: Yasujirō Ozu · year: 1953 · length: about 2.5 hours, plus a guide
 - access: paid | streaming, DVD or a library
+- link: https://criterionchannel.com/tokyo-story
 
 ### Introduction
 An elderly couple visit their grown-up children in Tokyo, who are too busy for them. Ozu's still, low camera and quiet editing make an ordinary family story deeply moving.
@@ -342,6 +346,7 @@ An elderly couple visit their grown-up children in Tokyo, who are too busy for t
 ## Pather Panchali
 - id: fi11 · type: watch · creator: Satyajit Ray · year: 1955 · length: about 2 hours, plus a guide
 - access: paid | streaming, DVD or a library
+- link: https://www.criterion.com/films/28021-pather-panchali
 
 ### Introduction
 Ray's first film follows a poor family in a Bengali village through the eyes of a boy, Apu. Shot with little money and many non-professional actors, it brought Indian art cinema to world attention and began the Apu Trilogy.
@@ -367,6 +372,7 @@ Ray's first film follows a poor family in a Bengali village through the eyes of 
 ## Black Girl (La Noire de…)
 - id: fi12 · type: watch · creator: Ousmane Sembène · year: 1966 · length: about 1 hour, plus a guide
 - access: paid | streaming, DVD or a library
+- link: https://www.criterion.com/films/28849-black-girl
 
 ### Introduction
 A young Senegalese woman goes to work for a French family in France and finds herself isolated and exploited. Sembène, often called the father of African cinema, made one of the first feature films by a sub-Saharan African director.
@@ -649,6 +655,7 @@ The final stage reaches today's questions: how cinema has changed in the twenty-
 ## The Story of Film: A New Generation
 - id: fi21 · type: watch · creator: Mark Cousins · year: 2021 · length: about 2.5 hours
 - access: paid | streaming or DVD
+- link: https://player.bfi.org.uk/rentals/film/watch-the-story-of-film-a-new-generation-2020-online
 
 ### Introduction
 Cousins's sequel looks at films from 2010 to 2021 around the world, from blockbusters to small films, and at how streaming, phones and new voices have changed what cinema can be.

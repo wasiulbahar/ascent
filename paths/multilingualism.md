@@ -120,6 +120,7 @@ A memoir of a girl who moved from Poland to Canada at 13 and had to rebuild her 
 ## The benefits of a bilingual brain
 - id: or3 · type: watch · creator: Mia Nacamulli, TED-Ed · year: 2015 · length: about 5 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/mia_nacamulli_the_benefits_of_a_bilingual_brain
 
 ### Introduction
 A short animated video on types of bilinguals and what using two languages may do for the brain.

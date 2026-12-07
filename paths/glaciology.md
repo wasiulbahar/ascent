@@ -92,6 +92,7 @@ A history of Greenland's ice, from early explorers crossing it on skis to the sc
 ## Chasing Ice
 - id: gl2 · type: watch · creator: Jeff Orlowski · year: 2012 · length: about 1.5 hours
 - access: free-and-paid | free on some services
+- link: https://chasingice.com/
 
 ### Introduction
 A documentary following photographer James Balog, whose time-lapse cameras recorded glaciers retreating over several years.
@@ -186,6 +187,7 @@ This stage covers Agassiz's ice-age theory, Forbes's flow measurements, Tyndall'
 ## Études sur les glaciers
 - id: gl5 · type: read · creator: Louis Agassiz · year: 1840 · length: about 4 hours
 - access: free | free online in French
+- link: https://archive.org/details/EtudesSurLesGlaciers
 
 ### Introduction
 Agassiz argued that scratched rocks and stray boulders across Europe showed that great ice sheets had once covered the land.
@@ -214,6 +216,7 @@ Agassiz argued that scratched rocks and stray boulders across Europe showed that
 ## Travels through the Alps of Savoy
 - id: gl6 · type: read · creator: James David Forbes · year: 1843 · length: about 5 hours
 - access: free | free online
+- link: https://archive.org/details/travelsthrougha01forbgoog
 
 ### Introduction
 Forbes measured the Mer de Glace near Chamonix and showed that the centre of a glacier flows faster than its edges, like a slow river.
@@ -242,6 +245,7 @@ Forbes measured the Mer de Glace near Chamonix and showed that the centre of a g
 ## The Glaciers of the Alps
 - id: gl7 · type: read · creator: John Tyndall · year: 1860 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/34192/pg34192-images.html
 
 ### Introduction
 The physicist and mountaineer Tyndall described climbs and experiments showing how ice can melt under pressure and refreeze as it moves.

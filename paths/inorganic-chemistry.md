@@ -442,6 +442,7 @@ This stage covers coordination compounds, why metal compounds are coloured, the 
 ## Werner's coordination theory
 - id: ic13 · type: read · creator: Nobel Prize materials and free explainers · year: 1893 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1913/werner/biographical/
 
 ### Introduction
 Metal ions bind a set number of surrounding groups in fixed shapes, explaining puzzling isomers of cobalt compounds.
@@ -470,6 +471,7 @@ Metal ions bind a set number of surrounding groups in fixed shapes, explaining p
 ## Crystal field theory
 - id: ic14 · type: read · creator: Free university notes · year: 1929 · length: about 4 hours
 - access: free | free online
+- link: https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Crystal_Field_Theory/Introduction_to_Crystal_Field_Theory
 
 ### Introduction
 Surrounding groups split the energies of a metal's d orbitals; the gap sets colour and magnetism.

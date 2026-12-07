@@ -92,6 +92,7 @@ A history of the farm tractor and how it replaced horses, changed farm sizes and
 ## Cyrus McCormick's reaper
 - id: ur2 · type: read · creator: Free histories and museum explainers · year: 1831 · length: about 2 hours
 - access: free | free online
+- link: https://www.britannica.com/biography/Cyrus-McCormick
 
 ### Introduction
 A horse-drawn machine that cut grain far faster than workers with hand tools, starting the mechanisation of harvest.
@@ -120,6 +121,7 @@ A horse-drawn machine that cut grain far faster than workers with hand tools, st
 ## John Deere's steel plough
 - id: ur3 · type: read · creator: Free histories and museum explainers · year: 1837 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/34562/pg34562-images.html
 
 ### Introduction
 A blacksmith made a plough with a polished steel blade that let sticky prairie soil slide off instead of clogging it.

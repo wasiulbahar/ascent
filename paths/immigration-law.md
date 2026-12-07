@@ -92,6 +92,7 @@ A former US Border Patrol agent's memoir about the human cost of policing the bo
 ## Human Flow
 - id: if2 · type: watch · creator: Ai Weiwei · year: 2017 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/human-flow/umc.cmc.6glcjes0mtbixh0pvgmir2cf0
 
 ### Introduction
 A documentary filmed in more than twenty countries showing the scale of the world's refugee crisis.
@@ -120,6 +121,7 @@ A documentary filmed in more than twenty countries showing the scale of the worl
 ## Australia's Immigration Restriction Act
 - id: if3 · type: read · creator: Parliament of Australia, with free histories from the National Archives · year: 1901 · length: about 2 hours
 - access: free | free online
+- link: https://www.legislation.gov.au/C1901A00017/asmade/text
 
 ### Introduction
 One of the new nation's first laws, which used a dictation test to keep out non-European migrants under the White Australia policy.
@@ -186,6 +188,7 @@ This stage covers US cases on birthright citizenship and plenary power, an argum
 ## *Chae Chan Ping v United States*
 - id: if5 · type: read · creator: US Supreme Court, with free case summaries · year: 1889 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/130/581
 
 ### Introduction
 A Chinese worker was barred from returning to the US, and the Court gave Congress almost unlimited power over immigration.
@@ -214,6 +217,7 @@ A Chinese worker was barred from returning to the US, and the Court gave Congres
 ## *United States v Wong Kim Ark*
 - id: if6 · type: read · creator: US Supreme Court, with free case summaries · year: 1898 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/169/649
 
 ### Introduction
 A man born in San Francisco to Chinese parents was held to be a citizen by birth under the Fourteenth Amendment.

@@ -92,6 +92,7 @@ A physicist's biography of Niels Bohr, covering his atom, his Copenhagen institu
 ## The structure of the atom
 - id: fo2 · type: read · creator: Niels Bohr, Nobel lecture · year: 1922 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1922/bohr/lecture/
 
 ### Introduction
 Bohr's own account of his quantum atom, showing how electron shells explain spectra and the order of the periodic table.
@@ -120,6 +121,7 @@ Bohr's own account of his quantum atom, showing how electron shells explain spec
 ## Atom
 - id: fo3 · type: watch · creator: Jim Al-Khalili, BBC Four · year: 2007 · length: about 3 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/show/atom/umc.cmc.31f9kfod1vl1fcm8ttibs0xqr
 
 ### Introduction
 A three-part television history of the atom, from the first proofs that atoms exist to quantum theory and the nucleus.
@@ -186,6 +188,7 @@ This stage covers a schoolteacher's formula for hydrogen, Bohr's quantum atom, e
 ## Balmer's formula for hydrogen
 - id: fo5 · type: read · creator: Johann Balmer, with free explainers · year: 1885 · length: about 2 hours
 - access: free | free explainers online
+- link: https://phys.libretexts.org/Bookshelves/Astronomy_and_Cosmology_TextMaps/Map%3A_Stellar_Atmospheres_(Tatum)/7%3A_Atomic_Spectroscopy/7.03%3A_The_Hydrogen_Spectrum
 
 ### Introduction
 A Swiss schoolteacher found a simple formula that gave the wavelengths of the four visible lines of hydrogen.
@@ -214,6 +217,7 @@ A Swiss schoolteacher found a simple formula that gave the wavelengths of the fo
 ## On the Constitution of Atoms and Molecules
 - id: fo6 · type: read · creator: Niels Bohr, *Philosophical Magazine* · year: 1913 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/72787/pg72787-images.html
 
 ### Introduction
 Bohr's three-part paper put electrons in fixed orbits and explained hydrogen's lines as jumps between energy levels.
@@ -242,6 +246,7 @@ Bohr's three-part paper put electrons in fixed orbits and explained hydrogen's l
 ## The Franck–Hertz experiment
 - id: fo7 · type: read · creator: James Franck and Gustav Hertz, with free explainers · year: 1914 · length: about 2 hours
 - access: free | free explainers online
+- link: https://hyperphysics.gsu.edu/hbase/FrHzL.html
 
 ### Introduction
 Electrons fired through mercury vapour lost energy only in steps of 4.9 electronvolts, showing that atoms have fixed energy levels.
@@ -270,6 +275,7 @@ Electrons fired through mercury vapour lost energy only in steps of 4.9 electron
 ## The High-Frequency Spectra of the Elements
 - id: fo8 · type: read · creator: Henry Moseley, *Philosophical Magazine* · year: 1913 · length: about 2 hours
 - access: free | free online
+- link: https://chemteam.info/Chem-History/Moseley-article.html
 
 ### Introduction
 Moseley measured the X-rays given off by many elements and showed that atomic number, not weight, orders the periodic table.
@@ -314,6 +320,7 @@ This stage covers lines split by magnets, a standard textbook, a tiny shift that
 ## The Zeeman effect
 - id: fo9 · type: read · creator: Pieter Zeeman, with free explainers · year: 1896 · length: about 2 hours
 - access: free | free explainers online
+- link: https://www.britannica.com/science/Zeeman-effect
 
 ### Introduction
 Zeeman saw the sodium lines widen and split when the flame sat in a strong magnetic field, a key clue to electrons and spin.
@@ -398,6 +405,7 @@ Microwaves showed that two hydrogen levels Dirac's theory said were equal differ
 ## MIT 8.421 Atomic and Optical Physics I
 - id: fo12 · type: course · creator: Wolfgang Ketterle, MIT OpenCourseWare · year: 2014 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/8-421-atomic-and-optical-physics-i-spring-2014/
 
 ### Introduction
 Recorded graduate lectures on atomic structure, atoms in fields, line shapes and the interaction of atoms with light.
@@ -442,6 +450,7 @@ This stage covers the approximation that makes molecules solvable, a textbook on
 ## The Born–Oppenheimer approximation
 - id: fo13 · type: read · creator: Max Born and J. Robert Oppenheimer, with free explainers · year: 1927 · length: about 2 hours
 - access: free | free explainers online
+- link: https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Book%3A_Quantum_States_of_Atoms_and_Molecules_(Zielinksi_et_al)/10%3A_Theories_of_Electronic_Molecular_Structure/10.01%3A_The_Born-Oppenheimer_Approximation
 
 ### Introduction
 Because nuclei are thousands of times heavier than electrons, their motion can be treated separately, the basis of molecular physics.

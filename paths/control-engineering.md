@@ -92,6 +92,7 @@ A short history of feedback devices from ancient water clocks to Drebbel's therm
 ## On Governors
 - id: bf2 · type: read · creator: James Clerk Maxwell · year: 1868 · length: about 2 hours
 - access: free | free online
+- link: https://webhomes.maths.ed.ac.uk/~v1ranick/papers/maxwell1
 
 ### Introduction
 Maxwell's paper on the governors that controlled steam engines was one of the first to ask, mathematically, when a feedback system is stable.
@@ -120,6 +121,7 @@ Maxwell's paper on the governors that controlled steam engines was one of the fi
 ## Control Tutorials for MATLAB and Simulink
 - id: bf3 · type: course · creator: University of Michigan, Carnegie Mellon University and University of Detroit Mercy · length: about 15 hours
 - access: free | free online
+- link: https://ctms.engin.umich.edu/CTMS/
 
 ### Introduction
 Free worked tutorials that model and control classic systems such as cruise control, a DC motor and an inverted pendulum, step by step.
@@ -148,6 +150,7 @@ Free worked tutorials that model and control classic systems such as cruise cont
 ## Python Control Systems Library
 - id: bf4 · type: course · creator: python-control developers · length: about 6 hours
 - access: free | free online
+- link: https://python-control.readthedocs.io/
 
 ### Introduction
 A free, open-source Python library for transfer functions, step responses, Bode plots and state-space models, so you can test every idea in this path.
@@ -398,6 +401,7 @@ Evans introduced the root locus: a plot of how a closed loop's poles move as gai
 ## A Treatise on the Stability of a Given State of Motion
 - id: bf12 · type: read · creator: Edward John Routh · year: 1877 · length: about 3 hours
 - access: free | free online archive
+- link: https://archive.org/details/atreatiseonstab00routgoog
 
 ### Introduction
 Routh's prize-winning essay gave a test for stability from the coefficients of a polynomial, later matched by Adolf Hurwitz's criterion in 1895.
@@ -442,6 +446,7 @@ This stage introduces state-space models, controllability and observability, the
 ## Control Bootcamp
 - id: bf13 · type: watch · creator: Steve Brunton, University of Washington · year: 2017 · length: about 10 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m
 
 ### Introduction
 A free lecture series on state-space control: eigenvalues, controllability, pole placement, the linear quadratic regulator and the Kalman filter, with code.
@@ -526,6 +531,7 @@ The Soviet book that set out Pontryagin's maximum principle, a foundation of opt
 ## Introduction to Linear Dynamical Systems (EE263)
 - id: bf16 · type: course · creator: Stephen Boyd, Stanford University · year: 2008 · length: about 30 hours
 - access: free | free online
+- link: https://ee263.stanford.edu/archive/
 
 ### Introduction
 Free Stanford lectures on the linear algebra behind state-space systems: least squares, eigenvalues, the matrix exponential and controllability.

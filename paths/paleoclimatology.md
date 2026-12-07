@@ -120,6 +120,7 @@ The world's largest free archive of past-climate records, from tree rings and co
 ## Ice and Sky
 - id: fr3 · type: watch · creator: Luc Jacquet · year: 2015 · length: about 90 minutes
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/antarctica-ice-and-sky/umc.cmc.7g28jmsvsiwpwubht6242n888
 
 ### Introduction
 A documentary about the French glaciologist Claude Lorius, whose Antarctic ice cores linked carbon dioxide and past temperature.
@@ -186,6 +187,7 @@ This stage covers a janitor's orbital theory, the deep-sea cores that confirmed 
 ## Climate and Time in Their Geological Relations
 - id: fr5 · type: read · creator: James Croll · year: 1875 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/62693/pg62693-images.html
 
 ### Introduction
 A largely self-taught Scot argued that changes in Earth's orbit, amplified by ice and ocean currents, cause ice ages.
@@ -342,6 +344,7 @@ Emiliani measured oxygen isotopes in tiny fossil shells from deep-sea cores and 
 ## Climatic Cycles and Tree-Growth
 - id: fr10 · type: read · creator: Andrew Ellicott Douglass, Carnegie Institution of Washington · year: 1919 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/climaticcyclestr01douguoft
 
 ### Introduction
 An astronomer in Arizona used the widths of tree rings to study past rainfall and sunspot cycles, founding dendrochronology.

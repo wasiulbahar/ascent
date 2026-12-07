@@ -120,6 +120,7 @@ A Haitian anthropologist shows how silences enter history when sources are made,
 ## Reading like a historian
 - id: hg3 · type: course · creator: Stanford History Education Group (now the Digital Inquiry Group) · length: about 10 hours
 - access: free | free online
+- link: https://inquirygroup.org/node/331
 
 ### Introduction
 Free lessons that teach sourcing, contextualising, close reading and corroborating, using primary documents.
@@ -186,6 +187,7 @@ This stage reads a Greek hostage on Rome's rise, Tacitus on imperial Rome, Bede 
 ## The rise of the Roman empire (Histories)
 - id: hg5 · type: read · creator: Polybius · year: c. 150 BCE · length: about 10 hours for selected books
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/44125/pg44125-images.html
 
 ### Introduction
 A Greek statesman taken to Rome explains how Rome conquered the Mediterranean and insists that history should be practical, accurate and written by people with experience.
@@ -214,6 +216,7 @@ A Greek statesman taken to Rome explains how Rome conquered the Mediterranean an
 ## The annals
 - id: hg6 · type: read · creator: Tacitus · year: c. 116 CE · length: about 12 hours for selected books
 - access: free | free online in older translations
+- link: https://classics.mit.edu/Tacitus/annals.html
 
 ### Introduction
 A year-by-year history of the Roman emperors after Augustus, famous for its dark portraits of Tiberius and Nero and its claim to write without anger or bias.
@@ -242,6 +245,7 @@ A year-by-year history of the Roman emperors after Augustus, famous for its dark
 ## Ecclesiastical history of the English people
 - id: hg7 · type: read · creator: Bede · year: 731 · length: about 10 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/38326/pg38326-images.html
 
 ### Introduction
 A monk in northern England tells the story of the conversion of the English to Christianity, naming his sources and helping spread dating by the birth of Christ.
@@ -314,6 +318,7 @@ This stage covers Ranke's call for history as it was, a philosopher on historica
 ## Preface to the histories of the Latin and Germanic peoples
 - id: hg9 · type: read · creator: Leopold von Ranke · year: 1824 · length: about 1 hour
 - access: free | free online excerpts
+- link: https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/ghdi:document-358
 
 ### Introduction
 In a short preface Ranke rejects judging the past and promises only to show how things actually were, a founding statement of archive-based history.
@@ -654,6 +659,7 @@ A founder of Subaltern Studies reads colonial records against the grain to recov
 ## The Studs Terkel radio archive
 - id: hg20 · type: listen · creator: Studs Terkel, WFMT and the Chicago History Museum · length: about 5 hours for selected interviews
 - access: free | free online
+- link: https://studsterkel.wfmt.com/
 
 ### Introduction
 Thousands of hours of interviews with ordinary and famous people recorded over 45 years, a model of listening for oral history.
@@ -726,6 +732,7 @@ A free guide to gathering, preserving and presenting the past on the web, from s
 ## The Programming Historian
 - id: hg22 · type: course · creator: The Programming Historian editorial board · length: about 20 hours for selected lessons
 - access: free | free online
+- link: https://programminghistorian.org/en/lessons/
 
 ### Introduction
 Peer-reviewed open tutorials, in several languages, that teach historians digital methods such as text mining, mapping and network analysis.

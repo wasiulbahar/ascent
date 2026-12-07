@@ -64,6 +64,7 @@ Begin with lectures on the power of stories, a short book on why Indigenous lite
 ## The truth about stories
 - id: qa1 · type: listen · creator: Thomas King · year: 2003 · length: about 5 hours
 - access: free-and-paid | the lectures can be heard free from CBC
+- link: https://www.cbc.ca/ideas/massey-archives/2003/11/07/massey-lectures-2003-the-truth-about-stories-a-native-narrative
 
 ### Introduction
 Five lectures, each beginning with the story of the world on a turtle's back, about how the stories we tell shape who we are.
@@ -186,6 +187,7 @@ Read a Hawaiian creation chant translated by a queen, an Inca history written in
 ## The Kumulipo: an Hawaiian creation myth
 - id: qa5 · type: read · creator: translated by Queen Liliʻuokalani · year: 1897 · length: about 3 hours
 - access: free | free online
+- link: https://www.sacred-texts.com/pac/lku/
 
 ### Introduction
 A chant of more than two thousand lines that traces the birth of the world from darkness through sea creatures and plants to the chiefs of Hawaiʻi.
@@ -214,6 +216,7 @@ A chant of more than two thousand lines that traces the birth of the world from 
 ## Royal commentaries of the Incas
 - id: qa6 · type: read · creator: Inca Garcilaso de la Vega, translated by Clements Markham · year: 1609 · length: about 20 hours
 - access: free | free online in an older translation
+- link: https://archive.org/details/firstpartofroyal01vega
 
 ### Introduction
 A history of the Inca empire, its rulers, religion and customs, written in Spain by the son of an Inca princess and a Spanish captain.
@@ -314,6 +317,7 @@ Read a Pequot minister's life story, a Mohawk poet who toured as a performer, a 
 ## A son of the forest
 - id: qa9 · type: read · creator: William Apess · year: 1829 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/sonofforestexper00inapes
 
 ### Introduction
 One of the first autobiographies by a Native American, telling of a Pequot boy's hard childhood, his conversion and his work as a Methodist preacher.
@@ -342,6 +346,7 @@ One of the first autobiographies by a Native American, telling of a Pequot boy's
 ## Flint and feather
 - id: qa10 · type: read · creator: E. Pauline Johnson (Tekahionwake) · year: 1912 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/flintfeathercoll00johnrich
 
 ### Introduction
 Collected poems by a Mohawk poet who toured Canada, the US and England as a performer, including "The Song My Paddle Sings".
@@ -370,6 +375,7 @@ Collected poems by a Mohawk poet who toured Canada, the US and England as a perf
 ## American Indian stories
 - id: qa11 · type: read · creator: Zitkala-Ša · year: 1921 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/10376/pg10376-images.html
 
 ### Introduction
 Memories and stories by a Yankton Dakota writer, including her childhood, the shock of a missionary boarding school and the cutting of her hair.

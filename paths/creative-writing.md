@@ -178,6 +178,7 @@ Writers learn by reading. This stage gives you a classic short guide to clear st
 ## The Elements of Style
 - id: cw5 · type: read · creator: William Strunk Jr. · year: 1918 (later editions with E. B. White) · length: about 2 hours
 - access: free-and-paid | the 1918 original is free online; later editions are paid
+- link: https://www.gutenberg.org/cache/epub/37134/pg37134-images.html
 
 ### Introduction
 A tiny classic of clear writing: use the active voice, put statements in positive form, use definite, specific, concrete language, and “omit needless words”. Useful, though some of its rules are now debated.
@@ -256,6 +257,7 @@ A writing class in a book: Saunders reads seven Russian short stories by Chekhov
 ## How Writers Write Fiction
 - id: cw8 · type: course · creator: International Writing Program, University of Iowa · year: 2014 onwards · length: about 20 hours
 - access: free | free online
+- link: https://iwp.uiowa.edu/current-programs/digital-learning/2014-outreach-courses
 
 ### Introduction
 A free online course in which acclaimed writers from many countries discuss and demonstrate craft, with writing assignments and peer feedback.
@@ -729,6 +731,7 @@ A clear guide to how publishing works: literary magazines, agents, traditional p
 ## Reading new writing
 - id: cw24 · type: read · creator: Words Without Borders, literary magazines and prize lists · length: ongoing
 - access: free-and-paid | Words Without Borders and many magazines are free online; others are paid
+- link: https://wordswithoutborders.org/about/
 
 ### Introduction
 Read new writing from around the world: translations on Words Without Borders, stories and poems in literary magazines, and prize shortlists. Choose three pieces from three countries and write what each teaches you about craft.

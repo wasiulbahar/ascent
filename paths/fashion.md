@@ -117,6 +117,7 @@ Explore clothes from many centuries and countries online. Choose five garments a
 ## Dressed: The History of Fashion (podcast)
 - id: fs3 · type: listen · creator: Cassidy Zachary and April Calahan · year: 2017 onwards · length: about 6 hours
 - access: free | free on podcast apps
+- link: https://podcasts.apple.com/us/podcast/dressed-the-history-of-fashion/id1350850605
 
 ### Introduction
 Two fashion historians tell stories from fashion history, from corsets to sneakers, with expert guests.
@@ -145,6 +146,7 @@ Two fashion historians tell stories from fashion history, from corsets to sneake
 ## Dior and I
 - id: fs4 · type: watch · creator: Frédéric Tcheng · year: 2014 · length: about 1.5 hours
 - access: paid | on streaming services
+- link: https://tv.apple.com/us/movie/dior-and-i/umc.cmc.65fnjizmozfcfooxdna9jqlzx
 
 ### Introduction
 A documentary following designer Raf Simons and the Dior workshop seamstresses as they create a couture collection in eight weeks.

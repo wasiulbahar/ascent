@@ -64,6 +64,7 @@ Begin with a great conductor explaining his job on television, a sharp book on t
 ## The Art of Conducting (Omnibus)
 - id: ku1 · type: watch · creator: Leonard Bernstein · year: 1955 · length: about 1 hour
 - access: free | free online
+- link: https://leonardbernstein.com/about/educator/omnibus
 
 ### Introduction
 A television lecture in which Bernstein shows how a conductor shapes tempo, balance and feeling, conducting an orchestra as he talks.
@@ -120,6 +121,7 @@ A critical history of star conductors that asks how much power and money they ho
 ## The Art of Conducting: Great Conductors of the Past
 - id: ku3 · type: watch · creator: Teldec / Warner Classics · year: 1994 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://mubi.com/de/bd/films/the-art-of-conducting-great-conductors-of-the-past
 
 ### Introduction
 A documentary of rare film of Nikisch, Toscanini, Furtwängler, Stokowski and others, with musicians recalling how they worked.
@@ -148,6 +150,7 @@ A documentary of rare film of Nikisch, Toscanini, Furtwängler, Stokowski and ot
 ## Digital Concert Hall
 - id: ku4 · type: watch · creator: Berlin Philharmonic · year: 2009 onwards · length: about 10 hours
 - access: free-and-paid | some concerts and films are free
+- link: https://www.digitalconcerthall.com/en
 
 ### Introduction
 The Berlin Philharmonic's streaming site, with live and archived concerts filmed close up so you can watch conductors' faces and hands.
@@ -270,6 +273,7 @@ A German conductor and champion of new music explains how to study and rehearse 
 ## The Orchestral Conductor: Theory of His Art
 - id: ku8 · type: read · creator: Hector Berlioz · year: 1855 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/27646/pg27646-images.html
 
 ### Introduction
 A short essay, added to Berlioz's orchestration treatise, describing beat patterns and the duties of a conductor at a time when the job was new.
@@ -314,6 +318,7 @@ This stage reads two great conductors' essays on tempo, a history of the famous 
 ## On Conducting
 - id: ku9 · type: read · creator: Richard Wagner · year: 1869 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/4523/pg4523-images.html
 
 ### Introduction
 Wagner attacks the stiff, fast tempos of his day and argues that a conductor must find the right melody and flexible tempo in every piece.
@@ -398,6 +403,7 @@ A lively history of famous conductors from Lully and Mendelssohn through Bülow,
 ## Fantasia
 - id: ku12 · type: watch · creator: Walt Disney Productions, with Leopold Stokowski and the Philadelphia Orchestra · year: 1940 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://d23.com/a-to-z/fantasia-film/
 
 ### Introduction
 An animated film set to classical pieces, in which the conductor Leopold Stokowski became a household name and famously shakes Mickey Mouse's hand.
@@ -754,6 +760,7 @@ A yearly report counting the works orchestras around the world programme, showin
 ## Keeping Score
 - id: ku23 · type: watch · creator: Michael Tilson Thomas and the San Francisco Symphony · year: 2006–2011 · length: about 8 hours
 - access: free-and-paid | some episodes are free online
+- link: https://www.pbs.org/keepingscore/episodes.html
 
 ### Introduction
 A television series in which a conductor explores great works by Beethoven, Stravinsky, Mahler and others, in rehearsal and concert.

@@ -92,6 +92,7 @@ A clear introduction to studying theatre: performance, play texts, spaces, audie
 ## Antigone
 - id: qb2 · type: read · creator: Sophocles · year: c. 441 BCE · length: about 2 hours
 - access: free | free online in older translations
+- link: https://archive.org/details/antigoneantigone00soph
 
 ### Introduction
 Antigone buries her brother against the king's order, and both she and King Creon refuse to give way.
@@ -186,6 +187,7 @@ Read the only surviving Greek trilogy, a comedy about women who stop a war, a Ch
 ## The Oresteia
 - id: qb5 · type: read · creator: Aeschylus · year: 458 BCE · length: about 5 hours
 - access: free | free online in older translations
+- link: https://archive.org/details/oresteiatranslat00aescuoft
 
 ### Introduction
 Three tragedies: Agamemnon is murdered on his return from Troy, his son takes revenge, and a court in Athens ends the cycle of blood.
@@ -214,6 +216,7 @@ Three tragedies: Agamemnon is murdered on his return from Troy, his son takes re
 ## Lysistrata
 - id: qb6 · type: read · creator: Aristophanes · year: 411 BCE · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/7700/pg7700-images.html
 
 ### Introduction
 A comedy in which the women of Greece refuse sex to their husbands and seize the treasury until the men make peace.
@@ -270,6 +273,7 @@ A Yuan dynasty play in which a young widow is wrongly executed, and her dying cu
 ## Everyman
 - id: qb8 · type: read · creator: anonymous · year: c. 1510 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/EverymanAMoralPlay1917
 
 ### Introduction
 A morality play in which Death summons Everyman, whose friends, family and riches desert him; only Good Deeds goes with him.
@@ -314,6 +318,7 @@ Read a scholar who sells his soul, a greedy Venetian who fakes his death, a vill
 ## Doctor Faustus
 - id: qb9 · type: read · creator: Christopher Marlowe · year: c. 1592 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/tragicalhistoryofdoc00marluoft
 
 ### Introduction
 A brilliant scholar sells his soul to the devil for 24 years of power and pleasure, then faces damnation.
@@ -342,6 +347,7 @@ A brilliant scholar sells his soul to the devil for 24 years of power and pleasu
 ## Volpone
 - id: qb10 · type: read · creator: Ben Jonson · year: 1606 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/4039/pg4039-images.html
 
 ### Introduction
 A Venetian miser pretends to be dying so that greedy legacy-hunters will shower him with gifts, helped by his servant Mosca.
@@ -370,6 +376,7 @@ A Venetian miser pretends to be dying so that greedy legacy-hunters will shower 
 ## Fuenteovejuna
 - id: qb11 · type: read · creator: Lope de Vega · year: 1619 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/fuenteovejunacom00vega
 
 ### Introduction
 The people of a Spanish village rise up and kill their cruel Commander, and refuse under torture to name any single killer.
@@ -398,6 +405,7 @@ The people of a Spanish village rise up and kill their cruel Commander, and refu
 ## Life is a dream
 - id: qb12 · type: read · creator: Pedro Calderón de la Barca · year: 1635 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2587/pg2587-images.html
 
 ### Introduction
 Prince Segismundo, locked in a tower since birth because of a prophecy, is freed for a day and must decide what is real.
@@ -442,6 +450,7 @@ Read Strindberg's naturalist tragedy, Chekhov's last play, Lorca's poetic traged
 ## Miss Julie
 - id: qb13 · type: read · creator: August Strindberg · year: 1888 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/missjulieotherpl00striiala
 
 ### Introduction
 On midsummer night, a count's daughter and her father's valet play a dangerous game of power and desire; Strindberg's preface explains naturalism.
@@ -470,6 +479,7 @@ On midsummer night, a count's daughter and her father's valet play a dangerous g
 ## The cherry orchard
 - id: qb14 · type: read · creator: Anton Chekhov · year: 1904 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/twoplaysbytchekh00chekiala
 
 ### Introduction
 A landowning family returns to its estate but cannot save it, and a merchant whose father was a serf buys the orchard.
@@ -754,6 +764,7 @@ An influential book arguing that performance lives only in the present and disap
 ## Preface to Cromwell
 - id: qb23 · type: read · creator: Victor Hugo · year: 1827 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/prefacedecromwe00hugogoog
 
 ### Introduction
 A manifesto for Romantic drama that attacks the classical rules of unity and calls for plays mixing the grotesque with the sublime.

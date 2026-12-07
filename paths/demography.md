@@ -120,6 +120,7 @@ Charts of world population over centuries, showing rapid growth in the 20th cent
 ## PopulationPyramid.net
 - id: dg3 · type: course · creator: PopulationPyramid.net (UN data) · length: about 1 hour
 - access: free | free online
+- link: https://www.populationpyramid.net/
 
 ### Introduction
 Interactive population pyramids for every country from 1950 to 2100, showing how age structures change.
@@ -186,6 +187,7 @@ This stage covers life tables and life expectancy, fertility rates, the standard
 ## Life tables and life expectancy
 - id: dg5 · type: read · creator: WHO and national statistics office explainers · year: 1693 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-life-expectancy-and-healthy-life-expectancy
 
 ### Introduction
 Life expectancy at birth summarises current death rates at every age; it is not a prediction of how long a baby will live.
@@ -698,6 +700,7 @@ The final stage covers Malthus, the demographic dividend, population and the env
 ## An Essay on the Principle of Population
 - id: dg21 · type: read · creator: Thomas Robert Malthus · year: 1798 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/4239/pg4239-images.html
 
 ### Introduction
 Malthus argued population would outgrow food, keeping people poor; rising productivity and falling fertility proved him wrong so far.
@@ -782,6 +785,7 @@ Emissions depend far more on consumption than on population size; the richest pe
 ## Reading current research
 - id: dg24 · type: read · creator: *Demography*, *Population and Development Review* and open-access journals · length: ongoing
 - access: free-and-paid | many papers open access
+- link: https://dukeupress.edu/demography
 
 ### Introduction
 Choose a question from this path and read a recent study, noting its data source and the assumptions behind any projection.

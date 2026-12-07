@@ -92,6 +92,7 @@ A broad textbook covering force fields, Hartree–Fock, electron correlation, de
 ## Avogadro: an advanced semantic chemical editor, visualization, and analysis platform
 - id: fu2 · type: course · creator: Marcus Hanwell and colleagues, *Journal of Cheminformatics* · year: 2012 · length: about 3 hours
 - access: free | free online (open source)
+- link: https://doi.org/10.1186/1758-2946-4-17
 
 ### Introduction
 A free, open-source program for building molecules, cleaning up their shapes and preparing input for quantum chemistry programs.
@@ -120,6 +121,7 @@ A free, open-source program for building molecules, cleaning up their shapes and
 ## MolSSI education resources
 - id: fu3 · type: course · creator: Molecular Sciences Software Institute · length: about 10 hours
 - access: free | free online
+- link: https://education.molssi.org/resources
 
 ### Introduction
 Free tutorials that teach Python, data handling and good software practice for chemistry students and researchers.
@@ -626,6 +628,7 @@ A widely used AMBER force field giving the bond, angle, twist and non-bonded par
 ## AutoDock Vina
 - id: fu19 · type: course · creator: Oleg Trott and Arthur Olson, *Journal of Computational Chemistry* · year: 2010 · length: about 4 hours
 - access: free | free online (open source)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3041641/
 
 ### Introduction
 A free docking program that predicts how a small drug-like molecule fits into a protein's binding site.
@@ -754,6 +757,7 @@ The QM9 data set of about 134,000 small organic molecules with computed properti
 ## Psi4NumPy
 - id: fu23 · type: course · creator: Daniel G. A. Smith and colleagues, *Journal of Chemical Theory and Computation* · year: 2018 · length: about 10 hours
 - access: free | free online (open source)
+- link: https://par.nsf.gov/servlets/purl/10066122
 
 ### Introduction
 Free interactive notebooks that show how to write Hartree–Fock, MP2 and other methods in a few lines of Python.

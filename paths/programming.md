@@ -64,6 +64,7 @@ Programming begins with small wins. This stage gives you a free beginner course,
 ## CS50's Introduction to Computer Science
 - id: pg1 · type: course · creator: David J. Malan, Harvard (edX and cs50.harvard.edu) · year: 2007 onwards · length: about 80 hours (start with weeks 0–2)
 - access: free-and-paid | free; an optional certificate is paid
+- link: https://cs50.harvard.edu/x/
 
 ### Introduction
 Harvard's famous free course, starting with Scratch and moving to C and Python, teaching how to think computationally.
@@ -92,6 +93,7 @@ Harvard's famous free course, starting with Scratch and moving to C and Python, 
 ## Scratch
 - id: pg2 · type: course · creator: MIT Media Lab · year: 2007 onwards · length: about 6 hours
 - access: free | free online
+- link: https://scratch.mit.edu/
 
 ### Introduction
 Snap together code blocks to make animations and games, learning loops, conditions and events without typing syntax.
@@ -148,6 +150,7 @@ A beginner-friendly book teaching Python through practical tasks: renaming files
 ## Code in your browser
 - id: pg4 · type: course · creator: Replit, Python Tutor and Google Colab · length: about 3 hours
 - access: free | free online
+- link: https://pythontutor.com/
 
 ### Introduction
 Write and run Python in a browser, and use Python Tutor to watch your code run step by step.
@@ -186,6 +189,7 @@ This stage builds the basics: a free university Python course, the official tuto
 ## Python for Everybody
 - id: pg5 · type: course · creator: Charles Severance, University of Michigan (py4e.com) · year: 2016 onwards · length: about 40 hours
 - access: free | free online
+- link: https://www.py4e.com/
 
 ### Introduction
 A free course and book teaching Python from zero: variables, conditions, loops, functions, strings, lists, dictionaries and files.
@@ -270,6 +274,7 @@ A book that teaches thinking like a computer scientist: breaking problems into f
 ## Practice exercises
 - id: pg8 · type: course · creator: Exercism, Codewars and Advent of Code · length: about 20 hours
 - access: free | free online
+- link: https://exercism.org/
 
 ### Introduction
 Small puzzles that build fluency through daily practice, with feedback and other people's solutions to learn from.
@@ -370,6 +375,7 @@ A free interactive book on stacks, queues, linked lists, trees and graphs, with 
 ## Sorting and searching visualised
 - id: pg11 · type: watch · creator: VisuAlgo and sorting algorithm videos · length: about 3 hours
 - access: free | free online
+- link: https://visualgo.net/en
 
 ### Introduction
 Watch bubble sort, merge sort and quicksort step by step, and see why some are much faster than others.
@@ -398,6 +404,7 @@ Watch bubble sort, merge sort and quicksort step by step, and see why some are m
 ## Complexity and Big O
 - id: pg12 · type: course · creator: Khan Academy algorithms and freeCodeCamp explainers · length: about 4 hours
 - access: free | free online
+- link: https://www.freecodecamp.org/news/big-o-notation/
 
 ### Introduction
 If doubling the input doubles the time, the algorithm is O(n); if it quadruples, it is O(n²). Binary search is O(log n).
@@ -526,6 +533,7 @@ Read error messages carefully, reproduce the bug, change one thing at a time, an
 ## Objects and functions
 - id: pg16 · type: course · creator: Python docs on classes; freeCodeCamp's object-oriented and functional programming lessons · length: about 8 hours
 - access: free | free online
+- link: https://docs.python.org/3/tutorial/classes.html
 
 ### Introduction
 Object-oriented programming bundles data with behaviour in classes; functional programming builds with pure functions. Python supports both.
@@ -570,6 +578,7 @@ This stage introduces the developer's toolkit: the command line and Git, working
 ## The Missing Semester of Your CS Education
 - id: pg17 · type: course · creator: MIT · year: 2020 · length: about 15 hours
 - access: free | free online
+- link: https://missing.csail.mit.edu/
 
 ### Introduction
 Free MIT lectures on the command line, editors, Git, debugging and automation: tools rarely taught but used every day.
@@ -598,6 +607,7 @@ Free MIT lectures on the command line, editors, Git, debugging and automation: t
 ## Git and GitHub
 - id: pg18 · type: course · creator: Pro Git (free book) and GitHub Skills · year: 2009 onwards · length: about 8 hours
 - access: free | free online
+- link: https://git-scm.com/book/en/v2
 
 ### Introduction
 Git tracks every change to your code so you can go back, branch and collaborate; GitHub hosts projects and lets people work together.
@@ -626,6 +636,7 @@ Git tracks every change to your code so you can go back, branch and collaborate;
 ## Working with data in Python
 - id: pg19 · type: course · creator: Kaggle Learn (Python and pandas) · length: about 10 hours
 - access: free | free online
+- link: https://www.kaggle.com/learn/pandas
 
 ### Introduction
 Load, clean and analyse data with pandas, and make simple charts.
@@ -654,6 +665,7 @@ Load, clean and analyse data with pandas, and make simple charts.
 ## The web and APIs
 - id: pg20 · type: course · creator: MDN Web Docs (HTML, CSS, JavaScript basics) and Python requests tutorials · length: about 15 hours
 - access: free | free online
+- link: https://developer.mozilla.org/en-US/docs/Learn_web_development
 
 ### Introduction
 How web pages are built with HTML, CSS and JavaScript, and how programs talk to each other through APIs.
@@ -698,6 +710,7 @@ The final stage turns skills into projects: planning a project, using AI coding 
 ## Project-based learning
 - id: pg21 · type: course · creator: freeCodeCamp projects and The Odin Project · length: about 40 hours
 - access: free | free online
+- link: https://www.theodinproject.com/
 
 ### Introduction
 Build complete projects, such as a quiz app, a data dashboard or a game, from plan to working version.
@@ -754,6 +767,7 @@ AI assistants can explain and write code, but can be wrong. Learners should unde
 ## A second language
 - id: pg23 · type: course · creator: The Rust Book, Eloquent JavaScript or Java MOOC (University of Helsinki) · length: about 30 hours
 - access: free | free online
+- link: https://doc.rust-lang.org/book/
 
 ### Introduction
 Learning a second language shows which ideas are universal, like variables, loops and functions, and which are specific to Python.

@@ -178,6 +178,7 @@ This stage reads the classical thinkers whose ideas shaped the whole region: Con
 ## The Analects
 - id: ea5 · type: read · creator: Confucius (compiled by his followers) · year: c. 5th–4th century BCE · length: about 5 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
 
 ### Introduction
 Sayings of Confucius on becoming a good person (junzi), ritual (li), humaneness (ren), filial piety, and government by virtue. Its influence on China, Korea, Japan and Vietnam is immense.
@@ -206,6 +207,7 @@ Sayings of Confucius on becoming a good person (junzi), ritual (li), humaneness 
 ## Zhuangzi
 - id: ea6 · type: read · creator: Zhuangzi · year: c. 4th–3rd century BCE · length: about 4 hours for the inner chapters
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/59709/pg59709-images.html
 
 ### Introduction
 Witty, strange stories from a great Daoist thinker, including the dream in which he was a butterfly and could not tell, on waking, whether he was Zhuangzi dreaming of a butterfly or a butterfly dreaming of Zhuangzi.
@@ -234,6 +236,7 @@ Witty, strange stories from a great Daoist thinker, including the dream in which
 ## The Art of War
 - id: ea7 · type: read · creator: attributed to Sunzi (Sun Tzu) · year: c. 5th century BCE · length: about 2 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/17405/pg17405-images.html
 
 ### Introduction
 A short classic on strategy: know the enemy and know yourself, win without fighting if possible, and use deception, terrain and timing. Still read in business and politics worldwide.

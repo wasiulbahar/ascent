@@ -177,6 +177,7 @@ This stage studies the classic debate: Hume's problem, Popper's falsification, H
 ## An Enquiry Concerning Human Understanding (Section IV)
 - id: ps5 · type: read · creator: David Hume · year: 1748 · length: about 3 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/9662/pg9662-images.html
 
 ### Introduction
 Hume argues that our belief that the future will resemble the past rests on habit, not logic: the problem of induction.
@@ -440,6 +441,7 @@ What is it to explain something? The covering-law model (deriving it from laws),
 ## Bayesian reasoning about evidence
 - id: ps14 · type: course · creator: Stanford Encyclopedia (“Bayesian Epistemology”) and free probability lessons · length: about 6 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/epistemology-bayesian/
 
 ### Introduction
 Bayes' theorem shows how evidence should change our confidence: how likely the evidence is if the theory is true, compared with if it is false.

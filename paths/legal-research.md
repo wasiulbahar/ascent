@@ -148,6 +148,7 @@ A clear introduction to legal reasoning: rules, precedent, analogy and the use o
 ## Declaration on Free Access to Law
 - id: xg4 · type: read · creator: Legal information institutes meeting in Montreal · year: 2002 · length: about 30 minutes
 - access: free | free online
+- link: https://www.ittig.cnr.it/LawViaTheInternet/index6ae2.html
 
 ### Introduction
 A short statement that public legal information belongs to everyone and should be free to read and reuse.

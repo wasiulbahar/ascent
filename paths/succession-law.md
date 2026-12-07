@@ -64,6 +64,7 @@ Begin with Dickens's famous will dispute, a social history of inheritance, the Q
 ## Bleak House
 - id: uu1 · type: read · creator: Charles Dickens · year: 1853 · length: about 35 hours
 - access: free | free online at Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/1023/pg1023-images.html
 
 ### Introduction
 A novel built around *Jarndyce and Jarndyce*, an endless will dispute in the Court of Chancery that ruins those waiting to inherit.
@@ -186,6 +187,7 @@ This stage covers the formal rules for wills, the test for mental capacity, a fa
 ## The Wills Act 1837
 - id: uu5 · type: read · creator: UK Parliament, on legislation.gov.uk · year: 1837 · length: about 2 hours
 - access: free | free online
+- link: https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/contents
 
 ### Introduction
 The English statute requiring a will to be in writing, signed, and witnessed by two people present at the same time.

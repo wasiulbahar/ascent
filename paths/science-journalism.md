@@ -120,6 +120,7 @@ A free site that shows how science stories were reported and written, with inter
 ## Science Friday
 - id: qoi3 · type: listen · creator: Ira Flatow · year: 1991 · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://www.sciencefriday.com/podcast/
 
 ### Introduction
 A weekly radio show and podcast where a host talks with scientists about new research in plain language, often taking listeners' questions.
@@ -186,6 +187,7 @@ This stage covers a famous newspaper hoax, a news service for science, the repor
 ## The Great Moon Hoax
 - id: qoi5 · type: read · creator: Free histories and the *New York Sun* · year: 1835 · length: about 1 hour
 - access: free | free online
+- link: https://hoaxes.org/archive/permalink/the_great_moon_hoax
 
 ### Introduction
 A series of articles claimed that life had been seen on the Moon through a giant telescope, showing how easily science news can fool readers.
@@ -598,6 +600,7 @@ A news site with regional desks covering science, technology and development in 
 ## WFSJ Online Course in Science Journalism
 - id: qoi18 · type: course · creator: World Federation of Science Journalists · length: about 15 hours
 - access: free | free online
+- link: https://wfsj.org/course-form
 
 ### Introduction
 A free course in several languages on finding stories, interviewing scientists, covering controversy and working as a science journalist anywhere.

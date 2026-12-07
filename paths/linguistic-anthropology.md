@@ -92,6 +92,7 @@ Harrison shows what is lost when a language dies, from knowledge of plants and a
 ## Wikitongues
 - id: lh2 · type: watch · creator: Wikitongues (Daniel Bögre Udell and Frederico Andrade) · year: 2014 · length: about 3 hours (selected videos)
 - access: free | free online
+- link: https://www.youtube.com/@Wikitongues
 
 ### Introduction
 A free, volunteer-built archive of videos in which speakers of hundreds of languages talk in their own words.
@@ -120,6 +121,7 @@ A free, volunteer-built archive of videos in which speakers of hundreds of langu
 ## Arrival
 - id: lh3 · type: watch · creator: Denis Villeneuve · year: 2016 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/arrival/umc.cmc.20sgkdxqbvucopzt913joa0gr
 
 ### Introduction
 A film in which a linguist learns an alien language and finds that it changes how she experiences time.
@@ -186,6 +188,7 @@ This stage covers Boas's study of Native American languages, Sapir's classic boo
 ## Introduction to the Handbook of American Indian Languages
 - id: lh5 · type: read · creator: Franz Boas · year: 1911 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/handbookofameric01boas
 
 ### Introduction
 Boas argued that every language has its own logic and must be studied on its own terms, not forced into Latin grammar.
@@ -214,6 +217,7 @@ Boas argued that every language has its own logic and must be studied on its own
 ## Language: An Introduction to the Study of Speech
 - id: lh6 · type: read · creator: Edward Sapir · year: 1921 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/12629/pg12629-images.html
 
 ### Introduction
 Sapir's classic shows the variety of the world's grammars and how language relates to thought, culture and history.
@@ -242,6 +246,7 @@ Sapir's classic shows the variety of the world's grammars and how language relat
 ## The problem of meaning in primitive languages
 - id: lh7 · type: read · creator: Bronisław Malinowski, in *The Meaning of Meaning* · year: 1923 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/in.ernet.dli.2015.463645
 
 ### Introduction
 From fieldwork in the Trobriand Islands, Malinowski argued that meaning depends on the context of situation and coined phatic communion.

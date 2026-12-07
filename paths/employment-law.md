@@ -64,6 +64,7 @@ Begin with a film about an equal pay strike, a writer's undercover low-wage jobs
 ## Made in Dagenham
 - id: ef1 · type: watch · creator: Nigel Cole · year: 2010 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.primevideo.com/detail/0QST2DCAIOU7KWYEXLY8EX0WX2
 
 ### Introduction
 A drama about the 1968 strike by women sewing machinists at Ford's Dagenham car plant, who demanded equal pay.
@@ -148,6 +149,7 @@ The ILO's restatement of its aims, declaring that labour is not a commodity and 
 ## *Lochner v New York*
 - id: ef4 · type: read · creator: US Supreme Court, with free case summaries · year: 1905 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/198/45
 
 ### Introduction
 The court struck down a New York law limiting bakers' working hours as a breach of freedom of contract, starting an era of hostility to labour laws.

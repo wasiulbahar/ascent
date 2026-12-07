@@ -92,6 +92,7 @@ A compact guide to what energy is, how we use it, and how a shift to clean energ
 ## Switch
 - id: rp2 · type: watch · creator: Harry Lynch, with geologist Scott Tinker · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://switchenergyproject.com/
 
 ### Introduction
 A documentary in which a geologist visits coal mines, oil fields, dams, solar farms and nuclear plants around the world to ask how fast energy can change.
@@ -148,6 +149,7 @@ A yearly review of how the world makes electricity, tracking the rise of solar a
 ## Volts
 - id: rp4 · type: listen · creator: David Roberts · year: 2021 · length: ongoing
 - access: free-and-paid | most episodes are free
+- link: https://podcasts.apple.com/us/podcast/volts/id1548554104
 
 ### Introduction
 A podcast and newsletter with long interviews on clean energy policy, politics and technology.

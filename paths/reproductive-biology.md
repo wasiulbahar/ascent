@@ -186,6 +186,7 @@ This stage covers the first sighting of fertilisation, the germ line, the discov
 ## Hertwig's observation of fertilisation
 - id: rf5 · type: read · creator: Oscar Hertwig, with free histories · year: 1876 · length: about 2 hours
 - access: free | free online
+- link: https://darwin-online.org.uk/converted/pdf/1875_Hertwig_thierischen_Eies_A4516.pdf
 
 ### Introduction
 Watching transparent sea urchin eggs, Hertwig saw a single sperm enter and its nucleus fuse with the egg nucleus.
@@ -214,6 +215,7 @@ Watching transparent sea urchin eggs, Hertwig saw a single sperm enter and its n
 ## The Germ-Plasm: A Theory of Heredity
 - id: rf6 · type: read · creator: August Weismann · year: 1892 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/germplasmtheoryo00weis
 
 ### Introduction
 Weismann argued that heredity passes only through the germ cells, which are set apart early from the cells of the body.

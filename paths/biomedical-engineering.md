@@ -92,6 +92,7 @@ Stories of engineers and scientists building bionic limbs, brain interfaces and 
 ## Crash Course Engineering: biomedical engineering
 - id: be2 · type: watch · creator: Crash Course · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://thecrashcourse.com/courses/biomedical-industrial-engineering-crash-course-engineering-6/
 
 ### Introduction
 An introduction to how engineers design devices, materials and imaging for medicine.

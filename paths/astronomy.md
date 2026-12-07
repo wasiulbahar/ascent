@@ -142,6 +142,7 @@ A friendly guide to what you can actually see with a small telescope or binocula
 ## Stellarium
 - id: as4 · type: course · creator: Stellarium developers · length: about 3 hours of exploring
 - access: free | free planetarium software and website
+- link: https://www.stellarium.org/
 
 ### Introduction
 Free software that shows the sky from anywhere on Earth at any time. Use it to find the planets tonight, watch the sky move over a night, and see constellations from several cultures.
@@ -208,6 +209,7 @@ A complete free university textbook. Read the chapters on the sky, the Moon's ph
 ## Crash Course Astronomy
 - id: as6 · type: watch · creator: Phil Plait · year: 2015 · length: about 8 hours (46 episodes)
 - access: free | free on YouTube
+- link: https://www.pbs.org/show/crash-course-astronomy/
 
 ### Introduction
 Short, lively videos covering the whole of astronomy, from the sky and the planets to stars, galaxies and cosmology. Watch alongside the textbook.
@@ -587,6 +589,7 @@ Saliba shows how astronomers in the Islamic world, such as Nasir al-Din al-Tusi 
 ## Sidereus Nuncius (The Starry Messenger)
 - id: as19 · type: read · creator: Galileo Galilei · year: 1610 · length: about 2 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/46036/pg46036-images.html
 
 ### Introduction
 Galileo's short, excited report of what his telescope revealed: mountains on the Moon, countless stars in the Milky Way, and four moons orbiting Jupiter, evidence that not everything circles the Earth.

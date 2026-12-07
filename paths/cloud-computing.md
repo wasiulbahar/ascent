@@ -91,6 +91,7 @@ Explains warehouse-scale computers: how huge data centres act as one machine, an
 ## AWS Cloud Practitioner Essentials
 - id: cc2 · type: course · creator: Amazon Web Services · length: about 6 hours
 - access: free | free online
+- link: https://aws.amazon.com/training/course-descriptions/cloud-practitioner-essentials/
 
 ### Introduction
 A free introductory course on cloud concepts, core services, security, pricing and support.
@@ -147,6 +148,7 @@ Defines cloud computing by five characteristics, such as on-demand self-service,
 ## Azure and Google Cloud fundamentals
 - id: cc4 · type: course · creator: Microsoft Learn and Google Cloud Skills Boost · length: about 8 hours
 - access: free | free online
+- link: https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/
 
 ### Introduction
 Free learning paths introducing two other major providers, so you can compare their services and terms.
@@ -185,6 +187,7 @@ This stage teaches the parts you build with: containers, Kubernetes, object stor
 ## Docker: Get Started
 - id: cc5 · type: course · creator: Docker · year: 2013 onwards · length: about 6 hours
 - access: free | free online
+- link: https://docs.docker.com/get-started/
 
 ### Introduction
 Package an application and its dependencies into a container image that runs the same everywhere.
@@ -213,6 +216,7 @@ Package an application and its dependencies into a container image that runs the
 ## Kubernetes Basics
 - id: cc6 · type: course · creator: Kubernetes project · year: 2014 onwards · length: about 6 hours
 - access: free | free online
+- link: https://kubernetes.io/docs/tutorials/kubernetes-basics/
 
 ### Introduction
 Deploy, scale and update containerised apps across a cluster, with Kubernetes restarting failed containers automatically.
@@ -369,6 +373,7 @@ A file system built from cheap machines that often fail, keeping data safe by re
 ## MIT 6.824 Distributed Systems
 - id: cc11 · type: watch · creator: Robert Morris, MIT · length: about 30 hours
 - access: free | free online
+- link: https://pdos.csail.mit.edu/6.824/
 
 ### Introduction
 Lectures and labs on replication, fault tolerance, consistency and real systems such as MapReduce and Spanner.
@@ -441,6 +446,7 @@ This stage covers infrastructure as code, serverless computing, observability an
 ## Terraform tutorials
 - id: cc13 · type: course · creator: HashiCorp · length: about 6 hours
 - access: free | free online
+- link: https://developer.hashicorp.com/terraform/tutorials
 
 ### Introduction
 Describe infrastructure in code files so it can be reviewed, versioned and recreated exactly.

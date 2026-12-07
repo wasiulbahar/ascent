@@ -120,6 +120,7 @@ A brief, thoughtful book on what makes a building architecture, how buildings ca
 ## Building the Great Cathedrals
 - id: qq3 · type: watch · creator: NOVA (PBS) · year: 2010 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/wgbh/nova/video/building-the-great-cathedrals
 
 ### Introduction
 A documentary that uses laser scanning and engineering tests to ask how medieval masons built Gothic cathedrals so tall without modern science.
@@ -214,6 +215,7 @@ A short history of the Athenian temple across 2,500 years: as a shrine, a church
 ## Roman Architecture
 - id: qq6 · type: course · creator: Diana E. E. Kleiner, Open Yale Courses · year: 2009 · length: about 24 hours
 - access: free | free online
+- link: https://online.yale.edu/courses/roman-architecture
 
 ### Introduction
 A full Yale lecture course on Roman building, from early temples and concrete vaults to Hadrian's villa and cities across the empire.
@@ -442,6 +444,7 @@ This stage reads a Renaissance treatise, studies its hidden harmonies, follows a
 ## The Four Books of Architecture
 - id: qq13 · type: read · creator: Andrea Palladio · year: 1570 · length: about 12 hours
 - access: free | a free online edition is available
+- link: https://archive.org/details/architectureofap0001pall
 
 ### Introduction
 Palladio's treatise on the orders, houses, villas and temples, with woodcut plans of his own designs that spread his style across the world.
@@ -498,6 +501,7 @@ Wittkower showed that Renaissance architects such as Alberti and Palladio used m
 ## The Stones of Venice
 - id: qq15 · type: read · creator: John Ruskin · year: 1851 · length: about 15 hours for selected chapters
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/9804/pg9804-images.html
 
 ### Introduction
 Ruskin praised the Gothic buildings of Venice, and in “The Nature of Gothic” argued that free, imperfect handwork was better than machine-like precision.
@@ -570,6 +574,7 @@ This stage reads an attack on ornament and the Bauhaus founding programme, studi
 ## Ornament and Crime
 - id: qq17 · type: read · creator: Adolf Loos · year: 1908 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/ornament-and-crime-adolf-loos
 
 ### Introduction
 A sharp Viennese essay claiming that ornament wastes labour and belongs to the past, often read as a manifesto for plain modern buildings.
@@ -598,6 +603,7 @@ A sharp Viennese essay claiming that ornament wastes labour and belongs to the p
 ## Programme of the Staatliches Bauhaus in Weimar
 - id: qq18 · type: read · creator: Walter Gropius · year: 1919 · length: about 1 hour
 - access: free | free online
+- link: https://germanhistorydocs.org/en/weimar-germany-1918-1933/walter-gropius-program-of-the-state-bauhaus-in-weimar-1919.pdf
 
 ### Introduction
 The founding manifesto of the Bauhaus called on architects, sculptors and painters to return to the crafts and build together.
@@ -782,6 +788,7 @@ The 21st edition of a survey first published in 1896, rewritten by nearly 90 exp
 ## Reading current research
 - id: qq24 · type: read · creator: *Journal of the Society of Architectural Historians*, *Architectural History* and *ABE Journal* · length: ongoing
 - access: free-and-paid | *ABE Journal* is open access
+- link: https://online.ucpress.edu/jsah
 
 ### Introduction
 Choose a question from this path and read a recent paper, noting the buildings, the archives and drawings used, and whose voices are heard.

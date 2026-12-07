@@ -64,6 +64,7 @@ Begin with a documentary in a busy emergency department, a hospital's attempt to
 ## The Waiting Room
 - id: ug1 · type: watch · creator: Peter Nicks · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/independentlens/documentaries/waiting-room/
 
 ### Introduction
 A documentary about one day in the crowded emergency waiting room of a public hospital in Oakland, California.
@@ -120,6 +121,7 @@ The story of a hospital that adopted Toyota's methods to cut waste and delays, a
 ## Improving Global Health: Focusing on Quality and Safety
 - id: ug3 · type: course · creator: Ashish Jha, HarvardX (edX) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.harvardonline.harvard.edu/course/improving-global-health-focusing-quality-safety
 
 ### Introduction
 A free online course on why health care is often unsafe or poor in quality around the world and what managers can do.
@@ -148,6 +150,7 @@ A free online course on why health care is often unsafe or poor in quality aroun
 ## Freakonomics, M.D.
 - id: ug4 · type: listen · creator: Bapu Jena · year: 2021 · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/freakonomics-m-d/id1577556965
 
 ### Introduction
 A doctor and economist's podcast that uses natural experiments to uncover hidden patterns in how health care works.

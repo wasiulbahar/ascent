@@ -64,6 +64,7 @@ Begin with a film on cities for people, a classic Danish study of public life, a
 ## The Human Scale
 - id: uc1 · type: watch · creator: Andreas Dalsgaard · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.finalcutforreal.dk/the-human-scale
 
 ### Introduction
 A documentary following Jan Gehl's ideas from Copenhagen to New York, Chongqing, Dhaka, Melbourne and earthquake-hit Christchurch.
@@ -186,6 +187,7 @@ This stage covers a classic defence of old town squares, a history of city patte
 ## City Planning According to Artistic Principles
 - id: uc5 · type: read · creator: Camillo Sitte · year: 1889 · length: about 6 hours
 - access: free | a free online edition is available
+- link: https://archive.org/details/in.ernet.dli.2015.212097
 
 ### Introduction
 A Viennese architect praises the irregular, enclosed squares of old European towns and criticises the wide, empty spaces of modern planning.
@@ -242,6 +244,7 @@ A world history of urban patterns, with chapters on the organic city, the grid, 
 ## The Nolli map of Rome
 - id: uc7 · type: read · creator: Giambattista Nolli, with the University of Oregon's interactive website · year: 1748 · length: about 2 hours
 - access: free | free online
+- link: https://www.aarome.org/interactive-nolli-map-website
 
 ### Introduction
 A famous map of Rome shaded to show buildings in black and open space in white, including public interiors; a free website lets you explore it layer by layer.

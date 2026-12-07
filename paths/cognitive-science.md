@@ -92,6 +92,7 @@ Pinker presents the mind as a set of computational modules shaped by evolution. 
 ## Introduction to Cognitive Science (open course)
 - id: cs2 · type: course · creator: MIT OpenCourseWare 9.00 and Yale's Introduction to Psychology (Paul Bloom) · length: about 25 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/
 
 ### Introduction
 Free university lectures on perception, memory, language, thinking and development.
@@ -782,6 +783,7 @@ Clark and Chalmers argue a notebook can be part of a person's memory: minds may 
 ## AI, minds and reading current research
 - id: cs24 · type: read · creator: *Cognitive Science* journal; reviews comparing large language models and human cognition · year: 2023 onwards · length: ongoing
 - access: free-and-paid | many reviews are free
+- link: https://cognitivesciencesociety.org/cognitive-science-journal/
 
 ### Introduction
 Do large language models think like people? Researchers find striking similarities and differences. Find three recent pieces and check what each claims, and on what evidence.

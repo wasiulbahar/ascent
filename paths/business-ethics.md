@@ -64,6 +64,7 @@ Begin with stories from inside organisations: an Oscar-winning film about the fi
 ## Inside Job
 - id: dk1 · type: watch · creator: Charles Ferguson · year: 2010 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/inside-job/umc.cmc.3i8u8o4m0a3f4qi1m9gd7ueei
 
 ### Introduction
 An Oscar-winning documentary on the 2008 financial crisis, examining conflicts of interest among bankers, regulators, rating agencies and economists.

@@ -148,6 +148,7 @@ The free NLTK book: tokenising, tagging, parsing and classifying text with Pytho
 ## LLM Course
 - id: nl4 · type: course · creator: Hugging Face · length: about 20 hours
 - access: free | free online
+- link: https://huggingface.co/learn/llm-course/chapter1/1
 
 ### Introduction
 A free course on using, fine-tuning and sharing transformer models with open-source tools.
@@ -270,6 +271,7 @@ Byte-pair encoding splits words into frequent pieces, letting models handle rare
 ## CS224N: Natural Language Processing with Deep Learning
 - id: nl8 · type: watch · creator: Stanford University · length: about 30 hours
 - access: free | free online
+- link: https://web.stanford.edu/class/cs224n/index.html
 
 ### Introduction
 Free lectures covering word vectors, neural networks, attention, transformers and large language models.

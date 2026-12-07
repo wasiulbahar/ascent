@@ -89,6 +89,7 @@ A political theorist argues that cities, being practical and connected, solve pr
 ## City Hall
 - id: zr2 · type: watch · creator: Frederick Wiseman · year: 2020 · length: about 4.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://zipporahfilms.com/city-hall
 
 ### Introduction
 A long, quiet documentary showing the daily work of Boston's city government, from rubbish collection and parking to housing and meetings with residents.

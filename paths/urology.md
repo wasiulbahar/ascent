@@ -148,6 +148,7 @@ Free guides on stones, incontinence, infections and urological cancers, written 
 ## BackTable Urology
 - id: qra4 · type: listen · creator: BackTable · length: about 5 hours
 - access: free | free online
+- link: https://www.backtable.com/shows/urology
 
 ### Introduction
 A podcast in which urologists talk through how they handle stones, cancers and other cases in practice.
@@ -186,6 +187,7 @@ This stage covers cutting for stone, the first cystoscope, the first radical pro
 ## Cutting for stone: lithotomy and Samuel Pepys
 - id: qra5 · type: read · creator: Free histories, with Pepys's diary · year: 1658 · length: about 2 hours
 - access: free | free online
+- link: https://hekint.org/2022/09/20/samuel-pepys-stones-and-groans/
 
 ### Introduction
 For centuries surgeons removed bladder stones without anaesthetic; Pepys survived and celebrated the date every year.
@@ -214,6 +216,7 @@ For centuries surgeons removed bladder stones without anaesthetic; Pepys survive
 ## Maximilian Nitze and the cystoscope
 - id: qra6 · type: read · creator: Free histories and explainers · year: 1877 · length: about 2 hours
 - access: free | free online
+- link: https://history.uroweb.org/?p=2710
 
 ### Introduction
 A German doctor built a lit tube with lenses that let doctors look inside the bladder for the first time.
@@ -242,6 +245,7 @@ A German doctor built a lit tube with lenses that let doctors look inside the bl
 ## Hugh Hampton Young and the radical prostatectomy
 - id: qra7 · type: read · creator: Free histories, including Johns Hopkins accounts · year: 1904 · length: about 2 hours
 - access: free | free online
+- link: https://www.baus.org.uk/museum/2/radical_prostatectomy
 
 ### Introduction
 A Baltimore surgeon removed the whole prostate for cancer through the perineum and later founded a famous urology institute.

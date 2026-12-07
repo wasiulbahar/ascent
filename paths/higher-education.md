@@ -120,6 +120,7 @@ A study using a test of critical thinking and writing which found many US studen
 ## Ivory Tower
 - id: qh3 · type: watch · creator: Andrew Rossi · year: 2014 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/ivory-tower/umc.cmc.5c0vnnqrsst4io1ha0jf6rjk8
 
 ### Introduction
 A documentary on rising tuition and student debt, visiting a free college that began charging and a tiny college on a desert ranch.
@@ -186,6 +187,7 @@ This stage covers medieval European universities, Islamic colleges, Newman's lib
 ## The Rise of Universities
 - id: qh5 · type: read · creator: Charles Homer Haskins · year: 1923 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/63574/pg63574-images.html
 
 ### Introduction
 Short lectures on the medieval universities of Bologna and Paris, their students, teachers and the guilds they formed.
@@ -242,6 +244,7 @@ A study of the madrasa and Islamic legal education, arguing that it influenced t
 ## The Idea of a University
 - id: qh7 · type: read · creator: John Henry Newman · year: 1852 · length: about 12 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/24526/pg24526-images.html
 
 ### Introduction
 Lectures for a new Catholic university in Dublin, defending liberal education and knowledge as worth having for its own sake.
@@ -270,6 +273,7 @@ Lectures for a new Catholic university in Dublin, defending liberal education an
 ## On the internal and external organisation of the higher scientific institutions in Berlin
 - id: qh8 · type: read · creator: Wilhelm von Humboldt · year: 1810 · length: about 1 hour
 - access: free | free online
+- link: https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/ghdi:document-3642
 
 ### Introduction
 A short memorandum setting out the ideals of the University of Berlin: the unity of teaching and research and academic freedom.

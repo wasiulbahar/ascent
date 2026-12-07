@@ -120,6 +120,7 @@ Graeber argues that many people do jobs that even they think are pointless; crit
 ## Modern Times
 - id: jc3 · type: watch · creator: Charlie Chaplin · year: 1936 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/27526-modern-times
 
 ### Introduction
 Chaplin's Tramp struggles with a speeding assembly line and a feeding machine in a comic attack on industrial work and the Great Depression.
@@ -186,6 +187,7 @@ This stage reads Marx on estranged labour, Durkheim on the division of labour, B
 ## Estranged Labour
 - id: jc5 · type: read · creator: Karl Marx, from the *Economic and Philosophic Manuscripts* · year: 1844 · length: about 2 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm
 
 ### Introduction
 Written in 1844 but published only in 1932, Marx's essay describes how workers become estranged from what they make, from their work, from human nature and from each other.

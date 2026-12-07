@@ -120,6 +120,7 @@ An illustrated field guide to the infrastructure around us: power lines, roads, 
 ## Practical Engineering
 - id: cv3 · type: watch · creator: Grady Hillhouse (YouTube) · year: 2014 onwards · length: about 8 hours
 - access: free | free online
+- link: https://practical.engineering/about
 
 ### Introduction
 Clear, free videos explaining civil engineering, from why roads crack to how dams and retaining walls work, often with tabletop demonstrations.
@@ -214,6 +215,7 @@ A classic, witty explanation of tension, compression, shear and why structures s
 ## Loads and load paths
 - id: cv6 · type: course · creator: MIT OCW 1.050 and free structural engineering notes · length: about 10 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/
 
 ### Introduction
 Dead loads (the structure's own weight), live loads (people, vehicles), wind and earthquake loads, and how load travels down to the foundations.
@@ -270,6 +272,7 @@ Trusses use triangles so members carry only tension or compression; beams resist
 ## Arches, cables and bridges
 - id: cv8 · type: watch · creator: PBS *Building Big* (David Macaulay) and Practical Engineering · year: 2000 · length: about 5 hours
 - access: free-and-paid | clips free online
+- link: https://www.pbs.org/wgbh/buildingbig/
 
 ### Introduction
 Arches carry load in compression, suspension bridges hang the deck from cables in tension, and cable-stayed bridges use towers and straight cables.
@@ -442,6 +445,7 @@ This stage studies water: the Great Stink and sewers, water supply and treatment
 ## The Great Stink and Bazalgette's sewers
 - id: cv13 · type: read · creator: Museum of London and history resources · year: 1858 · length: about 3 hours
 - access: free | free online
+- link: https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858
 
 ### Introduction
 In 1858 the stench of the Thames pushed Parliament to fund Joseph Bazalgette's sewers, which ended London's cholera epidemics.
@@ -570,6 +574,7 @@ This stage studies transport: roads and pavements, traffic and induced demand, r
 ## Roads and pavements
 - id: cv17 · type: watch · creator: Practical Engineering pavement videos and FHWA explainers · length: about 3 hours
 - access: free | free online
+- link: https://practical.engineering/blog/2020/8/3/the-worlds-most-recycled-material
 
 ### Introduction
 Roads are layered systems; water and heavy trucks cause most damage, which is why drainage matters so much.

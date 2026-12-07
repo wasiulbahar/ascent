@@ -64,6 +64,7 @@ Dance is best begun by watching. This stage gives you a free video archive, a li
 ## Jacob's Pillow Dance Interactive
 - id: da1 · type: watch · creator: Jacob's Pillow Dance Festival · length: about 6 hours
 - access: free | free online
+- link: https://danceinteractive.jacobspillow.org/
 
 ### Introduction
 A free archive of hundreds of filmed performances from many styles and countries, each with a short introduction. Watch ten pieces in different styles.
@@ -117,6 +118,7 @@ An early attempt at a global history of dance, still a reference point. Its evol
 ## Pina
 - id: da3 · type: watch · creator: Wim Wenders · year: 2011 · length: about 1.5 hours
 - access: paid | on streaming services
+- link: https://www.criterion.com/films/28404-pina
 
 ### Introduction
 A 3D documentary film tribute to the German choreographer Pina Bausch, whose dance theatre mixed movement, speech and everyday gestures.
@@ -446,6 +448,7 @@ The autobiography of the founder of American modern dance, whose technique of co
 ## Revelations
 - id: da14 · type: watch · creator: Alvin Ailey · year: 1960 · length: about 1 hour
 - access: free-and-paid | excerpts free online; full performances paid
+- link: https://ailey.org/repertory/revelations
 
 ### Introduction
 Ailey's masterpiece, set to spirituals and gospel songs, drawing on his childhood in the Black church in Texas. One of the most-performed modern dance works.

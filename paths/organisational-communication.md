@@ -120,6 +120,7 @@ A mock documentary about a paper company branch whose manager's awkward talk, jo
 ## HBR IdeaCast
 - id: ux3 · type: listen · creator: Harvard Business Review · year: 2006 · length: about 6 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/hbr-ideacast/id152022135
 
 ### Introduction
 A weekly podcast interviewing researchers and managers on topics such as feedback, meetings, difficult conversations and remote teams.

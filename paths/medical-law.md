@@ -92,6 +92,7 @@ A brief, lively tour of the main questions in medical law, from consent and conf
 ## *Schloendorff v Society of New York Hospital*
 - id: wt2 · type: read · creator: New York Court of Appeals, with free case summaries · year: 1914 · length: about 2 hours
 - access: free | free online
+- link: https://biotech.law.lsu.edu/cases/consent/Schoendorff.htm
 
 ### Introduction
 A woman who agreed only to an examination was operated on, and the court declared that adults have the right to decide about their own bodies.
@@ -654,6 +655,7 @@ The first binding international treaty on biomedicine, covering consent, privacy
 ## *Jacobson v Massachusetts*
 - id: wt20 · type: read · creator: US Supreme Court, with free case summaries · year: 1905 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/197/11
 
 ### Introduction
 A man refused smallpox vaccination, and the court upheld the state's power to require it to protect public health.

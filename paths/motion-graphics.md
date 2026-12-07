@@ -89,6 +89,7 @@ A richly illustrated life of the designer of titles for Hitchcock and Preminger,
 ## Art of the Title
 - id: kn2 · type: watch · creator: Ian Albinson (founder) · year: 2007 · length: about 5 hours
 - access: free | free online
+- link: https://www.artofthetitle.com/
 
 ### Introduction
 A free online archive of title sequences from film, television and games, with interviews with their designers about ideas, techniques and constraints. Watch ten sequences from different decades.
@@ -174,6 +175,7 @@ Long before computers, artists made films of moving shapes and colours. This sta
 ## Lichtspiel Opus 1
 - id: kn5 · type: watch · creator: Walter Ruttmann · year: 1921 · length: about 10 minutes
 - access: free | free to watch online
+- link: https://www.openculture.com/2017/06/the-first-avant-garde-animation-watch-walter-ruttmanns-lichtspiel-opus-1-1921.html
 
 ### Introduction
 One of the first abstract films shown to the public: hand-coloured shapes grow, sweep and pulse to live music. Watch it and notice how rhythm and colour replace story.
@@ -199,6 +201,7 @@ One of the first abstract films shown to the public: hand-coloured shapes grow, 
 ## Begone Dull Care
 - id: kn6 · type: watch · creator: Norman McLaren and Evelyn Lambart (National Film Board of Canada) · year: 1949 · length: about 8 minutes
 - access: free | free on the NFB website
+- link: https://www.nfb.ca/film/begone_dull_care/
 
 ### Introduction
 Colours, lines and textures painted and scratched directly onto film dance to jazz by the Oscar Peterson Trio. A joyful lesson in matching image to music.
@@ -224,6 +227,7 @@ Colours, lines and textures painted and scratched directly onto film dance to ja
 ## Catalog
 - id: kn7 · type: watch · creator: John Whitney · year: 1961 · length: about 7 minutes
 - access: free | free to watch online
+- link: https://visualmusicarchive.org/works/w/catalog.html
 
 ### Introduction
 A showreel of effects made with Whitney's mechanical analogue computer, built from a wartime gun director: spinning, repeating patterns that point towards computer animation.
@@ -368,6 +372,7 @@ A guide to the visual components of moving images, space, line, shape, tone, col
 ## Ben Marriott's motion design tutorials
 - id: kn12 · type: watch · creator: Ben Marriott · length: about 8 hours
 - access: free | free on YouTube
+- link: https://www.youtube.com/@BenMarriott
 
 ### Introduction
 Free video tutorials by a working motion designer on shape-layer animation, easing, transitions and stylised effects. Follow three and adapt them into a short piece of your own.
@@ -606,6 +611,7 @@ A long-running guide by two veteran motion designers to the industry's most comm
 ## Designing Safer Web Animation for Motion Sensitivity
 - id: kn20 · type: read · creator: Val Head (*A List Apart*) · year: 2015 · length: about 30 minutes
 - access: free | free online
+- link: https://alistapart.com/article/designing-safer-web-animation-for-motion-sensitivity/
 
 ### Introduction
 A short article on vestibular disorders: some motion, such as large parallax and spinning, can make people dizzy or sick. It explains what to avoid and how to respect users' reduced-motion settings.

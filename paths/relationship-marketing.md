@@ -442,6 +442,7 @@ This stage covers a free course on customer analytics, putting the right custome
 ## Customer Analytics
 - id: zy13 · type: course · creator: Wharton School, University of Pennsylvania, on Coursera · length: about 12 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/wharton-customer-analytics
 
 ### Introduction
 A free-to-audit course on using descriptive, predictive and prescriptive analytics to understand and serve customers.

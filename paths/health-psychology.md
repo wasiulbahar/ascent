@@ -92,6 +92,7 @@ Sapolsky explains how the stress response helps animals escape danger, but harms
 ## How to make stress your friend
 - id: hf2 · type: watch · creator: Kelly McGonigal (TED) · year: 2013 · length: about 15 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend
 
 ### Introduction
 McGonigal describes research suggesting that stress was most harmful for people who believed it was harmful, and that reaching out to others helps.

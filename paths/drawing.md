@@ -91,6 +91,7 @@ Exercises such as upside-down copying and contour drawing that train you to draw
 ## Proko
 - id: dr2 · type: watch · creator: Stan Prokopenko · length: about 10 hours
 - access: free-and-paid | many lessons free
+- link: https://www.youtube.com/@prokotv
 
 ### Introduction
 Clear video lessons on drawing basics, figure, portrait and anatomy, many free on YouTube.
@@ -119,6 +120,7 @@ Clear video lessons on drawing basics, figure, portrait and anatomy, many free o
 ## Drawabox
 - id: dr3 · type: course · creator: Irshad Karim · length: about 30 hours
 - access: free | free online
+- link: https://drawabox.com/
 
 ### Introduction
 A free, structured course on drawing fundamentals: confident lines, boxes in perspective, and constructing organic and man-made forms.
@@ -341,6 +343,7 @@ A classic method for constructing figures with simple shapes and proportions, th
 ## Timed figure references
 - id: dr10 · type: course · creator: Line of Action and Croquis Café · length: ongoing
 - access: free | free online
+- link: https://line-of-action.com/
 
 ### Introduction
 Free tools and videos that show poses for set times, so you can practise gesture and figure drawing anywhere.
@@ -397,6 +400,7 @@ The eyes sit about halfway down the head; measuring proportions and planes makes
 ## Constructive Anatomy
 - id: dr12 · type: read · creator: George B. Bridgman · year: 1920 · length: about 10 hours
 - access: free | free online
+- link: https://archive.org/details/cu31924014504371
 
 ### Introduction
 Bridgman's bold drawings show the body's masses and how muscles wrap and connect, now in the public domain.
@@ -497,6 +501,7 @@ Fifteen volumes of lively sketches of people, animals, plants and legends, meant
 ## The Mustard Seed Garden Manual of Painting
 - id: dr15 · type: read · creator: Digitised editions in library collections · year: 1679 · length: about 3 hours
 - access: free | free online
+- link: https://graphicarts.princeton.edu/2013/12/16/the-mustard-seed-garden-painting-manual
 
 ### Introduction
 A Chinese manual teaching brushwork step by step, from rocks and trees to figures, used by artists for centuries.
@@ -625,6 +630,7 @@ Washes, layering and working from light to dark add colour to drawings and sketc
 ## Krita
 - id: dr19 · type: course · creator: Krita Foundation · length: about 6 hours
 - access: free | free online
+- link: https://docs.krita.org/en/user_manual/getting_started.html
 
 ### Introduction
 A free, open-source painting program for drawing and painting digitally, with brushes, layers and tutorials.
@@ -697,6 +703,7 @@ The final stage builds a habit and community: daily challenges, life drawing, dr
 ## Inktober and daily challenges
 - id: dr21 · type: course · creator: Inktober and drawing communities · year: 2009 onwards · length: ongoing
 - access: free | free online
+- link: https://inktober.com/
 
 ### Introduction
 Draw every day for a month with prompts; consistency matters more than talent.

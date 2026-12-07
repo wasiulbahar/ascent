@@ -120,6 +120,7 @@ A comparison of Chinese and US primary teachers showing that deep understanding 
 ## How to Learn Math: For Students
 - id: qe3 · type: course · creator: Jo Boaler, Stanford Online · year: 2014 · length: about 6 hours
 - access: free | free online
+- link: https://www.youcubed.org/students/
 
 ### Introduction
 A short free course on the brain, mistakes and mindset in mathematics, with ideas for learning flexibly with numbers.
@@ -498,6 +499,7 @@ A paper showing that teachers need mathematical knowledge other adults do not, s
 ## NRICH
 - id: qe15 · type: read · creator: University of Cambridge · year: 1996 · length: ongoing
 - access: free | free online
+- link: https://nrich.maths.org/
 
 ### Introduction
 A free website of rich mathematical problems, games and articles for learners and teachers of all ages.

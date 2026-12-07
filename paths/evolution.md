@@ -177,6 +177,7 @@ This stage reads the founders and the central idea: Darwin's *Origin*, his voyag
 ## On the Origin of Species
 - id: ev5 · type: read · creator: Charles Darwin · year: 1859 · length: about 15 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/1228/pg1228-images.html
 
 ### Introduction
 Darwin's great book argues that species descend with modification from common ancestors, driven by natural selection. Read the introduction, chapters 3 and 4, and the famous final paragraph.
@@ -202,6 +203,7 @@ Darwin's great book argues that species descend with modification from common an
 ## The Voyage of the Beagle
 - id: ev6 · type: read · creator: Charles Darwin · year: 1839 · length: about 10 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/944/pg944-images.html
 
 ### Introduction
 Darwin's account of his five-year voyage round the world, including the Galápagos Islands, whose different finches and tortoises later helped shape his thinking.
@@ -227,6 +229,7 @@ Darwin's account of his five-year voyage round the world, including the Galápag
 ## The Malay Archipelago
 - id: ev7 · type: read · creator: Alfred Russel Wallace · year: 1869 · length: about 12 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/2530/pg2530-images.html
 
 ### Introduction
 The naturalist who discovered natural selection independently of Darwin describes eight years in Southeast Asia, and the line dividing Asian from Australian animals now called the Wallace Line.

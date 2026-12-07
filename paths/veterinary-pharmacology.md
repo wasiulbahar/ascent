@@ -114,6 +114,7 @@ A pocket-sized handbook listing doses, uses, side effects and warnings for hundr
 ## Avermectins and ivermectin: Nobel lectures
 - id: um3 · type: watch · creator: William C. Campbell and Satoshi Ōmura (Nobel Prize) · year: 2015 · length: about 1.5 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2015/campbell/lecture/
 
 ### Introduction
 Two scientists explain how a soil microbe from Japan led to ivermectin, a drug first sold for animals that went on to protect millions of people from river blindness.
@@ -365,6 +366,7 @@ A WHO ranking of antibiotics by their importance for human health, which tells f
 ## Antimicrobial Resistance – Theory and Methods
 - id: um12 · type: course · creator: Technical University of Denmark (Coursera) · year: 2017 · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/antimicrobial-resistance
 
 ### Introduction
 A free course on how bacteria resist antibiotics, how resistance is measured in the lab and how it spreads between animals, food and people.

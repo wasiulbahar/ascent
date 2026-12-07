@@ -92,6 +92,7 @@ A short tour of what light is, from rays and waves to photons, and how light tec
 ## Bending Light
 - id: op2 · type: course · creator: PhET, University of Colorado Boulder · length: about 1 hour
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/bending-light
 
 ### Introduction
 A simulation of refraction and reflection where you change materials and angles and watch light bend.
@@ -120,6 +121,7 @@ A simulation of refraction and reflection where you change materials and angles 
 ## Crash Course Physics: optics
 - id: op3 · type: watch · creator: Shini Somara, Crash Course · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://www.pbs.org/video/geometric-optics-crash-course-physics-38-uii94l
 
 ### Introduction
 Episodes on geometric optics, light as a wave, and how lenses and mirrors form images.
@@ -148,6 +150,7 @@ Episodes on geometric optics, light as a wave, and how lenses and mirrors form i
 ## Ibn al-Haytham and the Book of Optics
 - id: op4 · type: read · creator: Free histories and the International Year of Light resources · year: c. 1021 · length: about 2 hours
 - access: free | free online
+- link: https://optica-opn.org/home/articles/volume_26/october_2015/features/ibn_al-haytham_1_000_years_after_the_kitab_al-man
 
 ### Introduction
 Ibn al-Haytham used experiments to show vision works by light entering the eye, and studied lenses and the camera obscura.
@@ -314,6 +317,7 @@ This stage covers Young's experiment, polarisation, the diffraction limit, and l
 ## Young's double-slit experiment
 - id: op9 · type: read · creator: Free explainers and OpenStax · year: 1801 · length: about 2 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-3/pages/3-1-youngs-double-slit-interference
 
 ### Introduction
 Light through two slits makes bright and dark fringes, showing it behaves as a wave.
@@ -370,6 +374,7 @@ Light waves can vibrate in one direction; polarising sunglasses cut glare, and L
 ## The diffraction limit
 - id: op11 · type: read · creator: Free explainers on Ernst Abbe's work · year: 1873 · length: about 2 hours
 - access: free | free online
+- link: https://www.britannica.com/topic/Abbe-limit
 
 ### Introduction
 Diffraction limits how fine a detail lenses can resolve, about half the wavelength of light, a limit later overcome by clever tricks.
@@ -398,6 +403,7 @@ Diffraction limits how fine a detail lenses can resolve, about half the waveleng
 ## Light as an electromagnetic wave
 - id: op12 · type: read · creator: The Feynman Lectures on Physics (free online) · year: 1865 · length: about 6 hours
 - access: free | free online
+- link: https://www.feynmanlectures.caltech.edu/I_28.html
 
 ### Introduction
 Maxwell's equations predict waves of electric and magnetic fields travelling at the speed of light: light itself.

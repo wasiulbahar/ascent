@@ -148,6 +148,7 @@ The IAEA's free database of every power reactor in the world: where they are, wh
 ## Atoms for Peace
 - id: na4 · type: listen · creator: Dwight D. Eisenhower, United Nations General Assembly · year: 1953 · length: about 1 hour
 - access: free | free online
+- link: https://www.eisenhowerlibrary.gov/research/online-documents/atoms-peace
 
 ### Introduction
 Eisenhower's speech proposed sharing nuclear materials and knowledge for peaceful uses. It led to the founding of the IAEA in 1957.
@@ -242,6 +243,7 @@ A classic graduate textbook on neutron diffusion, reactor kinetics and core desi
 ## Neutron Science and Reactor Physics (22.05)
 - id: na7 · type: course · creator: MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/22-05-neutron-science-and-reactor-physics-fall-2009/
 
 ### Introduction
 Free MIT notes on neutron interactions, slowing down, diffusion and the multiplication factor that decides whether a reactor is critical.
@@ -270,6 +272,7 @@ Free MIT notes on neutron interactions, slowing down, diffusion and the multipli
 ## OpenMC
 - id: na8 · type: course · creator: OpenMC developers (begun at MIT, now led by Argonne National Laboratory) · length: about 8 hours
 - access: free | free online
+- link: https://docs.openmc.org/en/stable/
 
 ### Introduction
 An open-source Monte Carlo code that follows millions of simulated neutrons through a reactor model to find criticality and power distribution.

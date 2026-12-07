@@ -120,6 +120,7 @@ The founder of the secularist movement explains secularism as concern for this l
 ## Letter to the Danbury Baptists
 - id: xk3 · type: read · creator: Thomas Jefferson, Library of Congress · year: 1802 · length: about 30 minutes
 - access: free | free online
+- link: https://www.loc.gov/loc/lcib/9806/danpost.html
 
 ### Introduction
 A short presidential letter that described the First Amendment as building a wall of separation between church and state.
@@ -186,6 +187,7 @@ This stage covers an early plea for liberty of conscience, a philosopher's case 
 ## The Bloudy Tenent of Persecution
 - id: xk5 · type: read · creator: Roger Williams · year: 1644 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/65739/pg65739-images.html
 
 ### Introduction
 The founder of Rhode Island argued that forcing belief is persecution and that church and state should be kept apart.
@@ -242,6 +244,7 @@ A French Protestant in exile argued that conscience must be respected even when 
 ## The First Amendment to the US Constitution
 - id: xk7 · type: read · creator: US Congress, with free explainers · year: 1791 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/constitution-conan/amendment-1/first-amendment-overview
 
 ### Introduction
 Its first words forbid laws establishing a religion or stopping its free exercise, alongside free speech and press.
@@ -270,6 +273,7 @@ Its first words forbid laws establishing a religion or stopping its free exercis
 ## The French law on the separation of churches and state
 - id: xk8 · type: read · creator: French Republic, with free translations · year: 1905 · length: about 2 hours
 - access: free | free online
+- link: https://www.worldhistory.org/article/2094
 
 ### Introduction
 The law guarantees freedom of worship but says the Republic recognises, pays and subsidises no religion.

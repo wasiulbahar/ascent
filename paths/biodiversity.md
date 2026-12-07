@@ -92,6 +92,7 @@ Papers from the 1986 National Forum on BioDiversity, the book that made the word
 ## Our Planet
 - id: bl2 · type: watch · creator: Silverback Films and WWF, narrated by David Attenborough · year: 2019 · length: about 8 hours
 - access: free | free online (official episodes)
+- link: https://ourplanet.com/en/about-our-planet/
 
 ### Introduction
 An eight-part series filmed in 50 countries that links stunning wildlife to the threats ecosystems face.

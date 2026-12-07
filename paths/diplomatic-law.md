@@ -120,6 +120,7 @@ A drama, loosely based on real events, about six US diplomats who escaped Tehran
 ## Satow's Diplomatic Practice
 - id: zi3 · type: read · creator: Ernest Satow, later editions by Ivor Roberts · year: 1917 · length: about 25 hours
 - access: free-and-paid | a free online edition of the first edition is available
+- link: https://archive.org/details/guidetodiplomati01satouoft
 
 ### Introduction
 The classic handbook for diplomats, covering ranks, credentials, immunities and treaties, still updated for working diplomats.

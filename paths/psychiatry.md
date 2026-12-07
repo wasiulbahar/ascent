@@ -148,6 +148,7 @@ The museum of the world's oldest psychiatric hospital, with patients' art and re
 ## The Psychiatry and Psychotherapy Podcast
 - id: py4 · type: listen · creator: David Puder · year: 2017 · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/psychiatry-psychotherapy-podcast/id1335892956
 
 ### Introduction
 A psychiatrist's podcast on interviewing, therapy skills and the evidence behind treatments.
@@ -342,6 +343,7 @@ How clinicians take a history and describe appearance, mood, thought, perception
 ## Kraepelin and the classification of psychoses
 - id: py10 · type: read · creator: Free histories and explainers · year: 1899 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7491624/
 
 ### Introduction
 Emil Kraepelin grouped illnesses by their course over time, a split that still shapes diagnosis today.

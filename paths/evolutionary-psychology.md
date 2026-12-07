@@ -148,6 +148,7 @@ Pinker argues against the idea that the mind has no innate structure; critics sa
 ## Principles of Evolution, Ecology and Behavior
 - id: ez4 · type: course · creator: Stephen C. Stearns, Open Yale Courses · year: 2009 · length: about 30 hours
 - access: free | free online
+- link: https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122
 
 ### Introduction
 A free recorded university course covering natural and sexual selection, life history, kin selection and the evolution of behaviour.
@@ -186,6 +187,7 @@ This stage reads Darwin on sexual selection, a careful test for adaptation, the 
 ## The Descent of Man, and Selection in Relation to Sex
 - id: ez5 · type: read · creator: Charles Darwin · year: 1871 · length: about 25 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2300/pg2300-images.html
 
 ### Introduction
 Darwin applies evolution to humans and develops sexual selection, in which traits spread because they help win mates.

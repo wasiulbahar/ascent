@@ -148,6 +148,7 @@ A university course series on planning, writing and measuring content for organi
 ## Red Bull Stratos
 - id: jio4 · type: watch · creator: Red Bull · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.youtube.com/watch?v=raiFrxbHxV0
 
 ### Introduction
 Felix Baumgartner's jump from about 39 kilometres up, streamed live by an energy drink brand as a story rather than an advert.
@@ -370,6 +371,7 @@ Google's guidance on content its search systems aim to reward, asking who made i
 ## Will It Blend?
 - id: jio11 · type: watch · creator: Blendtec (Tom Dickson) · year: 2006 · length: about 1 hour
 - access: free | free online
+- link: https://www.youtube.com/Blendtec
 
 ### Introduction
 A series of short videos in which a company founder blends unlikely objects, from golf balls to an iPhone, to show off a blender.
@@ -398,6 +400,7 @@ A series of short videos in which a company founder blends unlikely objects, fro
 ## Content shock: why content marketing is not a sustainable strategy
 - id: jio12 · type: read · creator: Mark W. Schaefer · year: 2014 · length: about 30 minutes
 - access: free | free on the author's blog
+- link: https://businessesgrow.com/2014/01/06/content-shock/
 
 ### Introduction
 A widely debated blog post arguing that the supply of content grows much faster than people's time to consume it.

@@ -64,6 +64,7 @@ Begin with a lively video, a free online course unit, a policy economist's guide
 ## Crash Course Economics: market failures, taxes and subsidies
 - id: jju1 · type: watch · creator: Adriene Hill and Jacob Clifford, Crash Course · year: 2016 · length: about 15 minutes
 - access: free | free online
+- link: https://thecrashcourse.com/courses/market-failures-taxes-and-subsidies-crash-course-economics-21/
 
 ### Introduction
 A quick, cheerful introduction to externalities and public goods, and to how taxes and subsidies can correct them.
@@ -92,6 +93,7 @@ A quick, cheerful introduction to externalities and public goods, and to how tax
 ## AP Microeconomics: market failure and the role of government
 - id: jju2 · type: course · creator: Khan Academy · length: about 8 hours
 - access: free | free online
+- link: https://www.khanacademy.org/economics-finance-domain/ap-microeconomics/ap-consumer-producer-surplus
 
 ### Introduction
 A free course unit with short videos and practice questions on externalities, public goods, inequality and government intervention.

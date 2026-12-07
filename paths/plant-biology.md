@@ -148,6 +148,7 @@ Articles and databases from one of the world's great botanic gardens, including 
 ## iNaturalist and Pl@ntNet
 - id: pb4 · type: course · creator: iNaturalist and the Pl@ntNet consortium · length: ongoing
 - access: free | free online
+- link: https://www.inaturalist.org/
 
 ### Introduction
 Free apps that help identify plants from photos and share observations that scientists use in research.
@@ -314,6 +315,7 @@ This stage covers plant hormones from Darwin's experiments, pollination, a model
 ## The Power of Movement in Plants
 - id: pb9 · type: read · creator: Charles and Francis Darwin · year: 1880 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/5605/pg5605-images.html
 
 ### Introduction
 Experiments showing seedlings bend towards light because of a signal from the tip, which led to the discovery of the hormone auxin.
@@ -470,6 +472,7 @@ Plants evolved from green algae, then mosses, ferns, conifers and finally flower
 ## Darwin's “abominable mystery”
 - id: pb14 · type: read · creator: Free explainers and review articles · year: 1879 · length: about 2 hours
 - access: free | free online
+- link: https://www.botany.one/2021/02/a-new-spin-on-darwins-abominable-mystery/
 
 ### Introduction
 Darwin called the sudden appearance of flowering plants in the fossil record an “abominable mystery”; research is still unravelling it.
@@ -570,6 +573,7 @@ This stage covers where crops came from, the Green Revolution, plant disease, an
 ## Centres of crop origin
 - id: pb17 · type: read · creator: Vavilov's work and modern domestication research · year: 1926 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10385243/
 
 ### Introduction
 Crops were domesticated in several regions, such as the Fertile Crescent, China, Mesoamerica, the Andes and Africa's Sahel.
@@ -626,6 +630,7 @@ High-yielding wheat and rice greatly increased food production, with later debat
 ## Plant disease and famine
 - id: pb19 · type: read · creator: FAO and plant pathology explainers · year: 1845 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.britannica.com/story/the-mold-that-wrecked-ireland
 
 ### Introduction
 Potato blight helped cause the Irish famine of the 1840s, and today fungal diseases such as banana TR4 threaten crops relying on few varieties.

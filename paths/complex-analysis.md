@@ -92,6 +92,7 @@ A lively history of imaginary numbers, from cubic equations to engineering, with
 ## Imaginary Numbers Are Real
 - id: cx2 · type: watch · creator: Welch Labs · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PL62xmoc4IA2tlsHhsJF0HTGnhKNrk2yQb
 
 ### Introduction
 A short animated series that shows why imaginary numbers were needed and how they give a second dimension to numbers.
@@ -148,6 +149,7 @@ A free online book with interactive pictures you can drag to see how complex fun
 ## Complex Variables with Applications (MIT 18.04)
 - id: cx4 · type: course · creator: Jeremy Orloff, MIT OpenCourseWare · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/
 
 ### Introduction
 Lecture notes and problem sets on analytic functions, contour integrals, residues, conformal maps and Laplace transforms.
@@ -214,6 +216,7 @@ Cardano published formulas for cubic and quartic equations, which sometimes need
 ## Algebra
 - id: cx6 · type: read · creator: Rafael Bombelli, with free summaries · year: 1572 · length: about 2 hours
 - access: free | free summaries online
+- link: https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/
 
 ### Introduction
 Bombelli gave the first clear rules for adding and multiplying imaginary numbers, showing they could produce real answers.
@@ -242,6 +245,7 @@ Bombelli gave the first clear rules for adding and multiplying imaginary numbers
 ## Essay on a Way to Represent Imaginary Quantities Geometrically
 - id: cx7 · type: read · creator: Jean-Robert Argand, with free summaries · year: 1806 · length: about 2 hours
 - access: free | free summaries online
+- link: https://mathshistory.st-andrews.ac.uk/Biographies/Argand/
 
 ### Introduction
 Argand pictured complex numbers as points in a plane, so multiplying by i becomes a quarter turn.
@@ -314,6 +318,7 @@ This stage covers Cauchy's integral theorem, the residue theorem, a modern textb
 ## Cauchy's integral theorem
 - id: cx9 · type: read · creator: Free university notes and explainers · year: 1825 · length: about 4 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/1968cab6de7c96ead1c83001459a007b_MIT18_04S18_topic3.pdf
 
 ### Introduction
 The integral of an analytic function around a closed loop is zero, which leads to Cauchy's formula and power series.
@@ -398,6 +403,7 @@ A modern Princeton text that links complex analysis to Fourier analysis and numb
 ## Introduction to Complex Analysis
 - id: cx12 · type: course · creator: Petra Bonfert-Taylor, Wesleyan University on Coursera · length: about 30 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/complex-analysis
 
 ### Introduction
 A seven-week course with lectures, quizzes and pictures, from complex numbers to the residue theorem and the Riemann zeta function.
@@ -442,6 +448,7 @@ This stage covers conformal maps and the Joukowski wing, the Riemann mapping the
 ## The Joukowski transform
 - id: cx13 · type: read · creator: Free explainers and aerodynamics notes · year: 1910 · length: about 2 hours
 - access: free | free online
+- link: https://math.mit.edu/~dunkel/Teach/18.354_2014S/lecture_notes/L18_aerofoil.pdf
 
 ### Introduction
 A simple complex map turns a circle into a wing shape, letting early engineers calculate lift.
@@ -470,6 +477,7 @@ A simple complex map turns a circle into a wing shape, letting early engineers c
 ## The Riemann mapping theorem
 - id: cx14 · type: read · creator: Free university notes and explainers · year: 1851 · length: about 3 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-112-functions-of-a-complex-variable-fall-2008/resources/lecture20
 
 ### Introduction
 Any simply connected region of the plane, other than the whole plane, can be mapped onto a disc while keeping angles.

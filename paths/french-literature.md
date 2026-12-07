@@ -92,6 +92,7 @@ A short introduction that organises French literature by big themes such as love
 ## The three musketeers
 - id: ov2 · type: read · creator: Alexandre Dumas · year: 1844 · length: about 20 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1257/pg1257-images.html
 
 ### Introduction
 A young Gascon, d'Artagnan, joins three royal musketeers in adventures against Cardinal Richelieu's schemes.
@@ -120,6 +121,7 @@ A young Gascon, d'Artagnan, joins three royal musketeers in adventures against C
 ## Candide
 - id: ov3 · type: read · creator: Voltaire · year: 1759 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/19942/pg19942-images.html
 
 ### Introduction
 A short, fast satire in which a naive young man and his tutor Pangloss suffer disaster after disaster while insisting all is for the best.
@@ -186,6 +188,7 @@ Read the great Old French epic, King Arthur's knights as Chrétien de Troyes ima
 ## The song of Roland
 - id: ov5 · type: read · creator: anonymous, translated by C. K. Scott Moncrieff · year: c. 1100 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/391/pg391-images.html
 
 ### Introduction
 An epic poem about Charlemagne's rearguard, betrayed by Ganelon and destroyed at Roncevaux, where Roland refuses to blow his horn until too late.
@@ -214,6 +217,7 @@ An epic poem about Charlemagne's rearguard, betrayed by Ganelon and destroyed at
 ## Arthurian romances
 - id: ov6 · type: read · creator: Chrétien de Troyes, translated by W. W. Comfort · year: c. 1177 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/831/pg831-images.html
 
 ### Introduction
 Verse romances of King Arthur's knights, including Yvain, the Knight of the Lion, and Lancelot, the Knight of the Cart.
@@ -242,6 +246,7 @@ Verse romances of King Arthur's knights, including Yvain, the Knight of the Lion
 ## Gargantua and Pantagruel
 - id: ov7 · type: read · creator: François Rabelais · year: 1532 · length: about 25 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/1200/pg1200-images.html
 
 ### Introduction
 Comic tales of two giants, father and son, full of jokes, feasts, learning and satire on the church and the universities.
@@ -270,6 +275,7 @@ Comic tales of two giants, father and son, full of jokes, feasts, learning and s
 ## Essays
 - id: ov8 · type: read · creator: Michel de Montaigne · year: 1580 · length: about 30 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/3600/pg3600-images.html
 
 ### Introduction
 Short pieces in which Montaigne tests his judgement on everything from friendship and cannibals to cruelty, sleep and death.
@@ -314,6 +320,7 @@ Read a comedy that was banned, a tragedy of forbidden love, the first great Fren
 ## Tartuffe
 - id: ov9 · type: read · creator: Molière · year: 1664 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2027/pg2027-images.html
 
 ### Introduction
 A comedy about a religious hypocrite who takes over a rich man's household; church leaders had it banned for years.
@@ -342,6 +349,7 @@ A comedy about a religious hypocrite who takes over a rich man's household; chur
 ## Phèdre
 - id: ov10 · type: read · creator: Jean Racine · year: 1677 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1977/pg1977-images.html
 
 ### Introduction
 A tragedy in rhymed verse about a queen consumed by forbidden love for her stepson, Hippolytus.
@@ -370,6 +378,7 @@ A tragedy in rhymed verse about a queen consumed by forbidden love for her steps
 ## The princess of Clèves
 - id: ov11 · type: read · creator: Madame de La Fayette · year: 1678 · length: about 5 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/467/pg467-images.html
 
 ### Introduction
 A short novel set at the court of Henri II, in which a young wife confesses to her husband that she loves another man.
@@ -398,6 +407,7 @@ A short novel set at the court of Henri II, in which a young wife confesses to h
 ## Dangerous liaisons
 - id: ov12 · type: read · creator: Pierre Choderlos de Laclos · year: 1782 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/45512/pg45512-images.html
 
 ### Introduction
 A novel in letters about two aristocrats, Valmont and the Marquise de Merteuil, who play cruel games of seduction.
@@ -442,6 +452,7 @@ Read the novel of an ambitious carpenter's son, a father ruined by his daughters
 ## The red and the black
 - id: ov13 · type: read · creator: Stendhal · year: 1830 · length: about 18 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/44747/pg44747-images.html
 
 ### Introduction
 Julien Sorel, a clever carpenter's son, tries to rise in society through the church and through love affairs.
@@ -470,6 +481,7 @@ Julien Sorel, a clever carpenter's son, tries to rise in society through the chu
 ## Father Goriot
 - id: ov14 · type: read · creator: Honoré de Balzac · year: 1835 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1237/pg1237-images.html
 
 ### Introduction
 In a shabby Paris boarding house, an old man gives everything to his two daughters while a young student learns how society works.
@@ -498,6 +510,7 @@ In a shabby Paris boarding house, an old man gives everything to his two daughte
 ## Madame Bovary
 - id: ov15 · type: read · creator: Gustave Flaubert · year: 1857 · length: about 14 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2413/pg2413-images.html
 
 ### Introduction
 Emma Bovary, married to a dull country doctor, seeks the passion she has read about in novels, with disastrous results.
@@ -526,6 +539,7 @@ Emma Bovary, married to a dull country doctor, seeks the passion she has read ab
 ## The flowers of evil
 - id: ov16 · type: read · creator: Charles Baudelaire · year: 1857 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/36098/pg36098-images.html
 
 ### Introduction
 Poems of the modern city, beauty, boredom and decay; six were banned by a court soon after publication.
@@ -570,6 +584,7 @@ Read the opening of Proust's great novel, a novel built like a puzzle, an empero
 ## Swann's way
 - id: ov17 · type: read · creator: Marcel Proust · year: 1913 · length: about 20 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/7178/pg7178-images.html
 
 ### Introduction
 The first volume of *In Search of Lost Time*, where the taste of a cake dipped in tea brings back a whole childhood.

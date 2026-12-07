@@ -92,6 +92,7 @@ Kay and Goldberg describe the Dynabook, a personal computer for everyone, and ho
 ## Object Oriented Programming in Java
 - id: qku2 · type: course · creator: University of California San Diego on Coursera · length: about 40 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/object-oriented-java
 
 ### Introduction
 A beginner-friendly course on classes, objects, inheritance and interfaces, built around a project that draws data on a map.
@@ -698,6 +699,7 @@ The final stage covers a famous talk against inheritance, Wadler's expression pr
 ## Inheritance Is the Base Class of Evil
 - id: qku21 · type: watch · creator: Sean Parent · year: 2013 · length: about 25 minutes
 - access: free | free online
+- link: https://learn.microsoft.com/en-us/shows/goingnative-2013/inheritance-base-class-of-evil
 
 ### Introduction
 A short talk showing how to get polymorphism with value semantics, without making users inherit from a base class.

@@ -148,6 +148,7 @@ A UN report proposing a new “sustainable development licence to operate” so 
 ## The silver mountain of Potosí
 - id: qfu4 · type: read · creator: Free histories and explainers · year: 1545 · length: about 2 hours
 - access: free | free online
+- link: https://whc.unesco.org/en/list/420
 
 ### Introduction
 One of the richest silver mines in history, worked by forced Indigenous labour, which funded the Spanish empire and changed world trade.

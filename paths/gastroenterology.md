@@ -186,6 +186,7 @@ This stage covers a surgeon who watched digestion through a wound, Pavlov's glan
 ## Experiments and Observations on the Gastric Juice and the Physiology of Digestion
 - id: kju5 · type: read · creator: William Beaumont · year: 1833 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/2543009R.nlm.nih.gov
 
 ### Introduction
 An army surgeon studied digestion through a permanent opening in a wounded man's stomach.
@@ -214,6 +215,7 @@ An army surgeon studied digestion through a permanent opening in a wounded man's
 ## The Work of the Digestive Glands
 - id: kju6 · type: read · creator: Ivan Pavlov · year: 1897 · length: about 5 hours
 - access: free | a free online edition is available
+- link: https://www.biodiversitylibrary.org/bibliography/3784
 
 ### Introduction
 Pavlov's lectures on how nerves control the stomach and pancreas, work that won him the 1904 Nobel Prize.

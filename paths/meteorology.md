@@ -120,6 +120,7 @@ Clear explanations of pressure, wind, rain, fog, storms and how to read weather 
 ## Live weather maps
 - id: me3 · type: course · creator: Windy, Ventusky and similar free visualisations · length: about 2 hours
 - access: free | free online
+- link: https://www.ventusky.com/
 
 ### Introduction
 Watch winds, pressure systems, rain and temperature move around the world in real time, and compare forecast models.
@@ -242,6 +243,7 @@ Layers from the troposphere, where weather happens, to the stratosphere with its
 ## Penn State meteorology courses
 - id: me7 · type: course · creator: Pennsylvania State University e-Education Institute · length: about 20 hours
 - access: free | free online
+- link: https://courses.ems.psu.edu/meteo3
 
 ### Introduction
 Free online course materials on weather forecasting, atmospheric stability, clouds and severe weather.
@@ -270,6 +272,7 @@ Free online course materials on weather forecasting, atmospheric stability, clou
 ## Global circulation and the Coriolis effect
 - id: me8 · type: read · creator: Free university and weather service explainers · year: 1735 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.noaa.gov/jetstream/global/global-circulations
 
 ### Introduction
 Uneven heating and Earth's spin create trade winds, westerlies and jet streams, and make storms rotate.
@@ -314,6 +317,7 @@ This stage covers fronts, thunderstorms and tornadoes, tropical cyclones, and mo
 ## Fronts and mid-latitude cyclones
 - id: me9 · type: read · creator: Weather service explainers and the Bergen school's history · year: 1919 · length: about 3 hours
 - access: free | free online
+- link: https://www.britannica.com/science/Bergen-school-model
 
 ### Introduction
 Cold and warm fronts form where air masses meet, bringing cloud, rain and changing winds as low-pressure systems pass.
@@ -442,6 +446,7 @@ This stage covers the first numerical forecast, how forecast centres work, ensem
 ## Weather Prediction by Numerical Process
 - id: me13 · type: read · creator: Lewis Fry Richardson · year: 1922 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/weatherpredictio00richrich
 
 ### Introduction
 Richardson calculated a forecast by hand using the equations of the atmosphere and imagined a “forecast factory” of human computers.
@@ -698,6 +703,7 @@ The final stage covers citizen weather observing, AI forecasting, weather for av
 ## Citizen weather observing
 - id: me21 · type: course · creator: Met Office WOW, CoCoRaHS and similar networks · length: ongoing
 - access: free | free online
+- link: https://wow.metoffice.gov.uk/support
 
 ### Introduction
 Measure rain, temperature or snow at home and share your observations with networks that scientists use.

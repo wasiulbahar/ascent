@@ -92,6 +92,7 @@ Seven essays on the obstacles directors face, such as fear, violence, memory and
 ## National Theatre talks and rehearsal films
 - id: tg2 · type: watch · creator: National Theatre (London) · length: about 5 hours
 - access: free | free online
+- link: https://www.youtube.com/NationalTheatre
 
 ### Introduction
 Free videos in which directors, designers and actors explain how productions were made, with glimpses of rehearsals.
@@ -214,6 +215,7 @@ Goethe's rules for the actors of his Weimar theatre on speech, posture and stage
 ## Naturalism on the Stage
 - id: tg6 · type: read · creator: Émile Zola · year: 1881 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/experimentalnove00zolarich
 
 ### Introduction
 A novelist demands a theatre of real environments and true-to-life behaviour, inspiring directors such as André Antoine.
@@ -242,6 +244,7 @@ A novelist demands a theatre of real environments and true-to-life behaviour, in
 ## On the Art of the Theatre
 - id: tg7 · type: read · creator: Edward Gordon Craig · year: 1911 · length: about 6 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/onartoftheatre00craiiala
 
 ### Introduction
 Essays and dialogues arguing that a single artist, the director, should unite movement, words, line, colour and rhythm into one work of art.

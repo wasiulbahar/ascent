@@ -64,6 +64,7 @@ Begin with the essay that founded the field, a great film about a city official,
 ## The Study of Administration
 - id: pw1 · type: read · creator: Woodrow Wilson · year: 1887 · length: about 2 hours
 - access: free | free online
+- link: https://teachingamericanhistory.org/document/the-study-of-administration-2/
 
 ### Introduction
 Argued that running government had become harder than designing it, and called for a separate study of administration apart from politics.
@@ -92,6 +93,7 @@ Argued that running government had become harder than designing it, and called f
 ## Ikiru
 - id: pw2 · type: watch · creator: Akira Kurosawa · year: 1952 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/ikiru/umc.cmc.52fkxbe3toqs259outmn47cdg
 
 ### Introduction
 A Tokyo city official who has stamped papers for decades learns he is dying and fights his own bureaucracy to build a children's playground.
@@ -242,6 +244,7 @@ A vivid account of imperial China's civil service examinations, the years of stu
 ## The Northcote–Trevelyan Report
 - id: pw7 · type: read · creator: Stafford Northcote and Charles Trevelyan · year: 1854 · length: about 2 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/008677537
 
 ### Introduction
 Recommended that British civil servants be recruited by competitive examination and promoted on merit, not by patronage.
@@ -270,6 +273,7 @@ Recommended that British civil servants be recruited by competitive examination 
 ## The Pendleton Civil Service Reform Act
 - id: pw8 · type: read · creator: US Congress, with free histories · year: 1883 · length: about 2 hours
 - access: free | free online
+- link: https://www.archives.gov/milestone-documents/pendleton-act
 
 ### Introduction
 After a disappointed job seeker assassinated President Garfield, the United States began hiring federal workers by examination instead of party favours.

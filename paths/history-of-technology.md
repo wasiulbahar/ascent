@@ -64,6 +64,7 @@ Begin with a free radio series of short stories about invention, a television se
 ## The engines of our ingenuity
 - id: hh1 · type: listen · creator: John H. Lienhard, Houston Public Media · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://engines.egr.uh.edu/
 
 ### Introduction
 A long-running radio series of short episodes, each telling a story about invention, engineering or the people behind them.
@@ -186,6 +187,7 @@ This stage reads an ancient Greek engineer on air and steam, Rome's water commis
 ## Pneumatica
 - id: hh5 · type: read · creator: Hero of Alexandria · year: c. 60 CE · length: about 3 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/77400/pg77400-images.html
 
 ### Introduction
 A collection of devices worked by air, water and steam, including temple doors that opened by themselves and the spinning aeolipile.
@@ -214,6 +216,7 @@ A collection of devices worked by air, water and steam, including temple doors t
 ## On the water supply of the city of Rome
 - id: hh6 · type: read · creator: Frontinus · year: c. 97 CE · length: about 3 hours
 - access: free | free online in older translations
+- link: https://archive.org/details/twobooksonwater00frongoog
 
 ### Introduction
 Rome's water commissioner describes the city's aqueducts, measures their flow and complains about leaks and illegal taps.
@@ -314,6 +317,7 @@ This stage reads a German mining manual, a Chinese encyclopedia of crafts, the p
 ## De re metallica
 - id: hh9 · type: read · creator: Georgius Agricola, translated by Herbert and Lou Henry Hoover · year: 1556 · length: about 10 hours for selected books
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/38015/pg38015-images.html
 
 ### Introduction
 A richly illustrated guide to mining and metalworking that remained the standard text for nearly two centuries.
@@ -398,6 +402,7 @@ The French Enlightenment encyclopedia gave crafts and trades the same respect as
 ## On the economy of machinery and manufactures
 - id: hh12 · type: read · creator: Charles Babbage · year: 1832 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/4238/pg4238-images.html
 
 ### Introduction
 The designer of early calculating engines studies how factories use machines and divide labour to cut costs.
@@ -654,6 +659,7 @@ Hicks shows how Britain pushed skilled women out of computing work after the Sec
 ## Notes on the Analytical Engine
 - id: hh20 · type: read · creator: Ada Lovelace · year: 1843 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/75107/pg75107-images.html
 
 ### Introduction
 Lovelace's notes on Babbage's planned engine include a method for computing Bernoulli numbers and the idea that such a machine could handle music or symbols, not just numbers.

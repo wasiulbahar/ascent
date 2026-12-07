@@ -92,6 +92,7 @@ The “Pink Book”, a free step-by-step guide to planning, pretesting, running 
 ## Tips From Former Smokers
 - id: nh2 · type: watch · creator: US Centers for Disease Control and Prevention · year: 2012 · length: about 1 hour
 - access: free | free to watch online
+- link: https://www.cdc.gov/tobacco/campaign/tips/
 
 ### Introduction
 A national campaign of advertisements in which real people describe living with illnesses caused by smoking.
@@ -342,6 +343,7 @@ A history and analysis of soap operas and radio dramas that carry health message
 ## Soul City
 - id: nh10 · type: watch · creator: Soul City Institute (South Africa) · year: 1994 · length: about 5 hours
 - access: free-and-paid | some episodes and evaluations are free online
+- link: https://www.soulcity.org.za/projects/soul-city-television-series
 
 ### Introduction
 A South African television and radio drama about health and social issues such as HIV and domestic violence, with independent evaluations of its effects.

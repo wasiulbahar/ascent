@@ -120,6 +120,7 @@ A journalist tells how a heart pacemaker prolonged her father's decline and asks
 ## End Game
 - id: vj3 · type: watch · creator: Rob Epstein and Jeffrey Friedman · year: 2018 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/gb/title/80210691
 
 ### Introduction
 A short documentary following patients, families and palliative teams in a San Francisco hospital and hospice.
@@ -148,6 +149,7 @@ A short documentary following patients, families and palliative teams in a San F
 ## Palliative Care: It's Not Just Hospice Anymore
 - id: vj4 · type: course · creator: University of Colorado (Coursera) · length: about 30 hours
 - access: free | free to audit
+- link: https://www.cuanschutz.edu/graduate-programs/palliative-care/education-resources/coursera
 
 ### Introduction
 A free online course series on what palliative care is, symptom management and communication for patients, families and health workers.

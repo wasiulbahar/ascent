@@ -148,6 +148,7 @@ Neurons responded to lines at particular angles, revealing the brain builds visi
 ## Quick, Draw!
 - id: cv4 · type: course · creator: Google Creative Lab · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://quickdraw.withgoogle.com/
 
 ### Introduction
 A game where a model guesses your doodles, built on millions of drawings now shared as an open dataset.

@@ -64,6 +64,7 @@ Begin with the first famous article on privacy, a documentary about a data scand
 ## The Right to Privacy
 - id: dp1 · type: read · creator: Samuel Warren and Louis Brandeis, *Harvard Law Review* · year: 1890 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/37368/pg37368-images.html
 
 ### Introduction
 Two Boston lawyers, worried about gossip newspapers and new portable cameras, argued that the law should protect a right to privacy.
@@ -92,6 +93,7 @@ Two Boston lawyers, worried about gossip newspapers and new portable cameras, ar
 ## The Great Hack
 - id: dp2 · type: watch · creator: Karim Amer and Jehane Noujaim · year: 2019 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80117542
 
 ### Introduction
 A documentary about Cambridge Analytica, which used Facebook data on millions of people for political advertising.

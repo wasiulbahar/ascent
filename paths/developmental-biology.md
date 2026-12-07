@@ -186,6 +186,7 @@ This stage covers separated sea urchin cells, the organiser, positional informat
 ## Driesch's sea urchin experiments
 - id: dx5 · type: read · creator: Free histories and explainers · year: 1891 · length: about 2 hours
 - access: free | free online
+- link: https://embryo.asu.edu/pages/potency-first-two-cleavage-cells-echinoderm-development-experimental-production-partial-and
 
 ### Introduction
 Separating the first two cells of a sea urchin embryo produced two whole, smaller larvae, showing early cells can adjust.
@@ -214,6 +215,7 @@ Separating the first two cells of a sea urchin embryo produced two whole, smalle
 ## The Spemann–Mangold organiser
 - id: dx6 · type: read · creator: Nobel Prize materials and free explainers · year: 1924 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1935/summary/
 
 ### Introduction
 Grafting a small region of one newt embryo into another induced a second body axis, revealing the organiser.

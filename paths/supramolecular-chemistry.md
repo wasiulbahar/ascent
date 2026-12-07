@@ -148,6 +148,7 @@ A clear textbook by two Japanese pioneers that links basic molecular recognition
 ## The art of building small
 - id: ys4 · type: watch · creator: Ben Feringa, Nobel lecture · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2016/feringa/lecture/
 
 ### Introduction
 Feringa's Nobel lecture shows how his group built molecules that rotate in one direction when light shines on them.

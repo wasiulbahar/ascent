@@ -612,6 +612,7 @@ Oral histories of Soviet women who served as snipers, pilots, medics and soldier
 ## Army of Shadows and the French Resistance
 - id: ww20 · type: watch · creator: Jean-Pierre Melville; with Robert Gildea's *Fighters in the Shadows* · year: 1969–2015 · length: about 12 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/153-army-of-shadows
 
 ### Introduction
 A film made by a former Resistance member, read alongside a historian who shows that the Resistance included many foreigners, women and communists, and that collaboration was widespread.

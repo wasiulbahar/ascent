@@ -120,6 +120,7 @@ Interviews with the founders of companies such as Apple, PayPal and Hotmail abou
 ## How to Build a Startup
 - id: wz3 · type: course · creator: Steve Blank, Udacity · year: 2012 · length: about 20 hours
 - access: free | free online
+- link: https://www.udacity.com/course/how-to-build-a-startup--ep245
 
 ### Introduction
 A free video course teaching founders to get out of the building, talk to customers and test each part of their business model.
@@ -526,6 +527,7 @@ Free guides from the Stripe Atlas service on choosing a business structure, spli
 ## Masters of Scale
 - id: wz16 · type: listen · creator: Reid Hoffman · year: 2017 · length: about 30 minutes per episode
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/masters-of-scale/id1227971746
 
 ### Introduction
 A podcast in which the LinkedIn co-founder tests a theory about growing a business with stories from well-known founders.

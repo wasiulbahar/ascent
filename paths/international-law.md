@@ -92,6 +92,7 @@ Argues the 1928 pact outlawing war transformed the world, ending the legal right
 ## UN Audiovisual Library of International Law
 - id: il2 · type: watch · creator: United Nations Office of Legal Affairs · length: about 10 hours
 - access: free | free online
+- link: https://legal.un.org/avl/
 
 ### Introduction
 Free lectures by leading international lawyers from around the world on every area of the subject.
@@ -726,6 +727,7 @@ A founding work of Third World Approaches to International Law, showing how colo
 ## EJIL: Talk!
 - id: il22 · type: read · creator: European Journal of International Law blog · length: ongoing
 - access: free | free online
+- link: https://www.ejiltalk.org/
 
 ### Introduction
 Scholars debate current events in international law, from wars and courts to climate and trade, in short posts.
@@ -754,6 +756,7 @@ Scholars debate current events in international law, from wars and courts to cli
 ## Philip C. Jessup Moot Court Competition
 - id: il23 · type: course · creator: International Law Students Association · year: 1960 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.ilsa.org/jessup
 
 ### Introduction
 The world's largest moot court: law students from many countries argue a fictional dispute before a mock ICJ; past problems are free to study.

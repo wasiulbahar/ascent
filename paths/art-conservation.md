@@ -142,6 +142,7 @@ A free database of thousands of materials found in art and conservation, from pi
 ## Operation Night Watch
 - id: kr4 · type: watch · creator: Rijksmuseum · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.rijksmuseum.nl/en/stories/operation-night-watch
 
 ### Introduction
 The Rijksmuseum's project to study and restore Rembrandt's *Night Watch* in a glass room in the gallery, with free videos, high-resolution scans and updates on what the research found.

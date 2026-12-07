@@ -94,6 +94,7 @@ Based on a Princeton course for non-scientists, it explains stars, galaxies and 
 ## PBS Space Time
 - id: ap2 · type: watch · creator: Matt O'Dowd and PBS Digital Studios · length: about 10 hours
 - access: free | free online
+- link: https://www.pbs.org/show/pbs-space-time/
 
 ### Introduction
 Videos explaining the physics behind black holes, cosmology, quantum fields and recent discoveries.
@@ -122,6 +123,7 @@ Videos explaining the physics behind black holes, cosmology, quantum fields and 
 ## Galaxy Zoo
 - id: ap3 · type: course · creator: Zooniverse · year: 2007 onwards · length: ongoing
 - access: free | free online
+- link: https://www.zooniverse.org/projects/zookeeper/galaxy-zoo
 
 ### Introduction
 Classify real galaxy images to help astronomers; volunteers have contributed to many published discoveries.
@@ -150,6 +152,7 @@ Classify real galaxy images to help astronomers; volunteers have contributed to 
 ## Astronomy: Exploring Time and Space
 - id: ap4 · type: course · creator: University of Arizona on Coursera · length: about 30 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/astro
 
 ### Introduction
 An introduction to the physics of the cosmos, from gravity and light to stars, black holes and the Big Bang.

@@ -92,6 +92,7 @@ A short book on what ethnomusicologists study, how they do fieldwork and what mu
 ## Smithsonian Folkways Recordings
 - id: eh2 · type: listen · creator: Smithsonian Institution · length: about 10 hours
 - access: free-and-paid | free streaming and liner notes online
+- link: https://folkways.si.edu/
 
 ### Introduction
 The non-profit record label of the Smithsonian, holding thousands of recordings from around the world with detailed liner notes.
@@ -120,6 +121,7 @@ The non-profit record label of the Smithsonian, holding thousands of recordings 
 ## Afropop Worldwide
 - id: eh3 · type: listen · creator: Georges Collinet and Sean Barlow · year: 1988 · length: about 10 hours
 - access: free | free online
+- link: https://www.afropop.org/
 
 ### Introduction
 A radio programme and podcast on the music of Africa and its diaspora, with interviews, history and field reports.
@@ -242,6 +244,7 @@ A system that sorts the world's instruments by how they make sound, into groups 
 ## Chippewa Music
 - id: eh7 · type: read · creator: Frances Densmore · year: 1910 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/chippewamusic01dens
 
 ### Introduction
 Densmore recorded and transcribed hundreds of Ojibwe songs on wax cylinders, with notes on their uses and meanings.
@@ -498,6 +501,7 @@ A study of the hereditary families of Hindustani musicians, how they pass on kno
 ## The Sound of Africa recordings
 - id: eh15 · type: listen · creator: Hugh Tracey and the International Library of African Music · year: 1954 · length: about 10 hours
 - access: free-and-paid | many recordings can be heard free online
+- link: https://digitalarchives.ru.ac.za/s/ilam/item-set/22212
 
 ### Introduction
 Tracey recorded thousands of performances across eastern, central and southern Africa; his archive, ILAM, is now at Rhodes University in South Africa.
@@ -570,6 +574,7 @@ This stage covers the first field recordings, a study of song in an Amazonian co
 ## Passamaquoddy cylinder recordings
 - id: eh17 · type: listen · creator: Jesse Walter Fewkes, with the Library of Congress · year: 1890 · length: about 1 hour
 - access: free | free online
+- link: https://www.loc.gov/collections/ancestral-voices/about-this-collection/
 
 ### Introduction
 Fewkes recorded Passamaquoddy songs and stories in Maine, the first field recordings of music; the community has since worked to reclaim them.

@@ -120,6 +120,7 @@ Trapped cave explorers kill and eat one of their party to survive, and five imag
 ## A Man for All Seasons
 - id: du3 · type: watch · creator: Fred Zinnemann · year: 1966 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/movie/umc.cmc.6kxqux6fbkd7iv8mpomem30fm
 
 ### Introduction
 A film about Thomas More, who refused to approve Henry VIII's break with Rome and argued for the protection that law gives even to the devil.
@@ -186,6 +187,7 @@ This stage covers a Roman classic of natural law, the command theory of law, a m
 ## On the Laws
 - id: du5 · type: read · creator: Marcus Tullius Cicero · year: c. 52 BCE · length: about 5 hours
 - access: free | free online
+- link: https://oll.libertyfund.org/page/cicero-s-treatise-on-the-laws
 
 ### Introduction
 A dialogue arguing that true law is right reason in agreement with nature, so unjust decrees do not deserve the name of law.
@@ -214,6 +216,7 @@ A dialogue arguing that true law is right reason in agreement with nature, so un
 ## The Province of Jurisprudence Determined
 - id: du6 · type: read · creator: John Austin · year: 1832 · length: about 8 hours
 - access: free | free online
+- link: https://archive.org/details/provincejurispr02austgoog
 
 ### Introduction
 Austin defines law as the command of a sovereign, backed by the threat of a sanction, separate from whether it is good.
@@ -442,6 +445,7 @@ This stage covers Holmes's “bad man”, Cardozo on how judges think, Kelsen's 
 ## The Path of the Law
 - id: du13 · type: read · creator: Oliver Wendell Holmes Jr · year: 1897 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2373/pg2373-images.html
 
 ### Introduction
 A famous lecture saying law is best understood as predictions of what courts will actually do, seen from a “bad man's” view.
@@ -470,6 +474,7 @@ A famous lecture saying law is best understood as predictions of what courts wil
 ## The Nature of the Judicial Process
 - id: du14 · type: read · creator: Benjamin N. Cardozo · year: 1921 · length: about 5 hours
 - access: free | free online
+- link: https://archive.org/details/natureofjudicial0000card
 
 ### Introduction
 A judge's lectures on how he decides cases, weighing logic, history, custom and social welfare.

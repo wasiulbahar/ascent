@@ -186,6 +186,7 @@ This stage covers Renaissance perspective scenes, the oldest surviving indoor th
 ## Serlio's three scenes (The Second Book of Architecture)
 - id: uq5 · type: read · creator: Sebastiano Serlio, with free scans · year: 1545 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://kvl.cch.kcl.ac.uk/THEATRON/theatres/sabbioneta/assets/text/sabtxt06.html
 
 ### Introduction
 Serlio's woodcuts set out three standard stage scenes in perspective, for tragedy, comedy and satyr plays, copied across Europe.
@@ -214,6 +215,7 @@ Serlio's woodcuts set out three standard stage scenes in perspective, for traged
 ## Teatro Olimpico
 - id: uq6 · type: read · creator: Andrea Palladio and Vincenzo Scamozzi, with free explainers · year: 1585 · length: about 2 hours
 - access: free | free online
+- link: https://www.teatrolimpicovicenza.it/en/the-theatre/introduction
 
 ### Introduction
 A Renaissance theatre in Vicenza whose permanent set of streets in forced perspective survives from its opening show.
@@ -242,6 +244,7 @@ A Renaissance theatre in Vicenza whose permanent set of streets in forced perspe
 ## Manual for Constructing Theatrical Scenes and Machines
 - id: uq7 · type: read · creator: Nicola Sabbattini, with free scans · year: 1638 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/praticadifabrica00sabb
 
 ### Introduction
 A practical guide to Baroque stage effects: changing scenes, moving waves and clouds, and dimming lamps by lowering cylinders over them.
@@ -342,6 +345,7 @@ Thinking of Wagner's operas, Appia argued that light and three-dimensional space
 ## Towards a New Theatre: Forty Designs for Stage Scenes
 - id: uq10 · type: read · creator: Edward Gordon Craig · year: 1913 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/cihm_991767
 
 ### Introduction
 Craig's dramatic drawings of towering, simple scenes, with notes arguing for a theatre of movement, light and mood.
@@ -370,6 +374,7 @@ Craig's dramatic drawings of towering, simple scenes, with notes arguing for a t
 ## Continental Stagecraft
 - id: uq11 · type: read · creator: Kenneth Macgowan and Robert Edmond Jones · year: 1922 · length: about 5 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/72655/pg72655-images.html
 
 ### Introduction
 A critic and a designer toured theatres in Europe and reported, with drawings, on the new stagecraft they found there.
@@ -398,6 +403,7 @@ A critic and a designer toured theatres in Europe and reported, with drawings, o
 ## Total Theatre
 - id: uq12 · type: read · creator: Walter Gropius for Erwin Piscator, with free explainers · year: 1927 · length: about 1 hour
 - access: free | free online
+- link: https://harvardartmuseums.org/collections/object/191700
 
 ### Introduction
 A design for a theatre whose stage and seating could rotate and whose walls could carry film, so the audience could be surrounded by the action. It was never built.
@@ -498,6 +504,7 @@ A leading lighting designer explains how light is planned, focused and cued, wit
 ## Triadic Ballet
 - id: uq15 · type: watch · creator: Oskar Schlemmer, with free explainers and reconstructions · year: 1922 · length: about 1 hour
 - access: free | free online
+- link: https://www.openculture.com/2025/01/watch-an-avant-garde-bauhaus-ballet-in-brilliant-color-first-staged-in-1922.html
 
 ### Introduction
 A Bauhaus ballet whose geometric costumes turn dancers into moving sculptures and limit how they can move.
@@ -654,6 +661,7 @@ A theatre in São Paulo built as a long runway like a street, with audience gall
 ## The theatre at Epidaurus
 - id: uq20 · type: read · creator: UNESCO World Heritage Centre and free explainers · year: c. 340 BCE · length: about 2 hours
 - access: free | free online
+- link: https://whc.unesco.org/en/list/491
 
 ### Introduction
 The ancient theatre at Epidaurus seats thousands in a half-circle of stone, and a whisper on its stage can be heard high up in the seats.

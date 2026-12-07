@@ -120,6 +120,7 @@ A psychologist argues that too many options can leave people anxious and less sa
 ## The Story of Stuff
 - id: bz3 · type: watch · creator: Annie Leonard · year: 2007 · length: about 20 minutes
 - access: free | free online
+- link: https://www.storyofstuff.org/movies/story-of-stuff/
 
 ### Introduction
 A short animated film following goods from extraction to production, sale, use and disposal, asking what our buying costs people and the planet.
@@ -148,6 +149,7 @@ A short animated film following goods from extraction to production, sale, use a
 ## The Theory of the Leisure Class
 - id: bz4 · type: read · creator: Thorstein Veblen · year: 1899 · length: about 5 hours for selected chapters
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/833/pg833-images.html
 
 ### Introduction
 An economist's sharp satire of the wealthy, who buy costly things to display status. Veblen named “conspicuous consumption”, and goods whose demand rises with price are still called Veblen goods.
@@ -270,6 +272,7 @@ The “Asian disease” problem and other examples show that describing the same
 ## Maps of Bounded Rationality (Nobel lecture)
 - id: bz8 · type: watch · creator: Daniel Kahneman · year: 2002 · length: about 1 hour
 - access: free | free from the Nobel Prize website
+- link: https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/
 
 ### Introduction
 Kahneman's Nobel lecture on intuitive and deliberate thinking, framing and reference points, the ideas behind much modern consumer research.

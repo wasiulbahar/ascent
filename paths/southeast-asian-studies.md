@@ -148,6 +148,7 @@ A Javanese student, Minke, falls in love in Dutch-ruled Java around 1900 and lea
 ## New Mandala
 - id: qc4 · type: read · creator: Australian National University · year: 2004 · length: ongoing
 - access: free | free online
+- link: https://www.newmandala.org/
 
 ### Introduction
 A free website of short articles on politics and society across Southeast Asia, written by scholars, journalists and writers from the region.
@@ -242,6 +243,7 @@ The only eyewitness description of Angkor at its height, by a Chinese envoy who 
 ## Malay annals (Sejarah Melayu)
 - id: qc7 · type: read · creator: translated by John Leyden · year: 1821 · length: about 8 hours
 - access: free | free online
+- link: https://archive.org/details/malayannals-sejarahmelayu
 
 ### Introduction
 The court chronicle of the Malacca sultanate, mixing legend and history from the founding of the city to its fall to the Portuguese.
@@ -314,6 +316,7 @@ Read a British governor's history of Java, a Dutch novel that exposed colonial a
 ## The history of Java
 - id: qc9 · type: read · creator: Thomas Stamford Raffles · year: 1817 · length: about 20 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/49843/pg49843-images.html
 
 ### Introduction
 A large survey of Java's history, people and antiquities by its British lieutenant-governor, a classic of colonial knowledge.
@@ -370,6 +373,7 @@ A Dutch novel by a former colonial official, exposing how Javanese farmers were 
 ## Letters of a Javanese princess
 - id: qc11 · type: read · creator: Raden Adjeng Kartini · year: 1911 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/34647/pg34647-images.html
 
 ### Introduction
 Letters in Dutch by a young Javanese noblewoman about education for girls, arranged marriage and colonial society.
@@ -442,6 +446,7 @@ Read Vietnam's declaration of independence, a North Vietnamese soldier's novel, 
 ## Declaration of independence of the Democratic Republic of Vietnam
 - id: qc13 · type: read · creator: Ho Chi Minh · year: 1945 · length: about 30 minutes
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Vietnamese_Declaration_of_Independence
 
 ### Introduction
 The speech in Hanoi that declared Vietnam's independence, opening with words from the American Declaration of Independence.
@@ -570,6 +575,7 @@ Read ASEAN's founding declaration, a classic study of Thailand's economy and pol
 ## The ASEAN declaration (Bangkok declaration)
 - id: qc17 · type: read · creator: Foreign ministers of Indonesia, Malaysia, the Philippines, Singapore and Thailand · year: 1967 · length: about 30 minutes
 - access: free | free online
+- link: https://en.wikisource.org/wiki/ASEAN_Declaration
 
 ### Introduction
 The short founding document of the Association of Southeast Asian Nations, calling for cooperation, peace and growth.

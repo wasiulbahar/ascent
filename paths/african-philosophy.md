@@ -242,6 +242,7 @@ An Ethiopian philosopher, hiding in a cave from persecution, used reason to ques
 ## Anton Wilhelm Amo
 - id: ap7 · type: read · creator: Justin E. H. Smith and others; Amo's *On the Impassivity of the Human Mind* · year: 1734 · length: about 3 hours
 - access: free-and-paid | articles are free online
+- link: https://link.springer.com/referenceworkentry/10.1007/978-3-319-20791-9_549-1
 
 ### Introduction
 Born in present-day Ghana, Amo studied and taught philosophy in German universities in the 1730s, writing on the mind–body problem and Africans' legal rights in Europe.

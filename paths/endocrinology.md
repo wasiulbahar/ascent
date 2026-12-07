@@ -186,6 +186,7 @@ This stage covers the first description of adrenal failure, the first hormone, C
 ## Thomas Addison and the adrenal glands
 - id: eo5 · type: read · creator: Free histories and explainers · year: 1855 · length: about 1 hour
 - access: free | free online
+- link: https://wellcomecollection.org/works/xsmzqpdw
 
 ### Introduction
 A London doctor linked weakness and darkened skin to damaged adrenal glands, the condition now called Addison's disease.
@@ -214,6 +215,7 @@ A London doctor linked weakness and darkened skin to damaged adrenal glands, the
 ## Bayliss, Starling and secretin
 - id: eo6 · type: read · creator: William Bayliss and Ernest Starling, with free histories · year: 1902 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1113/jphysiol.1902.sp000920
 
 ### Introduction
 Two physiologists showed that the gut releases a chemical into the blood that tells the pancreas to work, the first known hormone.
@@ -342,6 +344,7 @@ The standard reference textbook of endocrinology, covering every gland, hormone 
 ## Hakaru Hashimoto and autoimmune thyroiditis
 - id: eo10 · type: read · creator: Free histories and explainers · year: 1912 · length: about 1 hour
 - access: free | free online
+- link: https://www.jstage.jst.go.jp/article/endocrj/49/4/49_4_399/_article
 
 ### Introduction
 A Japanese surgeon described thyroid glands filled with immune cells, the most common cause of an underactive thyroid today.

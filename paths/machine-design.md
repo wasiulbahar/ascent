@@ -92,6 +92,7 @@ Argues that form follows failure: things such as the fork, the paper clip and th
 ## 507 Mechanical Movements
 - id: vl2 · type: read · creator: Henry T. Brown · year: 1868 · length: about 5 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/fivehundredseven00browiala
 
 ### Introduction
 A Victorian catalogue of 507 drawings of gears, cams, linkages and ratchets, each with a short note on how it moves.
@@ -120,6 +121,7 @@ A Victorian catalogue of 507 drawings of gears, cams, linkages and ratchets, eac
 ## Elements of Mechanical Design (2.72)
 - id: vl3 · type: course · creator: Martin Culpepper, MIT OpenCourseWare · year: 2009 · length: about 50 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-72-elements-of-mechanical-design-spring-2009/
 
 ### Introduction
 A free MIT course in which students design and build a small lathe, learning bearings, stiffness, error budgets and machine elements along the way.
@@ -148,6 +150,7 @@ A free MIT course in which students design and build a small lathe, learning bea
 ## Design of Machine Elements
 - id: vl4 · type: course · creator: NPTEL (Indian Institute of Technology Kharagpur) · length: about 40 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/112105124
 
 ### Introduction
 Free lectures and notes from India on designing joints, shafts, springs, gears and bearings for strength and fatigue.
@@ -242,6 +245,7 @@ Shows how to hold parts by constraining each of their six degrees of freedom exa
 ## The Kinematics of Machinery
 - id: vl7 · type: read · creator: Franz Reuleaux (translated by Alexander Kennedy) · year: 1876 · length: about 15 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/kinematicsmachi00reulgoog
 
 ### Introduction
 Founded the theory of mechanisms by describing machines as chains of kinematic pairs, such as pins and sliders.
@@ -726,6 +730,7 @@ A short, free program that lets anyone try topology optimisation, letting the co
 ## Why Machines That Bend Are Better
 - id: vl22 · type: watch · creator: Veritasium, with Larry Howell · year: 2019 · length: about 15 minutes
 - access: free | free online
+- link: https://www.youtube.com/watch?v=97t7Xj_iBv0
 
 ### Introduction
 A video on compliant mechanisms, which move by bending flexible parts instead of using hinges, cutting part count, wear and cost.

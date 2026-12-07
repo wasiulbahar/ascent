@@ -120,6 +120,7 @@ A memoir by a particle physicist who moved to Goldman Sachs and helped build mod
 ## The Trillion Dollar Bet
 - id: jne3 · type: watch · creator: NOVA, PBS · year: 2000 · length: about 1 hour
 - access: free-and-paid | free on some services
+- link: https://www.pbs.org/wgbh/nova/stockmarket/
 
 ### Introduction
 A documentary about the option-pricing formula, the Nobel prize it won and the hedge fund whose losses shook markets in 1998.
@@ -148,6 +149,7 @@ A documentary about the option-pricing formula, the Nobel prize it won and the h
 ## Financial Engineering and Risk Management
 - id: jne4 · type: course · creator: Martin Haugh and Garud Iyengar, Columbia University on Coursera · length: about 30 hours
 - access: free | free to audit
+- link: https://www.coursera.org/specializations/financialengineering
 
 ### Introduction
 A free course on binomial trees, term structure, credit and portfolio models, taught with spreadsheets.
@@ -186,6 +188,7 @@ This stage covers Bachelier's thesis, Itô's stochastic integral, Brownian motio
 ## Théorie de la spéculation
 - id: jne5 · type: read · creator: Louis Bachelier · year: 1900 · length: about 4 hours
 - access: free | free online
+- link: https://www.numdam.org/articles/10.24033/asens.476/
 
 ### Introduction
 Bachelier's doctoral thesis, examined by Poincaré, modelled Paris Bourse prices as a random walk and priced options.

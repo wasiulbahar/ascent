@@ -120,6 +120,7 @@ Wilkerson compares racial hierarchy in the United States with India's caste syst
 ## Race, the Floating Signifier
 - id: rh3 · type: watch · creator: Stuart Hall, Media Education Foundation · year: 1997 · length: about 1 hour
 - access: free-and-paid | a free transcript is available online
+- link: https://films.mediaed.org/film/race-the-floating-signifier/06e45a6a-49d9-48db-8050-dd384d752bf2
 
 ### Introduction
 In a lecture, Hall argues that race has no fixed meaning in nature; its meaning is made and remade in language and culture.
@@ -148,6 +149,7 @@ In a lecture, Hall argues that race has no fixed meaning in nature; its meaning 
 ## Statement on Race
 - id: rh4 · type: read · creator: UNESCO · year: 1950 · length: about 30 minutes
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20151107024818/http://unesdoc.unesco.org/images/0012/001282/128291eo.pdf
 
 ### Introduction
 Scientists convened by UNESCO declared that humanity is one species and proposed replacing “race” with “ethnic groups”; later statements revised its wording.
@@ -186,6 +188,7 @@ This stage reads Du Bois on races as historical groups, Myrdal's American dilemm
 ## The Conservation of Races
 - id: rh5 · type: read · creator: W. E. B. Du Bois · year: 1897 · length: about 1 hour
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/5685/pg5685-images.html
 
 ### Introduction
 Du Bois argues that races are historical and cultural groups rather than biological ones, and urges Black Americans to build their own institutions.

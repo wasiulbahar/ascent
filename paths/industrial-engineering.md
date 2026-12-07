@@ -92,6 +92,7 @@ Two of the twelve Gilbreth children remember growing up with parents who were pi
 ## The original films of Frank B. Gilbreth
 - id: ii2 · type: watch · creator: Frank and Lillian Gilbreth · year: 1910–1924 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/0809_Original_Films_of_Frank_B_Gilbreth_02_12_34_00
 
 ### Introduction
 Silent films the Gilbreths made of bricklayers, factory workers and surgeons, with lights on workers' hands to trace and simplify every motion.
@@ -148,6 +149,7 @@ The professional body's free pages on what industrial engineers do, where they w
 ## Map a process with a flowchart
 - id: ii4 · type: course · creator: American Society for Quality (ASQ) quality tools · length: about 2 hours
 - access: free | free online
+- link: https://asq.org/quality-resources/flowchart
 
 ### Introduction
 Use ASQ's free guide to draw a flowchart of an everyday process, such as making breakfast or borrowing a library book, then look for waiting, rework and wasted steps.
@@ -370,6 +372,7 @@ The founding book of statistical quality control, separating chance causes of va
 ## STAT 503: Design of Experiments
 - id: ii11 · type: course · creator: Penn State Department of Statistics · length: about 25 hours
 - access: free | free online
+- link: https://online.stat.psu.edu/stat503/
 
 ### Introduction
 A free online course on planning experiments: factorial designs, blocking, randomisation and response surfaces for improving processes.
@@ -398,6 +401,7 @@ A free online course on planning experiments: factorial designs, blocking, rando
 ## Control of Manufacturing Processes (2.830J)
 - id: ii12 · type: course · creator: MIT OpenCourseWare (Duane Boning and David Hardt) · length: about 30 hours
 - access: free | free to study online
+- link: https://ocw.mit.edu/courses/2-830j-control-of-manufacturing-processes-sma-6303-spring-2008/
 
 ### Introduction
 Free MIT lectures on modelling variation in manufacturing, statistical process control, experiments and feedback control of processes.
@@ -442,6 +446,7 @@ This stage teaches the models industrial engineers use: queues and flow lines, l
 ## Introduction to Manufacturing Systems (2.854)
 - id: ii13 · type: course · creator: Stanley Gershwin, MIT OpenCourseWare · length: about 30 hours
 - access: free | free to study online
+- link: https://ocw.mit.edu/courses/2-854-introduction-to-manufacturing-systems-fall-2016
 
 ### Introduction
 Free MIT lectures on modelling factories: flow lines, buffers, machine failures, inventory and the probability models behind them.
@@ -498,6 +503,7 @@ A long-running textbook covering linear programming, networks, queueing theory, 
 ## SimPy
 - id: ii15 · type: course · creator: SimPy developers (open-source Python library) · length: about 10 hours
 - access: free | free online
+- link: https://simpy.readthedocs.io/en/latest/
 
 ### Introduction
 A free Python library and tutorials for discrete-event simulation: model customers, machines and queues, run them many times and compare designs.

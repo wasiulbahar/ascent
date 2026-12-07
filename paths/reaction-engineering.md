@@ -92,6 +92,7 @@ A famously clear textbook that teaches how to choose and size batch, stirred tan
 ## Chemical and Biological Reaction Engineering (10.37)
 - id: wp2 · type: course · creator: William Green and K. Dane Wittrup, MIT OpenCourseWare · year: 2007 · length: about 50 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/
 
 ### Introduction
 A free MIT course covering kinetics, reactor design and biological reactors such as fermenters, with problem sets.
@@ -148,6 +149,7 @@ A textbook built around real industrial processes, such as fuel and petrochemica
 ## Chemical Reaction Engineering lectures
 - id: wp4 · type: course · creator: NPTEL (Indian Institutes of Technology) · length: about 40 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/103106116
 
 ### Introduction
 Free video lectures from India on rate laws, reactor design, non-ideal flow and catalytic reactors.
@@ -214,6 +216,7 @@ A modern textbook that sets up mole and energy balances for reactors and solves 
 ## Die Kinetik der Invertinwirkung (The kinetics of invertase action)
 - id: wp6 · type: read · creator: Leonor Michaelis and Maud Menten, *Biochemische Zeitschrift* · year: 1913 · length: about 3 hours
 - access: free | free English translation online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3381512/
 
 ### Introduction
 Measured how fast the enzyme invertase splits sugar and gave the rate equation still used for enzymes and bioreactors.
@@ -498,6 +501,7 @@ Connects surface science, catalyst materials and kinetics, with examples such as
 ## The method of direct hydrogenation by catalysis (Nobel lecture)
 - id: wp15 · type: read · creator: Paul Sabatier, Nobel Prize materials · year: 1912 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1912/sabatier/lecture/
 
 ### Introduction
 Sabatier describes using finely divided nickel to add hydrogen to organic compounds, the basis of later fat hardening and fuel processes.

@@ -186,6 +186,7 @@ This stage covers Germany's first social health insurance, the founder of Britai
 ## Bismarck and the first sickness insurance law
 - id: hj5 · type: read · creator: Free histories and explainers · year: 1883 · length: about 2 hours
 - access: free | free online
+- link: https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/grundprinzipien/geschichte.html
 
 ### Introduction
 Germany created compulsory sickness insurance for workers, funded by employers and employees, a model many countries followed.

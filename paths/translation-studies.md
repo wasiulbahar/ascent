@@ -183,6 +183,7 @@ This stage follows translation history: scripture translation, Buddhist translat
 ## Translating scripture
 - id: tr5 · type: read · creator: Jerome's letter to Pammachius; histories of the Septuagint and Bible translation · year: c. 395 CE onwards · length: about 4 hours
 - access: free | free online
+- link: https://bible-researcher.com/jerome.pammachius.html
 
 ### Introduction
 Jerome defended translating “sense for sense” rather than word for word; scripture translation shaped languages from Gothic to German and English.
@@ -311,6 +312,7 @@ This stage studies theory: Schleiermacher's two methods, Nida's equivalence, sko
 ## On the Different Methods of Translating
 - id: tr9 · type: read · creator: Friedrich Schleiermacher · year: 1813 · length: about 2 hours
 - access: free-and-paid | widely available online
+- link: https://open.unive.it/hitrade/books/SchleiermacherMethods.pdf
 
 ### Introduction
 Either the translator moves the reader towards the author, keeping the foreignness, or moves the author towards the reader, making it feel native.

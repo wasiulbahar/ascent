@@ -92,6 +92,7 @@ A clear, well-illustrated history of China from the Neolithic to today, with str
 ## ChinaX
 - id: ah2 · type: course · creator: Peter Bol and William Kirby (HarvardX) · year: 2013 · length: about 30 hours
 - access: free | free to audit
+- link: https://www.edx.org/chinax-chinas-past-present-future
 
 ### Introduction
 A free Harvard course on Chinese history and culture, with early modules on the Shang, Zhou, the classic thinkers and the first empires.
@@ -120,6 +121,7 @@ A free Harvard course on Chinese history and culture, with early modules on the 
 ## The China History Podcast
 - id: ah3 · type: listen · creator: Laszlo Montgomery · length: about 15 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-china-history-podcast/id489369498
 
 ### Introduction
 A long-running podcast that tells Chinese history in clear episodes; start with the early dynasties and the Warring States.
@@ -148,6 +150,7 @@ A long-running podcast that tells Chinese history in clear episodes; start with 
 ## The Story of China
 - id: ah4 · type: watch · creator: Michael Wood · year: 2016 · length: about 6 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/show/story-china
 
 ### Introduction
 A documentary series that travels across China, using sites, festivals and texts to tell the story from the earliest times.

@@ -291,6 +291,7 @@ This stage studies markets in action: the classic rule for central banks in a pa
 ## Lombard Street
 - id: fn9 · type: read · creator: Walter Bagehot · year: 1873 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/4359/pg4359-images.html
 
 ### Introduction
 A journalist's classic on the London money market, setting out the rule for central banks in a panic: lend freely, at a high rate, against good collateral. Central banks still invoke it.

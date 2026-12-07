@@ -214,6 +214,7 @@ A standard textbook on surveying: taping and electronic distance, levelling, ang
 ## NPTEL surveying lectures
 - id: gv6 · type: course · creator: NPTEL (Indian Institutes of Technology) · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/105107121
 
 ### Introduction
 Free recorded university lectures on chain and compass surveys, levelling, theodolites, total stations, curves and errors.
@@ -570,6 +571,7 @@ Much surveying now happens from satellites, aircraft and drones. This stage cove
 ## Fundamentals of Remote Sensing
 - id: gv17 · type: course · creator: Canada Centre for Remote Sensing · length: about 8 hours
 - access: free | free online
+- link: https://natural-resources.canada.ca/science-data/science-research/geomatics/remote-sensing/tutorial-fundamentals-remote-sensing
 
 ### Introduction
 A free tutorial on how sensors record reflected and emitted energy, the difference between optical and radar images, and how images are interpreted.
@@ -626,6 +628,7 @@ The classic textbook on measuring from photographs: stereo pairs, scale, paralla
 ## OpenDroneMap
 - id: gv19 · type: course · creator: OpenDroneMap community (open-source software) · length: about 8 hours
 - access: free | free online
+- link: https://docs.opendronemap.org/
 
 ### Introduction
 Free software that turns overlapping drone photos into maps, 3D point clouds and elevation models, used by humanitarian mappers and surveyors.

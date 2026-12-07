@@ -92,6 +92,7 @@ A huge guide to the laws of the universe that teaches complex numbers, manifolds
 ## Mathematical Physics lectures
 - id: fp2 · type: watch · creator: Carl Bender, Perimeter Institute · year: 2011 · length: about 20 hours
 - access: free | free online
+- link: https://pirsa.org/c11025
 
 ### Introduction
 A famous free lecture series on perturbation theory, asymptotic series and how to sum series that seem to diverge.
@@ -186,6 +187,7 @@ This stage covers mechanics without pictures, Hamilton's general method, a geome
 ## Mécanique analytique
 - id: fp5 · type: read · creator: Joseph-Louis Lagrange · year: 1788 · length: about 10 hours
 - access: free | free online
+- link: https://archive.org/details/mcaniqueanalyt01lagr
 
 ### Introduction
 Lagrange rebuilt mechanics from energy and the calculus of variations, proudly including no diagrams at all.
@@ -214,6 +216,7 @@ Lagrange rebuilt mechanics from energy and the calculus of variations, proudly i
 ## On a General Method in Dynamics
 - id: fp6 · type: read · creator: William Rowan Hamilton, *Philosophical Transactions of the Royal Society* · year: 1834 · length: about 4 hours
 - access: free | free online
+- link: https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Dynamics/
 
 ### Introduction
 Hamilton recast mechanics using a single principal function, the ancestor of the Hamiltonian used across physics today.
@@ -314,6 +317,7 @@ This stage covers a miller's essay on potentials, the theory of eigenvalue probl
 ## An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism
 - id: fp9 · type: read · creator: George Green · year: 1828 · length: about 5 hours
 - access: free | free online
+- link: https://arxiv.org/abs/0807.0088
 
 ### Introduction
 A self-taught miller introduced the potential function, Green's theorem and the functions now named after him.
@@ -654,6 +658,7 @@ A textbook that teaches manifolds, homotopy, fibre bundles and characteristic cl
 ## Lectures on the Geometric Anatomy of Theoretical Physics
 - id: fp20 · type: watch · creator: Frederic Schuller · year: 2015 · length: about 40 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PLPH7f_7ZlzxTi6kS4vCmv4ZKm9u8g5yic
 
 ### Introduction
 A free, carefully built lecture series running from logic and sets to manifolds, Lie groups and fibre bundles.

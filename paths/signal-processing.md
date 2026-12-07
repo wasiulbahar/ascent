@@ -120,6 +120,7 @@ A free interactive essay with moving diagrams that shows how sine waves come fro
 ## But what is the Fourier Transform? A visual introduction
 - id: so3 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2018 · length: about 30 minutes
 - access: free | free online
+- link: https://www.youtube.com/watch?v=spUNpyF58BY
 
 ### Introduction
 An animated video that winds a signal around a circle to show how the Fourier transform picks out the frequencies hidden in a sound.
@@ -148,6 +149,7 @@ An animated video that winds a signal around a circle to show how the Fourier tr
 ## Sonic Visualiser
 - id: so4 · type: course · creator: Centre for Digital Music, Queen Mary University of London · length: about 3 hours
 - access: free | free download
+- link: https://sonicvisualiser.org/
 
 ### Introduction
 A free program for looking inside recordings. Load a song or your own voice and see its spectrogram: time across, frequency up, loudness as colour.
@@ -270,6 +272,7 @@ Kotelnikov proved that a band-limited signal can be rebuilt exactly from samples
 ## Digital Signal Processing
 - id: so8 · type: course · creator: Paolo Prandoni and Martin Vetterli, EPFL on Coursera · length: about 40 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/dsp1
 
 ### Introduction
 A free course from the Swiss university EPFL on discrete signals, the Fourier transform, filters, sampling and interpolation, with Python notebooks.
@@ -398,6 +401,7 @@ Parks and McClellan used the Remez exchange algorithm to design the best possibl
 ## SciPy signal processing tutorial
 - id: so12 · type: course · creator: SciPy developers · length: about 5 hours
 - access: free | free online
+- link: https://docs.scipy.org/doc/scipy/tutorial/signal.html
 
 ### Introduction
 Free documentation and examples for designing filters, computing spectra and convolving signals in Python with scipy.signal.

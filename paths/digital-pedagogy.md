@@ -92,6 +92,7 @@ Essays arguing that online teaching should start from care for students and trus
 ## Learning to Teach Online
 - id: za2 · type: course · creator: Simon McIntyre and Karin Watson, UNSW Sydney (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/teach-online
 
 ### Introduction
 A free course showing real teachers' online and blended classes, with guidance on planning activities and assessment.
@@ -120,6 +121,7 @@ A free course showing real teachers' online and blended classes, with guidance o
 ## Teaching in Higher Ed
 - id: za3 · type: listen · creator: Bonni Stachowiak · year: 2014 · length: about 6 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/teaching-in-higher-ed/id893035230
 
 ### Introduction
 A weekly podcast in which teachers and researchers discuss teaching practice, technology and student engagement.

@@ -148,6 +148,7 @@ Short, practical essays on planning, writing, delivering and following up a talk
 ## Think Fast, Talk Smart
 - id: ps4 · type: watch · creator: Matt Abrahams, Stanford Graduate School of Business · year: 2014 · length: about 1 hour
 - access: free | free online
+- link: https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast
 
 ### Introduction
 A popular talk on managing speaking anxiety and speaking well without preparation, treating mistakes as normal.
@@ -214,6 +215,7 @@ Ideas stick when they are simple, unexpected, concrete, credible, emotional and 
 ## Rhetoric
 - id: ps6 · type: read · creator: Aristotle (free translations online) · year: c. 350 BCE · length: about 8 hours
 - access: free | free online
+- link: https://classics.mit.edu/Aristotle/rhetoric.html
 
 ### Introduction
 The founding text of persuasion: ethos (the speaker's character), pathos (the audience's emotions) and logos (the argument).
@@ -242,6 +244,7 @@ The founding text of persuasion: ethos (the speaker's character), pathos (the au
 ## The secret structure of great talks
 - id: ps7 · type: watch · creator: Nancy Duarte, TEDx · year: 2011 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/nancy_duarte_the_secret_structure_of_great_talks
 
 ### Introduction
 Great talks move between “what is” and “what could be”, ending with a vision of a better world.
@@ -314,6 +317,7 @@ Delivery turns words into a talk. This stage covers voice, vocal training from t
 ## How to speak so that people want to listen
 - id: ps9 · type: watch · creator: Julian Treasure, TED · year: 2013 · length: about 10 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen
 
 ### Introduction
 Treasure lists habits to avoid, such as gossip and complaining, and vocal tools to use: register, timbre, prosody, pace, pitch and volume.
@@ -526,6 +530,7 @@ Each slide has a full-sentence headline stating a claim, supported by visual evi
 ## The best stats you've ever seen
 - id: ps16 · type: watch · creator: Hans Rosling, TED · year: 2006 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen
 
 ### Introduction
 Rosling brought world health data to life with moving bubble charts and lively commentary, overturning myths about the developing world.
@@ -754,6 +759,7 @@ A speechwriter's advice on writing for the ear: short sentences, plain words, rh
 ## Three Minute Thesis
 - id: ps23 · type: watch · creator: University of Queensland and universities worldwide · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://threeminutethesis.uq.edu.au/
 
 ### Introduction
 Watch winning three-minute research talks with one slide, then make your own about something you know well.
@@ -782,6 +788,7 @@ Watch winning three-minute research talks with one slide, then make your own abo
 ## Speaking clubs
 - id: ps24 · type: course · creator: Toastmasters International and local speaking groups · length: ongoing
 - access: free-and-paid | visiting is usually free
+- link: https://www.toastmasters.org/Find-a-Club/
 
 ### Introduction
 Clubs worldwide let you give regular speeches and get structured evaluations in a supportive setting.

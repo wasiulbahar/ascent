@@ -148,6 +148,7 @@ A free teaching chart and guide showing what plasmas are, how fusion works in st
 ## Let There Be Light
 - id: aj4 · type: watch · creator: Mila Aung-Thwin and Van Royko · year: 2017 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/let-there-be-light/umc.cmc.2wvvydn31ihvtbil9sethro4p
 
 ### Introduction
 A documentary following scientists at ITER and at small private companies as they try to make fusion work.
@@ -242,6 +243,7 @@ The best-known first textbook on plasmas, covering particle motion, waves, diffu
 ## Introduction to Plasma Physics I
 - id: aj7 · type: course · creator: Ian Hutchinson, MIT OpenCourseWare · year: 2003 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2003/
 
 ### Introduction
 Free lecture notes and problems from an MIT course on plasma basics, particle orbits and fluid models.

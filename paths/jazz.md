@@ -64,6 +64,7 @@ Jazz opens up by listening. This stage gives you a documentary history, a classi
 ## Jazz (documentary series)
 - id: jz1 · type: watch · creator: Ken Burns · year: 2001 · length: about 19 hours
 - access: paid | on streaming and DVD
+- link: https://www.pbs.org/kenburns/jazz/
 
 ### Introduction
 A ten-part documentary on jazz from its origins to the 1970s, rich in music and interviews. Critics say it underplays jazz after 1960 and outside the US.
@@ -92,6 +93,7 @@ A ten-part documentary on jazz from its origins to the 1970s, rich in music and 
 ## Kind of Blue
 - id: jz2 · type: listen · creator: Miles Davis with John Coltrane, Bill Evans and others · year: 1959 · length: about 1 hour
 - access: free | free on streaming services
+- link: https://music.apple.com/us/album/kind-of-blue/268443092
 
 ### Introduction
 A landmark album using modal frameworks instead of fast chord changes, giving improvisers space. Listen several times, following each soloist.
@@ -336,6 +338,7 @@ Bebop in the 1940s used fast tempos, complex harmonies and virtuoso improvisatio
 ## Thelonious Monk
 - id: jz10 · type: listen · creator: Thelonious Monk; Robin D. G. Kelley's biography · year: 1947–2009 · length: about 6 hours
 - access: free-and-paid | recordings are free to stream
+- link: https://www.simonandschuster.com/books/Thelonious-Monk/Robin-D-G-Kelley/9781439190463
 
 ### Introduction
 Monk's angular melodies, unusual harmonies and percussive piano made him one of jazz's most original composers, with tunes like “'Round Midnight”.
@@ -364,6 +367,7 @@ Monk's angular melodies, unusual harmonies and percussive piano made him one of 
 ## Cool and hard bop
 - id: jz11 · type: listen · creator: Miles Davis (*Birth of the Cool*), Art Blakey's Jazz Messengers, Horace Silver, Sonny Rollins · year: 1949–1960s · length: about 6 hours
 - access: free | free on streaming services
+- link: https://music.apple.com/us/album/birth-of-the-cool/1440951879
 
 ### Introduction
 Cool jazz was relaxed and arranged; hard bop brought back gospel and blues energy. Blakey's Jazz Messengers trained generations of players.
@@ -436,6 +440,7 @@ This stage studies jazz's expansions: Coltrane's spiritual jazz, free jazz, jazz
 ## A Love Supreme
 - id: jz13 · type: listen · creator: John Coltrane; Ashley Kahn's book on its making · year: 1964 / 2002 · length: about 4 hours
 - access: free-and-paid | the album is free to stream
+- link: https://music.apple.com/us/album/a-love-supreme/1440713018
 
 ### Introduction
 Coltrane's four-part spiritual suite, an offering of gratitude, became one of jazz's most celebrated albums.
@@ -464,6 +469,7 @@ Coltrane's four-part spiritual suite, an offering of gratitude, became one of ja
 ## The Shape of Jazz to Come
 - id: jz14 · type: listen · creator: Ornette Coleman · year: 1959 · length: about 2 hours
 - access: free | free on streaming services
+- link: https://music.apple.com/us/album/the-shape-of-jazz-to-come-2005-remaster/50234787
 
 ### Introduction
 Coleman's quartet dropped fixed chord changes, letting melody lead improvisation: the start of free jazz, controversial at the time.

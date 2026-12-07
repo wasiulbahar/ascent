@@ -92,6 +92,7 @@ A clear introduction to the field, its history, its key ideas and the media thro
 ## Nostalgia for the light
 - id: qd2 · type: watch · creator: Patricio Guzmán · year: 2010 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/pov/films/nostalgiaforthelight/
 
 ### Introduction
 A documentary set in Chile's Atacama Desert, where astronomers study the distant past while women search the sand for relatives killed under Pinochet.
@@ -186,6 +187,7 @@ Read a classic lecture on nations and forgetting, the sociologist who made memor
 ## What is a nation?
 - id: qd5 · type: read · creator: Ernest Renan · year: 1882 · length: about 1 hour
 - access: free | free online
+- link: https://sourcebooks.web.fordham.edu/mod/1882Renan-nation-eng.asp
 
 ### Introduction
 A famous lecture arguing that a nation is a daily choice to live together, built on shared memories and also on shared forgetting.

@@ -62,6 +62,7 @@ Begin with the big picture. This stage gives you a free course, the global goals
 ## The Age of Sustainable Development
 - id: sd1 · type: course · creator: Jeffrey Sachs, SDG Academy · year: 2015 · length: about 25 hours
 - access: free-and-paid | the course is free
+- link: https://sdgacademy.org/course/the-age-of-sustainable-development/
 
 ### Introduction
 A course and book linking economic development, social inclusion and environmental sustainability across the world.

@@ -148,6 +148,7 @@ Essays on the movement led by Rivera, Orozco and Siqueiros after the Mexican Rev
 ## Exit Through the Gift Shop
 - id: qze4 · type: watch · creator: Banksy · year: 2010 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://banksyfilm.com/
 
 ### Introduction
 A playful and puzzling film about street artists at work at night, and a man who turns himself into an art star; some viewers suspect it is a hoax.
@@ -270,6 +271,7 @@ Three rooms in a Maya building in Chiapas, Mexico, painted around 790 CE with a 
 ## The Scrovegni Chapel
 - id: qze8 · type: read · creator: Giotto · year: 1305 · length: about 2 hours
 - access: free | free online
+- link: https://www.cappelladegliscrovegni.it/index.php/en
 
 ### Introduction
 A chapel in Padua covered by Giotto with scenes from the lives of Mary and Christ, admired for real-looking people and deep blue skies.
@@ -314,6 +316,7 @@ This stage covers a Victorian study of fresco, Michelangelo's ceiling, the diffe
 ## The Art of Fresco Painting
 - id: qze9 · type: read · creator: Mary Philadelphia Merrifield · year: 1846 · length: about 5 hours
 - access: free | free on the Internet Archive
+- link: https://archive.org/details/artfrescopainti00merrgoog
 
 ### Introduction
 A Victorian writer gathered old Italian recipes and methods for fresco, from preparing lime to grinding colours.
@@ -342,6 +345,7 @@ A Victorian writer gathered old Italian recipes and methods for fresco, from pre
 ## The Sistine Chapel ceiling
 - id: qze10 · type: read · creator: Michelangelo, with the Vatican Museums' virtual tour · year: 1512 · length: about 3 hours
 - access: free | free virtual tour online
+- link: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/tour-virtuale.html
 
 ### Introduction
 Michelangelo painted the ceiling in fresco over four years while standing on a scaffold, including the famous *Creation of Adam*.

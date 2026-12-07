@@ -370,6 +370,7 @@ A study of the bronze images of Hindu gods made under the Chola kings, cast by t
 ## The Autobiography of Benvenuto Cellini
 - id: sb11 · type: read · creator: Benvenuto Cellini · year: 1728 · length: about 15 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/4028/pg4028-images.html
 
 ### Introduction
 Written in the 1550s and published long after, Cellini's boastful memoir includes the dramatic casting of his bronze *Perseus*.
@@ -442,6 +443,7 @@ This stage covers Rilke on Rodin, the trial over Brancusi's bird, Krauss's essay
 ## Auguste Rodin
 - id: sb13 · type: read · creator: Rainer Maria Rilke · year: 1903 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/45605/pg45605-images.html
 
 ### Introduction
 The poet, who worked as Rodin's secretary, writes a passionate essay on how Rodin made surfaces alive with light and movement.
@@ -470,6 +472,7 @@ The poet, who worked as Rodin's secretary, writes a passionate essay on how Rodi
 ## Brancusi v. United States
 - id: sb14 · type: read · creator: United States Customs Court, with free explainers · year: 1928 · length: about 2 hours
 - access: free | free explainers online
+- link: https://jrmccarthy-law.com/wp-content/uploads/2024/03/blog-brancusi-v-us.pdf
 
 ### Introduction
 Customs officers wanted to tax Brancusi's polished *Bird in Space* as manufactured metal; the court ruled that abstract sculpture could be art.
@@ -570,6 +573,7 @@ This stage covers a film about El Anatsui's metal cloths, the fight over Serra's
 ## Fold Crumple Crush: The Art of El Anatsui
 - id: sb17 · type: watch · creator: Susan Vogel · year: 2011 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://icarusfilms.com/if-fold
 
 ### Introduction
 A documentary about the Ghanaian-born artist in Nigeria who turns thousands of bottle caps into shimmering metal hangings.
@@ -698,6 +702,7 @@ The final stage covers a film on Louise Bourgeois, Ai Weiwei's porcelain seeds, 
 ## Louise Bourgeois: The Spider, the Mistress and the Tangerine
 - id: sb21 · type: watch · creator: Marion Cajori and Amei Wallach · year: 2008 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://zeitgeistfilms.com/film/louisebourgeois
 
 ### Introduction
 A documentary on the long career of Louise Bourgeois, whose giant spider sculptures were tributes to her mother.
@@ -726,6 +731,7 @@ A documentary on the long career of Louise Bourgeois, whose giant spider sculptu
 ## Sunflower Seeds
 - id: sb22 · type: watch · creator: Ai Weiwei, with Tate's free resources · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://www.tate.org.uk/whats-on/tate-modern/unilever-series/unilever-series-ai-weiwei-sunflower-seeds
 
 ### Introduction
 Ai Weiwei filled Tate Modern's Turbine Hall with about 100 million hand-painted porcelain seeds, raising questions about mass production and the individual.

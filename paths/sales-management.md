@@ -120,6 +120,7 @@ A famous play about Willy Loman, an ageing travelling salesman whose dreams of s
 ## Inbound Sales
 - id: wm3 · type: course · creator: HubSpot Academy · length: about 3 hours
 - access: free | free online
+- link: https://academy.hubspot.com/courses/inbound-sales
 
 ### Introduction
 A free course on helping buyers through their own research and decisions instead of pushing products at them.
@@ -186,6 +187,7 @@ This stage covers an early psychology of selling, a classic on winning people ov
 ## The Psychology of Selling and Advertising
 - id: wm5 · type: read · creator: Edward K. Strong Jr. · year: 1925 · length: about 15 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/000475708
 
 ### Introduction
 An early attempt to apply psychology to selling, describing the stages a buyer passes through from attention to action.

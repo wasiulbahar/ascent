@@ -186,6 +186,7 @@ This stage covers the first map of the Milky Way by star counts, the first spira
 ## On the Construction of the Heavens
 - id: gf5 · type: read · creator: William Herschel, *Philosophical Transactions of the Royal Society* · year: 1785 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1098/rstl.1785.0012
 
 ### Introduction
 By counting stars in hundreds of directions, Herschel sketched the Milky Way as a flattened system with the Sun near its middle.
@@ -242,6 +243,7 @@ With a giant telescope in Ireland, Lord Rosse saw spiral structure in the nebula
 ## First attempt at a theory of the arrangement and motion of the sidereal system
 - id: gf7 · type: read · creator: Jacobus Kapteyn, *The Astrophysical Journal* · year: 1922 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1086/142670
 
 ### Introduction
 Kapteyn's model made the Milky Way small with the Sun near the centre, because he did not allow for dust dimming distant stars.
@@ -270,6 +272,7 @@ Kapteyn's model made the Milky Way small with the Sun near the centre, because h
 ## Extra-galactic nebulae
 - id: gf8 · type: read · creator: Edwin Hubble, *The Astrophysical Journal* · year: 1926 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/68428/pg68428-images.html
 
 ### Introduction
 Hubble sorted galaxies into ellipticals, spirals and barred spirals, the basis of the classification still taught today.
@@ -314,6 +317,7 @@ This stage covers the discovery that the galaxy rotates, the radio line of hydro
 ## Observational evidence confirming Lindblad's hypothesis of a rotation of the galactic system
 - id: gf9 · type: read · creator: Jan Oort, *Bulletin of the Astronomical Institutes of the Netherlands* · year: 1927 · length: about 3 hours
 - access: free | free online
+- link: https://scholarlypublications.universiteitleiden.nl/handle/1887/6014
 
 ### Introduction
 From the motions of nearby stars, Oort showed that the Milky Way rotates, with stars nearer the centre moving faster.

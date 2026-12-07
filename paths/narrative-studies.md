@@ -92,6 +92,7 @@ A clear introduction to the key ideas of narrative theory, with examples from no
 ## Kurt Vonnegut on the shape of stories
 - id: vu2 · type: watch · creator: Kurt Vonnegut · length: about 15 minutes
 - access: free | free online
+- link: https://www.openculture.com/2011/04/the_shape_of_a_story_writing_tips_from_kurt_vonnegut.html
 
 ### Introduction
 In a comic lecture, Vonnegut draws stories on a graph of good and bad fortune, from “man in hole” to Cinderella.
@@ -186,6 +187,7 @@ This stage covers a famous frame-tale collection, Barthes's structural analysis,
 ## The Decameron
 - id: vu5 · type: read · creator: Giovanni Boccaccio (Project Gutenberg) · year: c. 1353 · length: about 25 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/23700/pg23700-images.html
 
 ### Introduction
 Ten young people fleeing the plague in Florence tell a hundred stories over ten days, a model of the frame tale that Todorov later analysed.
@@ -342,6 +344,7 @@ Booth studies how novels guide readers, naming the “implied author” and the 
 ## The Life and Opinions of Tristram Shandy, Gentleman
 - id: vu10 · type: read · creator: Laurence Sterne (Project Gutenberg) · year: 1759 · length: about 20 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/1079/pg1079-images.html
 
 ### Introduction
 A comic novel full of digressions, a black page and a narrator who keeps failing to reach his own birth.
@@ -370,6 +373,7 @@ A comic novel full of digressions, a black page and a narrator who keeps failing
 ## Mrs Dalloway
 - id: vu11 · type: read · creator: Virginia Woolf · year: 1925 · length: about 7 hours
 - access: free-and-paid | free online in many countries
+- link: https://www.gutenberg.org/cache/epub/71865/pg71865-images.html
 
 ### Introduction
 A novel of one June day in London that moves between characters' minds, a key example of free indirect discourse.
@@ -626,6 +630,7 @@ A guide to analysing the stories people tell in interviews, with thematic, struc
 ## The clues to a great story
 - id: vu19 · type: watch · creator: Andrew Stanton (TED) · year: 2012 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story
 
 ### Introduction
 The writer of *Toy Story* and *WALL-E* shares lessons on story, starting with the rule that a story must make you care.
@@ -654,6 +659,7 @@ The writer of *Toy Story* and *WALL-E* shares lessons on story, starting with th
 ## The Moth
 - id: vu20 · type: listen · creator: The Moth (founded by George Dawes Green) · year: 1997 · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/ne/podcast/the-moth/id275699983
 
 ### Introduction
 A non-profit where people tell true personal stories live on stage without notes, shared free as a podcast.

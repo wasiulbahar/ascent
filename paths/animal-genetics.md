@@ -148,6 +148,7 @@ Free modules on breeding programmes, breed characterisation and conservation, wi
 ## Dogs Decoded
 - id: yl4 · type: watch · creator: NOVA, PBS · year: 2010 · length: about 1 hour
 - access: free-and-paid | free to stream in some regions
+- link: https://www.pbs.org/wgbh/nova/nature/dogs-decoded.html
 
 ### Introduction
 A documentary on how genetics is revealing where dogs came from, how breeds were made and why dogs bond so closely with people.
@@ -186,6 +187,7 @@ This stage covers Darwin's great survey of domestic variation, a natural history
 ## The Variation of Animals and Plants under Domestication
 - id: yl5 · type: read · creator: Charles Darwin · year: 1868 · length: about 20 hours
 - access: free | free online at Darwin Online
+- link: https://www.gutenberg.org/cache/epub/3332/pg3332-images.html
 
 ### Introduction
 Darwin gathered evidence from breeders of pigeons, dogs, cattle and crops to show how much variation selection can work on.
@@ -342,6 +344,7 @@ The book that turned population genetics into practical breeding, with heritabil
 ## Coefficients of inbreeding and relationship
 - id: yl10 · type: read · creator: Sewall Wright, *The American Naturalist* · year: 1922 · length: about 2 hours
 - access: free | free online in JSTOR's early journal content
+- link: https://zenodo.org/record/1431365
 
 ### Introduction
 Wright showed how to measure inbreeding from a pedigree, a tool still used to manage herds and rare breeds.

@@ -89,6 +89,7 @@ The classic guide to the science of food and cooking: milk, eggs, meat, plants, 
 ## Science and Cooking: From Haute Cuisine to Soft Matter Science
 - id: fd2 · type: course · creator: Harvard (edX, audit) · year: 2013 onwards · length: about 30 hours
 - access: free-and-paid | free to audit; certificates are paid
+- link: https://www.harvardonline.harvard.edu/course/science-cooking-haute-cuisine-soft-matter-science-physics
 
 ### Introduction
 A free course in which chefs and physicists explain heat transfer, emulsions, gels, elasticity and fermentation through dishes you can make.
@@ -142,6 +143,7 @@ A chef-scientist tests cooking methods with experiments, from searing steak to b
 ## Salt Fat Acid Heat
 - id: fd4 · type: watch · creator: Samin Nosrat · year: 2018 · length: about 4 hours
 - access: paid | on Netflix
+- link: https://www.netflix.com/title/80198288
 
 ### Introduction
 A chef travels to Italy, Japan, Mexico and the US to show four elements of good cooking: salt, fat, acid and heat.

@@ -92,6 +92,7 @@ Two learning scientists and a writer explain what research says about learning. 
 ## Do Schools Kill Creativity?
 - id: ed2 · type: watch · creator: Ken Robinson · year: 2006 · length: about 20 minutes
 - access: free | free on the TED website
+- link: https://www.ted.com/talks/sir_ken_robinson_do_schools_kill_creativity
 
 ### Introduction
 One of the most-watched TED talks ever. Robinson, an education adviser, argues that schools rank subjects and punish mistakes in ways that educate creativity out of children, and that creativity should be treated as seriously as literacy.
@@ -208,6 +209,7 @@ Seven research-based principles of learning for teachers, among them: prior know
 ## Learning How to Learn
 - id: ed6 · type: course · creator: Barbara Oakley and Terrence Sejnowski · year: 2014 · length: about 15 hours
 - access: free | free to audit on Coursera
+- link: https://www.coursera.org/learn/learning-how-to-learn
 
 ### Introduction
 One of the most popular online courses ever. It explains focused and diffuse modes of thinking, chunking, procrastination, and memory, with practical tips such as working in short timed bursts.
@@ -549,6 +551,7 @@ This stage reads four classics still argued over in staff rooms: Rousseau's natu
 ## Emile, or On Education
 - id: ed17 · type: read · creator: Jean-Jacques Rousseau · year: 1762 · length: about 10 hours for selected books
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/5427/pg5427-images.html
 
 ### Introduction
 Part novel, part treatise: Rousseau imagines raising a boy, Emile, away from society's corruptions, learning from nature and experience rather than books. Its ideas shaped child-centred education. Book V's very different education for girls is now widely criticised.
@@ -574,6 +577,7 @@ Part novel, part treatise: Rousseau imagines raising a boy, Emile, away from soc
 ## Democracy and Education
 - id: ed18 · type: read · creator: John Dewey · year: 1916 · length: about 12 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/852/pg852-images.html
 
 ### Introduction
 The American philosopher argues that education should grow from experience and activity, and that schools should be small communities that prepare people for democratic life. His ideas inspired “progressive” education worldwide.
@@ -599,6 +603,7 @@ The American philosopher argues that education should grow from experience and a
 ## The Montessori Method
 - id: ed19 · type: read · creator: Maria Montessori · year: 1912 (English edition) · length: about 9 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/39863/pg39863-images.html
 
 ### Introduction
 Italy's first women doctors included Maria Montessori, who opened her first Casa dei Bambini (Children's House) in Rome in 1907. Her method gives children a prepared environment of hands-on materials and freedom to choose their work.

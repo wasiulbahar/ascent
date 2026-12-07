@@ -120,6 +120,7 @@ A history of how scientists and engineers from Galileo to the twentieth century 
 ## Mechanics of Materials I: Fundamentals of Stress & Strain and Axial Loading
 - id: qqo3 · type: course · creator: Wayne Whiteman, Georgia Institute of Technology on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/mechanics-1
 
 ### Introduction
 A free course on stress, strain, Hooke's law and bars under tension and compression, with worked examples.
@@ -186,6 +187,7 @@ This stage covers Hooke's law of springs, Navier's and Cauchy's founding papers 
 ## Lectures de Potentia Restitutiva, or of Spring
 - id: qqo5 · type: read · creator: Robert Hooke · year: 1678 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/bim_early-english-books-1641-1700_lectures-de-potentia-res_hooke-robert_1678
 
 ### Introduction
 Hooke explains that the force of a spring grows in proportion to how far it is stretched: “ut tensio, sic vis”.
@@ -270,6 +272,7 @@ Cauchy showed that the force on any surface inside a body depends on its directi
 ## A Treatise on the Mathematical Theory of Elasticity
 - id: qqo8 · type: read · creator: A. E. H. Love · year: 1892 · length: about 40 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/atreatiseonmath01lovegoog
 
 ### Introduction
 The classic treatise that gathered the nineteenth-century theory of elasticity, with a long historical introduction.
@@ -626,6 +629,7 @@ The classic book on how metals deform permanently, with yield criteria, flow rul
 ## Fluidity and Plasticity
 - id: qqo19 · type: read · creator: Eugene Bingham · year: 1922 · length: about 15 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/fluidityandplast007721mbp
 
 ### Introduction
 Bingham describes materials like paint and clay that stay put until pushed hard enough, then flow, now called Bingham plastics.
@@ -726,6 +730,7 @@ Engineers at Boeing and their university partners analysed aircraft wings by spl
 ## Finite Element Analysis of Solids and Fluids II (2.094)
 - id: qqo22 · type: course · creator: Klaus-Jürgen Bathe, MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-094-finite-element-analysis-of-solids-and-fluids-ii-spring-2011/
 
 ### Introduction
 Free MIT lectures on finite element analysis of large deformations, nonlinear materials and fluid flows.

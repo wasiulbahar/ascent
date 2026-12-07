@@ -104,6 +104,7 @@ A tour of mathematics from counting to infinity, in short chapters, by a Cornell
 ## Numberphile
 - id: mt2 · type: watch · creator: Brady Haran and many mathematicians · year: 2011 onwards · length: short videos, about 10 to 20 minutes each
 - access: free | free on YouTube
+- link: https://www.numberphile.com/
 
 ### Introduction
 Mathematicians explain their favourite numbers and puzzles, usually with a felt-tip pen on brown paper. Watch at least five videos: try the ones on prime numbers, infinity, the number 1729, and π. When a video poses a puzzle, pause it and try first.
@@ -219,6 +220,7 @@ A Hungarian mathematician's short guide to solving problems, still in print afte
 ## Khan Academy: algebra, functions and trigonometry
 - id: mt6 · type: course · creator: Khan Academy · length: about 20 hours, as needed
 - access: free | free online
+- link: https://www.khanacademy.org/math/algebra
 
 ### Introduction
 Practice for the school mathematics this path builds on. Take the unit tests in algebra, functions and trigonometry; wherever you score below 80%, do that unit's videos and exercises. It is not glamorous, but it makes everything later easier.
@@ -238,6 +240,7 @@ Practice for the school mathematics this path builds on. Take the unit tests in 
 ## Essence of Linear Algebra
 - id: mt7 · type: watch · creator: Grant Sanderson (3Blue1Brown) · year: 2016 · length: about 3 hours
 - access: free | free on YouTube
+- link: https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab
 
 ### Introduction
 Animated videos that show what vectors, matrices and determinants really are: a matrix is a way of transforming space, and the determinant tells you how much it stretches area. Watch the whole series before Stage 3; it turns linear algebra from rules into pictures.
@@ -303,6 +306,7 @@ This is the heart of first-year university mathematics, almost all of it free: a
 ## Linear Algebra (MIT 18.06)
 - id: mt9 · type: course · creator: Gilbert Strang, MIT OpenCourseWare · length: 34 lectures, about 35 hours, with problem sets
 - access: free | free on MIT OpenCourseWare and YouTube
+- link: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
 
 ### Introduction
 One of the most-watched mathematics courses ever put online. Strang teaches with warmth and a blackboard: solving systems of equations, vector spaces, determinants, eigenvalues and eigenvectors. Do the problem sets; their solutions are online too.
@@ -354,6 +358,7 @@ A complete free calculus course: limits, derivatives, integrals and the fundamen
 - id: mt11 · type: course · creator: Joseph Blitzstein, Harvard University · length: about 35 lectures of about an hour each
 - edition: the companion book is Blitzstein and Jessica Hwang, *Introduction to Probability* (2nd edition, 2019).
 - access: free-and-paid | the lectures are free online; the book is paid
+- link: https://stat110.hsites.harvard.edu/
 
 ### Introduction
 Harvard's famous probability course, free online. Blitzstein teaches through stories and puzzles: the birthday problem, the Monty Hall problem, and the gambler's ruin, before building the full theory of random variables and distributions.
@@ -378,6 +383,7 @@ Harvard's famous probability course, free online. Blitzstein teaches through sto
 - id: mt12 · type: read · creator: Euclid · year: c. 300 BCE · length: about 8 hours for selections
 - edition: David Joyce's free online edition, with diagrams and commentary.
 - access: free | free online
+- link: https://farside.ph.utexas.edu/books/Euclid/Euclid.html
 
 ### Introduction
 For two thousand years the *Elements* was how the world learned what a proof is. Read Book I, from the definitions and five postulates to Pythagoras' theorem, and Book IX, Proposition 20: Euclid's proof that there are infinitely many primes. Notice how every step rests only on what came before.
@@ -615,6 +621,7 @@ How can simple, exact equations produce behaviour that looks random? Strogatz's 
 ## Project Euler
 - id: mt20 · type: course · creator: Project Euler · year: 2001 onwards · length: ongoing; aim for 25 problems
 - access: free | free online
+- link: https://projecteuler.net/
 
 ### Introduction
 Hundreds of problems that need both mathematics and a little programming. Solve at least the first 25, in any programming language. The early problems teach you that a clever idea often beats a fast computer.

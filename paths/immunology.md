@@ -148,6 +148,7 @@ A journalist explains the immune system through four patients, including people 
 ## Crash Course Anatomy: the immune system
 - id: im4 · type: watch · creator: Hank Green, Crash Course · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://thecrashcourse.com/courses/immune-system-part-1-crash-course-ap-45/
 
 ### Introduction
 Fast-paced episodes on innate and adaptive immunity, the lymphatic system, and how the two systems cooperate.
@@ -442,6 +443,7 @@ This stage follows vaccines from Jenner's experiment to today's mRNA vaccines, a
 ## An Inquiry into the Causes and Effects of the Variolae Vaccinae
 - id: im13 · type: read · creator: Edward Jenner · year: 1798 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/29414/pg29414-images.html
 
 ### Introduction
 Jenner's report of protecting people against smallpox with cowpox, the start of vaccination.

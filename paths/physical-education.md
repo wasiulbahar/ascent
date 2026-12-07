@@ -186,6 +186,7 @@ This stage covers Swedish gymnastics, Japan's radio exercises, UNESCO's charter 
 ## Ling's Swedish gymnastics
 - id: vn5 · type: read · creator: Per Henrik Ling, with free histories · year: 1813 · length: about 2 hours
 - access: free | free online
+- link: https://www.britannica.com/biography/Per-Henrik-Ling
 
 ### Introduction
 Ling's institute in Stockholm taught a system of free-standing exercises that spread to schools around the world as “Swedish drill”.

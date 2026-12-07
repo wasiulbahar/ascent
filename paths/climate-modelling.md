@@ -120,6 +120,7 @@ A long, clear explainer on grids, equations, parameterisations, supercomputers a
 ## The emergent patterns of climate change
 - id: ri3 · type: watch · creator: Gavin Schmidt, TED · year: 2014 · length: about 15 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/gavin_schmidt_the_emergent_patterns_of_climate_change
 
 ### Introduction
 A NASA climate modeller shows how realistic patterns such as storms and ocean currents emerge from basic physics in a model.

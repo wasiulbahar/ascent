@@ -92,6 +92,7 @@ Seventeen molecules that changed history, from spices and sugar to aspirin, the 
 ## Khan Academy organic chemistry
 - id: oc2 · type: course · creator: Khan Academy · length: about 30 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/organic-chemistry
 
 ### Introduction
 Videos and exercises on structure, naming, stereochemistry, mechanisms and spectroscopy, from the beginning.
@@ -120,6 +121,7 @@ Videos and exercises on structure, naming, stereochemistry, mechanisms and spect
 ## MolView
 - id: oc3 · type: course · creator: MolView (free online molecule viewer) · length: about 2 hours
 - access: free | free online
+- link: https://molview.org/
 
 ### Introduction
 Draw a molecule and see it in 3D, rotating it to understand shapes such as the tetrahedral carbon and the flat benzene ring.
@@ -148,6 +150,7 @@ Draw a molecule and see it in 3D, rotating it to understand shapes such as the t
 ## Crash Course Organic Chemistry
 - id: oc4 · type: watch · creator: Deboki Chakravarti, Crash Course · year: 2020 · length: about 8 hours
 - access: free | free online
+- link: https://thecrashcourse.com/topic/ochem/
 
 ### Introduction
 Fifty short episodes covering the whole subject, with real-world stories behind the reactions.
@@ -370,6 +373,7 @@ pKa measures acid strength; comparing pKa values predicts which way acid–base 
 ## Freshman Organic Chemistry
 - id: oc11 · type: watch · creator: J. Michael McBride, Open Yale Courses · year: 2008 · length: about 35 hours
 - access: free | free online
+- link: https://oyc.yale.edu/chemistry/chem-125a
 
 ### Introduction
 Yale lectures that build organic chemistry from evidence and history, including substitution and elimination reactions.
@@ -498,6 +502,7 @@ IR spectra show which functional groups are present; mass spectra give the molec
 ## Digital Lab Techniques Manual
 - id: oc15 · type: watch · creator: MIT OpenCourseWare · length: about 4 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/
 
 ### Introduction
 Short videos on core techniques: recrystallisation, distillation, extraction, thin-layer chromatography and column chromatography.

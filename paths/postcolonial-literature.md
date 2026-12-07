@@ -186,6 +186,7 @@ Read the life story of an enslaved woman, Kipling's spy adventure in India, Conr
 ## The history of Mary Prince
 - id: oz5 · type: read · creator: Mary Prince · year: 1831 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/17851/pg17851-images.html
 
 ### Introduction
 The story of a woman born into slavery in Bermuda, told to an anti-slavery society in London to show the cruelty of slavery in the Caribbean.
@@ -214,6 +215,7 @@ The story of a woman born into slavery in Bermuda, told to an anti-slavery socie
 ## Kim
 - id: oz6 · type: read · creator: Rudyard Kipling · year: 1901 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2226/pg2226-images.html
 
 ### Introduction
 An Irish orphan in Lahore travels India with a Tibetan lama while being trained as a spy for the British in the 'Great Game'.
@@ -242,6 +244,7 @@ An Irish orphan in Lahore travels India with a Tibetan lama while being trained 
 ## Heart of darkness
 - id: oz7 · type: read · creator: Joseph Conrad · year: 1899 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/219/pg219-images.html
 
 ### Introduction
 Marlow tells of his journey up the Congo River to find Kurtz, an ivory trader who has gone mad with power.

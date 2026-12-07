@@ -120,6 +120,7 @@ Free lecture notes and readings from a graduate course on labour supply, human c
 ## American Factory
 - id: lc3 · type: watch · creator: Steven Bognar and Julia Reichert · year: 2019 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/81090071
 
 ### Introduction
 A documentary about a Chinese glass company that reopens a closed car plant in Ohio, and the clash of work cultures, wages and union drives that follows.

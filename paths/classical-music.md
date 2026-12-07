@@ -64,6 +64,7 @@ Classical music opens up with listening. This stage gives you a famous series of
 ## Young People's Concerts
 - id: cm1 · type: watch · creator: Leonard Bernstein and the New York Philharmonic · year: 1958–1972 · length: about 8 hours
 - access: free-and-paid | many episodes are free online; DVDs are paid
+- link: https://leonardbernstein.com/about/educator/young-peoples-concerts
 
 ### Introduction
 Bernstein's televised concerts explaining what music means, melody, orchestration and sonata form, to young audiences with energy and wit.
@@ -92,6 +93,7 @@ Bernstein's televised concerts explaining what music means, melody, orchestratio
 ## Listening to Music
 - id: cm2 · type: course · creator: Craig Wright, Yale University (Open Yale Courses) · year: 2008 · length: about 20 hours
 - access: free | free online
+- link: https://oyc.yale.edu/music/musi-112
 
 ### Introduction
 A free university course on how to listen: rhythm, melody, harmony, form and the main styles from Gregorian chant to the 20th century.
@@ -120,6 +122,7 @@ A free university course on how to listen: rhythm, melody, harmony, form and the
 ## The Young Person's Guide to the Orchestra
 - id: cm3 · type: listen · creator: Benjamin Britten · year: 1945 · length: about 1 hour
 - access: free | free on streaming services
+- link: https://replay.bfi.org.uk/video/06978cf6-f74d-5b52-a169-d840f2555c6a
 
 ### Introduction
 Britten's piece introduces each section of the orchestra, woodwind, brass, strings and percussion, through variations on a theme by Purcell, ending in a fugue.
@@ -183,6 +186,7 @@ This stage follows early music: chant and Hildegard, Renaissance polyphony, the 
 ## Hildegard of Bingen and medieval chant
 - id: cm5 · type: listen · creator: Hildegard of Bingen; recordings by Gothic Voices and others · year: 1150s · length: about 3 hours
 - access: free | free on streaming services
+- link: https://music.apple.com/us/album/a-feather-on-the-breath-of-god-songs-of-hildegard-von-bingen/1697938898
 
 ### Introduction
 Chant is single-line sung prayer. Hildegard's soaring chants are among the earliest music by a named composer.
@@ -336,6 +340,7 @@ Sonata form has an exposition presenting themes, a development that transforms t
 ## The Marriage of Figaro
 - id: cm10 · type: watch · creator: Wolfgang Amadeus Mozart and Lorenzo Da Ponte · year: 1786 · length: about 4 hours
 - access: free-and-paid | some productions are free online
+- link: https://encore.glyndebourne.com/videos/le-nozze-di-figaro-mozart
 
 ### Introduction
 Mozart's comic opera in which servants outwit their aristocratic master, with ensembles where several characters sing different feelings at once.
@@ -583,6 +588,7 @@ North (Hindustani) and South (Carnatic) Indian classical music build melodies fr
 ## Arabic maqam and Umm Kulthum
 - id: cm18 · type: listen · creator: Umm Kulthum; the Maqam World website · length: about 5 hours
 - access: free | free online
+- link: https://maqamworld.com/en/index.php
 
 ### Introduction
 Arabic classical music organises melody in maqamat, modes including quarter tones. Umm Kulthum's hour-long songs held audiences across the Arab world.

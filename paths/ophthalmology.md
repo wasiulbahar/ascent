@@ -214,6 +214,7 @@ A ninth-century Baghdad scholar wrote one of the earliest systematic books on th
 ## Helmholtz and the ophthalmoscope
 - id: ob6 · type: read · creator: Hermann von Helmholtz, with free histories · year: 1851 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/descriptionofoph00helmuoft
 
 ### Introduction
 A physicist built a simple mirror device that let doctors see the living retina for the first time.

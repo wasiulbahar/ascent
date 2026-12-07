@@ -64,6 +64,7 @@ Begin with a free video series, a free lecture course from India, a short classi
 ## Measure theory video series
 - id: jse1 · type: watch · creator: The Bright Side of Mathematics · length: about 8 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PLBh2i93oe2qvMVqAzsX1Kuv6-4fjazZ8j
 
 ### Introduction
 Short, clear videos that build sigma-algebras, measures and the Lebesgue integral step by step.
@@ -92,6 +93,7 @@ Short, clear videos that build sigma-algebras, measures and the Lebesgue integra
 ## Measure and Integration (NPTEL)
 - id: jse2 · type: course · creator: Inder K. Rana, IIT Bombay · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/111101005
 
 ### Introduction
 A full lecture course from India's NPTEL programme, from the problems with the Riemann integral to Lebesgue measure and convergence theorems.
@@ -186,6 +188,7 @@ This stage covers Borel's lessons, Lebesgue's thesis, Vitali's non-measurable se
 ## Lessons on the theory of functions
 - id: jse5 · type: read · creator: Émile Borel · year: 1898 · length: about 5 hours
 - access: free | free online (original French edition)
+- link: https://archive.org/details/leconstheoriefon00borerich
 
 ### Introduction
 Borel's lectures gave a measure to a wide class of sets built from intervals, now called the Borel sets.
@@ -214,6 +217,7 @@ Borel's lectures gave a measure to a wide class of sets built from intervals, no
 ## Integral, length, area
 - id: jse6 · type: read · creator: Henri Lebesgue · year: 1902 · length: about 6 hours
 - access: free | free online (original French edition)
+- link: https://zenodo.org/records/2313710
 
 ### Introduction
 Lebesgue's doctoral thesis introduced his measure and integral, which handle limits far better than the Riemann integral.
@@ -314,6 +318,7 @@ This stage covers Carathéodory's construction, a free graduate text, and two st
 ## Carathéodory's outer measure
 - id: jse9 · type: read · creator: Constantin Carathéodory, with free explainers · year: 1914 · length: about 2 hours
 - access: free | free explainers online
+- link: https://eudml.org/doc/58921
 
 ### Introduction
 Carathéodory gave a simple test for which sets are measurable, turning any outer measure into a true measure.
@@ -570,6 +575,7 @@ This stage covers Hausdorff dimension, the Kakeya needle problem, fractal geomet
 ## Dimension and outer measure
 - id: jse17 · type: read · creator: Felix Hausdorff, with free explainers · year: 1918 · length: about 3 hours
 - access: free | free explainers online
+- link: https://eudml.org/doc/158784
 
 ### Introduction
 Hausdorff defined measures in fractional dimensions, giving a precise way to say a coastline or a Cantor set is between one and two dimensions.

@@ -148,6 +148,7 @@ A handbook started by a medical student showing how clinical signs look on Black
 ## The science of skin colour
 - id: dc4 · type: watch · creator: Angela Koine Flynn, TED-Ed · length: about 5 minutes
 - access: free | free online
+- link: https://ed.ted.com/lessons/the-science-of-skin-color-angela-koine-flynn
 
 ### Introduction
 A short animation on melanin, ultraviolet light and why human skin colours vary around the world.
@@ -186,6 +187,7 @@ This stage covers the first classification of skin disease, the cause of leprosy
 ## On Cutaneous Diseases
 - id: dc5 · type: read · creator: Robert Willan · year: 1808 · length: about 6 hours
 - access: free | a free scan is available online
+- link: https://archive.org/details/2577014R.nlm.nih.gov
 
 ### Introduction
 The first systematic classification of skin diseases by their appearance, illustrated with coloured plates.
@@ -214,6 +216,7 @@ The first systematic classification of skin diseases by their appearance, illust
 ## Hansen and the leprosy bacillus
 - id: dc6 · type: read · creator: Gerhard Armauer Hansen, with free histories · year: 1873 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4458930
 
 ### Introduction
 A Norwegian doctor identified the bacterium that causes leprosy, the first germ linked to a chronic human disease.
@@ -654,6 +657,7 @@ Using Global Burden of Disease data, the study found skin conditions are the fou
 ## Slip, Slop, Slap
 - id: dc20 · type: watch · creator: Cancer Council Victoria (SunSmart) · year: 1981 · length: about 1 hour
 - access: free | free online
+- link: https://www.nfsa.gov.au/collection/curated/slip-slop-slap-tv-advertisement
 
 ### Introduction
 A famous campaign telling people to slip on a shirt, slop on sunscreen and slap on a hat, part of efforts that cut skin cancer in young Australians.

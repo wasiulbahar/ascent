@@ -92,6 +92,7 @@ A broad, well-illustrated textbook covering how volcanoes work, their hazards an
 ## Fire of Love
 - id: vo2 · type: watch · creator: Sara Dosa · year: 2022 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.disneyplus.com/en-al/browse/entity-f31479e8-210c-4416-af92-e7590114f56a
 
 ### Introduction
 A documentary built from the footage of Katia and Maurice Krafft, a married couple who filmed eruptions around the world.
@@ -148,6 +149,7 @@ Free pages, photo glossaries and live updates explaining volcano types, hazards 
 ## Into the Inferno
 - id: vo4 · type: watch · creator: Werner Herzog, with Clive Oppenheimer · year: 2016 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80066073
 
 ### Introduction
 Herzog and a volcanologist travel from Vanuatu to Ethiopia, Indonesia and North Korea to explore volcanoes and the beliefs around them.
@@ -186,6 +188,7 @@ This stage covers Pliny's eyewitness letters, Hamilton's illustrated study of Na
 ## Letters on the eruption of Vesuvius
 - id: vo5 · type: read · creator: Pliny the Younger · year: c. 106 · length: about 1 hour
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2811/pg2811-images.html
 
 ### Introduction
 Two letters to the historian Tacitus describe the eruption of 79 CE and the death of Pliny's uncle, giving the name to “Plinian” eruptions.
@@ -214,6 +217,7 @@ Two letters to the historian Tacitus describe the eruption of 79 CE and the deat
 ## Campi Phlegraei
 - id: vo6 · type: read · creator: Sir William Hamilton · year: 1776 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/gri_33125009359809
 
 ### Introduction
 A British diplomat in Naples published observations of Vesuvius and nearby volcanic fields, with beautiful hand-coloured plates.
@@ -242,6 +246,7 @@ A British diplomat in Naples published observations of Vesuvius and nearby volca
 ## The Eruption of Krakatoa and Subsequent Phenomena
 - id: vo7 · type: read · creator: The Royal Society, edited by G. J. Symons · year: 1888 · length: about 5 hours
 - access: free | free online
+- link: https://archive.org/details/india.history.resource.89872
 
 ### Introduction
 A report gathering worldwide observations of Krakatau's 1883 eruption, from pressure waves and tsunamis to vivid red sunsets.
@@ -314,6 +319,7 @@ This stage covers Bowen's work on how magmas change, a physics-based textbook, a
 ## The Evolution of the Igneous Rocks
 - id: vo9 · type: read · creator: Norman L. Bowen · year: 1928 · length: about 8 hours
 - access: free | free online
+- link: https://archive.org/details/evolutionofigneo0000nlbo
 
 ### Introduction
 Bowen used experiments to show how minerals crystallise in order as magma cools, the basis of “Bowen's reaction series”.
@@ -570,6 +576,7 @@ This stage covers Franklin's guess about a dry fog, a review of eruptions and cl
 ## Meteorological imaginations and conjectures
 - id: vo17 · type: read · creator: Benjamin Franklin · year: 1784 · length: about 1 hour
 - access: free | free online
+- link: https://founders.archives.gov/documents/Franklin/01-42-02-0184
 
 ### Introduction
 Franklin linked a strange dry fog and cold winter in Europe to a volcano in Iceland, one of the first links between eruptions and climate.

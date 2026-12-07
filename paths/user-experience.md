@@ -92,6 +92,7 @@ A short, funny guide to running your own usability tests: a morning a month, a f
 ## Usability 101: Introduction to Usability
 - id: joe2 · type: read · creator: Jakob Nielsen (Nielsen Norman Group) · year: 2003 · length: about 30 minutes
 - access: free | free online
+- link: https://www.nngroup.com/articles/usability-101-introduction-to-usability/
 
 ### Introduction
 A short article defining usability through five qualities: learnability, efficiency, memorability, errors and satisfaction.
@@ -498,6 +499,7 @@ Researchers in India designed job-search interfaces using pictures and voice for
 ## Introduction to Web Accessibility
 - id: joe15 · type: course · creator: W3C Web Accessibility Initiative on edX · length: about 20 hours
 - access: free-and-paid | free to audit
+- link: https://www.edx.org/learn/web-accessibility/the-world-wide-web-consortium-w3c-introduction-to-web-accessibility
 
 ### Introduction
 A course from the web's standards body on why accessibility matters, how people with disabilities use the web and how to design for them.
@@ -626,6 +628,7 @@ A large practical guide to designing whole services, with journey maps, service 
 ## User Experience Design (the UX honeycomb)
 - id: joe19 · type: read · creator: Peter Morville · year: 2004 · length: about 30 minutes
 - access: free | free online
+- link: https://semanticstudios.com/user_experience_design/
 
 ### Introduction
 Morville's honeycomb shows seven facets of user experience, such as useful, findable, credible and valuable.

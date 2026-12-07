@@ -148,6 +148,7 @@ A clear guide to aphasia: its causes, main types, how it is diagnosed and how sp
 ## Medical Neuroscience
 - id: nq4 · type: course · creator: Leonard White, Duke University (Coursera) · year: 2013 · length: about 40 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/medical-neuroscience
 
 ### Introduction
 A full neuroscience course whose later units cover language areas, lateralisation and aphasia within the wider brain.

@@ -119,6 +119,7 @@ Global data on access to drinking water, sanitation and hygiene, showing who sti
 ## Water and wastewater videos
 - id: en3 · type: watch · creator: Grady Hillhouse, Practical Engineering · length: about 3 hours
 - access: free | free online
+- link: https://practical.engineering/blog/2022/4/5/what-sewage-treatment-and-brewing-have-in-common
 
 ### Introduction
 Clear videos on how water is treated and distributed, how sewers work, and how treatment plants clean wastewater.
@@ -213,6 +214,7 @@ The international reference on safe water: microbial and chemical hazards, treat
 ## Activated sludge and wastewater treatment
 - id: en6 · type: read · creator: Free textbooks and water utility explainers · year: 1914 · length: about 6 hours
 - access: free | free online
+- link: https://www.waterworld.com/home/article/16200968/activated-sludge-100-years-not-out
 
 ### Introduction
 Microbes in aerated tanks eat organic pollution in sewage; settling, disinfection and sludge treatment follow.

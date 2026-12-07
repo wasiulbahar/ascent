@@ -92,6 +92,7 @@ Yearly awards with free case studies of innovative housing projects worldwide, f
 ## Push
 - id: qw2 · type: watch · creator: Fredrik Gertten · year: 2019 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/ca/movie/push/umc.cmc.3p0p4uo6uhofofyxcogt9d9sv
 
 ### Introduction
 A documentary following Leilani Farha, then UN Special Rapporteur on housing, as she investigates how global finance is pricing people out of their cities.
@@ -186,6 +187,7 @@ This stage covers Engels on the housing question, the myth of a demolished housi
 ## The Housing Question
 - id: qw5 · type: read · creator: Friedrich Engels · year: 1872 · length: about 4 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/marx/works/1872/housing-question/index.htm
 
 ### Introduction
 Engels argues that housing shortages are built into capitalism and that clearing slums only moves the problem somewhere else.
@@ -442,6 +444,7 @@ This stage compares Vienna's social housing, Singapore's public flats, how US go
 ## Social housing in Vienna
 - id: qw13 · type: read · creator: City of Vienna, with free histories · year: 1923 · length: about 3 hours
 - access: free | free online
+- link: https://www.wien.gv.at/en/education/history-red-vienna
 
 ### Introduction
 Since a building programme began in 1923, Vienna has built and kept a huge stock of good-quality council and subsidised homes, where about half the city lives.

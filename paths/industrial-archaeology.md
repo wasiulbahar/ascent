@@ -64,6 +64,7 @@ Begin with a 1930s documentary about coal, a television tour of industrial Brita
 ## Coal Face
 - id: vv1 · type: watch · creator: Alberto Cavalcanti, GPO Film Unit · year: 1935 · length: about 15 minutes
 - access: free | free online from the BFI
+- link: https://player.bfi.org.uk/rentals/film/watch-coal-face-1935-online
 
 ### Introduction
 A short documentary about coal miners, with verse by W. H. Auden and music by Benjamin Britten.
@@ -92,6 +93,7 @@ A short documentary about coal miners, with verse by W. H. Auden and music by Be
 ## Fred Dibnah's Industrial Age
 - id: vv2 · type: watch · creator: Fred Dibnah, BBC · year: 1999 · length: about 5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tubitv.com/series/300014095/fred-dibnahs-industrial-age
 
 ### Introduction
 A steeplejack and steam enthusiast visits the mills, mines and engines of the industrial revolution and explains how they worked.

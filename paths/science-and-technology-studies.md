@@ -120,6 +120,7 @@ An anthropologist's study of a biology lab, showing how statements become facts 
 ## The Received Wisdom
 - id: sq3 · type: listen · creator: Shobita Parthasarathy and Jack Stilgoe · year: 2020 · length: about 10 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-received-wisdom/id1476334065
 
 ### Introduction
 A podcast in which two STS scholars discuss the politics of science and technology, from vaccines to AI, with guests.
@@ -148,6 +149,7 @@ A podcast in which two STS scholars discuss the politics of science and technolo
 ## The Most Unknown
 - id: sq4 · type: watch · creator: Ian Cheney · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://themostunknown.com/
 
 ### Introduction
 A documentary in which nine scientists from different fields visit each other's labs and field sites and talk about how research really works.

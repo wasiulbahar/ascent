@@ -92,6 +92,7 @@ A journalist argues for rewilding land and sea, bringing back missing species an
 ## Green Gold
 - id: rc2 · type: watch · creator: John D. Liu (VPRO Backlight) · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://filmsfortheearth.org/en/film/green-gold/
 
 ### Introduction
 A documentary on how China's Loess Plateau and other degraded lands were restored by changing grazing, terracing and replanting.
@@ -470,6 +471,7 @@ After the marshes were drained in the 1990s, local people broke dykes to reflood
 ## Return of the River
 - id: rc14 · type: watch · creator: John Gussman and Jessica Plumb · year: 2014 · length: about 1.5 hours
 - access: free-and-paid | free on some services
+- link: https://www.elwhafilm.com/
 
 ### Introduction
 A documentary about the long campaign, led partly by the Lower Elwha Klallam Tribe, to remove two dams and bring salmon back to the Elwha River.
@@ -498,6 +500,7 @@ A documentary about the long campaign, led partly by the Lower Elwha Klallam Tri
 ## The Man Who Stopped the Desert
 - id: rc15 · type: watch · creator: Mark Dodd (1080 Films) · year: 2010 · length: about 1 hour
 - access: free-and-paid | free on some services
+- link: https://www.unccd.int/resources/unccd-library/man-who-stopped-desert
 
 ### Introduction
 A film about Yacouba Sawadogo, a farmer in Burkina Faso who revived the old zaï pit technique to grow trees and crops on bare land.

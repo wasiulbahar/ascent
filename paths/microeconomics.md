@@ -92,6 +92,7 @@ Economics without graphs or jargon: incentives, markets, information and the rol
 ## Principles of Microeconomics
 - id: mi2 · type: course · creator: Marginal Revolution University · length: about 15 hours
 - access: free | free online
+- link: https://learn.mru.org/courses/principles-of-microeconomics
 
 ### Introduction
 Short videos on supply and demand, prices, competition, externalities and more, with practice questions.
@@ -120,6 +121,7 @@ Short videos on supply and demand, prices, competition, externalities and more, 
 ## EconGraphs
 - id: mi3 · type: course · creator: Christopher Makler · length: about 4 hours
 - access: free | free online
+- link: https://www.econgraphs.org
 
 ### Introduction
 Interactive graphs of supply and demand, consumer choice and costs that you can drag to see how outcomes change.
@@ -470,6 +472,7 @@ Why monopolies and cartels raise prices and reduce innovation, and how competiti
 ## Game Theory (ECON 159)
 - id: mi14 · type: watch · creator: Ben Polak, Open Yale Courses · year: 2007 · length: about 30 hours
 - access: free | free online
+- link: https://oyc.yale.edu/economics/econ-159
 
 ### Introduction
 Lively lectures on dominance, Nash equilibrium, mixed strategies, repeated games and bargaining.

@@ -199,6 +199,7 @@ A free university textbook. Read the chapters on data, summary statistics, distr
 ## Statistics and probability
 - id: st6 · type: course · creator: Khan Academy · length: about 25 hours for selected units
 - access: free | free online
+- link: https://www.khanacademy.org/math/statistics-probability
 
 ### Introduction
 Free lessons and practice on displaying data, summarising it, probability and the basics of inference. Use the practice exercises to check that you can do the calculations yourself.
@@ -287,6 +288,7 @@ This stage builds probability: a free Harvard course and textbook, a lively book
 ## Introduction to Probability (Stat 110)
 - id: st9 · type: course · creator: Joseph K. Blitzstein and Jessica Hwang · year: 2014 (2nd edition 2019) · length: about 40 hours for selected lectures and chapters
 - access: free | the lectures and the book are free online
+- link: https://stat110.hsites.harvard.edu/
 
 ### Introduction
 Harvard's famous probability course and its textbook, both free. Work through the lectures on counting, conditional probability, Bayes's rule, random variables and expectation.

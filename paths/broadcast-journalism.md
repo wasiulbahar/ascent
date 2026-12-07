@@ -214,6 +214,7 @@ The BBC's first leader sets out his vision of broadcasting as a public service t
 ## Walter Cronkite's report from Vietnam
 - id: nm6 · type: watch · creator: Walter Cronkite, CBS News · year: 1968 · length: about 30 minutes
 - access: free | free to watch online
+- link: https://www.youtube.com/watch?v=Dn2RjahTi3M
 
 ### Introduction
 After visiting Vietnam, the trusted anchor told viewers that the war seemed mired in stalemate and that negotiation was the way out.

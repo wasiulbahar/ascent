@@ -64,6 +64,7 @@ Begin with the field's founding book, a free overview of the field, a popular bo
 ## Psychology and Industrial Efficiency
 - id: ok1 · type: read · creator: Hugo Münsterberg · year: 1913 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/15154/pg15154-images.html
 
 ### Introduction
 The founding book of industrial psychology, on finding the best person for a job, the best working conditions and the best ways to influence buyers.
@@ -148,6 +149,7 @@ An organisational psychologist sorts people into givers, takers and matchers, an
 ## What makes us feel good about our work?
 - id: ok4 · type: watch · creator: Dan Ariely, TED · year: 2012 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/dan_ariely_what_makes_us_feel_good_about_our_work
 
 ### Introduction
 A behavioural economist describes experiments showing that people work harder when their effort is seen and their work has meaning.
@@ -186,6 +188,7 @@ This stage covers the first mass testing at work, assessment centres, why manage
 ## Army Mental Tests
 - id: ok5 · type: read · creator: Clarence S. Yoakum and Robert M. Yerkes · year: 1920 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/armymentaltests00yoakuoft
 
 ### Introduction
 An account of the group tests given to US Army recruits in the First World War, which shaped testing in schools and workplaces.
@@ -526,6 +529,7 @@ A joint WHO and ILO study estimating deaths from heart disease and stroke linked
 ## Forget the pecking order at work
 - id: ok16 · type: watch · creator: Margaret Heffernan, TED · year: 2015 · length: about 16 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/margaret_heffernan_forget_the_pecking_order_at_work
 
 ### Introduction
 Heffernan uses a study of super-productive hens to argue that teams thrive on helpfulness and social connection, not on star individuals.

@@ -114,6 +114,7 @@ The story of the Black women mathematicians, including Katherine Johnson, whose 
 ## Apollo 11
 - id: sx3 · type: watch · creator: Todd Douglas Miller · year: 2019 · length: about 1.5 hours
 - access: paid | on streaming services
+- link: https://tv.apple.com/movie/umc.cmc.26k0ddkuz4rkm9d7pxpe9lrx5
 
 ### Introduction
 A documentary made entirely from archive footage, much of it newly found large-format film, showing the 1969 Moon landing mission with no narrator.
@@ -205,6 +206,7 @@ JPL's free guide to the Solar System, orbits, gravity assists, spacecraft system
 ## Kerbal Space Program
 - id: sx6 · type: course · creator: Squad and Private Division · year: 2015 · length: about 20 hours of play
 - access: paid | buy, or borrow from a library
+- link: https://store.steampowered.com/app/220200/Kerbal_Space_Program/
 
 ### Introduction
 A game in which you design rockets and fly missions using realistic orbital physics. Many engineers and scientists say it taught them how orbits really work.

@@ -186,6 +186,7 @@ This stage covers Khayyam's cubics, Descartes's equations for curves, Bézout's 
 ## Treatise on Demonstration of Problems of Algebra
 - id: qci5 · type: read · creator: Omar Khayyam, with free translations and explainers · year: c. 1070 · length: about 4 hours
 - access: free | free explainers online
+- link: https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/
 
 ### Introduction
 Khayyam classified cubic equations and solved each type by intersecting two conic sections.
@@ -214,6 +215,7 @@ Khayyam classified cubic equations and solved each type by intersecting two coni
 ## La Géométrie
 - id: qci6 · type: read · creator: René Descartes · year: 1637 · length: about 5 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/26400/pg26400-images.html
 
 ### Introduction
 An appendix to Descartes's Discourse on Method that described curves by equations, joining algebra to geometry.
@@ -270,6 +272,7 @@ Two plane curves of degrees m and n meet in m × n points, when counted correctl
 ## Theory of Abelian functions
 - id: qci8 · type: read · creator: Bernhard Riemann, with free explainers · year: 1857 · length: about 4 hours
 - access: free | free explainers online
+- link: https://www.maths.tcd.ie/pub/HistMath/People/Riemann/AbelFn
 
 ### Introduction
 Riemann treated algebraic curves as surfaces, introducing the genus and the ideas behind the Riemann–Roch theorem.
@@ -698,6 +701,7 @@ The final stage covers computer algebra, mirror symmetry from string theory, per
 ## Macaulay2
 - id: qci21 · type: course · creator: Daniel Grayson and Michael Stillman · year: 1993 · length: about 10 hours
 - access: free | free online
+- link: https://macaulay2.com/
 
 ### Introduction
 Free software for computing with ideals, varieties and sheaves, with tutorials for beginners.

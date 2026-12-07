@@ -92,6 +92,7 @@ The founding charter that names five action areas, from healthy public policy to
 ## That Sugar Film
 - id: hk2 · type: watch · creator: Damon Gameau · year: 2014 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/that-sugar-film/umc.cmc.10l8r7fcznj5qbpm9ecn339xg
 
 ### Introduction
 An Australian filmmaker eats foods marketed as healthy that are high in hidden sugar for 60 days and tracks the effects.
@@ -148,6 +149,7 @@ A standard textbook on planning health promotion, linking education, empowerment
 ## Public Health On Call
 - id: hk4 · type: listen · creator: Johns Hopkins Bloomberg School of Public Health · year: 2020 · length: about 5 hours
 - access: free | free online
+- link: https://www.jhsph.edu/podcasts/public-health-on-call
 
 ### Introduction
 Short episodes in which public-health experts explain current health issues and what works to address them.

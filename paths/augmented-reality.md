@@ -64,6 +64,7 @@ Begin with a short film of an overloaded future city, a standard textbook, a fre
 ## Hyper-Reality
 - id: qli1 · type: watch · creator: Keiichi Matsuda · year: 2016 · length: about 6 minutes
 - access: free | free online
+- link: https://vimeo.com/166807261
 
 ### Introduction
 A short film of a day in a future city so full of AR adverts, games and points that the real world almost disappears.
@@ -120,6 +121,7 @@ A standard textbook on displays, tracking, calibration, rendering and interactio
 ## Introduction to Augmented Reality and ARCore
 - id: qli3 · type: course · creator: Google AR & VR on Coursera · length: about 8 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/ar
 
 ### Introduction
 A short course on the basics of AR on phones, how ARCore senses motion and surfaces, and how to plan an AR app.
@@ -526,6 +528,7 @@ A broad book on AR's history, hardware and uses in medicine, industry, the milit
 ## Sight
 - id: qli16 · type: watch · creator: Eran May-raz and Daniel Lazo · year: 2012 · length: about 8 minutes
 - access: free | free online
+- link: https://vimeo.com/46304267
 
 ### Introduction
 A short film in which AR contact lenses turn everyday life, and a date, into a game with points.

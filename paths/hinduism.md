@@ -117,6 +117,7 @@ Narayan's short prose retelling of Rāma's story, and Ramanujan's essay showing 
 ## The Story of India and documentaries on Hindu traditions
 - id: hi3 · type: watch · creator: Michael Wood (BBC); museum films · year: 2007 · length: about 6 hours
 - access: free-and-paid | clips free online
+- link: https://www.pbs.org/thestoryofindia/
 
 ### Introduction
 A documentary series on Indian history, including the Vedas, the epics, temples and festivals.
@@ -623,6 +624,7 @@ Rāmānuja taught that souls and the world are real parts of God, like a body, a
 ## Sāṃkhya and the Yoga Sūtras
 - id: hi19 · type: read · creator: Patañjali's Yoga Sūtras (translated by Edwin Bryant); Sāṃkhya entries · year: c. 400 CE · length: about 8 hours
 - access: free-and-paid | translations and entries are free online
+- link: https://sacred-texts.com/hin/ysp/index.htm
 
 ### Introduction
 Sāṃkhya distinguishes consciousness (puruṣa) from matter (prakṛti); Patañjali's Yoga Sūtras teach meditation to free consciousness. Modern postural yoga differs greatly.

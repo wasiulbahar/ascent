@@ -64,6 +64,7 @@ Begin with two documentaries about festivals that failed, a leading textbook on 
 ## Fyre: The Greatest Party That Never Happened
 - id: rw1 · type: watch · creator: Chris Smith · year: 2019 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/81035279
 
 ### Introduction
 A documentary about a luxury music festival in the Bahamas, sold through influencers, that collapsed before it began.
@@ -92,6 +93,7 @@ A documentary about a luxury music festival in the Bahamas, sold through influen
 ## Trainwreck: Woodstock '99
 - id: rw2 · type: watch · creator: Jamie Crawford · year: 2022 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/81280924
 
 ### Introduction
 A documentary series on a festival where heat, overpriced water, poor sanitation and anger ended in fires and violence.

@@ -115,6 +115,7 @@ Desmond lived among tenants and landlords in poor neighbourhoods of Milwaukee an
 ## Crash Course Sociology
 - id: so3 · type: watch · creator: Nicole Sweeney and Crash Course · year: 2017 · length: short episodes, about 10 minutes each
 - access: free | free on YouTube
+- link: https://www.youtube.com/playlist?list=PL8dPuuaLjXtMJ-AfB_7J1538YKWkZAnGA
 
 ### Introduction
 A friendly video tour of introductory sociology: the founders, socialisation, groups, deviance, stratification, race, gender, family, religion and globalisation. Watch the matching episode whenever a topic is new to you.
@@ -259,6 +260,7 @@ Durkheim used statistics from across Europe to show that suicide rates vary with
 ## The Communist Manifesto
 - id: so8 · type: read · creator: Karl Marx and Friedrich Engels · year: 1848 · length: about 2 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/61/pg61-images.html
 
 ### Introduction
 A short pamphlet arguing that history is the history of class struggle, and that capitalism, for all its power, will be overthrown by the workers it creates. Read it as a founding text of social theory that shaped a century of politics, and alongside the critics you'll meet in Stage 3.
@@ -295,6 +297,7 @@ Four classics that still shape how sociologists think: Weber on religion and cap
 - id: so9 · type: read · creator: Max Weber · year: 1905 · length: about 8 hours
 - edition: Talcott Parsons's 1930 translation is widely available; newer translations are paid.
 - access: free-and-paid | Parsons's translation is free online in some countries; newer translations are paid
+- link: https://standardebooks.org/ebooks/max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons
 
 ### Introduction
 Why did modern capitalism arise where it did? Weber argues that Protestant ideas about work as a calling helped create the disciplined, profit-saving spirit of capitalism, which later became an "iron cage" of rational routine. A classic argument that ideas, not just economics, shape history.
@@ -320,6 +323,7 @@ Why did modern capitalism arise where it did? Weber argues that Protestant ideas
 ## The Souls of Black Folk
 - id: so10 · type: read · creator: W. E. B. Du Bois · year: 1903 · length: about 6 hours
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/408/pg408-images.html
 
 ### Introduction
 Essays on Black life in the United States after slavery. Du Bois describes "double consciousness", the sense of always seeing oneself through the eyes of a society that looks on with contempt, and declares that the problem of the twentieth century is the problem of the color line.

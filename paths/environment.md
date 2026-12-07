@@ -113,6 +113,7 @@ A data scientist at Our World in Data argues, chart by chart, that environmental
 ## A Life on Our Planet
 - id: en3 · type: watch · creator: David Attenborough · year: 2020 · length: about 1.5 hours (film) or 7 hours (book)
 - access: paid | streaming, or buy the book
+- link: https://www.netflix.com/title/80216393
 
 ### Introduction
 The broadcaster calls this film his “witness statement”: how the wild world shrank during his lifetime, and what could restore it, from rewilding to protecting the seas.
@@ -201,6 +202,7 @@ A free textbook covering ecosystems, biodiversity, the carbon, nitrogen and wate
 ## Crash Course Ecology
 - id: en6 · type: watch · creator: Hank Green · year: 2012 · length: about 2 hours (12 episodes)
 - access: free | free on YouTube
+- link: https://thecrashcourse.com/topic/ecology/
 
 ### Introduction
 Short, lively videos on populations, communities, ecosystems and energy flow. Watch them alongside the textbook.

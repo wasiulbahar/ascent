@@ -92,6 +92,7 @@ A free overview of the field's history, its debates about what technology is, an
 ## Phaedrus
 - id: ki2 · type: read · creator: Plato, with free translations · year: c. 370 BCE · length: about 3 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/1636/pg1636-images.html
 
 ### Introduction
 Socrates tells the myth of Theuth, whose invention of writing is criticised for weakening memory and giving only the look of wisdom.
@@ -120,6 +121,7 @@ Socrates tells the myth of Theuth, whose invention of writing is criticised for 
 ## The Machine Stops
 - id: ki3 · type: read · creator: E. M. Forster · year: 1909 · length: about 1.5 hours
 - access: free | free online (out of copyright)
+- link: https://en.wikisource.org/wiki/The_Machine_Stops
 
 ### Introduction
 A short story about people living alone underground, speaking through screens and worshipping the Machine that serves them, until it fails.
@@ -186,6 +188,7 @@ This stage covers machines that might evolve, Marx on machines and knowledge, to
 ## Darwin among the Machines
 - id: ki5 · type: read · creator: Samuel Butler · year: 1863 · length: about 30 minutes
 - access: free | free online (out of copyright)
+- link: https://ndhadeliver.natlib.govt.nz/webarchive/20210104000423/http://nzetc.victoria.ac.nz/tm/scholarly/tei-ButFir-t1-g1-t1-g1-t4-body.html
 
 ### Introduction
 A letter to a New Zealand newspaper suggesting that machines are evolving and may one day rule humans.
@@ -214,6 +217,7 @@ A letter to a New Zealand newspaper suggesting that machines are evolving and ma
 ## Fragment on Machines
 - id: ki6 · type: read · creator: Karl Marx (in the *Grundrisse*), with free translations · year: 1858 · length: about 2 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/marx/works/1857/grundrisse/ch13.htm#p690
 
 ### Introduction
 Marx's notebook passage on how machines absorb workers' skill and how social knowledge becomes a direct force of production.
@@ -654,6 +658,7 @@ A computer pioneer warns that robotics, genetic engineering and nanotechnology c
 ## The Russell–Einstein Manifesto
 - id: ki20 · type: read · creator: Bertrand Russell, Albert Einstein and other scientists · year: 1955 · length: about 30 minutes
 - access: free | free online
+- link: https://pugwash.org/1955/07/09/statement-manifesto/
 
 ### Introduction
 Leading scientists warned that nuclear war could end the human race and urged people to remember their humanity.

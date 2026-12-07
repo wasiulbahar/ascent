@@ -64,6 +64,7 @@ Screenwriting hooks people through scripts and the writers who make them. This s
 ## Scriptnotes
 - id: fl1 · type: listen · creator: John August and Craig Mazin · year: 2011 · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/scriptnotes-podcast/id462495496
 
 ### Introduction
 A weekly podcast in which two working screenwriters discuss craft, the business and listeners' scenes.
@@ -342,6 +343,7 @@ Lectures arguing that films should tell stories through the cut between simple, 
 ## BAFTA screenwriters' lecture
 - id: fl10 · type: watch · creator: Charlie Kaufman · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://www.bafta.org/stories/charlie-kaufman-screenwriters-lecture/
 
 ### Introduction
 The writer of *Being John Malkovich* and *Eternal Sunshine of the Spotless Mind* gives a funny, unusual lecture urging writers to be honest about who they are.
@@ -526,6 +528,7 @@ A poor family cons its way into working for a rich family in Seoul, in a script 
 ## Angry young men
 - id: fl16 · type: watch · creator: Namrata Rao (director), Prime Video · year: 2024 · length: about 3 hours (3 episodes)
 - access: paid | buy, or borrow from a library
+- link: https://www.primevideo.com/detail/0PCKSMVTFQD30VBOCO3CMTDIXJ/
 
 ### Introduction
 A documentary series about Salim Khan and Javed Akhtar, the writers of *Sholay* and *Deewaar*, who made screenwriters stars in Hindi cinema.
@@ -626,6 +629,7 @@ A history of the showrunners behind *The Sopranos*, *The Wire*, *Mad Men* and *B
 ## Script writing: write a pilot episode for a TV or web series
 - id: fl19 · type: course · creator: Michigan State University (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/script-writing
 
 ### Introduction
 A free project-based course in which you develop and write the pilot episode of your own TV or web series.
@@ -782,6 +786,7 @@ A long-running free blog on screenwriting craft, with script readings, interview
 ## Reading current research
 - id: fl24 · type: read · creator: *Journal of Screenwriting* and open-access film journals · length: ongoing
 - access: free-and-paid | some articles are free
+- link: https://www.intellectbooks.com/journal-of-screenwriting
 
 ### Introduction
 Choose a question from this path and read a recent article, noting which scripts and drafts it studies and how it treats the writer's role.

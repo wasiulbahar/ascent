@@ -120,6 +120,7 @@ Luria follows Zasetsky, a soldier whose brain was wounded in the Second World Wa
 ## Memory and Forgetting
 - id: nd3 · type: listen · creator: Radiolab (Jad Abumrad and Robert Krulwich) · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://radiolab.org/podcast/91569-memory-and-forgetting
 
 ### Introduction
 A radio episode on how memories are made and lost, including the story of Clive and Deborah Wearing.
@@ -148,6 +149,7 @@ A radio episode on how memories are made and lost, including the story of Clive 
 ## A neural portrait of the human mind
 - id: nd4 · type: watch · creator: Nancy Kanwisher, TED · year: 2014 · length: about 18 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/nancy_kanwisher_a_neural_portrait_of_the_human_mind
 
 ### Introduction
 Kanwisher describes regions of the brain that respond mainly to faces, places and other people's thoughts, and how they were found.
@@ -186,6 +188,7 @@ This stage covers Phineas Gage, the patient H.M., a patient with poor short-term
 ## Recovery from the passage of an iron bar through the head
 - id: nd5 · type: read · creator: John M. Harlow, *Publications of the Massachusetts Medical Society* · year: 1868 · length: about 1 hour
 - access: free | free online
+- link: https://collections.nlm.nih.gov/catalog/nlm:nlmuid-66210360R-bk
 
 ### Introduction
 Gage's doctor describes how a railway worker survived an iron rod through his frontal lobe but changed in character.
@@ -526,6 +529,7 @@ Patient DB, blind in part of his visual field after surgery, could still point t
 ## Fundamentals of Neuroscience
 - id: nd16 · type: course · creator: David Cox, Harvard University on edX · year: 2013 · length: about 40 hours
 - access: free-and-paid | free to audit
+- link: https://www.harvardonline.harvard.edu/course/fundamentals-neuroscience
 
 ### Introduction
 A free online course with animations and lab visits on neurons, the senses, movement and the brain's major systems.

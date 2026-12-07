@@ -186,6 +186,7 @@ This stage covers a pioneering poverty survey, the Beveridge Report, social citi
 ## Poverty: A Study of Town Life
 - id: sy5 · type: read · creator: Seebohm Rowntree · year: 1901 · length: about 8 hours (selected chapters)
 - access: free | free online
+- link: https://archive.org/details/b28063661
 
 ### Introduction
 A house-by-house survey of York that set a poverty line and showed how poverty rises and falls over a person's life.

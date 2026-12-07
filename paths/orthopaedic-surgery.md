@@ -186,6 +186,7 @@ This stage covers the book that named the field, the splint that saved soldiers,
 ## L'Orthopédie
 - id: qma5 · type: read · creator: Nicolas Andry · year: 1741 · length: about 3 hours
 - access: free | a free online edition is available
+- link: https://wellcomecollection.org/works/yxwetpm4
 
 ### Introduction
 A French physician coined the word for preventing and correcting deformities in children, with the image of a crooked tree tied to a stake.
@@ -214,6 +215,7 @@ A French physician coined the word for preventing and correcting deformities in 
 ## The Thomas splint and the First World War
 - id: qma6 · type: read · creator: Hugh Owen Thomas, Robert Jones and free histories · year: 1916 · length: about 2 hours
 - access: free | free online
+- link: https://blog.nationalarchives.gov.uk/thomas-splint
 
 ### Introduction
 A Welsh bonesetter's son designed a simple splint; used on the Western Front, it cut deaths from broken thigh bones dramatically.
@@ -242,6 +244,7 @@ A Welsh bonesetter's son designed a simple splint; used on the Western Front, it
 ## Antonius Mathijsen and plaster of Paris
 - id: qma7 · type: read · creator: Free histories and explainers · year: 1852 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5420179
 
 ### Introduction
 A Dutch army surgeon rubbed plaster powder into bandages, giving a cheap, quick-setting cast still used worldwide.

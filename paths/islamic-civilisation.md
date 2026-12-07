@@ -349,6 +349,7 @@ A North African scholar's introduction to history, explaining the rise and fall 
 ## Deliverance from Error
 - id: is11 · type: read · creator: Abu Hamid al-Ghazali · year: c. 1100 · length: about 3 hours
 - access: free | free online in older translations
+- link: https://www.ghazali.org/md-mcc-2/
 
 ### Introduction
 A great theologian's spiritual autobiography: his crisis of doubt, his search through theology, philosophy and Sufism, and his conclusion that certainty comes through mystical experience.
@@ -377,6 +378,7 @@ A great theologian's spiritual autobiography: his crisis of doubt, his search th
 ## The Decisive Treatise
 - id: is12 · type: read · creator: Ibn Rushd (Averroes) · year: c. 1179 · length: about 2 hours
 - access: free | free online in older translations
+- link: https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf
 
 ### Introduction
 The Andalusian philosopher and judge argues that the Qur'an commands the study of philosophy, and that truth cannot contradict truth: where they seem to conflict, scripture should be interpreted. He deeply influenced European thought.
@@ -421,6 +423,7 @@ This stage turns to culture: Rumi's mystical poetry, the *Thousand and One Night
 ## The Masnavi
 - id: is13 · type: read · creator: Jalal al-Din Rumi · year: 13th century · length: about 8 hours for selected stories
 - access: free-and-paid | older translations are free online; modern translations are paid
+- link: https://sacred-texts.com/isl/masnavi/msn01.htm
 
 ### Introduction
 The Persian poet's great mystical poem, full of stories and teachings about love and the soul's longing for God. It begins with the song of a reed cut from its reed bed.

@@ -64,6 +64,7 @@ Begin with an ancient dialogue on teaching, a classic essay against inert ideas,
 ## The Teacher (De Magistro)
 - id: qo1 · type: read · creator: Augustine of Hippo · year: 389 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/philosophyofteac00augu
 
 ### Introduction
 A dialogue in which Augustine and his son ask whether words can teach anything, concluding that real understanding comes from within.
@@ -92,6 +93,7 @@ A dialogue in which Augustine and his son ask whether words can teach anything, 
 ## The Aims of Education and Other Essays
 - id: qo2 · type: read · creator: Alfred North Whitehead · year: 1929 · length: about 5 hours
 - access: free-and-paid | a free online edition is available
+- link: https://archive.org/details/aimsofeducationo00whitrich
 
 ### Introduction
 Essays warning against inert ideas, knowledge received but never used, and describing the rhythm of education as romance, precision and generalisation.
@@ -186,6 +188,7 @@ This stage covers Aristotle on public education, Locke on raising a child, Kant 
 ## Politics, Book VIII
 - id: qo5 · type: read · creator: Aristotle · year: c. 350 BCE · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/aristotlespolit00aris
 
 ### Introduction
 Aristotle argues that education should be public and the same for all citizens, and discusses the place of music and leisure.
@@ -214,6 +217,7 @@ Aristotle argues that education should be public and the same for all citizens, 
 ## Some Thoughts Concerning Education
 - id: qo6 · type: read · creator: John Locke · year: 1693 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/somethoughtsconc00lockuoft
 
 ### Introduction
 Advice that began as letters to a friend, putting virtue before learning and favouring gentle discipline and learning through play.
@@ -242,6 +246,7 @@ Advice that began as letters to a friend, putting virtue before learning and fav
 ## Lectures on Pedagogy
 - id: qo7 · type: read · creator: Immanuel Kant · year: 1803 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/kantoneducationu00kantuoft
 
 ### Introduction
 Kant's university lectures arguing that a human being becomes human only through education, which must combine discipline with freedom.
@@ -270,6 +275,7 @@ Kant's university lectures arguing that a human being becomes human only through
 ## Letters on Education
 - id: qo8 · type: read · creator: Catharine Macaulay · year: 1790 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/bim_eighteenth-century_letters-on-education-wi_macaulay-catharine_1790
 
 ### Introduction
 A historian argues that girls and boys should receive the same education, influencing Mary Wollstonecraft.
@@ -314,6 +320,7 @@ This stage covers Tagore's school in nature, Gandhi's basic education, an Indige
 ## My School
 - id: qo9 · type: read · creator: Rabindranath Tagore · year: 1917 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/personalitylectu00tagouoft
 
 ### Introduction
 A lecture describing Tagore's school at Santiniketan, where children learned in nature, with freedom and joy rather than dull discipline.

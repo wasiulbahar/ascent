@@ -89,6 +89,7 @@ A short introduction that presents the Renaissance as a global exchange of goods
 ## Smarthistory: Renaissance art
 - id: rn2 · type: watch · creator: Smarthistory · length: about 6 hours
 - access: free | free online
+- link: https://smarthistory.org/period-culture-style/renaissance/italian-renaissance
 
 ### Introduction
 Free short videos and essays by art historians on works by Giotto, Masaccio, Botticelli, Leonardo, Raphael, Michelangelo, Titian and northern artists such as Jan van Eyck.
@@ -117,6 +118,7 @@ Free short videos and essays by art historians on works by Giotto, Masaccio, Bot
 ## The Lives of the Artists
 - id: rn3 · type: read · creator: Giorgio Vasari · year: 1550 · length: about 10 hours for selected lives
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/25326/pg25326-images.html
 
 ### Introduction
 The painter Vasari's biographies of Italian artists, which shaped the idea of a “rebirth” culminating in Michelangelo. Lively, partisan and not always accurate.
@@ -205,6 +207,7 @@ The story of the 1417 rediscovery of Lucretius's poem *On the Nature of Things* 
 ## Petrarch's letters (“The Ascent of Mont Ventoux”)
 - id: rn6 · type: read · creator: Francesco Petrarca · year: 1336 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/47859/pg47859-images.html
 
 ### Introduction
 Petrarch's letter about climbing a mountain and turning inward, often seen as an early humanist moment, and his letters to long-dead ancient authors.
@@ -233,6 +236,7 @@ Petrarch's letter about climbing a mountain and turning inward, often seen as an
 ## Oration on the Dignity of Man
 - id: rn7 · type: read · creator: Giovanni Pico della Mirandola · year: 1486 · length: about 2 hours
 - access: free | free online
+- link: https://sourcebooks.web.fordham.edu/source/1496-pico-oration.asp
 
 ### Introduction
 A famous humanist speech arguing that humans, unlike other creatures, can shape their own nature, drawing on Greek, Jewish, Christian and Islamic thinkers.
@@ -327,6 +331,7 @@ How a banking family became rulers of Florence and patrons of Brunelleschi, Bott
 ## The Prince
 - id: rn10 · type: read · creator: Niccolò Machiavelli · year: 1513 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/1232/pg1232-images.html
 
 ### Introduction
 Machiavelli's notorious advice to rulers: it is safer to be feared than loved, if one cannot be both, and a ruler must be willing to act immorally when necessary.
@@ -571,6 +576,7 @@ Eisenstein argues that the printing press transformed European culture by standa
 ## The Praise of Folly
 - id: rn18 · type: read · creator: Desiderius Erasmus · year: 1511 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/9371/pg9371-images.html
 
 ### Introduction
 A satire by the great northern humanist, mocking corrupt clergy, scholars and superstition, which helped prepare the ground for reform.

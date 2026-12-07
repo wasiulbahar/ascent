@@ -92,6 +92,7 @@ A history of venture capital from its pioneers to Sequoia, Kleiner Perkins, Soft
 ## Something Ventured
 - id: va2 · type: watch · creator: Paul Holland and Molly Davis · year: 2011 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://zeitgeistfilms.com/film/somethingventured
 
 ### Introduction
 A documentary in which early venture capitalists such as Arthur Rock, Tom Perkins and Don Valentine tell how they backed companies like Apple, Intel and Atari.
@@ -120,6 +121,7 @@ A documentary in which early venture capitalists such as Arthur Rock, Tom Perkin
 ## The Twenty Minute VC
 - id: va3 · type: listen · creator: Harry Stebbings · year: 2015 · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-twenty-minute-vc-20vc-venture-capital-startup/id958230465
 
 ### Introduction
 A podcast of interviews with venture investors and founders worldwide about how funds are raised, how deals are judged and what goes wrong.

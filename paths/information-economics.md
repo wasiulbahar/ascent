@@ -120,6 +120,7 @@ A bestselling book with lively chapters on how experts such as estate agents use
 ## Information and the Change in the Paradigm in Economics
 - id: qxe3 · type: watch · creator: Joseph Stiglitz, Nobel Prize lecture · year: 2001 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2001/stiglitz/lecture/
 
 ### Introduction
 Stiglitz's Nobel lecture explains how taking imperfect information seriously overturned the idea that markets are always efficient.

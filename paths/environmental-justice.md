@@ -64,6 +64,7 @@ Begin with a film from the Niger Delta, a follow-up to a landmark report, the st
 ## Sweet Crude
 - id: rr1 · type: watch · creator: Sandy Cioffi · year: 2009 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.cinemapolitica.org/film/sweet-crude/
 
 ### Introduction
 A documentary about the Niger Delta, where oil wealth flows out while local communities live with pollution and poverty.
@@ -498,6 +499,7 @@ Investigates how waste from the ship Probo Koala was dumped around Abidjan in 20
 ## Welcome to Sodom
 - id: rr15 · type: watch · creator: Florian Weigensamer and Christian Krönes · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.welcome-to-sodom.com/
 
 ### Introduction
 A documentary about people who live and work at Agbogbloshie in Ghana, a dump for electronic waste from rich countries.

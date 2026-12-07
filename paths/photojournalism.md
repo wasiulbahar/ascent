@@ -186,6 +186,7 @@ This stage looks at the slums of 1880s New York, child labour, poor farmers in t
 ## How the Other Half Lives
 - id: lu5 · type: read · creator: Jacob Riis · year: 1890 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/45502/pg45502-images.html
 
 ### Introduction
 A reporter's book on New York's crowded slums, with photographs taken using flash powder, which helped push for housing reform.
@@ -698,6 +699,7 @@ The final stage follows an Instagram project, a critic on digital photography, a
 ## Everyday Africa
 - id: lu21 · type: watch · creator: Peter DiCampo, Austin Merrill and contributors · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.nationalgeographic.com/photography/article/life-in-africa-unfiltered
 
 ### Introduction
 An Instagram project in which photographers, most of them African, share everyday life across the continent to challenge images of only war and famine.

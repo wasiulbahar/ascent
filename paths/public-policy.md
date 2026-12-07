@@ -470,6 +470,7 @@ A study of a federal jobs programme in Oakland, California, that failed because 
 ## Evaluating Social Programs
 - id: pk14 · type: course · creator: J-PAL (Abdul Latif Jameel Poverty Action Lab), MITx on edX · length: about 30 hours
 - access: free | free to audit
+- link: https://learn.mit.edu/courses/course-v1:MITxT+JPAL101x
 
 ### Introduction
 A course on how to evaluate social programmes with randomised trials, including when they are possible and how to design them.

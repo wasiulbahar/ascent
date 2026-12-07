@@ -186,6 +186,7 @@ This stage covers an early treatise on oral deformities, Angle's classification,
 ## A Treatise on Oral Deformities as a Branch of Mechanical Surgery
 - id: jxe5 · type: read · creator: Norman Kingsley · year: 1880 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/atreatiseonoral00kinggoog
 
 ### Introduction
 An American dentist described appliances for crooked teeth and cleft palate, helping found orthodontics as a field.

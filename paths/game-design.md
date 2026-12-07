@@ -199,6 +199,7 @@ Over a hundred “lenses”, each a set of questions for looking at a game desig
 ## Game Maker's Toolkit
 - id: gd6 · type: watch · creator: Mark Brown · year: 2014 onwards · length: about 6 hours of selected videos
 - access: free | free on YouTube
+- link: https://www.gamemakerstoolkit.com/
 
 ### Introduction
 Free video essays on how game mechanics, level design and difficulty work, drawing on games from many genres and countries.
@@ -287,6 +288,7 @@ This stage gets you making: interactive stories with a free tool, a free open-so
 ## Twine
 - id: gd9 · type: course · creator: Twine (Chris Klimas and contributors) · year: 2009 onwards · length: about 10 hours, plus making
 - access: free | free and open source
+- link: https://twinery.org/
 
 ### Introduction
 A free tool for making interactive stories, linked passages of text where the reader chooses the path. Make a short branching story with at least three endings.
@@ -315,6 +317,7 @@ A free tool for making interactive stories, linked passages of text where the re
 ## Godot Engine documentation
 - id: gd10 · type: course · creator: Godot Engine community · year: 2014 onwards · length: about 20 hours, plus making
 - access: free | free and open source
+- link: https://docs.godotengine.org/en/stable/
 
 ### Introduction
 A free, open-source game engine with step-by-step tutorials. Follow the “Your first 2D game” tutorial and then change it into your own design.

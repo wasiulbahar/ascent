@@ -64,6 +64,7 @@ Begin with a classic novella about a flat world, a history of geometry, a book o
 ## Flatland: A Romance of Many Dimensions
 - id: gm1 · type: read · creator: Edwin Abbott · year: 1884 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/97/pg97-images.html
 
 ### Introduction
 A square living in a two-dimensional world is visited by a sphere and struggles to imagine a third dimension.
@@ -186,6 +187,7 @@ This stage covers Indian altar geometry, Archimedes on the sphere, Hilbert's axi
 ## The Śulba Sūtras
 - id: gm5 · type: read · creator: Baudhāyana and others, with free summaries · year: c. 800 BCE · length: about 3 hours
 - access: free | free summaries online
+- link: https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/
 
 ### Introduction
 Rules for building fire altars of exact shapes and areas, including the Pythagorean theorem and a value for √2.
@@ -214,6 +216,7 @@ Rules for building fire altars of exact shapes and areas, including the Pythagor
 ## On the Sphere and Cylinder
 - id: gm6 · type: read · creator: Archimedes, with free translations · year: c. 225 BCE · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/worksofarchimede00arch
 
 ### Introduction
 Archimedes proves that a sphere has two-thirds the volume and surface area of the cylinder that encloses it.
@@ -242,6 +245,7 @@ Archimedes proves that a sphere has two-thirds the volume and surface area of th
 ## Foundations of Geometry
 - id: gm7 · type: read · creator: David Hilbert · year: 1899 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/17384/pg17384-images.html
 
 ### Introduction
 Hilbert gave Euclidean geometry a complete set of axioms, filling gaps in Euclid and shaping modern mathematics.
@@ -314,6 +318,7 @@ This stage covers the discovery of hyperbolic geometry, Gauss on curvature, Esch
 ## The parallel postulate and the birth of non-Euclidean geometry
 - id: gm9 · type: read · creator: Lobachevsky and Bolyai, with free explainers · year: 1829 · length: about 4 hours
 - access: free | free online
+- link: https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/
 
 ### Introduction
 Lobachevsky and Bolyai independently built a consistent geometry where many parallels pass through a point, ending a 2,000-year search.
@@ -342,6 +347,7 @@ Lobachevsky and Bolyai independently built a consistent geometry where many para
 ## Theorema Egregium
 - id: gm10 · type: read · creator: Carl Friedrich Gauss, with free explainers · year: 1827 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/36856/pg36856-images.html
 
 ### Introduction
 Gauss's “remarkable theorem” shows curvature can be measured from inside a surface, which is why flat maps of the Earth must distort.
@@ -398,6 +404,7 @@ Coxeter shows how Escher's woodcut of fish in a disc is an accurate picture of t
 ## The Erlangen Program
 - id: gm12 · type: read · creator: Felix Klein, with free translations · year: 1872 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/0807.3161
 
 ### Introduction
 Klein proposed classifying geometries by the groups of transformations that leave their properties unchanged.
@@ -442,6 +449,7 @@ This stage covers Desargues's founding work, Pascal's hexagon, Poncelet's treati
 ## Desargues's theorem and projective geometry
 - id: gm13 · type: read · creator: Girard Desargues, with free explainers · year: 1639 · length: about 3 hours
 - access: free | free online
+- link: https://mathshistory.st-andrews.ac.uk/Biographies/Desargues/
 
 ### Introduction
 Desargues treated parallel lines as meeting at a point at infinity and proved a theorem about triangles in perspective.
@@ -498,6 +506,7 @@ At sixteen, Pascal proved that the three meeting points of opposite sides of a h
 ## Treatise on the Projective Properties of Figures
 - id: gm15 · type: read · creator: Jean-Victor Poncelet, with free summaries · year: 1822 · length: about 3 hours
 - access: free | free summaries online
+- link: https://mathshistory.st-andrews.ac.uk/Biographies/Poncelet/
 
 ### Introduction
 Worked out while Poncelet was a prisoner of war in Russia, this treatise revived projective geometry.
@@ -754,6 +763,7 @@ The standard textbook on algorithms for shapes: convex hulls, Voronoi diagrams a
 ## Between the Folds
 - id: gm23 · type: watch · creator: Vanessa Gould · year: 2008 · length: about 1 hour
 - access: free-and-paid | free on some services
+- link: https://www.pbs.org/independentlens/documentaries/between-the-folds/
 
 ### Introduction
 A documentary about origami artists and scientists, showing how paper folding became mathematics used in satellites and medicine.

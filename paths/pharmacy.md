@@ -148,6 +148,7 @@ A free database of official medicine labels, showing doses, warnings and ingredi
 ## The Pharmacist
 - id: pd4 · type: watch · creator: Jenner Furst and Julia Willoughby Nason, Netflix · year: 2020 · length: about 4 hours
 - access: paid | buy, or borrow from a library
+- link: https://media.netflix.com/en/only-on-netflix/81002576
 
 ### Introduction
 A documentary series about a small-town pharmacist who, after his son's death, fought a doctor's overprescribing of opioids.
@@ -214,6 +215,7 @@ A Greek army doctor described about 600 plants and their uses, in a herbal copie
 ## The first pharmacies of Baghdad
 - id: pd6 · type: read · creator: Free histories, including the Science Museum and Muslim Heritage resources · year: 754 · length: about 2 hours
 - access: free | free online
+- link: https://muslimheritage.com/islamic-roots-pharmacy/
 
 ### Introduction
 In the Abbasid capital, apothecaries opened shops separate from doctors, and later scholars such as al-Biruni wrote books on pharmacy.
@@ -242,6 +244,7 @@ In the Abbasid capital, apothecaries opened shops separate from doctors, and lat
 ## Felix Hoffmann and aspirin
 - id: pd7 · type: read · creator: Free histories and explainers · year: 1897 · length: about 1 hour
 - access: free | free online
+- link: https://www.sciencehistory.org/education/scientific-biographies/felix-hoffmann/
 
 ### Introduction
 A chemist at Bayer made a stable form of acetylsalicylic acid, inspired by willow bark, and aspirin became one of the most used medicines.

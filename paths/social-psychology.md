@@ -148,6 +148,7 @@ Situations shape behaviour more than we expect, yet we keep explaining people by
 ## Hidden Brain
 - id: sp4 · type: listen · creator: Shankar Vedantam · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/hidden-brain/id1028908750
 
 ### Introduction
 A podcast on the unconscious patterns that drive behaviour, often featuring social psychologists.
@@ -526,6 +527,7 @@ Combining over 500 studies, the authors found contact typically reduces prejudic
 ## Project Implicit and its critics
 - id: sp16 · type: course · creator: Project Implicit, with critical reviews · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://implicit.harvard.edu/implicit/
 
 ### Introduction
 Take an Implicit Association Test, then read critiques showing its weak test–retest reliability and modest link to behaviour.

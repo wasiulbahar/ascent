@@ -148,6 +148,7 @@ A brief guide to existentialism's main themes and thinkers, and its links to phe
 ## Philosophize This!: existentialism episodes
 - id: xs4 · type: listen · creator: Stephen West · length: about 6 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/philosophize-this/id659155419
 
 ### Introduction
 A popular podcast whose episodes on Kierkegaard, Sartre, Beauvoir and Camus explain the ideas in plain language.
@@ -214,6 +215,7 @@ Writing as Anti-Climacus, Kierkegaard describes despair as failing to become the
 ## The Gay Science
 - id: xs6 · type: read · creator: Friedrich Nietzsche · year: 1882 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/52881/pg52881-images.html
 
 ### Introduction
 Nietzsche's madman announces that “God is dead” and asks how people will create values without that foundation.
@@ -242,6 +244,7 @@ Nietzsche's madman announces that “God is dead” and asks how people will cre
 ## The Metamorphosis
 - id: xs7 · type: read · creator: Franz Kafka · year: 1915 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/5200/pg5200-images.html
 
 ### Introduction
 A travelling salesman wakes up transformed into a giant insect, and his family's love turns to resentment.
@@ -270,6 +273,7 @@ A travelling salesman wakes up transformed into a giant insect, and his family's
 ## The Tragic Sense of Life
 - id: xs8 · type: read · creator: Miguel de Unamuno · year: 1913 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/14636/pg14636-images.html
 
 ### Introduction
 The Spanish writer argues that reason and the hunger for immortality are in permanent conflict, and we must live with it.

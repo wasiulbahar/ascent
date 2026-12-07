@@ -92,6 +92,7 @@ A classic book showing how seeing an organisation as a machine, an organism, a b
 ## Organizational Processes (15.311)
 - id: oe2 · type: course · creator: MIT OpenCourseWare · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/15-311-organizational-processes-fall-2003/
 
 ### Introduction
 MIT Sloan's free core course, which looks at organisations through three lenses: strategic design, politics and culture.
@@ -148,6 +149,7 @@ Experiments at a Western Electric factory near Chicago that turned attention fro
 ## WorkLife with Adam Grant
 - id: oe4 · type: listen · creator: Adam Grant (TED) · year: 2018 · length: about 30 hours
 - access: free | free online
+- link: https://www.ted.com/podcasts/worklife
 
 ### Introduction
 An organisational psychologist visits unusual workplaces to explore research on motivation, teams, burnout and culture.

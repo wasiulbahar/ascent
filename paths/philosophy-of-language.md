@@ -64,6 +64,7 @@ Begin with an ancient dialogue on names, a modern introduction, a free encyclope
 ## Cratylus
 - id: pl1 · type: read · creator: Plato · year: c. 360 BCE · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1616/pg1616-images.html
 
 ### Introduction
 A dialogue asking whether names are correct by nature or by convention, the first great work on language in Western philosophy.
@@ -148,6 +149,7 @@ An overview of the main questions about meaning and the rival theories that try 
 ## Tractatus Logico-Philosophicus
 - id: pl4 · type: read · creator: Ludwig Wittgenstein · year: 1921 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/5740/pg5740-images.html
 
 ### Introduction
 Numbered remarks arguing that sentences picture facts, and that what cannot be said must be passed over in silence.
@@ -214,6 +216,7 @@ This stage covers sense and reference, definite descriptions, a reply to Russell
 ## On Denoting
 - id: pl6 · type: read · creator: Bertrand Russell · year: 1905 · length: about 3 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/On_Denoting
 
 ### Introduction
 Phrases like “the present King of France” are analysed as hidden claims, so sentences about nothing can still be false.
@@ -698,6 +701,7 @@ The final stage covers Indian theories of word and sentence meaning, whether lan
 ## Bhartṛhari and sphoṭa
 - id: pl21 · type: read · creator: Free encyclopedia entries and introductions · year: c. 5th century · length: about 3 hours
 - access: free | free online
+- link: https://iep.utm.edu/bhartrihari/
 
 ### Introduction
 Meaning bursts forth from the sentence as a whole, not built up from separate words, in Bhartṛhari's theory.

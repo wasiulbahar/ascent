@@ -148,6 +148,7 @@ A museum built on the collection of the 18th-century surgeon John Hunter, with s
 ## Behind the Knife
 - id: su4 · type: listen · creator: Behind the Knife surgery podcast team · year: 2016 · length: about 6 hours
 - access: free | free online
+- link: https://behindtheknife.org/listen
 
 ### Introduction
 A podcast by surgeons on clinical topics, landmark trials and the life of surgical trainees.
@@ -186,6 +187,7 @@ This stage covers an ancient Indian surgical text, the first public operation un
 ## Sushruta Samhita
 - id: su5 · type: read · creator: Sushruta, translated by Kaviraj Kunja Lal Bhishagratna · year: 1907 · length: about 6 hours
 - access: free | a free translation is available online
+- link: https://archive.org/details/englishtranslati00susruoft
 
 ### Introduction
 An ancient Indian text on surgery describing more than a hundred instruments and operations including nose reconstruction.
@@ -214,6 +216,7 @@ An ancient Indian text on surgery describing more than a hundred instruments and
 ## Ether Day
 - id: su6 · type: read · creator: Massachusetts General Hospital, with free histories · year: 1846 · length: about 1 hour
 - access: free | free online
+- link: https://www.massgeneral.org/museum/exhibits/ether-dome
 
 ### Introduction
 A dentist named William Morton gave ether to a patient while a surgeon removed a tumour, showing the world painless surgery.
@@ -242,6 +245,7 @@ A dentist named William Morton gave ether to a patient while a surgeon removed a
 ## On the antiseptic principle in the practice of surgery
 - id: su7 · type: read · creator: Joseph Lister, *The Lancet* · year: 1867 · length: about 1 hour
 - access: free | free online
+- link: https://en.wikisource.org/wiki/On_the_Antiseptic_Principle_of_the_Practice_of_Surgery
 
 ### Introduction
 Lister used carbolic acid on wounds and dressings, following Pasteur's germ theory, and deaths from infection fell.
@@ -370,6 +374,7 @@ A classic surgical textbook used by students around the world, covering principl
 ## William Halsted and surgical training
 - id: su11 · type: read · creator: Free histories and explainers · year: 1904 · length: about 2 hours
 - access: free | free online
+- link: https://www.hopkinsmedicine.org/surgery/about/history
 
 ### Introduction
 A surgeon at Johns Hopkins set up a residency system of graded responsibility that shaped how surgeons are trained worldwide.
@@ -398,6 +403,7 @@ A surgeon at Johns Hopkins set up a residency system of graded responsibility th
 ## Advanced Trauma Life Support (ATLS)
 - id: su12 · type: course · creator: American College of Surgeons · year: 1978 · length: about 20 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.facs.org/quality-programs/trauma/atls
 
 ### Introduction
 A course used in many countries that teaches a step-by-step way to assess and treat badly injured patients.

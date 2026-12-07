@@ -92,6 +92,7 @@ A history of opera from its beginnings to today, arguing it has always been cont
 ## Free streamed performances
 - id: op2 · type: watch · creator: OperaVision (EU-funded) and opera houses' free streams · length: about 10 hours
 - access: free | free online
+- link: https://operavision.eu/
 
 ### Introduction
 OperaVision streams full productions from European opera houses free with subtitles. Watch two complete operas.

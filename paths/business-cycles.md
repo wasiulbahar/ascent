@@ -64,6 +64,7 @@ Begin with a short animated video, the official way recessions are dated, a clas
 ## How the Economic Machine Works
 - id: qpe1 · type: watch · creator: Ray Dalio, Bridgewater Associates · year: 2013 · length: about 30 minutes
 - access: free | free online
+- link: https://www.youtube.com/watch?v=PHe0bXAIuk0
 
 ### Introduction
 A simple animated video that explains growth, short debt cycles and long debt cycles using credit, spending and income.

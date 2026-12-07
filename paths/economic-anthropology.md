@@ -92,6 +92,7 @@ Lee buys the biggest ox he can find as a Christmas gift for his hosts, only to h
 ## Kula: the circulating exchange of valuables in the archipelagoes of eastern New Guinea
 - id: jl2 · type: read · creator: Bronisław Malinowski, *Man* · year: 1920 · length: about 1 hour
 - access: free-and-paid | free copies are online
+- link: https://zenodo.org/records/1449522
 
 ### Introduction
 Malinowski's first account of the kula, in which shell valuables circulate endlessly between islands, building fame and partnerships.

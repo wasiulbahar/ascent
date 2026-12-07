@@ -92,6 +92,7 @@ A short history that links German literature to religion, the state and the educ
 ## The sorrows of young Werther
 - id: ow2 · type: read · creator: Johann Wolfgang von Goethe · year: 1774 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2527/pg2527-images.html
 
 ### Introduction
 A short novel in letters about a sensitive young man's hopeless love for Lotte, who is engaged to another man.
@@ -120,6 +121,7 @@ A short novel in letters about a sensitive young man's hopeless love for Lotte, 
 ## The trial
 - id: ow3 · type: read · creator: Franz Kafka · year: 1925 · length: about 7 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/7849/pg7849-images.html
 
 ### Introduction
 Josef K., a bank official, is arrested one morning and pursued by a mysterious court without ever learning his crime.
@@ -186,6 +188,7 @@ Read the great heroic epic of Siegfried and Kriemhild, Wolfram's Grail romance, 
 ## The Nibelungenlied
 - id: ow5 · type: read · creator: anonymous, translated by Margaret Armour · year: c. 1200 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/3636/pg3636-images.html
 
 ### Introduction
 A heroic epic in which the dragon-slayer Siegfried is murdered by Hagen, and his widow Kriemhild takes a terrible revenge.
@@ -214,6 +217,7 @@ A heroic epic in which the dragon-slayer Siegfried is murdered by Hagen, and his
 ## Parzival
 - id: ow6 · type: read · creator: Wolfram von Eschenbach, translated by Jessie L. Weston · year: c. 1210 · length: about 15 hours
 - access: free | free online in an older translation
+- link: https://www.gutenberg.org/cache/epub/47297/pg47297-images.html
 
 ### Introduction
 A long romance of a naive young knight who fails to ask the right question at the Grail castle and spends years earning a second chance.
@@ -242,6 +246,7 @@ A long romance of a naive young knight who fails to ask the right question at th
 ## Till Eulenspiegel
 - id: ow7 · type: read · creator: anonymous, in older English translations · year: c. 1515 · length: about 3 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/55035/pg55035-images.html
 
 ### Introduction
 A popular book of pranks by a wandering trickster who takes people's words literally and mocks townspeople, priests and nobles.
@@ -270,6 +275,7 @@ A popular book of pranks by a wandering trickster who takes people's words liter
 ## Simplicissimus
 - id: ow8 · type: read · creator: Hans Jakob Christoffel von Grimmelshausen · year: 1668 · length: about 15 hours
 - access: free | free online in an older translation
+- link: https://www.gutenberg.org/cache/epub/33858/pg33858-images.html
 
 ### Introduction
 A picaresque novel about a simple boy swept up in the Thirty Years' War, who becomes a soldier, a celebrity and finally a hermit.
@@ -314,6 +320,7 @@ Read a play about religious tolerance, a rebellious early play by Schiller, the 
 ## Nathan the wise
 - id: ow9 · type: read · creator: Gotthold Ephraim Lessing · year: 1779 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/3820/pg3820-images.html
 
 ### Introduction
 A play set in Jerusalem during the Crusades, in which a Jewish merchant answers Sultan Saladin with the parable of the three rings.
@@ -342,6 +349,7 @@ A play set in Jerusalem during the Crusades, in which a Jewish merchant answers 
 ## The robbers
 - id: ow10 · type: read · creator: Friedrich Schiller · year: 1781 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/6782/pg6782-images.html
 
 ### Introduction
 Schiller's first play, about Karl Moor, who becomes a robber chief after his scheming brother Franz turns their father against him.
@@ -370,6 +378,7 @@ Schiller's first play, about Karl Moor, who becomes a robber chief after his sch
 ## Faust, part one
 - id: ow11 · type: read · creator: Johann Wolfgang von Goethe · year: 1808 · length: about 6 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/14591/pg14591-images.html
 
 ### Introduction
 A restless scholar makes a pact with the devil Mephistopheles, and his love for the young Gretchen ends in tragedy.
@@ -398,6 +407,7 @@ A restless scholar makes a pact with the devil Mephistopheles, and his love for 
 ## Michael Kohlhaas
 - id: ow12 · type: read · creator: Heinrich von Kleist · year: 1810 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/12060/pg12060-images.html
 
 ### Introduction
 A novella about an honest horse dealer whose horses are mistreated by a nobleman, and whose demand for justice turns him into an outlaw.
@@ -442,6 +452,7 @@ Read a Romantic tale of a mechanical doll, Heine's love songs, Büchner's unfini
 ## The sandman
 - id: ow13 · type: read · creator: E. T. A. Hoffmann · year: 1816 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/6341/pg6341-images.html
 
 ### Introduction
 A student, haunted by a childhood terror, falls in love with Olimpia, who turns out to be a mechanical doll.
@@ -470,6 +481,7 @@ A student, haunted by a childhood terror, falls in love with Olimpia, who turns 
 ## Book of songs
 - id: ow14 · type: read · creator: Heinrich Heine · year: 1827 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/3498/pg3498-images.html
 
 ### Introduction
 A collection of short, ironic love poems, including the Lorelei, later set to music by Schubert and Schumann.
@@ -498,6 +510,7 @@ A collection of short, ironic love poems, including the Lorelei, later set to mu
 ## Woyzeck
 - id: ow15 · type: read · creator: Georg Büchner · year: 1879 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/5322/pg5322-images.html
 
 ### Introduction
 An unfinished play about a poor soldier, used in medical experiments and mocked by his superiors, who kills the woman he loves.
@@ -526,6 +539,7 @@ An unfinished play about a poor soldier, used in medical experiments and mocked 
 ## Effi Briest
 - id: ow16 · type: read · creator: Theodor Fontane · year: 1895 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/5323/pg5323-images.html
 
 ### Introduction
 A lively seventeen-year-old is married to a much older official; years later, a hidden affair is discovered and destroys her life.

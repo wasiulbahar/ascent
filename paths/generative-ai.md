@@ -64,6 +64,7 @@ Begin with a free course for everyone, a free talk on how chatbots work, a book 
 ## Generative AI for Everyone
 - id: qca1 · type: course · creator: Andrew Ng, DeepLearning.AI on Coursera · year: 2023 · length: about 6 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/generative-ai-for-everyone
 
 ### Introduction
 A short, non-technical course on what generative AI can and cannot do, and how to use it at work and in projects.
@@ -92,6 +93,7 @@ A short, non-technical course on what generative AI can and cannot do, and how t
 ## Intro to Large Language Models
 - id: qca2 · type: watch · creator: Andrej Karpathy · year: 2023 · length: about 1 hour
 - access: free | free online
+- link: https://www.youtube.com/watch?v=zjkBMFhNj_g
 
 ### Introduction
 A one-hour talk on how large language models are trained, why they work and where their security risks lie.

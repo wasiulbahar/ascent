@@ -342,6 +342,7 @@ A standard textbook organising plant and microbial compounds by the pathways tha
 ## Sertürner and the isolation of morphine
 - id: jee10 · type: read · creator: Friedrich Sertürner, with free histories · year: 1817 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5125194
 
 ### Introduction
 A young pharmacist's assistant isolated the active substance of opium and named it after Morpheus, the god of dreams.
@@ -398,6 +399,7 @@ The structure of a complex terpene from the bark of the Pacific yew, later a lea
 ## Pelletier, Caventou and quinine
 - id: jee12 · type: read · creator: Pierre Pelletier and Joseph Caventou, with free histories · year: 1820 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/b30476525
 
 ### Introduction
 Two Paris pharmacists isolated quinine from cinchona bark, giving the first pure drug against malaria.

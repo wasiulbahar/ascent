@@ -270,6 +270,7 @@ The book that called for “one medicine”, arguing that animal and human healt
 ## Investigations into the nature, causation, and prevention of Texas or southern cattle fever
 - id: ve8 · type: read · creator: Theobald Smith and Fred Kilborne, US Bureau of Animal Industry · year: 1893 · length: about 3 hours
 - access: free | free online
+- link: https://wellcomecollection.org/works/a6dggdxr
 
 ### Introduction
 Careful field and laboratory work showed that a blood parasite causing cattle fever was spread by ticks.

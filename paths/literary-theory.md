@@ -92,6 +92,7 @@ A witty, opinionated tour of the main schools of theory, opening with the questi
 ## The art of fiction (an essay)
 - id: lb2 · type: read · creator: Henry James · year: 1884 · length: about 1 hour
 - access: free | free online
+- link: https://public.archive.wsu.edu/campbelld/public_html/amlit/artfiction.html
 
 ### Introduction
 James argues that a novel is a personal impression of life and that writers should try to be people on whom nothing is lost.
@@ -120,6 +121,7 @@ James argues that a novel is a personal impression of life and that writers shou
 ## Tradition and the individual talent
 - id: lb3 · type: read · creator: T. S. Eliot · year: 1919 · length: about 1 hour
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Tradition_and_the_Individual_Talent
 
 ### Introduction
 Eliot argues that a poet writes with the whole of past literature in mind and that poetry is an escape from personality, not its expression.
@@ -148,6 +150,7 @@ Eliot argues that a poet writes with the whole of past literature in mind and th
 ## The philosophy of composition
 - id: lb4 · type: read · creator: Edgar Allan Poe · year: 1846 · length: about 1 hour
 - access: free | free online
+- link: https://www.eapoe.org/WORKS/info/petpc.htm
 
 ### Introduction
 Poe explains, perhaps with tongue in cheek, how he built “The Raven” step by step to achieve a single unified effect.
@@ -186,6 +189,7 @@ This stage reads a Roman verse letter on poetry, an English defence of poets, a 
 ## The art of poetry (Ars poetica)
 - id: lb5 · type: read · creator: Horace · year: c. 19 BCE · length: about 1 hour
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/9175/pg9175-images.html
 
 ### Introduction
 A verse letter giving advice to young writers: begin in the middle of things, keep characters consistent, and aim to teach and delight.
@@ -214,6 +218,7 @@ A verse letter giving advice to young writers: begin in the middle of things, ke
 ## The defence of poesy
 - id: lb6 · type: read · creator: Philip Sidney · year: 1595 · length: about 2 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/The_Defense_of_Poesy
 
 ### Introduction
 Sidney defends poetry against its critics, arguing that the poet nothing affirms and therefore never lies, and that poetry moves readers to virtue.
@@ -270,6 +275,7 @@ A Chinese work in fifty chapters on the origins of writing, the genres, style, i
 ## Four discourses (Chahar maqala)
 - id: lb8 · type: read · creator: Nizami Aruzi, translated by E. G. Browne · year: c. 1156 · length: about 4 hours
 - access: free | free online
+- link: https://wellcomecollection.org/works/jv49f4as
 
 ### Introduction
 A Persian guide to four professions that serve a king, secretaries, poets, astrologers and physicians, with stories about famous poets such as Ferdowsi.
@@ -342,6 +348,7 @@ The Russian Formalist essay arguing that art works by defamiliarisation, making 
 ## Modern fiction
 - id: lb10 · type: read · creator: Virginia Woolf · year: 1925 · length: about 1 hour
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/64457/pg64457-images.html
 
 ### Introduction
 Woolf attacks novelists who pile up material detail and asks fiction to capture life as a luminous halo of impressions.
@@ -626,6 +633,7 @@ Gates builds a theory of African American literature from the Yoruba trickster E
 ## Criteria of Negro art
 - id: lb19 · type: read · creator: W. E. B. Du Bois · year: 1926 · length: about 1 hour
 - access: free | free online
+- link: https://www.dareyoufight.org/Volumes/32/06/criteria_of_negro_art.html
 
 ### Introduction
 A speech published in *The Crisis* in which Du Bois declares that all art is propaganda and calls on Black artists to tell their own truths.
@@ -698,6 +706,7 @@ The final stage covers a Victorian argument for criticism, a Marxist theory of c
 ## The function of criticism at the present time
 - id: lb21 · type: read · creator: Matthew Arnold · year: 1864 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/functionofcritic00arno
 
 ### Introduction
 Arnold argues that criticism should be disinterested and should spread the best that is known and thought in the world.

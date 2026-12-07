@@ -92,6 +92,7 @@ A compact Cambridge textbook on fibres, matrices, the fibre–matrix interface, 
 ## Introduction to Composites
 - id: hp2 · type: course · creator: Nachiketa Tiwari, IIT Kanpur (NPTEL) · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/112104168
 
 ### Introduction
 A free video course from the Indian Institute of Technology Kanpur on fibres, matrices, micromechanics and laminate theory.

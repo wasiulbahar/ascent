@@ -398,6 +398,7 @@ A potter trained in Japan sets out clays, wheels, glazes and kilns, and argues f
 ## Letters on porcelain making at Jingdezhen
 - id: ye12 · type: read · creator: François Xavier d'Entrecolles · year: 1712 · length: about 2 hours
 - access: free | free online translations
+- link: https://gotheborg.com/letters/letters_first.shtml
 
 ### Introduction
 A Jesuit priest describes how Chinese potters mixed kaolin and petuntse, shaped wares on assembly lines and fired them in great kilns.

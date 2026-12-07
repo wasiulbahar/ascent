@@ -148,6 +148,7 @@ Newcomen's engine pumped mines from 1712; Watt's separate condenser made engines
 ## Take something apart
 - id: me4 · type: course · creator: iFixit guides · length: about 4 hours
 - access: free | free online
+- link: https://www.ifixit.com/Guide
 
 ### Introduction
 Safely take apart an old, unplugged device, such as a mechanical toy or kitchen gadget, using free repair guides, and identify its parts.
@@ -214,6 +215,7 @@ A free textbook on forces, moments, equilibrium, trusses and free-body diagrams.
 ## Moments and levers
 - id: me6 · type: course · creator: Khan Academy torque lessons · length: about 4 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/physics/torque-angular-momentum/torque-tutorial
 
 ### Introduction
 Moment equals force times perpendicular distance: 50 N at 2 m gives 100 N·m.
@@ -267,6 +269,7 @@ Stress is force per area; strain is relative stretch; Young's modulus links them
 ## Beams and bending
 - id: me8 · type: watch · creator: The Efficient Engineer videos · length: about 4 hours
 - access: free | free online
+- link: https://www.youtube.com/@TheEfficientEngineer
 
 ### Introduction
 How beams bend under load, why I-beams are efficient, and how engineers calculate deflection and bending stress.
@@ -311,6 +314,7 @@ This stage studies motion: kinematics and dynamics, gears and mechanisms, vibrat
 ## Dynamics
 - id: me9 · type: course · creator: MIT OCW 2.003 and Khan Academy physics · length: about 15 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/
 
 ### Introduction
 Newton's laws applied to machines: acceleration, momentum, energy and rotation.
@@ -339,6 +343,7 @@ Newton's laws applied to machines: acceleration, momentum, energy and rotation.
 ## Gears and mechanisms
 - id: me10 · type: watch · creator: Thang010146's mechanism animations and gear tutorials · length: about 4 hours
 - access: free | free online
+- link: https://www.youtube.com/user/thang010146
 
 ### Introduction
 Gear ratios trade speed for torque; linkages, cams and cranks turn one motion into another.
@@ -467,6 +472,7 @@ The first law: energy is conserved. The second law: heat flows from hot to cold,
 ## Engines and power cycles
 - id: me14 · type: watch · creator: Engineering Explained; Animagraffs car engine · length: about 4 hours
 - access: free | free online
+- link: https://animagraffs.com/how-a-car-engine-works/
 
 ### Introduction
 The four-stroke cycle (intake, compression, power, exhaust), diesel engines, gas turbines and electric motors compared.
@@ -595,6 +601,7 @@ Define the problem, research, generate ideas, prototype, test and iterate, with 
 ## CAD with free tools
 - id: me18 · type: course · creator: Onshape (free plan), FreeCAD and Fusion 360 (free personal use) tutorials · length: about 15 hours
 - access: free | free online
+- link: https://www.onshape.com/en/blog/learn-cad-onshape-learning-center
 
 ### Introduction
 Model parts and assemblies in 3D, make engineering drawings, and prepare files for 3D printing.

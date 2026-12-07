@@ -403,6 +403,7 @@ This stage studies nonviolent action: Gandhi's own words, a famous handbook, the
 ## Hind Swaraj and selected writings
 - id: pc13 · type: read · creator: Mohandas K. Gandhi · year: 1909 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/40461/pg40461-images.html
 
 ### Introduction
 Gandhi's own explanation of satyagraha, “truth-force”, nonviolent resistance that inspired India's independence movement and later movements worldwide.
@@ -481,6 +482,7 @@ A study of over 300 campaigns from 1900 to 2006 finding that nonviolent campaign
 ## A Force More Powerful
 - id: pc16 · type: watch · creator: Steve York · year: 2000 · length: about 3 hours
 - access: free-and-paid | available on video platforms; DVD is paid
+- link: https://www.nonviolent-conflict.org/a-force-more-powerful/
 
 ### Introduction
 A documentary series on nonviolent movements: India's independence struggle, the US civil rights movement, South Africa's anti-apartheid boycotts, Poland's Solidarity, Denmark's resistance to occupation and Chile's movement against Pinochet.

@@ -148,6 +148,7 @@ A standard graduate textbook on natural deduction, sequent calculi, cut eliminat
 ## Logic and Proof
 - id: jka4 · type: course · creator: Jeremy Avigad, Robert Lewis and Floris van Doorn · year: 2017 · length: about 30 hours
 - access: free | free online
+- link: https://leanprover-community.github.io/logic_and_proof/
 
 ### Introduction
 A free online course that teaches logic by writing proofs both on paper and in the Lean proof assistant.
@@ -526,6 +527,7 @@ A thorough graduate book matching many logics with many type systems, from simpl
 ## Software Foundations
 - id: jka16 · type: course · creator: Benjamin Pierce and colleagues · length: about 50 hours
 - access: free | free online
+- link: https://softwarefoundations.cis.upenn.edu/
 
 ### Introduction
 A free series of interactive books where every exercise is a proof checked by the Rocq (formerly Coq) proof assistant.

@@ -64,6 +64,7 @@ Begin with a teacher who explains how watercolour thinks, one of the most famous
 ## The Mind of Watercolor
 - id: qyo1 · type: watch · creator: Steve Mitchell · length: about 6 hours for selected videos
 - access: free | free on YouTube
+- link: https://www.youtube.com/@mindofwatercolor
 
 ### Introduction
 A painter's calm video lessons on washes, colour mixing and planning a painting, often painted in real time from start to finish.
@@ -92,6 +93,7 @@ A painter's calm video lessons on washes, colour mixing and planning a painting,
 ## Young Hare
 - id: qyo2 · type: read · creator: Albrecht Dürer · year: 1502 · length: about 1 hour
 - access: free | free online at the Albertina Museum
+- link: https://artsandculture.google.com/asset/hase/1QHEnzUGYMDG_w
 
 ### Introduction
 A small study of a hare in watercolour and gouache, with every hair built up in fine brushstrokes; a landmark of close looking at nature.
@@ -698,6 +700,7 @@ The final stage covers a society that has shown watercolours for over two centur
 ## Royal Watercolour Society
 - id: qyo21 · type: read · creator: Royal Watercolour Society · year: 1804 · length: about 2 hours
 - access: free | free online exhibitions
+- link: https://royalwatercoloursociety.co.uk/exhibitions
 
 ### Introduction
 Founded in London as the Society of Painters in Water Colours, it still holds exhibitions and competitions of contemporary watercolour.

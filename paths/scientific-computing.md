@@ -64,6 +64,7 @@ Begin with free lessons in research programming, a free MIT course, a textbook s
 ## Software Carpentry lessons
 - id: hw1 · type: course · creator: The Carpentries · length: about 20 hours
 - access: free | free online
+- link: https://software-carpentry.org/lessons/
 
 ### Introduction
 Free volunteer-taught lessons for researchers on the Unix shell, version control with Git and programming in Python or R.
@@ -92,6 +93,7 @@ Free volunteer-taught lessons for researchers on the Unix shell, version control
 ## Computational Science and Engineering I (18.085)
 - id: hw2 · type: course · creator: Gilbert Strang, MIT OpenCourseWare · year: 2008 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-085-computational-science-and-engineering-i-fall-2008/
 
 ### Introduction
 Video lectures on the matrices, differential equations and Fourier methods that sit behind engineering simulation.

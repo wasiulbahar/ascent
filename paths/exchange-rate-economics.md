@@ -92,6 +92,7 @@ Compares the price of a Big Mac around the world to judge whether currencies are
 ## AP Macroeconomics: the open economy
 - id: qka2 · type: course · creator: Khan Academy · length: about 6 hours
 - access: free | free online
+- link: https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/ap-open-economy-international-trade-and-finance
 
 ### Introduction
 A free course unit with short videos and practice questions on the foreign exchange market, the balance of payments and how exchange rates affect trade.

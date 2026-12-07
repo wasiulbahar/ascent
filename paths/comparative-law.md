@@ -314,6 +314,7 @@ This stage covers the German Civil Code, Japan's Meiji-era code, Turkey's borrow
 ## The German Civil Code (BGB)
 - id: ke9 · type: read · creator: German Federal Ministry of Justice, with free English translation · year: 1900 · length: about 6 hours for selected parts
 - access: free | free online
+- link: https://www.gesetze-im-internet.de/englisch_bgb/englisch_bgb.html
 
 ### Introduction
 A highly abstract code with a general part, which influenced Japan, Greece, South Korea and many others.
@@ -342,6 +343,7 @@ A highly abstract code with a general part, which influenced Japan, Greece, Sout
 ## The Civil Code of Japan
 - id: ke10 · type: read · creator: Government of Japan, with free translations at Japanese Law Translation · year: 1896 · length: about 6 hours for selected parts
 - access: free | free online
+- link: https://en.wikisource.org/wiki/The_Civil_Code_of_Japan
 
 ### Introduction
 Meiji Japan drafted its civil code after studying French and German models, partly to end unequal treaties with Western powers.

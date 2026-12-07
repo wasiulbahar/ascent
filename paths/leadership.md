@@ -147,6 +147,7 @@ Google studied 180 teams and found that how members work together, above all psy
 ## Leading People and Teams
 - id: ld4 · type: course · creator: University of Michigan on Coursera · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/specializations/leading-teams
 
 ### Introduction
 A course on motivating people, managing talent, leading teams and influencing others, using research and case studies.
@@ -597,6 +598,7 @@ A Stanford professor argues the leadership industry sells inspiring stories that
 ## Enron: The Smartest Guys in the Room
 - id: ld18 · type: watch · creator: Alex Gibney (director) · year: 2005 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/independentlens/enron/
 
 ### Introduction
 A documentary on how Enron's leaders built a culture of arrogance and fraud that ended in one of the largest corporate collapses.

@@ -64,6 +64,7 @@ Begin with a film comparing health systems, a WHO report on disability and healt
 ## Sicko
 - id: jb1 · type: watch · creator: Michael Moore · year: 2007 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/sicko/umc.cmc.ub42souwzq2tnsndpg3wmdmy
 
 ### Introduction
 Moore contrasts American health care with care in Canada, Britain, France and Cuba; critics say the film is one-sided and leaves out waiting times and costs.
@@ -148,6 +149,7 @@ An anthropologist describes how a spinal tumour slowly paralysed him and how dis
 ## Offline: COVID-19 is not a pandemic
 - id: jb4 · type: read · creator: Richard Horton, *The Lancet* · year: 2020 · length: about 15 minutes
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(20)32000-6
 
 ### Introduction
 The *Lancet*'s editor argues that COVID-19 is a syndemic, interacting with chronic diseases and social inequality, so a purely biomedical response will fail.

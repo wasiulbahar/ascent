@@ -528,6 +528,7 @@ This stage reads the thinkers political scientists still argue with: Confucius a
 ## The Analects and Aristotle's Politics
 - id: po17 · type: read · creator: Confucius (compiled by his followers); Aristotle · year: c. 5th–4th century BCE · length: about 12 hours for selected parts
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
 
 ### Introduction
 Two founding texts read side by side. Confucius teaches that rulers should govern by virtue and example rather than punishment. Aristotle calls humans political animals and compares constitutions by who rules, and for whose good.
@@ -581,6 +582,7 @@ Two social-contract theories. Hobbes says life without government is “nasty, b
 ## On Liberty
 - id: po19 · type: read · creator: John Stuart Mill · year: 1859 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/34901/pg34901-images.html
 
 ### Introduction
 Mill's harm principle: the only reason to limit someone's freedom against their will is to prevent harm to others. He defends free speech, arguing that even wrong opinions help us understand the truth better.

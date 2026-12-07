@@ -186,6 +186,7 @@ This stage covers a Swiss general's rules of land war, an American admiral on se
 ## The Art of War (Précis de l'art de la guerre)
 - id: kai5 · type: read · creator: Antoine-Henri Jomini · year: 1838 · length: about 10 hours
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/13549/pg13549-images.html
 
 ### Introduction
 A Swiss officer who served Napoleon set out principles of war, such as concentrating force at the decisive point, which shaped officer training for a century.
@@ -214,6 +215,7 @@ A Swiss officer who served Napoleon set out principles of war, such as concentra
 ## The Influence of Sea Power upon History, 1660–1783
 - id: kai6 · type: read · creator: Alfred Thayer Mahan · year: 1890 · length: about 15 hours
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/13529/pg13529-images.html
 
 ### Introduction
 An American naval officer argued that command of the sea, through battle fleets, bases and trade, made Britain great; navies around the world took notice.
@@ -242,6 +244,7 @@ An American naval officer argued that command of the sea, through battle fleets,
 ## The Command of the Air
 - id: kai7 · type: read · creator: Giulio Douhet · year: 1921 · length: about 8 hours
 - access: free | free from the US Air Force history office
+- link: https://apps.dtic.mil/sti/pdfs/ADA139913.pdf
 
 ### Introduction
 An Italian general predicted that bombers would decide wars by striking cities and industry, a bold claim later tested and largely disproved in the Second World War.

@@ -128,6 +128,7 @@ Levi, an Italian chemist and Auschwitz survivor, wrote 21 stories, each named af
 ## Periodic Videos
 - id: c3 · type: watch · creator: Martyn Poliakoff, Brady Haran and the University of Nottingham · year: 2008 onwards · length: short videos, about 5 to 15 minutes each
 - access: free | free on YouTube
+- link: https://www.youtube.com/@periodicvideos
 
 ### Introduction
 A video for every element in the periodic table, made by chemists at the University of Nottingham and led by a professor famous for his wild white hair. Watch the elements you meet in this path, and see what they actually look like and do.
@@ -214,6 +215,7 @@ A complete introductory university textbook, free. Work through chapters 1 to 7:
 ## Khan Academy Chemistry
 - id: c6 · type: course · creator: Khan Academy · length: about 20 hours, as needed
 - access: free | free online
+- link: https://www.khanacademy.org/science/chemistry
 
 ### Introduction
 Free videos and practice that match the textbook. Use the practice sets on atoms, stoichiometry, gases and acids and bases. Wherever you score below 80%, rewatch that unit.
@@ -240,6 +242,7 @@ Free videos and practice that match the textbook. Use the practice sets on atoms
 ## Crash Course Chemistry
 - id: c7 · type: watch · creator: Hank Green and Crash Course · year: 2013 · length: short episodes, about 10 minutes each
 - access: free | free on YouTube
+- link: https://thecrashcourse.com/topic/chemistry/
 
 ### Introduction
 A fast, funny tour of introductory chemistry, from the nucleus to organic molecules. Watch the episode that matches each topic when it's new to you.
@@ -268,6 +271,7 @@ A fast, funny tour of introductory chemistry, from the nucleus to organic molecu
 ## Principles of Chemical Science (MIT 5.111)
 - id: c8 · type: course · creator: MIT OpenCourseWare · length: about 35 hours, with problem sets
 - access: free | free on MIT OpenCourseWare
+- link: https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/
 
 ### Introduction
 MIT's first-year chemistry course: atomic structure, the periodic table, bonding, thermodynamics, equilibrium, acids and bases, and kinetics, with problem sets and exams. Use it to go one step beyond the textbook.
@@ -391,6 +395,7 @@ Physical chemistry explains chemistry with physics: why reactions happen (thermo
 ## LibreTexts Chemistry
 - id: c12 · type: read · creator: LibreTexts project · length: as needed
 - access: free | free online
+- link: https://chem.libretexts.org/
 
 ### Introduction
 A large free library of chemistry textbooks written by university teachers, covering every branch. Use it alongside the paid textbooks in this stage: when a topic is unclear, read the matching LibreTexts page for a second explanation.

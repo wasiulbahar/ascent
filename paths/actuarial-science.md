@@ -92,6 +92,7 @@ A history of how people moved from fate to measuring risk, from Hindu-Arabic num
 ## Natural and Political Observations Made upon the Bills of Mortality
 - id: hz2 · type: read · creator: John Graunt · year: 1662 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://en.wikisource.org/wiki/Natural_and_Political_Observations_Made_upon_the_Bills_of_Mortality_(Graunt_1676)
 
 ### Introduction
 A London shopkeeper turned weekly death records into numbers, estimating causes of death and the chance of surviving to each age.
@@ -120,6 +121,7 @@ A London shopkeeper turned weekly death records into numbers, estimating causes 
 ## An Estimate of the Degrees of the Mortality of Mankind
 - id: hz3 · type: read · creator: Edmond Halley · year: 1693 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://www.york.ac.uk/depts/maths/histstat/halley.htm
 
 ### Introduction
 Halley built a life table from records of the city of Breslau and used it to price life annuities, which governments had been selling too cheaply.
@@ -242,6 +244,7 @@ De Moivre assumed deaths fall evenly up to a fixed age, giving simple formulas f
 ## Observations on Reversionary Payments
 - id: hz7 · type: read · creator: Richard Price · year: 1771 · length: about 4 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/observationsonr04pricgoog
 
 ### Introduction
 Price, a minister and mathematician, warned that many friendly societies would fail and advised the Equitable Society on sound premiums.
@@ -342,6 +345,7 @@ The leading modern textbook on survival models, life insurance, annuities, premi
 ## On the Nature of the Function Expressive of the Law of Human Mortality
 - id: hz10 · type: read · creator: Benjamin Gompertz · year: 1825 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://doi.org/10.1098/rstl.1825.0026
 
 ### Introduction
 Gompertz noticed that adult death rates rise roughly geometrically with age, a law still used in pricing and in studies of ageing.
@@ -626,6 +630,7 @@ The standard textbook on value at risk, copulas, extreme value theory and credit
 ## Topics in Mathematics with Applications in Finance
 - id: hz19 · type: course · creator: Peter Kempthorne, Choongbum Lee, Vasily Strela and Jake Xia, MIT OpenCourseWare · year: 2013 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/
 
 ### Introduction
 Free MIT lectures on probability, time series, stochastic calculus and portfolio theory, partly taught by practitioners from industry.

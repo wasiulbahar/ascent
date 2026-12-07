@@ -92,6 +92,7 @@ A short guide to how landscapes form, how they are studied and how climate chang
 ## The Exploration of the Colorado River and Its Canyons
 - id: gi2 · type: read · creator: John Wesley Powell · year: 1875 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/8082/pg8082-images.html
 
 ### Introduction
 A one-armed army veteran's account of leading boats down the Green and Colorado rivers through the Grand Canyon in 1869.
@@ -186,6 +187,7 @@ This stage covers the argument that rivers cut their valleys, the first laws of 
 ## Illustrations of the Huttonian Theory of the Earth
 - id: gi5 · type: read · creator: John Playfair · year: 1802 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/67331/pg67331-images.html
 
 ### Introduction
 Playfair explained Hutton's ideas clearly and argued that rivers carve their own valleys, joining each other at matching levels.
@@ -214,6 +216,7 @@ Playfair explained Hutton's ideas clearly and argued that rivers carve their own
 ## Report on the Geology of the Henry Mountains
 - id: gi6 · type: read · creator: Grove Karl Gilbert, US Geographical and Geological Survey · year: 1877 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/75119/pg75119-images.html
 
 ### Introduction
 In Utah's Henry Mountains, Gilbert set out laws of land sculpture and the idea that slopes and rivers adjust towards balance.
@@ -242,6 +245,7 @@ In Utah's Henry Mountains, Gilbert set out laws of land sculpture and the idea t
 ## The geographical cycle
 - id: gi7 · type: read · creator: William Morris Davis, *The Geographical Journal* · year: 1899 · length: about 2 hours
 - access: free | free online
+- link: https://zenodo.org/records/1449210
 
 ### Introduction
 Davis described landscapes passing through youth, maturity and old age to a worn-down plain, an idea that ruled for decades.
@@ -398,6 +402,7 @@ Wolman and Miller showed that moderate, fairly frequent events, not rare disaste
 ## The Channeled Scablands of the Columbia Plateau
 - id: gi12 · type: read · creator: J Harlen Bretz, *Journal of Geology* · year: 1923 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1086/623053
 
 ### Introduction
 Bretz argued that a strange landscape in Washington State was carved by sudden enormous floods, an idea ridiculed for decades.

@@ -64,6 +64,7 @@ Begin with the story of Lloyd's, two free guides from the world's biggest reinsu
 ## The history of Lloyd's
 - id: wu1 · type: read · creator: Lloyd's of London · year: 1688 · length: about 2 hours
 - access: free | free online
+- link: https://www.lloyds.com/about-lloyds/history
 
 ### Introduction
 Lloyd's own history traces the market from a coffee house where merchants insured ships to a global market of syndicates.

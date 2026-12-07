@@ -120,6 +120,7 @@ The official description of the SI, whose seven base units are now defined by fi
 ## Sensors and Sensor Circuit Design
 - id: ty3 · type: course · creator: James Zweighaft, University of Colorado Boulder (Coursera) · length: about 25 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/sensors-circuit-interface
 
 ### Introduction
 A free course on how common sensors such as thermistors, thermocouples and accelerometers work and how to wire them into circuits.

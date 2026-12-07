@@ -270,6 +270,7 @@ Sales of orange grove strips with service contracts were investment contracts: m
 ## *Hall v Geiger-Jones Co*
 - id: kb8 · type: read · creator: US Supreme Court, with free case summaries · year: 1917 · length: about 2 hours
 - access: free | free online
+- link: https://www.loc.gov/item/usrep242539
 
 ### Introduction
 The Court upheld Ohio's blue sky law, which licensed dealers to protect buyers from speculative schemes.

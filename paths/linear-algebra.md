@@ -64,6 +64,7 @@ Start with pictures. This stage gives you a famous animated series, free practic
 ## Essence of Linear Algebra
 - id: la1 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://3blue1brown.com/topics/linear-algebra
 
 ### Introduction
 An animated series showing that matrices are transformations of space and that determinants measure how areas and volumes scale.
@@ -92,6 +93,7 @@ An animated series showing that matrices are transformations of space and that d
 ## Khan Academy linear algebra
 - id: la2 · type: course · creator: Khan Academy · length: about 20 hours
 - access: free | free online
+- link: https://www.khanacademy.org/math/linear-algebra
 
 ### Introduction
 Videos and exercises on vectors, matrices, linear transformations and spaces, with practice at every step.
@@ -186,6 +188,7 @@ This stage builds fluency: Strang's celebrated MIT lectures and textbook, a free
 ## MIT 18.06 Linear Algebra
 - id: la5 · type: watch · creator: Gilbert Strang, MIT OpenCourseWare · length: about 35 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
 
 ### Introduction
 Strang's legendary lectures on elimination, matrix multiplication, the four fundamental subspaces, and much more.
@@ -314,6 +317,7 @@ This stage develops the central ideas: basis and dimension, eigenvalues and eige
 ## Basis and dimension
 - id: la9 · type: watch · creator: Strang, MIT 18.06 lectures 9 and 10 · length: about 4 hours
 - access: free | free online
+- link: https://www.ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/video_galleries/video-lectures
 
 ### Introduction
 A basis is a set of independent vectors that spans a space; the number of vectors in any basis is the space's dimension.
@@ -342,6 +346,7 @@ A basis is a set of independent vectors that spans a space; the number of vector
 ## Eigenvalues and eigenvectors
 - id: la10 · type: watch · creator: 3Blue1Brown chapter 14 and Strang lecture 21 · length: about 4 hours
 - access: free | free online
+- link: https://3blue1brown.com/lessons/eigenvalues
 
 ### Introduction
 An eigenvector keeps its direction under a transformation and is only stretched by a factor, its eigenvalue.
@@ -526,6 +531,7 @@ Inner products give lengths and angles; the spectral theorem says symmetric (sel
 ## The singular value decomposition
 - id: la16 · type: watch · creator: Strang, MIT 18.065 lectures; *Linear Algebra and Learning from Data* · year: 2019 · length: about 8 hours
 - access: free-and-paid | lectures are free
+- link: https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/
 
 ### Introduction
 Every matrix factors as a rotation, a stretch and another rotation; the SVD underlies data compression and recommendation systems.
@@ -570,6 +576,7 @@ Real problems are solved by computers. This stage teaches numerical linear algeb
 ## Computational Linear Algebra
 - id: la17 · type: course · creator: Rachel Thomas, fast.ai · year: 2017 · length: about 20 hours
 - access: free | free online
+- link: https://www.fast.ai/posts/2017-07-17-num-lin-alg.html
 
 ### Introduction
 A practical course using Python notebooks: matrix decompositions for topic modelling, background removal from video, and PageRank.

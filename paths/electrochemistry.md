@@ -186,6 +186,7 @@ This stage covers Faraday's laws, the standard textbook of the field, a free MIT
 ## Experimental Researches in Electricity, Seventh Series
 - id: ej5 · type: read · creator: Michael Faraday · year: 1834 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/jstor-108055
 
 ### Introduction
 Faraday's laws of electrolysis: the amount of substance made at an electrode is proportional to the charge passed.
@@ -242,6 +243,7 @@ The standard graduate textbook on electrode potentials, kinetics, mass transport
 ## Electrochemical Energy Systems (10.626)
 - id: ej7 · type: course · creator: Martin Bazant, MIT OpenCourseWare · year: 2014 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/10-626-electrochemical-energy-systems-spring-2014/pages/lecture-notes/
 
 ### Introduction
 Free lecture notes and videos linking thermodynamics, kinetics and transport to batteries, fuel cells and electrolysers.

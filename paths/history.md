@@ -130,6 +130,7 @@ How did a small town in central Italy become the centre of an empire? Beard, a C
 ## The Rest Is History
 - id: h3 · type: listen · creator: Tom Holland and Dominic Sandbrook · year: 2020 onwards · length: episodes of about 45 minutes to an hour
 - access: free | free podcast on all podcast apps
+- link: https://therestishistory.com/
 
 ### Introduction
 Two historians chat, argue and joke their way through every period of the past, from ancient Egypt to the Beatles. It is one of the most popular history podcasts in the world. Pick series on periods this path covers, and listen while you walk or commute.
@@ -159,6 +160,7 @@ Two historians chat, argue and joke their way through every period of the past, 
 - id: h4 · type: read · creator: Herodotus · year: c. 430 BCE · length: about 5 hours for the selections
 - edition: Book 1 (Croesus and Solon) and Book 7 (Thermopylae). George Rawlinson's translation is free; Tom Holland's (Penguin, 2013) is lively and modern.
 - access: free-and-paid | Rawlinson's translation is free on Project Gutenberg; Holland's is paid
+- link: https://classics.mit.edu/Herodotus/history.html
 
 ### Introduction
 The first Greek work of history: an enquiry into why the Greeks and Persians went to war. Herodotus travelled widely, collected stories from everyone he met, and wrote them down with irresistible energy, from a king who asked a wise man who was the happiest person alive, to three hundred Spartans holding a mountain pass.
@@ -255,6 +257,7 @@ A great French historian explains how historians question their sources, written
 ## Crash Course World History
 - id: h7 · type: watch · creator: John Green and Crash Course · year: 2012 · length: short episodes, about 12 minutes each
 - access: free | free on YouTube
+- link: https://www.youtube.com/playlist?list=PLBDA2E52FB1EF80C9
 
 ### Introduction
 A fast, funny tour of world history from the agricultural revolution to globalisation, in short episodes. Use it as a map: when a period in this path feels unfamiliar, watch the matching episode first.
@@ -283,6 +286,7 @@ A fast, funny tour of world history from the agricultural revolution to globalis
 ## Internet History Sourcebooks
 - id: h8 · type: course · creator: Fordham University · length: about 6 hours of practice
 - access: free | free online
+- link: https://sourcebooks.fordham.edu/
 
 ### Introduction
 A large free collection of primary sources in translation: laws, letters, chronicles, speeches, from ancient times to the twentieth century. Choose three sources from different periods and, for each, answer: who wrote it, when, for whom, why, and what it leaves out. That is the historian's basic skill.
@@ -354,6 +358,7 @@ China's first great history, covering about two thousand years from legendary ru
 - id: h10 · type: read · creator: Ibn Battuta, written down by Ibn Juzayy · year: 1355 · length: about 5 hours for selections
 - edition: H. A. R. Gibb's translation (Hakluyt Society), or Tim Mackintosh-Smith's selection *The Travels of Ibn Battutah* (Picador, 2002). Samuel Lee's shorter 1829 translation is out of copyright.
 - access: free-and-paid | Lee's 1829 translation is free on the Internet Archive; Gibb's and Mackintosh-Smith's are paid
+- link: https://wellcomecollection.org/works/vvpem8g6
 
 ### Introduction
 A young man from Tangier sets out on pilgrimage to Mecca in 1325 and keeps travelling for nearly thirty years: across North Africa, Arabia, Persia, Central Asia, India, Bengal, the Maldives and China. His account is one of the great windows onto the medieval Islamic world, and onto Bengal in the fourteenth century.

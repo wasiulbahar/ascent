@@ -107,6 +107,7 @@ Ten maps, ten regions, and a simple argument: leaders are constrained by mountai
 - id: g2 · type: read · creator: Thucydides, *History of the Peloponnesian War*, Book 5 · year: about 400 BCE · length: about 30 minutes
 - edition: Richard Crawley's translation (1874).
 - access: free | Crawley's translation is on Project Gutenberg
+- link: https://www.ellopos.net/elpenor/greek-texts/ancient-greece/thucydides/history-5.asp?pg=54
 
 ### Introduction
 In 416 BCE the mighty Athenian empire demands that the small island of Melos submit. The Melians appeal to justice, hope and the gods; the Athenians reply with pure power. It is the most famous passage in the history of international politics, and it takes half an hour to read.
@@ -237,6 +238,7 @@ A short, sharp guide to what geopolitics is, where it came from and why it is co
 ## The Influence of Sea Power upon History (introduction and chapter 1)
 - id: g6 · type: read · creator: Alfred Thayer Mahan · year: 1890 · length: about 3 hours
 - access: free | public domain, on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/13529/pg13529-images.html
 
 ### Introduction
 An American naval officer argues that control of the seas, through navies, bases and trade, has decided which nations lead. His book was read in every major capital and helped launch a naval arms race before the First World War.
@@ -269,6 +271,7 @@ An American naval officer argues that control of the seas, through navies, bases
 ## The Geographical Pivot of History
 - id: g7 · type: read · creator: Halford Mackinder · year: 1904 · length: about 1 hour
 - access: free | public domain; widely available online
+- link: https://archive.org/details/geographical-pivot-of-history-1904
 
 ### Introduction
 A lecture to the Royal Geographical Society in London that became the most famous text in classical geopolitics. Mackinder argued that the vast interior of Eurasia, out of reach of sea power, was the "pivot" of world politics, and that railways would let a land power exploit it.

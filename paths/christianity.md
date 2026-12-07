@@ -117,6 +117,7 @@ A prize-winning global history of Christianity, starting with its Greek and Jewi
 ## From Jesus to Christ
 - id: ch3 · type: watch · creator: PBS Frontline · year: 1998 · length: about 4 hours
 - access: free | free online
+- link: https://www.pbs.org/wgbh/pages/frontline/shows/religion/
 
 ### Introduction
 A documentary with leading scholars on the historical Jesus and how the early Christian movement grew.
@@ -395,6 +396,7 @@ The North African bishop's autobiography of his restless youth and conversion, w
 ## Monasticism
 - id: ch12 · type: read · creator: The Rule of Saint Benedict; the Sayings of the Desert Fathers and Mothers · year: 4th–6th centuries · length: about 5 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/50040/pg50040-images.html
 
 ### Introduction
 Monasticism began with desert hermits in Egypt and Syria; Benedict's Rule organised communities of prayer and work that preserved learning in Europe.
@@ -595,6 +597,7 @@ Aquinas combined Christian faith with Aristotle's philosophy, including his “f
 ## Christian mystics
 - id: ch18 · type: read · creator: Julian of Norwich, Teresa of Ávila and the Philokalia (selections) · year: 14th–16th centuries · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/52958/pg52958-images.html
 
 ### Introduction
 Mystics describe direct experience of God: Julian of Norwich's “all shall be well”, Teresa of Ávila's *Interior Castle*, and Orthodox prayer of the heart.

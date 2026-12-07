@@ -92,6 +92,7 @@ A short textbook on the main areas of energy law, tied together by the idea of e
 ## Crude
 - id: kc2 · type: watch · creator: Joe Berlinger · year: 2009 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.crudethemovie.com/
 
 ### Introduction
 A documentary about villagers in Ecuador and their long lawsuit against an oil company over pollution in the Amazon.

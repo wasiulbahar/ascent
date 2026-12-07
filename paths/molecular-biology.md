@@ -120,6 +120,7 @@ A Nobel laureate's frank account of the race to solve the structure of the ribos
 ## iBiology talks
 - id: mo3 · type: watch · creator: iBiology · length: about 5 hours
 - access: free | free online
+- link: https://www.ibiology.org/talks/
 
 ### Introduction
 Free talks in which leading scientists explain their discoveries in gene expression, RNA and cell biology.
@@ -148,6 +149,7 @@ Free talks in which leading scientists explain their discoveries in gene express
 ## DNA from the Beginning
 - id: mo4 · type: course · creator: Cold Spring Harbor Laboratory DNA Learning Center · length: about 5 hours
 - access: free | free online
+- link: https://dnaftb.org/
 
 ### Introduction
 An interactive history of genetics and molecular biology, told through animations, interviews and key experiments.

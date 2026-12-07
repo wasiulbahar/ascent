@@ -120,6 +120,7 @@ An informal series of tutorials that builds a small compiler step by step, skipp
 ## Compilers
 - id: cz3 · type: course · creator: Alex Aiken, Stanford University · length: about 50 hours
 - access: free | free online
+- link: https://www.edx.org/course/compilers
 
 ### Introduction
 A free university course with lectures and a project in which students build a full compiler for a small object-oriented language called Cool.

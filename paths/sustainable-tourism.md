@@ -148,6 +148,7 @@ A study of ecotourism in places such as Costa Rica, Tanzania and the Galápagos,
 ## The Venice Syndrome
 - id: rt4 · type: watch · creator: Andreas Pichler · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://dafilms.com/film/8951-the-venice-syndrome
 
 ### Introduction
 A documentary about Venetians leaving their city as cruise ships and day-trippers crowd its streets.
@@ -626,6 +627,7 @@ A report showing how tourism can contribute to each of the 17 Sustainable Develo
 ## Sustainable Tourism: Promoting Environmental Public Health
 - id: rt19 · type: course · creator: University of Copenhagen, Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/sustainable-tourism
 
 ### Introduction
 A course that links tourism to health, pollution and climate, and shows how planners can protect both visitors and residents.

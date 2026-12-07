@@ -148,6 +148,7 @@ A widely used undergraduate textbook covering trade theory, policy and evidence 
 ## UN Comtrade database
 - id: ix4 · type: course · creator: United Nations Statistics Division · length: about 5 hours
 - access: free | free online
+- link: https://comtrade.un.org/en/
 
 ### Introduction
 Official data on what every country exports and imports, which you can search and chart yourself.
@@ -314,6 +315,7 @@ This stage covers List's case for protection, the Smoot–Hawley tariff, the GAT
 ## The National System of Political Economy
 - id: ix9 · type: read · creator: Friedrich List · year: 1841 · length: about 10 hours
 - access: free | free online
+- link: https://www.econlib.org/library/YPDBooks/List/lstNPE.html
 
 ### Introduction
 List argued that young industries need protection until they can compete, influencing Germany, the United States and later developing countries.

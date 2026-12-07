@@ -177,6 +177,7 @@ This stage reads the classic positions: Descartes's dualism, Princess Elisabeth'
 ## Meditations on First Philosophy (Meditations II and VI)
 - id: pm5 · type: read · creator: René Descartes · year: 1641 · length: about 4 hours
 - access: free | free online (out of copyright translations, such as Jonathan Bennett's)
+- link: https://www.earlymoderntexts.com/assets/pdfs/descartes1641_2.pdf
 
 ### Introduction
 Descartes argues he can doubt his body but not that he is thinking, and concludes that mind and body are distinct substances: dualism.
@@ -202,6 +203,7 @@ Descartes argues he can doubt his body but not that he is thinking, and conclude
 ## Correspondence between Princess Elisabeth of Bohemia and Descartes
 - id: pm6 · type: read · creator: Elisabeth of Bohemia and René Descartes · year: 1643 · length: about 3 hours
 - access: free | free online (Jonathan Bennett's translation)
+- link: https://earlymoderntexts.com/assets/mobile/descartes1643.epub
 
 ### Introduction
 Elisabeth asks Descartes how a non-physical mind could move a physical body, the “interaction problem” that still troubles dualism.

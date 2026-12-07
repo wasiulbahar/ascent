@@ -120,6 +120,7 @@ A journalist learns free diving and meets scientists studying how sea animals se
 ## Nautilus Live
 - id: mc3 · type: watch · creator: Ocean Exploration Trust · length: about 5 hours
 - access: free | free online
+- link: https://nautiluslive.org/
 
 ### Introduction
 Live and recorded video from a research ship's robots exploring the seafloor, with scientists explaining what they see.
@@ -314,6 +315,7 @@ This stage covers Darwin's theory of coral atolls, mass coral bleaching, the wor
 ## The Structure and Distribution of Coral Reefs
 - id: mc9 · type: read · creator: Charles Darwin · year: 1842 · length: about 8 hours
 - access: free | free online at Darwin Online
+- link: https://darwin-online.org.uk/converted/published/1842_Coral_F271/1842_Coral_F271.html
 
 ### Introduction
 Darwin proposed that atolls form as coral keeps growing upward on the rim of a slowly sinking volcanic island.

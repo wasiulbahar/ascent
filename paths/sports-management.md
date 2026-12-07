@@ -120,6 +120,7 @@ Two reporters tell how the Premier League turned television money, foreign owner
 ## Sunderland 'Til I Die
 - id: rz3 · type: watch · creator: Fulwell 73 · year: 2018 · length: about 8 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80207046
 
 ### Introduction
 A documentary series following a football club, its staff and its fans through relegation, ownership changes and money troubles.
@@ -270,6 +271,7 @@ A review of how prize structures, revenue sharing and league rules shape effort 
 ## Sports and Society
 - id: rz8 · type: course · creator: Orin Starn, Duke University, Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/sports-society
 
 ### Introduction
 A course on sport's place in society, from money and media to race, gender and the global spread of games.

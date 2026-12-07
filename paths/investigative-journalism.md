@@ -148,6 +148,7 @@ Free tip sheets and guides from a worldwide network of investigative newsrooms, 
 ## Ten Days in a Mad-House
 - id: lw4 · type: read · creator: Nellie Bly · year: 1887 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/59899/pg59899-images.html
 
 ### Introduction
 A young reporter pretended to be mentally ill to get inside a New York asylum and reported the cruelty she found.
@@ -186,6 +187,7 @@ This stage covers city corruption in the 1900s, a massacre in Vietnam, a campaig
 ## The Shame of the Cities
 - id: lw5 · type: read · creator: Lincoln Steffens · year: 1904 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/54710/pg54710-images.html
 
 ### Introduction
 Magazine articles exposing bribery and machine politics in American cities, collected into a classic of muckraking.

@@ -120,6 +120,7 @@ A journalist's bestselling warning that advertisers were using psychology and �
 ## Art & Copy
 - id: di3 · type: watch · creator: Doug Pray · year: 2009 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://itvs.org/films/art-and-copy/
 
 ### Introduction
 A documentary about influential advertising creatives, such as Lee Clow, Dan Wieden and Mary Wells Lawrence, and the campaigns they made.
@@ -148,6 +149,7 @@ A documentary about influential advertising creatives, such as Lee Clow, Dan Wie
 ## Under the Influence
 - id: di4 · type: listen · creator: Terry O'Reilly (CBC Radio) · year: 2012 · length: about 6 hours for selected episodes
 - access: free | free online
+- link: https://www.cbc.ca/listen/live-radio/1-70-under-the-influence
 
 ### Introduction
 A radio show and podcast by a former advertising writer, telling the stories behind famous campaigns, brands and marketing mistakes from around the world.
@@ -626,6 +628,7 @@ A short book arguing that automated online advertising is like the subprime mort
 ## The Persuaders
 - id: di19 · type: watch · creator: Barak Goodman and Rachel Dretzin (PBS Frontline) · year: 2004 · length: about 1.5 hours
 - access: free | free online
+- link: https://www.pbs.org/wgbh/frontline/documentary/showspersuaders/
 
 ### Introduction
 A documentary, reported by Douglas Rushkoff, on how marketers fight through clutter with branding, research and techniques borrowed from politics.

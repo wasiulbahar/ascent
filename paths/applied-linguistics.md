@@ -92,6 +92,7 @@ A very short introduction to the field, from language teaching and testing to tr
 ## The Vocal Fries
 - id: ns2 · type: listen · creator: Carrie Gillon and Megan Figueroa (podcast) · year: 2016 · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-vocal-fries/id1260191014
 
 ### Introduction
 A podcast by two linguists about linguistic discrimination, from accent bias to policing how women speak.
@@ -120,6 +121,7 @@ A podcast by two linguists about linguistic discrimination, from accent bias to 
 ## 3 ways to speak English
 - id: ns3 · type: watch · creator: Jamila Lyiscott, TED · year: 2014 · length: about 5 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/jamila_lyiscott_3_ways_to_speak_english
 
 ### Introduction
 A spoken-word poem about switching between three kinds of English and who gets to call one of them “articulate”.
@@ -314,6 +316,7 @@ This stage covers a famous ancient language test, a model of language ability fo
 ## The shibboleth story
 - id: ns9 · type: read · creator: The Book of Judges, chapter 12 · length: about 15 minutes
 - access: free | free online
+- link: https://bible.usccb.org/bible/judges/12
 
 ### Introduction
 Gileadite guards asked fleeing men to say “shibboleth”; those who said “sibboleth” were identified as enemies and killed.

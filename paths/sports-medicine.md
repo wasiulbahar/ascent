@@ -64,6 +64,7 @@ Begin with a film about the doctor who uncovered brain injury in football, a boo
 ## Concussion
 - id: sm1 · type: watch · creator: Peter Landesman · year: 2015 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/concussion/umc.cmc.5ucfpzs5mhvo1a6vnt7w9ij5q
 
 ### Introduction
 A film about the pathologist Bennet Omalu and his discovery of brain disease in former American football players.
@@ -120,6 +121,7 @@ A journalist with injured feet travels to Mexico's Copper Canyon to learn from t
 ## BJSM Podcast
 - id: sm3 · type: listen · creator: *British Journal of Sports Medicine* · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/au/podcast/bjsm-podcast/id330966919
 
 ### Introduction
 A journal's podcast in which researchers and clinicians discuss injuries, exercise and athlete health.
@@ -598,6 +600,7 @@ The first report of a degenerative brain disease in a former American football p
 ## Icarus
 - id: sm18 · type: watch · creator: Bryan Fogel · year: 2017 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/ca/title/80168079
 
 ### Introduction
 A filmmaker's experiment with doping leads him to a Russian scientist who reveals a state-sponsored doping programme.
@@ -782,6 +785,7 @@ Guidance on telling normal changes in an athlete's heart from disease, and on sa
 ## Reading current research
 - id: sm24 · type: read · creator: *American Journal of Sports Medicine*, *Clinical Journal of Sport Medicine* and SportRxiv · length: ongoing
 - access: free-and-paid | preprints are free
+- link: https://journals.sagepub.com/home/AJS
 
 ### Introduction
 Choose a question from this path and read a recent paper, noting who took part, how injuries were defined and how long athletes were followed.

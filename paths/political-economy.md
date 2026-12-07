@@ -64,6 +64,7 @@ Begin with a documentary on governments against markets, a heterodox critic's pr
 ## Commanding Heights: The Battle for the World Economy
 - id: bp1 · type: watch · creator: PBS, based on the book by Daniel Yergin and Joseph Stanislaw · year: 2002 · length: about 6 hours
 - access: free | free online
+- link: https://www.pbs.org/wgbh/commandingheights/hi/story
 
 ### Introduction
 A three-part documentary on the twentieth-century struggle between governments and markets, from Keynes and Hayek to reforms in China, India and Latin America.
@@ -120,6 +121,7 @@ A Korean-born economist challenges free-market claims, arguing for example that 
 ## Free to Choose
 - id: bp3 · type: watch · creator: Milton Friedman · year: 1980 · length: about 10 hours
 - access: free | free online
+- link: https://www.freetochoosenetwork.org/programs/free_to_choose/index_80.php
 
 ### Introduction
 A ten-part television series in which Friedman makes the case for free markets and limited government, followed by debates with critics.
@@ -186,6 +188,7 @@ This stage covers mercantilism, comparative advantage, the difference between pr
 ## England's Treasure by Forraign Trade
 - id: bp5 · type: read · creator: Thomas Mun · year: 1664 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/englandstre00muntuoft
 
 ### Introduction
 A classic of mercantilism by an East India Company merchant, arguing that a nation grows rich by selling more abroad than it buys.
@@ -214,6 +217,7 @@ A classic of mercantilism by an East India Company merchant, arguing that a nati
 ## On the Principles of Political Economy and Taxation
 - id: bp6 · type: read · creator: David Ricardo · year: 1817 · length: about 10 hours (selected chapters)
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/33310/pg33310-images.html
 
 ### Introduction
 Ricardo explains rent, wages and profits, and shows with English cloth and Portuguese wine that both countries gain from trade.
@@ -242,6 +246,7 @@ Ricardo explains rent, wages and profits, and shows with English cloth and Portu
 ## Principles of Political Economy
 - id: bp7 · type: read · creator: John Stuart Mill · year: 1848 · length: about 12 hours (selected chapters)
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/30107/pg30107-images.html
 
 ### Introduction
 Mill argued that the laws of production are fixed by nature but distribution is a matter of human choice and institutions.
@@ -314,6 +319,7 @@ This stage covers Mises on socialist calculation, Galbraith on public squalor, v
 ## Economic Calculation in the Socialist Commonwealth
 - id: bp9 · type: read · creator: Ludwig von Mises · year: 1920 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/MisesEconomicCalculationInTheSocialistCommonwealth
 
 ### Introduction
 Mises argued that without market prices for land, machines and other capital goods, socialist planners cannot calculate costs rationally.

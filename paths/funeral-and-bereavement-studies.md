@@ -64,6 +64,7 @@ Begin with a mortician's frank videos, a writer's journal of grief, a documentar
 ## Ask a Mortician
 - id: jli1 · type: watch · creator: Caitlin Doughty · year: 2011 · length: about 5 hours for selected videos
 - access: free | free on YouTube
+- link: https://www.youtube.com/@AskAMortician
 
 ### Introduction
 A mortician answers questions about bodies, funerals, cremation and death customs with honesty and humour.
@@ -120,6 +121,7 @@ A short journal written after the death of the author's wife, recording raw grie
 ## The Undertaking
 - id: jli3 · type: watch · creator: Miri Navasky and Karen O'Connor, PBS *Frontline*, with Thomas Lynch · year: 2007 · length: about 1 hour
 - access: free | free online at PBS *Frontline*
+- link: https://www.pbs.org/wgbh/frontline/documentary/undertaking/
 
 ### Introduction
 A documentary following a poet and funeral director and his family's funeral home in Michigan as they care for the dead and the grieving.
@@ -186,6 +188,7 @@ This stage covers a classic study of double burial, an anthropology of mortuary 
 ## A Contribution to the Study of the Collective Representation of Death
 - id: jli5 · type: read · creator: Robert Hertz · year: 1907 · length: about 4 hours
 - access: free-and-paid | the French original is free online
+- link: https://www.centre-etudes-francoprovencales.eu/d/961/hertz_socio_rel_folklore.pdf
 
 ### Introduction
 A French sociologist used double burial in Borneo to argue that death is a social process, in which the body, soul and mourners pass through stages together.

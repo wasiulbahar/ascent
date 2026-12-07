@@ -92,6 +92,7 @@ A biography of the refugee chemist who spent decades solving haemoglobin and bui
 ## Proteopedia
 - id: sf2 · type: read · creator: Proteopedia community, Weizmann Institute of Science · year: 2008 onwards · length: as long as you like
 - access: free | free online
+- link: https://proteopedia.org/wiki/index.php/Proteopedia:About
 
 ### Introduction
 A free wiki where every page about a molecule has a rotating 3D model you can explore in the browser.
@@ -120,6 +121,7 @@ A free wiki where every page about a molecule has a rotating 3D model you can ex
 ## Foldit
 - id: sf3 · type: course · creator: University of Washington Center for Game Science and Institute for Protein Design · year: 2008 · length: as long as you like
 - access: free | free online
+- link: https://fold.it/
 
 ### Introduction
 An online puzzle game in which players fold proteins into low-energy shapes and have helped solve real research problems.
@@ -186,6 +188,7 @@ This stage covers Laue's discovery of X-ray diffraction, the first look at haemo
 ## Concerning the detection of X-ray interferences
 - id: sf5 · type: read · creator: Max von Laue, Nobel lecture · year: 1915 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1914/laue/lecture/
 
 ### Introduction
 Laue's Nobel lecture on the 1912 experiment showing that crystals diffract X-rays, the basis of crystallography.
@@ -498,6 +501,7 @@ The near-atomic cryo-EM structure of the channel that senses heat and chilli pep
 ## Getting Started in Cryo-EM
 - id: sf15 · type: watch · creator: Grant Jensen, California Institute of Technology · year: 2017 · length: about 20 hours
 - access: free | free online
+- link: https://cryo-em-course.caltech.edu/
 
 ### Introduction
 A free video course on the microscope, sample freezing, image processing and building a model into a cryo-EM map.
@@ -526,6 +530,7 @@ A free video course on the microscope, sample freezing, image processing and bui
 ## Electron Microscopy Data Bank (EMDB)
 - id: sf16 · type: read · creator: EMBL-EBI, RCSB and PDBj · year: 2002 onwards · length: as long as you like
 - access: free | free online
+- link: https://www.ebi.ac.uk/emdb/about
 
 ### Introduction
 The public archive of three-dimensional maps from electron microscopy, run by centres in Europe, the USA and Japan.
@@ -626,6 +631,7 @@ Introduced RoseTTAFold, a deep-learning method that predicts protein structures 
 ## UCSF ChimeraX
 - id: sf19 · type: course · creator: Resource for Biocomputing, Visualization, and Informatics, University of California San Francisco · year: 2018 · length: about 5 hours
 - access: free | free for academic use
+- link: https://www.cgl.ucsf.edu/chimerax/tutorials.html
 
 ### Introduction
 Free software for viewing, analysing and making pictures of structures and cryo-EM maps, with tutorials.
@@ -754,6 +760,7 @@ Argued that many proteins work without a fixed shape, challenging the idea that 
 ## Worldwide Protein Data Bank (wwPDB)
 - id: sf23 · type: read · creator: wwPDB partners in the USA, Europe, Japan and China · year: 2003 onwards · length: as long as you like
 - access: free | free online
+- link: https://www.wwpdb.org/index
 
 ### Introduction
 The international partnership that keeps a single, free archive of all published structures of large biological molecules.
@@ -782,6 +789,7 @@ The international partnership that keeps a single, free archive of all published
 ## Reading current research
 - id: sf24 · type: read · creator: *Structure*, *Acta Crystallographica Section D* and bioRxiv · length: ongoing
 - access: free-and-paid | preprints are free
+- link: https://www.cell.com/structure/home
 
 ### Introduction
 Choose a question from this path and read a recent paper, noting the method, the resolution and how the structure explains function.

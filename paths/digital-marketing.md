@@ -442,6 +442,7 @@ This stage covers measurement: free analytics training, a guide to choosing the 
 ## Google Analytics courses
 - id: dh13 · type: course · creator: Google Skillshop · length: about 8 hours
 - access: free | free online
+- link: https://support.google.com/analytics/answer/15440208
 
 ### Introduction
 Free courses on setting up web analytics, reading reports on users and conversions, and tracking campaigns.

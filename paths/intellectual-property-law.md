@@ -64,6 +64,7 @@ Begin with a free film series about borrowing in creativity, a free comic about 
 ## Everything Is a Remix
 - id: ia1 · type: watch · creator: Kirby Ferguson · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://everythingisaremix.info/
 
 ### Introduction
 A short film series arguing that all creativity, from songs to smartphones, copies, transforms and combines earlier work.
@@ -148,6 +149,7 @@ A history of copying and piracy from early printed books to software, showing th
 ## DL-101 General Course on Intellectual Property
 - id: ia4 · type: course · creator: WIPO Academy · length: about 50 hours
 - access: free | free online
+- link: https://www.wipo.int/web/wipo-academy/programs/ip-elearning
 
 ### Introduction
 The World Intellectual Property Organization's free introductory course on copyright, patents, trademarks, designs and related rights.
@@ -186,6 +188,7 @@ This stage covers the first global copyright treaty, a phone book that was not o
 ## The Berne Convention
 - id: ia5 · type: read · creator: World Intellectual Property Organization · year: 1886 · length: about 3 hours
 - access: free | free online
+- link: https://www.wipo.int/wipolex/en/treaties/textdetails/12214
 
 ### Introduction
 The founding copyright treaty: works are protected automatically, without registration, and foreign authors get the same rights as local ones.
@@ -526,6 +529,7 @@ A case about a moped engine design that set out three elements of breach of conf
 ## The Paris Convention for the Protection of Industrial Property
 - id: ia16 · type: read · creator: World Intellectual Property Organization · year: 1883 · length: about 3 hours
 - access: free | free online
+- link: https://www.wipo.int/wipolex/en/treaties/textdetails/12633
 
 ### Introduction
 The first major treaty on patents, trademarks and designs, which lets an applicant claim priority in other countries for a period after first filing.

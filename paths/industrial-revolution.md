@@ -370,6 +370,7 @@ The first intercity railway with steam locomotives and timetabled passenger trai
 ## Rain, Steam and Speed
 - id: iv11 · type: watch · creator: J. M. W. Turner, with National Gallery notes · year: 1844 · length: about 1 hour
 - access: free | free online
+- link: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway
 
 ### Introduction
 Turner's painting of a train crossing a bridge in a storm captures the thrill and blur of the railway age.
@@ -442,6 +443,7 @@ This stage covers Engels in Manchester, the making of a working class, a report 
 ## The Condition of the Working Class in England
 - id: iv13 · type: read · creator: Friedrich Engels · year: 1845 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/17306/pg17306-images.html
 
 ### Introduction
 A young Engels describes the slums, disease and long hours he saw in Manchester and other industrial towns.
@@ -498,6 +500,7 @@ A landmark history from below that rescues weavers, Luddites and radicals from w
 ## The Sadler Report
 - id: iv15 · type: read · creator: UK Parliament Select Committee on Factory Children's Labour · year: 1832 · length: about 2 hours
 - access: free | free online
+- link: https://victorianweb.org/history/workers1.html
 
 ### Introduction
 Testimony from children and parents about long hours, beatings and injuries in textile mills, which led to the Factory Act of 1833.
@@ -526,6 +529,7 @@ Testimony from children and parents about long hours, beatings and injuries in t
 ## Peterloo
 - id: iv16 · type: watch · creator: Mike Leigh · year: 2018 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/gb/movie/peterloo/umc.cmc.4gi5conuy4awo72rwmzabxq6c
 
 ### Introduction
 A film about the 1819 massacre in Manchester, when cavalry charged a peaceful crowd calling for reform.
@@ -626,6 +630,7 @@ A global history showing how cotton linked slavery in the Americas, mills in Eur
 ## North and South
 - id: iv19 · type: read · creator: Elizabeth Gaskell · year: 1855 · length: about 15 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/4276/pg4276-images.html
 
 ### Introduction
 A novel in which a woman from the rural south meets a mill owner in a northern industrial town during a strike.
@@ -654,6 +659,7 @@ A novel in which a woman from the rural south meets a mill owner in a northern i
 ## The Gospel of Wealth
 - id: iv20 · type: read · creator: Andrew Carnegie · year: 1889 · length: about 1 hour
 - access: free | free online
+- link: https://carnegie.org/publication/the-gospel-of-wealth/
 
 ### Introduction
 The steel magnate argues that the rich should give their fortunes away during their lives for the public good.

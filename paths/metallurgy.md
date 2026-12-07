@@ -120,6 +120,7 @@ A plain-language guide from ASM International covering crystals, alloys, heat tr
 ## Secrets of the Viking Sword
 - id: mv3 · type: watch · creator: NOVA (PBS) · year: 2012 · length: about 1 hour
 - access: free-and-paid | free on some services
+- link: https://www.pbs.org/wgbh/nova/video/secrets-of-the-viking-sword
 
 ### Introduction
 A documentary about Ulfberht swords, whose unusually pure steel puzzled historians, and a modern smith's attempt to remake one.
@@ -570,6 +571,7 @@ This stage covers the founding paper on cracks, the steel and rivets of the Tita
 ## The phenomena of rupture and flow in solids
 - id: mv17 · type: read · creator: A. A. Griffith · year: 1921 · length: about 3 hours
 - access: free | free online (Royal Society archive)
+- link: https://doi.org/10.1098/rsta.1921.0006
 
 ### Introduction
 Griffith showed that tiny cracks make solids far weaker than theory predicts, founding the science of fracture mechanics.

@@ -120,6 +120,7 @@ A free, complete undergraduate textbook covering measurement, statistics, titrat
 ## PhET Beer's Law Lab
 - id: ay3 · type: course · creator: University of Colorado Boulder · length: about 1 hour
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/beers-law-lab
 
 ### Introduction
 A simulation showing how the colour of a solution absorbs light in proportion to its concentration.
@@ -148,6 +149,7 @@ A simulation showing how the colour of a solution absorbs light in proportion to
 ## The Marsh test for arsenic
 - id: ay4 · type: read · creator: Free histories and explainers · year: 1836 · length: about 2 hours
 - access: free | free online
+- link: https://www.nlm.nih.gov/visibleproofs/galleries/technologies/marsh.html
 
 ### Introduction
 A sensitive test that turned arsenic into a gas and deposited it as a shiny film, helping convict poisoners.
@@ -314,6 +316,7 @@ This stage covers the invention of chromatography, partition chromatography, mod
 ## Tsvet and the birth of chromatography
 - id: ay9 · type: read · creator: Free histories and explainers · year: 1906 · length: about 2 hours
 - access: free | free online
+- link: https://www.lindahall.org/about/news/scientist-of-the-day/mikhail-tsvet/
 
 ### Introduction
 A Russian botanist separated plant pigments into coloured bands in a column of chalk, naming the method chromatography.
@@ -442,6 +445,7 @@ This stage covers flames that reveal elements, atomic absorption, ionising large
 ## Flame spectroscopy
 - id: ay13 · type: read · creator: Robert Bunsen and Gustav Kirchhoff, with free histories · year: 1860 · length: about 2 hours
 - access: free | free online
+- link: https://chemteam.info/Chem-History/Kirchhoff-Bunsen-1860.html
 
 ### Introduction
 Each element colours a flame with its own lines, a method that discovered caesium and rubidium.

@@ -64,6 +64,7 @@ Begin with a documentary on Britain's web of tax havens, a funny and serious his
 ## The Spider's Web: Britain's Second Empire
 - id: tc1 · type: watch · creator: Michael Oswald · year: 2017 · length: about 1.3 hours
 - access: free | free online
+- link: https://spiderswebfilm.com/
 
 ### Introduction
 A documentary on how the City of London and former British territories became a web of tax havens after the end of empire.
@@ -314,6 +315,7 @@ This stage covers what counts as income, the constitutional fight over income ta
 ## *Pollock v Farmers' Loan and Trust Co*
 - id: tc9 · type: read · creator: US Supreme Court, with free case summaries · year: 1895 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/157/429
 
 ### Introduction
 The Court struck down a federal tax on income from property as an unapportioned direct tax, a ruling later overturned by the Sixteenth Amendment.
@@ -342,6 +344,7 @@ The Court struck down a federal tax on income from property as an unapportioned 
 ## *Eisner v Macomber*
 - id: tc10 · type: read · creator: US Supreme Court, with free case summaries · year: 1920 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/USREPORTS-252/USREPORTS-252-189
 
 ### Introduction
 A stock dividend was held not to be taxable income, because the shareholder gained nothing separate from her capital.

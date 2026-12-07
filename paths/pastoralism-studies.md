@@ -64,6 +64,7 @@ Begin with a film about a herding family in the Gobi, FAO's free knowledge hub, 
 ## The Story of the Weeping Camel
 - id: xl1 · type: watch · creator: Byambasuren Davaa and Luigi Falorni · year: 2003 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/lu/movie/the-story-of-the-weeping-camel/umc.cmc.1dchy2sul1918nwfvbsd5z79q
 
 ### Introduction
 A herding family in Mongolia's Gobi desert calls a musician to help when a mother camel rejects her newborn calf.
@@ -270,6 +271,7 @@ A history showing how steppe empires such as the Xiongnu rose and fell with Chin
 ## The Secret History of the Mongols
 - id: xl8 · type: read · creator: Anonymous Mongol author, translated by Igor de Rachewiltz · year: c. 1240 · length: about 10 hours
 - access: free | a free translation is available online
+- link: https://cedar.wwu.edu/cedarbooks/4
 
 ### Introduction
 The Mongols' own chronicle of the life of Chinggis Khan, full of horses, herds, feuds and alliances on the steppe.

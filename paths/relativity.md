@@ -148,6 +148,7 @@ An informal book that explains special and general relativity with drawings inst
 ## Velocity Raptor
 - id: rl4 · type: course · creator: Testtube Games · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://www.sciencegamecenter.org/games/velocity-raptor
 
 ### Introduction
 A puzzle game where the speed of light is slow, so you see length contraction and the Doppler effect as you move.
@@ -186,6 +187,7 @@ This stage covers the experiment that found no ether, the paper behind E = mc²,
 ## The Michelson–Morley experiment
 - id: rl5 · type: read · creator: Free histories and explainers · year: 1887 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/70888/pg70888-images.html
 
 ### Introduction
 A precise light experiment found no change in light's speed with Earth's motion, undermining the idea of an ether.
@@ -214,6 +216,7 @@ A precise light experiment found no change in light's speed with Earth's motion,
 ## Does the Inertia of a Body Depend upon Its Energy Content?
 - id: rl6 · type: read · creator: Albert Einstein · year: 1905 · length: about 2 hours
 - access: free | free online
+- link: https://www.fourmilab.ch/etexts/einstein/E_mc2/www/
 
 ### Introduction
 A three-page paper showing that energy has mass, the origin of E = mc².
@@ -314,6 +317,7 @@ This stage covers Minkowski's union of space and time, a modern theoretical mini
 ## Space and Time
 - id: rl9 · type: read · creator: Hermann Minkowski · year: 1908 · length: about 2 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Translation:Space_and_Time
 
 ### Introduction
 A lecture declaring that space and time on their own fade away and only their union, spacetime, survives.
@@ -398,6 +402,7 @@ A travelling twin returns younger than the twin who stayed home, because only th
 ## Time Dilation: An Experiment with Mu-Mesons
 - id: rl12 · type: watch · creator: David Frisch and James Smith, PSSC · year: 1962 · length: about 40 minutes
 - access: free | free online
+- link: https://archive.org/details/TimeDilation
 
 ### Introduction
 A classic teaching film counting muons on a mountain and at sea level to show their clocks run slow.
@@ -442,6 +447,7 @@ This stage covers the completion of the theory, the eclipse that made Einstein f
 ## The field equations of gravitation
 - id: rl13 · type: read · creator: Albert Einstein, with free histories · year: 1915 · length: about 3 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Translation:The_Field_Equations_of_Gravitation
 
 ### Introduction
 Einstein's final equations relate the curvature of spacetime to the matter and energy in it, and explain Mercury's orbit.
@@ -470,6 +476,7 @@ Einstein's final equations relate the curvature of spacetime to the matter and e
 ## The 1919 eclipse expeditions
 - id: rl14 · type: read · creator: Free histories and the Royal Society · year: 1919 · length: about 2 hours
 - access: free | free online
+- link: https://royalsociety.org/blog/2024/08/observing-relativity
 
 ### Introduction
 Expeditions to Brazil and the island of Príncipe measured starlight bent by the Sun, making Einstein world-famous.
@@ -698,6 +705,7 @@ The final stage covers the first black hole solution, a great popular account of
 ## The Schwarzschild solution
 - id: rl21 · type: read · creator: Karl Schwarzschild, with free histories · year: 1916 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/physics/9905030
 
 ### Introduction
 The first exact solution of Einstein's equations, describing spacetime around a round mass and later understood as a black hole.

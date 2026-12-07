@@ -92,6 +92,7 @@ Drawing on thousands of projects, the authors argue to 鈥渢hink slow, act fast鈥
 ## Google Project Management Certificate
 - id: pm2 路 type: course 路 creator: Google on Coursera 路 year: 2021 路 length: about 40 hours
 - access: free | free to audit
+- link: https://www.coursera.org/professional-certificates/google-project-management
 
 ### Introduction
 A course on initiating, planning and executing projects, agile methods and a capstone, designed for beginners.
@@ -698,6 +699,7 @@ The final stage covers tools, certifications, practical wisdom, and learning fro
 ## Project management tools
 - id: pm21 路 type: course 路 creator: OpenProject and other free tools 路 length: about 5 hours
 - access: free | free online
+- link: https://www.openproject.org/
 
 ### Introduction
 Use a free tool to build a schedule, a Kanban board and a task list for a real project; tools support, but never replace, good planning.

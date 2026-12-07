@@ -120,6 +120,7 @@ A journalist's account of a sudden illness that looked like madness and turned o
 ## My Stroke of Insight
 - id: no3 · type: watch · creator: Jill Bolte Taylor, TED · year: 2008 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/jill_bolte_taylor_my_stroke_of_insight
 
 ### Introduction
 A brain scientist describes what she noticed as a stroke shut down parts of her own brain.
@@ -148,6 +149,7 @@ A brain scientist describes what she noticed as a stroke shut down parts of her 
 ## Neurology Podcast
 - id: no4 · type: listen · creator: American Academy of Neurology · year: 2007 · length: about 5 hours
 - access: free | free online
+- link: https://www.aan.com/education-and-research/online-learning-programs/neurology-podcast/
 
 ### Introduction
 A weekly podcast of interviews with authors of new research published in the journal *Neurology*.
@@ -186,6 +188,7 @@ This stage covers the first account of Parkinson's disease, Charcot's teaching h
 ## An Essay on the Shaking Palsy
 - id: no5 · type: read · creator: James Parkinson · year: 1817 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/23777/pg23777-images.html
 
 ### Introduction
 A London doctor described six people with tremor, stooped posture and shuffling steps, the illness now named after him.
@@ -214,6 +217,7 @@ A London doctor described six people with tremor, stooped posture and shuffling 
 ## Charcot and the Salpêtrière
 - id: no6 · type: read · creator: Free histories and explainers · year: 1882 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10756797
 
 ### Introduction
 Jean-Martin Charcot turned a Paris hospital into the birthplace of neurology, describing multiple sclerosis and motor neurone disease.
@@ -242,6 +246,7 @@ Jean-Martin Charcot turned a Paris hospital into the birthplace of neurology, de
 ## Broca and the patient called Tan
 - id: no7 · type: read · creator: Paul Broca, with free histories · year: 1861 · length: about 2 hours
 - access: free | free online
+- link: https://www.scientificamerican.com/blog/literally-psyched/the-man-who-couldnt-speakand-how-he-revolutionized-psychology/
 
 ### Introduction
 After his patient died, Broca found damage in the left frontal lobe, the first strong evidence that speech has a home in the brain.
@@ -314,6 +319,7 @@ This stage covers a free video guide to the neurological examination, a case-bas
 ## NeuroLogic Exam
 - id: no9 · type: watch · creator: Paul Larsen, University of Utah · length: about 4 hours
 - access: free | free online
+- link: https://neurologicexam.med.utah.edu/adult/
 
 ### Introduction
 Short videos of each part of the neurological examination, with normal findings beside abnormal ones.
@@ -398,6 +404,7 @@ A simple score of eye opening, speech and movement that lets anyone describe a p
 ## Hans Berger and the first human EEG
 - id: no12 · type: read · creator: Free histories and explainers · year: 1929 · length: about 2 hours
 - access: free | free online
+- link: https://www.sciencenews.org/article/hans-berger-telepathy-neuroscience-brain-eeg
 
 ### Introduction
 A German psychiatrist recorded electrical brain waves through the scalp, creating a test still used for epilepsy and coma.

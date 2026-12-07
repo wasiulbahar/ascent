@@ -64,6 +64,7 @@ Begin with a famous series of lectures, an actor's lessons in listening, a free 
 ## The Royal Institution Christmas Lectures
 - id: lz1 · type: watch · creator: The Royal Institution · year: 1825 · length: about 5 hours
 - access: free | free to watch online
+- link: https://www.rigb.org/christmas-lectures
 
 ### Introduction
 Lectures for young people given every winter since Faraday's time, with experiments and demonstrations, now broadcast and online.
@@ -148,6 +149,7 @@ A free open book tracing how modern science communication developed in 39 countr
 ## The Infinite Monkey Cage
 - id: lz4 · type: listen · creator: BBC Radio 4 (Brian Cox and Robin Ince) · year: 2009 · length: about 5 hours
 - access: free | free to listen online
+- link: https://www.bbc.co.uk/programmes/b00snr0w
 
 ### Introduction
 A comedy science podcast in which a physicist and a comedian discuss big questions with scientists and comedians.

@@ -186,6 +186,7 @@ This stage covers the first link between work and cancer, the two-hit hypothesis
 ## Percivall Pott and the chimney sweeps
 - id: on5 · type: read · creator: Free histories and explainers · year: 1775 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11525842
 
 ### Introduction
 A London surgeon noticed scrotal cancer in men who had swept chimneys as boys, linking soot to cancer.
@@ -570,6 +571,7 @@ This stage covers an early bacterial treatment, the first checkpoint drug trial,
 ## William Coley's toxins
 - id: on17 · type: read · creator: Free histories and explainers · year: 1891 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1888599/
 
 ### Introduction
 A New York surgeon injected bacteria into tumours after noticing that some cancers shrank when patients caught infections.

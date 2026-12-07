@@ -92,6 +92,7 @@ Graeber argues that market reforms have created more paperwork rather than less,
 ## The Government Inspector
 - id: quo2 · type: read · creator: Nikolai Gogol · year: 1836 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/3735/pg3735-images.html
 
 ### Introduction
 A comedy in which the corrupt officials of a Russian town mistake a penniless young clerk for a government inspector and rush to bribe him.
@@ -120,6 +121,7 @@ A comedy in which the corrupt officials of a Russian town mistake a penniless yo
 ## Brazil
 - id: quo3 · type: watch · creator: Terry Gilliam · year: 1985 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/211-brazil
 
 ### Introduction
 A darkly comic film in which a fly falling into a typewriter causes the wrong man to be arrested, and a clerk is drawn into the machinery of the state.

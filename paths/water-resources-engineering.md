@@ -148,6 +148,7 @@ The United Nations' review of progress towards safe water and sanitation for eve
 ## Build and use a rain gauge
 - id: we4 · type: course · creator: The GLOBE Program precipitation protocol · length: about 3 hours
 - access: free | free online
+- link: https://www.globe.gov/web/atmosphere/protocols/precipitation
 
 ### Introduction
 Build a simple rain gauge, record rainfall every day for a few weeks, and compare your numbers with a nearby weather station.
@@ -214,6 +215,7 @@ The classic textbook on flow in rivers, canals and spillways: uniform flow, Mann
 ## NPTEL hydraulics lectures
 - id: we6 · type: course · creator: NPTEL (Indian Institutes of Technology) · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/105103096
 
 ### Introduction
 Free recorded university lectures covering pipe flow, friction losses, pumps, open-channel flow and hydraulic structures.
@@ -242,6 +244,7 @@ Free recorded university lectures covering pipe flow, friction losses, pumps, op
 ## EPANET
 - id: we7 · type: course · creator: US Environmental Protection Agency (Lewis Rossman) · year: 1993 · length: about 10 hours
 - access: free | free online
+- link: https://www.epa.gov/water-research/epanet
 
 ### Introduction
 Free software used around the world to model pressure, flow and water quality in drinking-water pipe networks.
@@ -370,6 +373,7 @@ A short, widely copied method for estimating runoff from small catchments using 
 ## HEC-HMS
 - id: we11 · type: course · creator: US Army Corps of Engineers Hydrologic Engineering Center · length: about 10 hours
 - access: free | free online
+- link: https://www.hec.usace.army.mil/software/hec-hms/
 
 ### Introduction
 Free software and tutorials for modelling how rain on a catchment becomes flow in its rivers, used by engineers in many countries.

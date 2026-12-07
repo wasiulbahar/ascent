@@ -92,6 +92,7 @@ The true story of the Gucci family's feuds, the loss of the firm to outside inve
 ## Succession
 - id: zz2 · type: watch · creator: Jesse Armstrong, HBO · year: 2018 · length: about 40 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/show/succession/umc.cmc.3trf3c8kzd8m4w72c9q8dwjqe
 
 ### Introduction
 A drama about an ageing media owner and his children fighting over who will take control of the family company.

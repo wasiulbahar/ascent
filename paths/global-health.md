@@ -92,6 +92,7 @@ A historian traces how plague, smallpox, cholera, malaria, tuberculosis and HIV 
 ## Global Health with Greg Martin
 - id: ga2 · type: watch · creator: Greg Martin · length: about 10 hours
 - access: free | free online
+- link: https://www.youtube.com/@gregmartin
 
 ### Introduction
 A doctor and public health specialist's video channel explaining global health topics, from disease burden to health financing.
@@ -120,6 +121,7 @@ A doctor and public health specialist's video channel explaining global health t
 ## Global Health: An Interdisciplinary Overview
 - id: ga3 · type: course · creator: University of Geneva (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/global-health-overview
 
 ### Introduction
 A free course drawing on medicine, economics, law and politics to introduce the main problems and players in global health.
@@ -186,6 +188,7 @@ This stage covers an early international health campaign, the WHO's founding vis
 ## The Rockefeller Foundation's hookworm campaigns
 - id: ga5 · type: read · creator: Free histories and the Rockefeller Archive Center · year: 1913 · length: about 2 hours
 - access: free | free online
+- link: https://resource.rockarch.org/story/public-health-how-the-fight-against-hookworm-helped-build-a-system/
 
 ### Introduction
 An American foundation ran campaigns against hookworm across the world, shaping international health and raising questions about who sets priorities.

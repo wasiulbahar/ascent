@@ -92,6 +92,7 @@ A short illustrated book arguing that a brand is a person's gut feeling about a 
 ## POM Wonderful Presents: The Greatest Movie Ever Sold
 - id: jr2 · type: watch · creator: Morgan Spurlock · year: 2011 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/the-greatest-movie-ever-sold/umc.cmc.266srwg4wep9ask967e3y9xn9
 
 ### Introduction
 A documentary about product placement and brand deals, paid for entirely by the brands that appear in it.
@@ -526,6 +527,7 @@ A free guide explaining what trade marks are, how to register them at home and a
 ## Brand Management: Aligning Business, Brand and Behaviour
 - id: jr16 · type: course · creator: London Business School on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/brand
 
 ### Introduction
 A free online course arguing that brands are built by what a company does, not only by advertising, and that staff behaviour must fit the brand.

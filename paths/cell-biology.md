@@ -148,6 +148,7 @@ Lessons and exercises on cell structure, membranes, transport, energy and the ce
 ## Crash Course Biology: cells
 - id: cb4 · type: watch · creator: Crash Course · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://thecrashcourse.com/courses/eukaryopolis-the-city-of-animal-cells-crash-course-biology-4/
 
 ### Introduction
 Fast episodes on animal and plant cells, membranes, ATP and respiration, and photosynthesis.
@@ -398,6 +399,7 @@ Mitochondria pump protons across a membrane; their flow back through ATP synthas
 ## The cytoskeleton and motor proteins
 - id: cb12 · type: watch · creator: Ron Vale, iBiology · length: about 3 hours
 - access: free | free online
+- link: https://www.ibiology.org/sessions/session-6-cytoskeletal-motor-proteins/
 
 ### Introduction
 Actin filaments and microtubules give cells shape; kinesin and dynein motors carry cargo along microtubules step by step.

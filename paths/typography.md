@@ -139,6 +139,7 @@ A documentary about the Hamilton Wood Type Museum in Wisconsin, where old wooden
 ## Introduction to Typography
 - id: te4 · type: course · creator: Anther Kiley (California Institute of the Arts) · length: about 12 hours
 - access: free | free to audit on Coursera
+- link: https://www.coursera.org/learn/typography
 
 ### Introduction
 A clear video course on letterforms, the vocabulary of type, choosing and pairing typefaces, and setting text, with small design exercises.
@@ -327,6 +328,7 @@ Look closely at digitised pages of the first major book printed in Europe with m
 ## Printing Types: Their History, Forms, and Use
 - id: te10 · type: read · creator: Daniel Berkeley Updike · year: 1922 · length: about 15 hours for selected chapters
 - access: free | free on the Internet Archive (public domain)
+- link: https://archive.org/details/printingtypesthe01updi
 
 ### Introduction
 A great American printer's two-volume history of type in Europe and America, country by country, with hundreds of specimens. Still a rich source for how printers thought about type.
@@ -352,6 +354,7 @@ A great American printer's two-volume history of type in Europe and America, cou
 ## The Crystal Goblet, or Printing Should Be Invisible
 - id: te11 · type: read · creator: Beatrice Warde · year: 1930 · length: about 30 minutes
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/63730/pg63730-images.html
 
 ### Introduction
 A famous talk comparing good typography to a clear crystal wine glass: it should show off the content, not itself. A good starting point for arguing about whether type should be seen.

@@ -64,6 +64,7 @@ Begin with a talk on acting out of character, a book about introverts, a free pu
 ## Who are you, really? The puzzle of personality
 - id: br1 · type: watch · creator: Brian R. Little (TED) · year: 2016 · length: about 15 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/brian_little_who_are_you_really_the_puzzle_of_personality
 
 ### Introduction
 Little explains that people can act out of character for things they care about, and need “restorative niches” to recover afterwards.
@@ -186,6 +187,7 @@ This stage reads Freud on the unconscious, Jung on psychological types, Horney o
 ## Introductory Lectures on Psycho-Analysis
 - id: br5 · type: read · creator: Sigmund Freud · year: 1917 · length: about 15 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/75810/pg75810-images.html
 
 ### Introduction
 Lectures given in Vienna on slips of the tongue, dreams and neuroses, arguing that unconscious wishes shape everyday behaviour.
@@ -214,6 +216,7 @@ Lectures given in Vienna on slips of the tongue, dreams and neuroses, arguing th
 ## Psychological Types
 - id: br6 · type: read · creator: Carl G. Jung · year: 1921 · length: about 20 hours
 - access: free | free online
+- link: https://archive.org/details/psychological_types
 
 ### Introduction
 Jung describes introversion and extraversion and four functions, thinking, feeling, sensation and intuition, ideas later used by the Myers-Briggs test.

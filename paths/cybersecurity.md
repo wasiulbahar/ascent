@@ -172,6 +172,7 @@ This stage builds the basics: a free Harvard course for everyone, the history of
 ## CS50's Introduction to Cybersecurity
 - id: cy5 · type: course · creator: David J. Malan (Harvard University) · year: 2023 · length: about 20 hours
 - access: free | free online
+- link: https://cs50.harvard.edu/cybersecurity/2023/
 
 ### Introduction
 A free course for everyone on securing accounts, data, systems and software, and on privacy, with no programming needed.
@@ -225,6 +226,7 @@ A history of codes and code-breaking from Mary, Queen of Scots, and the Enigma m
 ## Security+ training course videos
 - id: cy7 · type: watch · creator: Professor Messer · year: updated regularly · length: about 25 hours
 - access: free | free online
+- link: https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/
 
 ### Introduction
 Free videos covering the topics of a widely used entry-level security certification: threats, architecture, operations, incident response and governance.

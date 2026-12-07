@@ -148,6 +148,7 @@ A charity that writes lung health information with patients and specialists, tra
 ## Pulm PEEPs
 - id: kve4 · type: listen · creator: David Furfaro, Kristina Montemayor and colleagues · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/pulmpeeps/id1592223193
 
 ### Introduction
 A podcast for learners in lung and intensive care medicine, with cases and talks on physiology.
@@ -214,6 +215,7 @@ A Viennese doctor showed that tapping the chest and listening to the sound could
 ## On the capacity of the lungs, and on the respiratory functions
 - id: kve6 · type: read · creator: John Hutchinson · year: 1846 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2116876
 
 ### Introduction
 A London surgeon built the spirometer and measured how much air thousands of people could breathe out.
@@ -242,6 +244,7 @@ A London surgeon built the spirometer and measured how much air thousands of peo
 ## The etiology of tuberculosis
 - id: kve7 · type: read · creator: Robert Koch · year: 1882 · length: about 2 hours
 - access: free | free online
+- link: https://germanhistory-intersections.org/en/knowledge-and-education/ghis:document-25
 
 ### Introduction
 Koch's lecture showing that a bacterium causes tuberculosis, then the leading cause of death in Europe.

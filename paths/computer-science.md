@@ -120,6 +120,7 @@ When should you stop looking for a flat and take one? How should you sort your b
 ## Crash Course Computer Science
 - id: cs3 · type: watch · creator: Carrie Anne Philbin and Crash Course · year: 2017 · length: short episodes, about 12 minutes each
 - access: free | free on YouTube
+- link: https://thecrashcourse.com/topic/computerscience/
 
 ### Introduction
 A brisk video history and explanation of computing, from early calculating machines through transistors, processors, memory, operating systems, the internet and AI. Watch the matching episode whenever a topic in Stages 2 and 3 is new to you.
@@ -183,6 +184,7 @@ Computer science is learned by building things. This stage gives you the world's
 ## CS50: Introduction to Computer Science
 - id: cs5 · type: course · creator: David J. Malan, Harvard University · length: about 80 to 100 hours, with problem sets
 - access: free | free online; an optional certificate is paid
+- link: https://cs50.harvard.edu/x/
 
 ### Introduction
 Harvard's famous introduction, free to everyone: from Scratch to C, then Python, SQL and web programming, with demanding problem sets. Do the problem sets; that is where the learning happens.
@@ -239,6 +241,7 @@ A practical, friendly book that teaches Python by writing small programs that do
 ## Introduction to Computer Science and Programming in Python (MIT 6.0001)
 - id: cs7 · type: course · creator: MIT OpenCourseWare · year: 2016 · length: about 35 hours, with problem sets
 - access: free | free on MIT OpenCourseWare
+- link: https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/
 
 ### Introduction
 MIT's first course for students with little or no programming experience: computation, branching and iteration, functions, recursion, objects and algorithmic complexity, all in Python.
@@ -354,6 +357,7 @@ A legendary MIT textbook that teaches programming as a way of thinking: building
 ## The Elements of Computing Systems (Nand2Tetris)
 - id: cs11 · type: course · creator: Noam Nisan and Shimon Schocken · year: 2005 (2nd edition 2021) · length: about 60 hours
 - access: free-and-paid | the course and tools are free online; the book is paid
+- link: https://www.nand2tetris.org/
 
 ### Introduction
 Build a whole computer yourself, in software simulation: from a single NAND logic gate to a processor, an assembler, a compiler and an operating system, and finally a game like Tetris running on it. Nothing teaches how computers work as well.
@@ -593,6 +597,7 @@ How the internet works, from the applications you use (the web, email, video) do
 ## Database Systems (CMU 15-445)
 - id: cs19 · type: course · creator: Andy Pavlo, Carnegie Mellon University · length: about 30 hours of lectures
 - access: free | the lectures are free on YouTube
+- link: https://15445.courses.cs.cmu.edu/fall2025/
 
 ### Introduction
 How databases store, index and query data, and keep it consistent when many people use it at once: the relational model, SQL, storage, indexes, query processing and transactions.

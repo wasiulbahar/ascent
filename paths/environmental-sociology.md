@@ -148,6 +148,7 @@ The authors study a shantytown beside a petrochemical complex in Buenos Aires, w
 ## Plastic China
 - id: je4 · type: watch · creator: Wang Jiuliang · year: 2016 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/plastic-china/umc.cmc.59ol163wl1idde00ca8r2oy6g
 
 ### Introduction
 A documentary about a family living and working in a small Chinese workshop that recycles imported plastic waste; China later banned most such imports.
@@ -398,6 +399,7 @@ Fortun studies activists, lawyers and survivors after the 1984 gas leak at a Uni
 ## Principles of Environmental Justice
 - id: je12 · type: read · creator: First National People of Color Environmental Leadership Summit · year: 1991 · length: about 30 minutes
 - access: free | free online
+- link: https://ejnet.org/files/ej/principles.pdf
 
 ### Introduction
 Seventeen principles adopted by activists in Washington, DC, linking the environment to self-determination, fair treatment and the rights of workers and Indigenous peoples.

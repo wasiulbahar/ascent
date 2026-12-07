@@ -92,6 +92,7 @@ A report arguing that spatial thinking, using space, maps and representations to
 ## The Joy of Stats
 - id: qna2 · type: watch · creator: Hans Rosling, BBC · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://www.gapminder.org/videos/the-joy-of-stats/
 
 ### Introduction
 Hans Rosling's lively documentary on why statistics matter, including maps of crime in a city and animated world data.
@@ -120,6 +121,7 @@ Hans Rosling's lively documentary on why statistics matter, including maps of cr
 ## Spatial Data Science and Applications
 - id: qna3 · type: course · creator: Joon Heo, Yonsei University on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/spatial-data-science
 
 ### Introduction
 A free course from Yonsei University in Seoul that introduces spatial data, GIS, databases and spatial analysis for big data.

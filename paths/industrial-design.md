@@ -89,6 +89,7 @@ A visual encyclopedia of industrial designers and companies, from Thonet chairs 
 ## Rams
 - id: kk2 · type: watch · creator: Gary Hustwit · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.hustwit.com/rams
 
 ### Introduction
 A documentary about Dieter Rams, chief designer at Braun for decades, whose calm, useful products and motto ‘less, but better’ have influenced designers worldwide, including those of many modern phones.
@@ -142,6 +143,7 @@ MoMA's online collection includes thousands of designed objects, from chairs and
 ## Definition of industrial design
 - id: kk4 · type: read · creator: World Design Organization · year: 2015 · length: about 30 minutes
 - access: free | free online
+- link: https://wdo.org/about/definition/
 
 ### Introduction
 The world body for industrial design describes the field as a strategic problem-solving process that leads to better products, systems, services and experiences. Read it and compare it with what you saw in MoMA's collection.
@@ -318,6 +320,7 @@ A visual guide to how things are made: injection moulding, blow moulding, die ca
 ## Toy Product Design (2.00b)
 - id: kk10 · type: course · creator: David Wallace and Barry Kudrowitz (MIT OpenCourseWare) · year: 2008 · length: about 20 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-00b-toy-product-design-spring-2008/
 
 ### Introduction
 A free MIT course in which first-year students design and build toys in teams, from brainstorming and sketching to prototypes and a final show. A friendly way to practise the whole design process.
@@ -437,6 +440,7 @@ A historian argues that design is shaped by society and business, not just by de
 ## Powers of Ten
 - id: kk14 · type: watch · creator: Charles and Ray Eames · year: 1977 · length: about 10 minutes
 - access: free | free online from the Eames Office
+- link: https://www.youtube.com/watch?v=0fKBhvDjuy0
 
 ### Introduction
 A short film by the designers of famous plywood and fibreglass chairs. Starting with a picnic in Chicago, the camera moves out by a power of ten every ten seconds to the edge of the universe, then back into an atom.
@@ -697,6 +701,7 @@ Short key texts on industrial design from the 1850s to 2000, by designers, criti
 ## Charles and Ray Eames: The Architect and the Painter
 - id: kk23 · type: watch · creator: Jason Cohn and Bill Jersey · year: 2011 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/video/american-masters-charles-ray-eames-the-architect-and-the-painter/
 
 ### Introduction
 A documentary on the husband-and-wife team behind famous chairs, films and exhibitions, showing their office's working methods and asking how credit was shared between them.
@@ -722,6 +727,7 @@ A documentary on the husband-and-wife team behind famous chairs, films and exhib
 ## Reading current research
 - id: kk24 · type: read · creator: *Design Studies*, *Design Issues*, Core77 and design conference papers · length: ongoing
 - access: free-and-paid | Core77 and many conference papers are free; journals may need a library
+- link: https://www.sciencedirect.com/journal/design-studies
 
 ### Introduction
 Choose a question from this path and find three recent pieces: a research article on product design, a designer's case study on Core77, and a paper from a design research conference. Summarise each and note what evidence it uses.

@@ -148,6 +148,7 @@ A writer who once campaigned against a nuclear plant tours mines, reactors and w
 ## Introduction to Nuclear Engineering and Ionizing Radiation (22.01)
 - id: ro4 · type: course · creator: Michael Short, MIT OpenCourseWare · year: 2016 · length: about 60 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/
 
 ### Introduction
 A free MIT course on nuclear structure, radioactive decay, radiation and how it interacts with matter, with full video lectures.

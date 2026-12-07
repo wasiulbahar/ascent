@@ -92,6 +92,7 @@ Four decades of measuring every finch on one small island, showing selection, hy
 ## The Origin of Species: Lizards in an Evolutionary Tree
 - id: kuu2 · type: watch · creator: HHMI BioInteractive, with Jonathan Losos · length: about 20 minutes
 - access: free | free online
+- link: https://www.hhmi.org/biointeractive/origin-species-lizards-evolutionary-tree
 
 ### Introduction
 A short film on Caribbean anole lizards that evolved the same body types again and again on different islands.
@@ -120,6 +121,7 @@ A short film on Caribbean anole lizards that evolved the same body types again a
 ## Speciation and reproductive isolation
 - id: kuu3 · type: course · creator: Khan Academy · length: about 3 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/ap-biology/natural-selection/speciation/v/reproductive-isolation
 
 ### Introduction
 Free lessons on how populations stop interbreeding, with examples of geographic and non-geographic speciation.
@@ -270,6 +272,7 @@ An influential paper arguing that all species concepts agree that species are se
 ## On the law which has regulated the introduction of new species
 - id: kuu8 · type: read · creator: Alfred Russel Wallace · year: 1855 · length: about 1 hour
 - access: free | free online
+- link: https://www.biodiversitylibrary.org/part/30080
 
 ### Introduction
 Written in Sarawak, Wallace's essay argued that every species arose close in space and time to a related species.
@@ -314,6 +317,7 @@ This stage covers Haldane's rule, the genetics of hybrid problems, zones where s
 ## Sex ratio and unisexual sterility in hybrid animals
 - id: kuu9 · type: read · creator: J. B. S. Haldane, *Journal of Genetics* · year: 1922 · length: about 1 hour
 - access: free | free online
+- link: https://zenodo.org/records/1428440
 
 ### Introduction
 When only one sex of a hybrid is sterile or missing, it is the sex with two different sex chromosomes: Haldane's rule.
@@ -470,6 +474,7 @@ How competition and new niches drive groups like finches, sticklebacks and cichl
 ## The Making of the Fittest: Evolving Switches, Evolving Bodies
 - id: kuu14 · type: watch · creator: HHMI BioInteractive · length: about 15 minutes
 - access: free | free online
+- link: https://www.hhmi.org/biointeractive/making-fittest
 
 ### Introduction
 A film showing how sticklebacks in lakes lost their spines repeatedly by changing the switch of a single gene.

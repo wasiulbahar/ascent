@@ -186,6 +186,7 @@ This stage reads William James's talks to teachers, Thorndike's founding textboo
 ## Talks to Teachers on Psychology
 - id: ex5 · type: read · creator: William James · year: 1899 · length: about 5 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/16287/pg16287-images.html
 
 ### Introduction
 Lectures to teachers on habit, attention, interest and memory, arguing that psychology can guide but not replace a teacher's judgement.
@@ -214,6 +215,7 @@ Lectures to teachers on habit, attention, interest and memory, arguing that psyc
 ## Educational Psychology
 - id: ex6 · type: read · creator: Edward L. Thorndike · year: 1903 · length: about 8 hours
 - access: free | free online
+- link: https://archive.org/details/educationalpsych008088mbp
 
 ### Introduction
 One of the first textbooks of the field, applying experiments and measurement to learning, and linked to Thorndike's law of effect.

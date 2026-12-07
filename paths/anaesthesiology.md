@@ -148,6 +148,7 @@ Patient information on types of anaesthetic, what happens on the day, risks and 
 ## How does anesthesia work?
 - id: ax4 · type: watch · creator: Steven Zheng, TED-Ed · length: about 5 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/steven_zheng_how_does_anesthesia_work
 
 ### Introduction
 A short animation on the three aims of general anaesthesia and why scientists still debate how it works.
@@ -186,6 +187,7 @@ This stage covers a Japanese surgeon's herbal anaesthetic, laughing gas, John Sn
 ## Hanaoka Seishū and tsūsensan
 - id: ax5 · type: read · creator: Free histories and explainers · year: 1804 · length: about 2 hours
 - access: free | free online
+- link: https://hekint.org/2023/08/23/hanaoka-seishu-inventor-of-an-early-general-anesthetic/
 
 ### Introduction
 A Japanese surgeon used a herbal mixture to put a patient to sleep for breast cancer surgery, the first recorded operation under general anaesthesia.
@@ -214,6 +216,7 @@ A Japanese surgeon used a herbal mixture to put a patient to sleep for breast ca
 ## Horace Wells and nitrous oxide
 - id: ax6 · type: read · creator: Horace Wells, with free histories · year: 1844 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/66950830R.nlm.nih.gov
 
 ### Introduction
 A dentist had his own tooth pulled under laughing gas, but a public demonstration failed and others took the credit for anaesthesia.
@@ -242,6 +245,7 @@ A dentist had his own tooth pulled under laughing gas, but a public demonstratio
 ## On Chloroform and Other Anaesthetics
 - id: ax7 · type: read · creator: John Snow · year: 1858 · length: about 6 hours
 - access: free | a free scan is available online
+- link: https://www.gutenberg.org/cache/epub/68315/pg68315-images.html
 
 ### Introduction
 The physician famous for cholera also studied anaesthetic doses scientifically and gave chloroform to Queen Victoria in childbirth.

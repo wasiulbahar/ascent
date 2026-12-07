@@ -120,6 +120,7 @@ Kantorovich's Nobel lecture looks back on how he came to optimal planning and wh
 ## Operations Research (1): Models and Applications
 - id: jpi3 · type: course · creator: Ling-Chieh Kung, National Taiwan University on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/operations-research-modeling
 
 ### Introduction
 A free course that teaches how to turn business problems into linear and integer programs and solve them with software.
@@ -314,6 +315,7 @@ This stage covers Farkas's lemma, a modern textbook on linear optimisation, Schr
 ## Theorie der einfachen Ungleichungen
 - id: jpi9 · type: read · creator: Gyula Farkas, *Journal für die reine und angewandte Mathematik* · year: 1902 · length: about 3 hours
 - access: free | free online
+- link: https://real.mtak.hu/240042/
 
 ### Introduction
 Farkas's paper on systems of linear inequalities gave the lemma that underlies the duality theorem of linear programming.
@@ -398,6 +400,7 @@ A rigorous reference on polyhedra, duality and complexity, with a rich history o
 ## Introduction to Mathematical Programming (6.251J)
 - id: jpi12 · type: course · creator: MIT OpenCourseWare · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-251j-introduction-to-mathematical-programming-fall-2009/
 
 ### Introduction
 Free MIT lecture notes and problem sets on linear optimisation, duality, sensitivity analysis and network flows.

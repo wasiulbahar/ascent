@@ -120,6 +120,7 @@ A Hungarian interpreter's memoir and advice, stressing interest, persistence and
 ## Understanding Language: Learning and Teaching
 - id: qg3 · type: course · creator: University of Southampton and British Council, FutureLearn · year: 2014 · length: about 16 hours
 - access: free | free to audit
+- link: https://www.futurelearn.com/courses/understanding-language
 
 ### Introduction
 A free online course on how languages are learned and taught, covering grammar, vocabulary, culture and technology.
@@ -314,6 +315,7 @@ This stage covers a classic oral method, a survey of approaches and methods, an 
 ## The Oral Method of Teaching Languages
 - id: qg9 · type: read · creator: Harold E. Palmer · year: 1921 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/oralmethodofteac00palmuoft
 
 ### Introduction
 A British phonetician's guide to teaching through speech first, written before he spent many years advising on English teaching in Japan.

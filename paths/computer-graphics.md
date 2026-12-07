@@ -92,6 +92,7 @@ A gentle, interactive guide to fragment shaders: small programs that colour ever
 ## Shadertoy
 - id: cg2 · type: course · creator: Inigo Quilez and Pol Jeremias · year: 2013 · length: about 5 hours
 - access: free | free online
+- link: https://www.shadertoy.com/
 
 ### Introduction
 A website where people write and share shaders that run live in the browser, from simple patterns to whole scenes.
@@ -148,6 +149,7 @@ A thesis describing the first interactive drawing program, with a light pen, con
 ## CS184: Computer Graphics and Imaging
 - id: cg4 · type: watch · creator: Ren Ng, UC Berkeley · length: about 30 hours
 - access: free | free online
+- link: https://cs184.eecs.berkeley.edu/
 
 ### Introduction
 A university course covering rasterisation, transforms, geometry, ray tracing, materials, cameras and animation.
@@ -214,6 +216,7 @@ A standard textbook on transforms, viewing, rasterisation, shading, textures and
 ## Tiny renderer
 - id: cg6 · type: course · creator: Dmitry Sokolov · length: about 20 hours
 - access: free | free online
+- link: https://github.com/ssloy/tinyrenderer
 
 ### Introduction
 Write a software renderer in a few hundred lines of code, drawing lines, triangles, depth and shading without any library.
@@ -570,6 +573,7 @@ This stage covers geometry on meshes, mesh processing, building surfaces from sc
 ## Discrete Differential Geometry
 - id: cg17 · type: watch · creator: Keenan Crane, Carnegie Mellon University · length: about 20 hours
 - access: free | free online
+- link: https://www.cs.cmu.edu/~kmcrane/Projects/DDG/
 
 ### Introduction
 Lectures and notes on curvature and smoothness for triangle meshes, with applications to graphics and geometry.

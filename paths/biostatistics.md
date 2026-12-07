@@ -148,6 +148,7 @@ A free guide for the public on reading health statistics, such as the difference
 ## Biostatistics in Public Health (Coursera)
 - id: ba4 · type: course · creator: Johns Hopkins University · length: about 40 hours
 - access: free | free to audit
+- link: https://www.coursera.org/specializations/biostatistics-public-health
 
 ### Introduction
 A free series of courses on summarising data, estimation, hypothesis testing and regression, using public health examples.
@@ -186,6 +187,7 @@ This stage covers the numerical method, the t-test from a brewery, a classic of 
 ## Pierre Louis and the numerical method
 - id: ba5 · type: read · creator: Pierre Louis, with free histories from the James Lind Library · year: 1835 · length: about 1 hour
 - access: free | free online
+- link: https://jameslindlibrary.org/articles/pierre-charles-alexandre-louis-and-the-evaluation-of-bloodletting/
 
 ### Introduction
 A Paris physician counted outcomes in groups of patients and found that bloodletting did little for pneumonia, an early use of numbers to judge treatment.
@@ -214,6 +216,7 @@ A Paris physician counted outcomes in groups of patients and found that bloodlet
 ## The probable error of a mean
 - id: ba6 · type: read · creator: “Student” (William Sealy Gosset), *Biometrika* · year: 1908 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1093/biomet/6.1.1
 
 ### Introduction
 A brewer's chemist worked out how to judge averages from small samples, giving the t-distribution.
@@ -270,6 +273,7 @@ A series of short articles, then a book, that taught doctors how to use statisti
 ## Statistical Methods for Research Workers
 - id: ba8 · type: read · creator: R. A. Fisher · year: 1925 · length: about 10 hours
 - access: free | free online
+- link: https://archive.org/details/statisticalmethoe2fish
 
 ### Introduction
 Fisher's handbook brought significance tests, analysis of variance and good experimental practice to researchers in biology and medicine.
@@ -370,6 +374,7 @@ A short paper urging medical journals to report the size of an effect with a con
 ## Absence of evidence is not evidence of absence
 - id: ba11 · type: read · creator: Douglas Altman and Martin Bland, *BMJ* · year: 1995 · length: about 30 minutes
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2550545/
 
 ### Introduction
 One of the BMJ Statistics Notes, warning that a study which fails to find an effect has not shown there is no effect.
@@ -398,6 +403,7 @@ One of the BMJ Statistics Notes, warning that a study which fails to find an eff
 ## Statistical errors
 - id: ba12 · type: read · creator: Regina Nuzzo, *Nature* · year: 2014 · length: about 30 minutes
 - access: free | free online
+- link: https://www.nature.com/articles/506150a
 
 ### Introduction
 A news feature explaining why P values are not as reliable as many scientists assume, and what else to report.

@@ -148,6 +148,7 @@ Free pages on lupus, gout, rheumatoid arthritis and other conditions, in plain l
 ## RheumNow podcast
 - id: khe4 · type: listen · creator: Jack Cush and colleagues · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/rheumnow-podcast/id1100856378
 
 ### Introduction
 A rheumatologist's weekly round-up of new research and news in rheumatology.
@@ -186,6 +187,7 @@ This stage covers a classic account of gout, the first description of rheumatoid
 ## Treatise on gout
 - id: khe5 · type: read · creator: Thomas Sydenham · year: 1683 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/b31359061
 
 ### Introduction
 An English physician, himself a sufferer, gave a famous description of a gout attack in the big toe at night.
@@ -214,6 +216,7 @@ An English physician, himself a sufferer, gave a famous description of a gout at
 ## Landré-Beauvais and the first description of rheumatoid arthritis
 - id: khe6 · type: read · creator: Free histories and explainers · year: 1800 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7045995
 
 ### Introduction
 A young doctor in Paris described a disease of poor women that he called “primary asthenic gout”, now known as rheumatoid arthritis.

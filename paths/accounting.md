@@ -114,6 +114,7 @@ How double-entry bookkeeping, described by Luca Pacioli in 1494, spread from Ven
 ## Introduction to Financial Accounting
 - id: ac3 · type: course · creator: Wharton (Coursera, audit) or Khan Academy accounting lessons · length: about 20 hours
 - access: free-and-paid | free to audit; certificates are paid
+- link: https://www.coursera.org/learn/wharton-accounting
 
 ### Introduction
 A free introductory course on the accounting equation, journal entries and the main financial statements.

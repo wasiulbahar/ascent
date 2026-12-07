@@ -148,6 +148,7 @@ Live seismograms from stations worldwide and short animations explaining waves, 
 ## Raspberry Shake
 - id: se4 · type: course · creator: Raspberry Shake citizen network · length: about 3 hours
 - access: free-and-paid | viewing data is free
+- link: https://raspberryshake.org/
 
 ### Introduction
 Low-cost home seismometers share data online, so anyone can see local and distant quakes.
@@ -186,6 +187,7 @@ This stage covers the discovery of the core, the crust's base, the inner core, a
 ## The discovery of Earth's core
 - id: se5 · type: read · creator: Free histories and explainers · year: 1906 · length: about 2 hours
 - access: free | free online
+- link: https://opac.geologie.ac.at/ais312/dokumente/Oldham_1906_Constitution.pdf
 
 ### Introduction
 Richard Dixon Oldham noticed waves arriving late on the far side of the Earth, evidence of a slower core.
@@ -314,6 +316,7 @@ This stage covers elastic rebound, measuring earthquake size, how often quakes o
 ## Elastic rebound theory
 - id: se9 · type: read · creator: Harry Fielding Reid, with free explainers · year: 1910 · length: about 2 hours
 - access: free | free online
+- link: https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/reid.php
 
 ### Introduction
 Rocks on each side of a fault bend as strain builds, then snap back in an earthquake.

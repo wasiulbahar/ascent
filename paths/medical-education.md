@@ -64,6 +64,7 @@ Begin with the report that reshaped medical schools, a doctor's account of train
 ## Medical Education in the United States and Canada (the Flexner Report)
 - id: gp1 · type: read · creator: Abraham Flexner, Carnegie Foundation · year: 1910 · length: about 6 hours (selections)
 - access: free | free online
+- link: https://archive.org/details/medicaleducation00flexiala
 
 ### Introduction
 A survey of 155 medical schools that led to science-based training, the closure of weak schools and harm to Black medical education.
@@ -148,6 +149,7 @@ A standard introduction to the field, covering curriculum, teaching, assessment,
 ## KeyLIME podcast
 - id: gp4 · type: listen · creator: Royal College of Physicians and Surgeons of Canada · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/ca/podcast/keylime/id594247091
 
 ### Introduction
 Short episodes in which educators discuss one key paper in medical education and what it means for teaching.
@@ -242,6 +244,7 @@ A book explaining how students learn by working in small groups on patient probl
 ## The Hospital as a College
 - id: gp7 · type: read · creator: William Osler · year: 1903 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/aequanimitaswith00osle_0
 
 ### Introduction
 An essay arguing that students learn medicine best on the hospital wards, seeing patients, not only in lecture halls.

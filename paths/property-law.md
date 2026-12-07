@@ -120,6 +120,7 @@ De Soto argues that the poor in many countries hold assets they cannot use as ca
 ## Commentaries on the Laws of England, Book II
 - id: pv3 · type: read · creator: William Blackstone · year: 1766 · length: about 6 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/18th_century/blackstone_bk2ch1.asp
 
 ### Introduction
 Blackstone's description of property as “sole and despotic dominion” over things, which later scholars challenged.
@@ -186,6 +187,7 @@ This stage covers Proudhon's attack on property, an economist's theory of why pr
 ## What Is Property?
 - id: pv5 · type: read · creator: Pierre-Joseph Proudhon · year: 1840 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/360/pg360-images.html
 
 ### Introduction
 Proudhon answered his question with “Property is theft!”, attacking owners who live off rent and interest.
@@ -242,6 +244,7 @@ Demsetz argued property rights appear when their benefits exceed their costs, us
 ## Progress and Poverty
 - id: pv7 · type: read · creator: Henry George · year: 1879 · length: about 15 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/55308/pg55308-images.html
 
 ### Introduction
 George asked why poverty persists alongside progress and proposed a single tax on the value of land.
@@ -314,6 +317,7 @@ This stage covers the fox case, adverse possession, land registration and the do
 ## *Pierson v Post*
 - id: pv9 · type: read · creator: Supreme Court of New York, with free case notes · year: 1805 · length: about 2 hours
 - access: free | free online
+- link: https://history.nycourts.gov/case/pierson-v-post/
 
 ### Introduction
 The court gave the fox to the man who killed it rather than the hunter chasing it, favouring clear acts of capture.
@@ -370,6 +374,7 @@ Farmers who used land for years without permission gained ownership by adverse p
 ## The Torrens system of land title
 - id: pv11 · type: read · creator: Free histories and land registry explainers · year: 1858 · length: about 2 hours
 - access: free | free online
+- link: https://sahistoryhub.history.sa.gov.au/subject/torrens-title/
 
 ### Introduction
 Robert Torrens replaced chains of old deeds with a government register where the record itself guarantees title.
@@ -398,6 +403,7 @@ Robert Torrens replaced chains of old deeds with a government register where the
 ## *Johnson v M'Intosh*
 - id: pv12 · type: read · creator: US Supreme Court, with free case notes · year: 1823 · length: about 3 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/21/543
 
 ### Introduction
 The court held that European “discovery” gave title to the colonial power, limiting Native nations' rights to sell their land.
@@ -442,6 +448,7 @@ This stage covers zoning, taking homes for development, racial covenants and pro
 ## *Village of Euclid v Ambler Realty Co*
 - id: pv13 · type: read · creator: US Supreme Court, with free case notes · year: 1926 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/272/365
 
 ### Introduction
 The court upheld zoning that separates homes from industry, shaping the layout of American suburbs.

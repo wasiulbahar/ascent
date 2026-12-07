@@ -92,6 +92,7 @@ A textbook made almost entirely of carefully ordered problems, so readers discov
 ## N Is a Number: A Portrait of Paul Erdős
 - id: ck2 · type: watch · creator: George Paul Csicsery · year: 1993 · length: about 1 hour
 - access: free-and-paid | free on some services
+- link: https://www.zalafilms.com/films/nisfilm.html
 
 ### Introduction
 A documentary about Paul Erdős, who travelled the world with a suitcase, staying with colleagues and writing papers with hundreds of them.
@@ -148,6 +149,7 @@ A collection of especially beautiful proofs, many combinatorial, inspired by Erd
 ## Combinatorics and Probability
 - id: ck4 · type: course · creator: University of California San Diego and HSE University (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/combinatorics
 
 ### Introduction
 A short online course on counting, binomial coefficients, the pigeonhole principle and basic probability, with interactive puzzles.
@@ -186,6 +188,7 @@ This stage covers ancient Indian counting of syllable patterns, Pascal's treatis
 ## Piṅgala's Chandaḥśāstra and the Meru-prastāra
 - id: ck5 · type: read · creator: Piṅgala and later commentators, with free explainers · year: c. 200 BCE · length: about 3 hours
 - access: free | free explainers online
+- link: https://archive.org/details/chhandah-sutra
 
 ### Introduction
 Piṅgala counted the patterns of long and short syllables in Sanskrit verse; the commentator Halāyudha later described the number triangle called the Meru-prastāra.
@@ -214,6 +217,7 @@ Piṅgala counted the patterns of long and short syllables in Sanskrit verse; th
 ## Treatise on the Arithmetical Triangle
 - id: ck6 · type: read · creator: Blaise Pascal · year: 1665 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/bub_gb_UqgUAAAAQAAJ
 
 ### Introduction
 Written in 1654 and published after Pascal's death, it studies the number triangle and uses it to solve a problem about dividing stakes in an unfinished game.

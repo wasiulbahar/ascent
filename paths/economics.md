@@ -67,6 +67,7 @@ The best way into economics is curiosity about the world around you. This stage 
 ## Planet Money
 - id: e1 · type: listen · creator: NPR · year: 2008 onwards · length: episodes of about 20 to 30 minutes
 - access: free | free podcast on all podcast apps
+- link: https://www.npr.org/podcasts/510289/planet-money
 
 ### Introduction
 A podcast that explains the economy through stories: why a pair of jeans costs what it does, how a country prints money, why a crisis spreads. It began during the 2008 financial crisis to explain what was happening, and became one of the most popular economics shows in the world. Pick five episodes on topics that interest you.
@@ -202,6 +203,7 @@ Now learn the toolkit every economist uses: supply and demand, costs, markets, m
 ## The Economy (CORE)
 - id: e5 · type: course · creator: The CORE Econ project · year: 2017 onwards · length: about 40 hours for the core units
 - access: free | free online at core-econ.org
+- link: https://www.core-econ.org/the-economy/
 
 ### Introduction
 A complete, free university textbook, written by economists around the world and used by universities in many countries. Unlike older textbooks, it starts from real problems (inequality, climate, innovation, crises) and real data, then builds the models. Work through units 1 to 8 during this stage.
@@ -235,6 +237,7 @@ A complete, free university textbook, written by economists around the world and
 - id: e6 · type: read · creator: Adam Smith · year: 1776 · length: about 4 hours for the selections
 - edition: Book I, chapters 1 to 3, and Book IV, chapter 2.
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/3300/pg3300-images.html
 
 ### Introduction
 A Scottish philosopher explains why some nations grow rich. His famous example is a pin factory: ten workers, each doing one small step, can make far more pins than ten people each making whole pins alone. From the division of labour, Smith builds a picture of markets that coordinate millions of people without anyone being in charge.
@@ -268,6 +271,7 @@ A Scottish philosopher explains why some nations grow rich. His famous example i
 ## Khan Academy Economics
 - id: e7 · type: course · creator: Khan Academy · length: short videos and exercises
 - access: free | free online
+- link: https://www.khanacademy.org/economics-finance-domain
 
 ### Introduction
 Free short videos and practice exercises on microeconomics and macroeconomics. Use them whenever a graph or idea in the textbook doesn't click: supply and demand, elasticity, GDP, inflation, monetary policy.
@@ -335,6 +339,7 @@ Most of the economic arguments you hear today were first made by four people. Ma
 - id: e9 · type: read · creator: Karl Marx (the *Manifesto* with Friedrich Engels) · year: 1848 and 1867 · length: about 8 hours for the selections
 - edition: the *Manifesto* in full; from *Capital*, chapter 1 and chapter 10, "The Working Day".
 - access: free | both are free online at the Marxists Internet Archive and on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/61/pg61-images.html
 
 ### Introduction
 No critic of capitalism has been more influential. In the *Manifesto*, Marx and Engels describe capitalism as the most revolutionary force in history, then predict its downfall. In *Capital*, Marx analyses how profit is made, arguing that it comes from workers' unpaid labour. Read him as an economist and a historian, whatever you think of the politics his ideas inspired.
@@ -849,6 +854,7 @@ A Harvard economist defends economics, with conditions. Economics, Rodrik argues
 ## Journal of Economic Perspectives
 - id: e26 · type: read · creator: American Economic Association · length: ongoing
 - access: free | every issue is free online
+- link: https://www.aeaweb.org/journals/jep
 
 ### Introduction
 A scholarly journal written so that non-specialists can follow current research. Choose three recent articles on topics from this path, summarise each in a paragraph, and note where the authors disagree with each other.

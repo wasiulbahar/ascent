@@ -120,6 +120,7 @@ A documentary series about Industrial Light & Magic, the company founded for *St
 ## VFX Artists React
 - id: vb3 · type: watch · creator: Corridor Crew · year: 2019 · length: about 5 hours for selected episodes
 - access: free | free on YouTube
+- link: https://www.youtube.com/@CorridorCrew
 
 ### Introduction
 Working effects artists watch shots from famous films, explain how they were done and judge what works and what fails.
@@ -186,6 +187,7 @@ This stage watches the hand-made effects of the 20th century: stop-motion dinosa
 ## The Lost World
 - id: vb5 · type: watch · creator: Harry O. Hoyt (effects by Willis O'Brien) · year: 1925 · length: about 1.5 hours
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/the-lost-world-1925-1080p-blu-ray-x-264
 
 ### Introduction
 Explorers find living dinosaurs on a plateau in South America. Willis O'Brien moved model dinosaurs frame by frame, years before he animated *King Kong*.
@@ -398,6 +400,7 @@ A paper explaining the mathematics of pulling a subject from a coloured backgrou
 ## Natron
 - id: vb12 · type: course · creator: Natron project · length: about 10 hours with free tutorials
 - access: free | free and open-source software
+- link: https://natron.readthedocs.io/
 
 ### Introduction
 A free, open-source compositing program that uses nodes, connected boxes that each do one step, the same way as professional compositors.
@@ -526,6 +529,7 @@ Gollum was played by Andy Serkis, whose movements and expressions were captured 
 ## Houdini learning resources
 - id: vb16 · type: course · creator: SideFX · length: about 15 hours
 - access: free | free online, with a free learning edition
+- link: https://www.sidefx.com/learn/
 
 ### Introduction
 Free lessons for Houdini, software widely used for effects simulations such as smoke, fire, water and destruction, with a free edition for learners.
@@ -698,6 +702,7 @@ The final stage watches a free documentary on the effects industry's crisis, rea
 ## Life After Pi
 - id: vb21 · type: watch · creator: Scott Leberecht · year: 2014 · length: about 30 minutes
 - access: free | free on YouTube
+- link: https://www.youtube.com/watch?v=9lcB9u-9mVE
 
 ### Introduction
 A short documentary about Rhythm & Hues, which won the Oscar for *Life of Pi* just after going bankrupt, and about pay and pressure in the VFX industry.

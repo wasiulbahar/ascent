@@ -92,6 +92,7 @@ Computer tournaments of the repeated prisoner's dilemma showed how cooperation c
 ## Game Theory 101
 - id: gt2 · type: watch · creator: William Spaniel · length: about 8 hours
 - access: free | free online
+- link: https://gametheory101.com/courses/game-theory-101/
 
 ### Introduction
 Short video lessons that solve games step by step, from strict dominance to mixed strategies and beyond.
@@ -120,6 +121,7 @@ Short video lessons that solve games step by step, from strict dominance to mixe
 ## Game Theory
 - id: gt3 · type: course · creator: Matthew Jackson, Kevin Leyton-Brown and Yoav Shoham (Stanford and UBC) on Coursera · length: about 25 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/game-theory-1
 
 ### Introduction
 A university course on representing games, Nash equilibrium, mixed strategies, extensive form and repeated games.

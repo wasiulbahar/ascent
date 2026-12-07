@@ -64,6 +64,7 @@ Begin with a lively televised lecture on world population, a UN overview of birt
 ## Don't Panic: The Truth About Population
 - id: uw1 · type: watch · creator: Hans Rosling, BBC · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.gapminder.org/videos/dont-panic-the-facts-about-population
 
 ### Introduction
 A statistician uses boxes, charts and stories to show that families are getting smaller almost everywhere and world population will level off.
@@ -242,6 +243,7 @@ A free online manual of methods for estimating births and deaths when records ar
 ## Human Fertility Database
 - id: uw7 · type: read · creator: Max Planck Institute for Demographic Research and Vienna Institute of Demography · year: 2010 · length: ongoing
 - access: free | free online
+- link: https://www.humanfertility.org/
 
 ### Introduction
 Free, checked data on births by age of mother and birth order for countries with good registration, used in many research papers.
@@ -726,6 +728,7 @@ Estimates fertility in every country since 1950 and forecasts that most countrie
 ## Wittgenstein Centre Human Capital Data Explorer
 - id: uw22 · type: read · creator: Wittgenstein Centre for Demography and Global Human Capital · year: 2015 · length: ongoing
 - access: free | free online
+- link: https://wittgensteincentre.org/en/index.htm
 
 ### Introduction
 A free tool showing population projections for every country by age, sex and level of education under different scenarios.

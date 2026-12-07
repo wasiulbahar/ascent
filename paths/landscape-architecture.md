@@ -120,6 +120,7 @@ A biography of Frederick Law Olmsted, the farmer, journalist and designer of Cen
 ## Frederick Law Olmsted: Designing America
 - id: qr3 · type: watch · creator: Lawrence Hott (PBS) · year: 2014 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/show/frederick-law-olmsted-designing-america/
 
 ### Introduction
 A documentary on Olmsted's parks, parkways and campuses, and his belief that green space was a democratic right for city workers.

@@ -120,6 +120,7 @@ The story of James Murray, editor of the Oxford English Dictionary, and W. C. Mi
 ## Johnson's Dictionary Online
 - id: nz3 · type: read · creator: Samuel Johnson; online edition by Beth Rapp Young, Jack Lynch and colleagues · year: 1755 · length: about 3 hours
 - access: free | free online
+- link: https://johnsonsdictionaryonline.com/
 
 ### Introduction
 A searchable online edition of Johnson's great dictionary, with about 42,000 entries and many witty definitions.
@@ -148,6 +149,7 @@ A searchable online edition of Johnson's great dictionary, with about 42,000 ent
 ## Redefining the dictionary
 - id: nz4 · type: watch · creator: Erin McKean, TED · year: 2007 · length: about 15 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/erin_mckean_the_joy_of_lexicography
 
 ### Introduction
 A lexicographer argues that dictionaries should capture every word people use, not police which ones are allowed.
@@ -214,6 +216,7 @@ A dictionary of Turkic languages explained in Arabic, written in Baghdad, with p
 ## Kangxi Dictionary
 - id: nz6 · type: read · creator: Compiled by scholars for the Kangxi Emperor · year: 1716 · length: about 3 hours
 - access: free | free digital editions are available
+- link: https://archive.org/details/kangxizidian14unse
 
 ### Introduction
 An imperial dictionary of about 47,000 Chinese characters, arranged under 214 radicals still used today.
@@ -242,6 +245,7 @@ An imperial dictionary of about 47,000 Chinese characters, arranged under 214 ra
 ## Lisān al-ʿArab
 - id: nz7 · type: read · creator: Ibn Manẓūr · year: 1290 · length: about 3 hours
 - access: free | free digital editions are available
+- link: https://archive.org/details/LissanaAlArab
 
 ### Introduction
 A vast Arabic dictionary that gathers earlier works, arranged by roots ordered by their last letter to help poets find rhymes.
@@ -370,6 +374,7 @@ The first systematic theory of lexicography, covering monolingual and bilingual 
 ## An American Dictionary of the English Language
 - id: nz11 · type: read · creator: Noah Webster · year: 1828 · length: about 3 hours
 - access: free | free online
+- link: https://webstersdictionary1828.com/
 
 ### Introduction
 About 70,000 entries promoting American spellings such as “color” and “center” as part of a national identity.
@@ -570,6 +575,7 @@ This stage covers a colonial glossary, a dictionary of Caribbean English, a Māo
 ## Hobson-Jobson
 - id: nz17 · type: read · creator: Henry Yule and A. C. Burnell · year: 1886 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/58529/pg58529-images.html
 
 ### Introduction
 A glossary of Anglo-Indian words, from “bungalow” to “shampoo”, that also reveals the attitudes of British rule in India.

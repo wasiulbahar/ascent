@@ -68,6 +68,7 @@ Philosophy is easiest to love through people. This stage opens with Socrates def
 - id: p1 · type: read · creator: Plato · year: c. 390 BCE · length: about 1 hour
 - edition: Benjamin Jowett's translation (free), or G. M. A. Grube's, in *Five Dialogues* (Hackett).
 - access: free-and-paid | Jowett's translation is free on Project Gutenberg; Grube is paid
+- link: https://www.gutenberg.org/cache/epub/1656/pg1656-images.html
 
 ### Introduction
 In 399 BCE, the seventy-year-old Socrates stands before a jury of his fellow Athenians, accused of not believing in the city's gods and of corrupting the young. Instead of begging for mercy, he explains why he spent his life questioning people, and why he will not stop. It is short, defiant and moving, and it is where philosophy as a way of life begins.
@@ -109,6 +110,7 @@ In 399 BCE, the seventy-year-old Socrates stands before a jury of his fellow Ath
 - id: p2 · type: read · creator: Marcus Aurelius · year: c. 170–180 CE · length: about 2 hours
 - edition: George Long's translation (free), or Gregory Hays's (Modern Library, 2002) for modern English.
 - access: free-and-paid | George Long's translation is free on Project Gutenberg; Hays is paid
+- link: https://www.gutenberg.org/cache/epub/2680/pg2680-images.html
 
 ### Introduction
 The most powerful man in the world writes notes to himself at night: be patient with difficult people, don't waste time on what others think, remember that everything passes. Marcus Aurelius was Roman emperor and a follower of Stoicism, a philosophy of calm, duty and self-control. His notebook has become one of the most read books of philosophy in the world.
@@ -177,6 +179,7 @@ The whole story of Western philosophy in forty short, friendly chapters, from So
 ## Crash Course Philosophy
 - id: p4 · type: watch · creator: Hank Green and Crash Course · year: 2016 · length: short episodes, about 10 minutes each
 - access: free | free on YouTube
+- link: https://www.youtube.com/playlist?list=PL8dPuuaLjXtNgK6MZucdYldNkMybYIHKR
 
 ### Introduction
 A fast, funny video series that introduces the main questions of philosophy, from how we know anything to the trolley problem. Watch one episode after each reading in this path when you want a quick refresher.
@@ -219,6 +222,7 @@ Now read the books everything else answers. Plato's *Republic* asks what justice
 - id: p5 · type: read · creator: Plato · year: c. 375 BCE · length: about 8 hours for these books
 - edition: Jowett's translation (free), or G. M. A. Grube revised by C. D. C. Reeve (Hackett, 1992).
 - access: free-and-paid | Jowett's translation is free on Project Gutenberg; Grube-Reeve is paid
+- link: https://www.gutenberg.org/cache/epub/150/pg150-images.html
 
 ### Introduction
 What is justice, and is a just person happier than an unjust one? Socrates argues with friends and opponents over one long night. On the way, Plato imagines a perfect city ruled by philosophers, and tells the story of prisoners chained in a cave who mistake shadows for reality.
@@ -261,6 +265,7 @@ What is justice, and is a just person happier than an unjust one? Socrates argue
 - id: p6 · type: read · creator: René Descartes · year: 1641 · length: about 4 hours
 - edition: John Cottingham's translation (Cambridge University Press) is the standard.
 - access: free-and-paid | older translations are free on Project Gutenberg; Cottingham is paid
+- link: https://www.gutenberg.org/cache/epub/70091/pg70091-images.html
 
 ### Introduction
 Descartes decides to doubt everything that could possibly be false: his senses, his body, even mathematics, in case an evil demon is deceiving him. Is there anything left? Yes: while he is doubting, he must exist. From that single certainty he tries to rebuild all knowledge. Six short meditations that began modern philosophy.
@@ -327,6 +332,7 @@ A leading philosopher's tiny introduction to nine big problems: how we know anyt
 ## Justice (Harvard course)
 - id: p8 · type: course · creator: Michael Sandel, Harvard University · length: 12 episodes, about an hour each
 - access: free | free online, including on YouTube
+- link: https://pll.harvard.edu/course/justice
 
 ### Introduction
 One of the most famous university courses in the world, filmed in a packed Harvard lecture hall. Sandel opens with a runaway trolley and asks a thousand students what they would do, then takes them through Bentham, Kant, Rawls and Aristotle by arguing with them, live.
@@ -370,6 +376,7 @@ This stage gives you the three great theories of ethics, side by side: Aristotle
 - id: p9 · type: read · creator: Aristotle · year: c. 340 BCE · length: about 5 hours for these books
 - edition: Terence Irwin's (Hackett) or Roger Crisp's (Cambridge, 2000) translation.
 - access: free-and-paid | older translations are free on Project Gutenberg; Irwin and Crisp are paid
+- link: https://www.gutenberg.org/cache/epub/8438/pg8438-images.html
 
 ### Introduction
 What is a good life? Aristotle's answer is *eudaimonia*: flourishing, living well as a human being. We get there not by following rules but by building good character through practice, until courage, generosity and honesty become second nature. Two short books that founded virtue ethics.
@@ -404,6 +411,7 @@ What is a good life? Aristotle's answer is *eudaimonia*: flourishing, living wel
 - id: p10 · type: read · creator: David Hume · year: 1748 · length: about 6 hours
 - edition: Peter Millican's edition (Oxford World's Classics).
 - access: free-and-paid | free on Project Gutenberg; Millican's annotated edition is paid
+- link: https://www.gutenberg.org/cache/epub/9662/pg9662-images.html
 
 ### Introduction
 We see one billiard ball hit another and the second one moves. But do we ever actually see a cause? Hume, a Scottish philosopher, argues that all we see is one thing following another, again and again, and that our belief that the future will be like the past has no rational proof. It is a short, witty book that unsettled philosophy for good.
@@ -441,6 +449,7 @@ We see one billiard ball hit another and the second one moves. But do we ever ac
 - id: p11 · type: read · creator: Immanuel Kant · year: 1785 · length: about 5 hours
 - edition: Mary Gregor's translation, revised by Jens Timmermann (Cambridge University Press).
 - access: free-and-paid | older translations are free on Project Gutenberg; Gregor-Timmermann is paid
+- link: https://www.gutenberg.org/cache/epub/5682/pg5682-images.html
 
 ### Introduction
 Kant argues that morality can't depend on results or feelings, only on reason. His test, the categorical imperative: act only on a rule you could will everyone to follow, and never treat people merely as a means to your own ends. Demanding and difficult, but perhaps the most influential short book in ethics.
@@ -476,6 +485,7 @@ Kant argues that morality can't depend on results or feelings, only on reason. H
 ## Utilitarianism and On Liberty
 - id: p12 · type: read · creator: John Stuart Mill · year: 1861 and 1859 · length: about 8 hours
 - access: free | both are free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/11224/pg11224-images.html
 
 ### Introduction
 Two short books that shaped modern liberal societies. *Utilitarianism* argues that the right action is the one that produces the greatest happiness. *On Liberty* argues that the only good reason to restrict anyone's freedom is to prevent harm to others. Mill wrote both with his partner and later wife, Harriet Taylor, whom he credited as a co-author of his thinking.
@@ -522,6 +532,7 @@ Philosophy was born more than once. While Socrates questioned the Athenians, Con
 - id: p13 · type: read · creator: Confucius, compiled by his followers · year: c. 5th–3rd century BCE · length: about 4 hours
 - edition: Edward Slingerland's translation with commentary (Hackett, 2003).
 - access: free-and-paid | James Legge's 1861 translation is free online; Slingerland is paid
+- link: https://www.gutenberg.org/cache/epub/3330/pg3330-images.html
 
 ### Introduction
 Short sayings and conversations of Confucius, a teacher in ancient China, collected by his students after his death. His questions are practical: how to become a good person, how to treat family and friends, how rulers should govern. His answer begins with ordinary relationships done well, and it has shaped East Asian life for over two thousand years.
@@ -555,6 +566,7 @@ Short sayings and conversations of Confucius, a teacher in ancient China, collec
 - id: p14 · type: read · creator: attributed to Laozi · year: c. 4th century BCE · length: about 2 hours
 - edition: D. C. Lau's translation (Penguin).
 - access: free-and-paid | James Legge's translation is free on Project Gutenberg; Lau is paid
+- link: https://www.gutenberg.org/cache/epub/216/pg216-images.html
 
 ### Introduction
 Eighty-one short poems about the Dao, the way of things, which cannot be put into words. Where Confucius stresses effort and ritual, the *Tao Te Ching* praises softness, emptiness and *wu wei*, acting without forcing. Its favourite image is water: the softest thing, which wears away the hardest stone.
@@ -586,6 +598,7 @@ Eighty-one short poems about the Dao, the way of things, which cannot be put int
 - id: p15 · type: read · creator: part of the *Mahabharata* · year: between about 400 BCE and 200 CE (dates debated) · length: about 3 hours
 - edition: Eknath Easwaran's translation (Nilgiri Press), or Laurie Patton's (Penguin, 2008).
 - access: free-and-paid | Edwin Arnold's 1885 verse translation is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/2388/pg2388-images.html
 
 ### Introduction
 On the edge of a great battle, the warrior Arjuna loses his nerve: he cannot bring himself to fight his own relatives. His charioteer, the god Krishna, answers him in a dialogue about duty, action and the self. The Gita's central idea is to act rightly without being attached to the results of your actions.
@@ -663,6 +676,7 @@ These are the books that made philosophy modern: Nietzsche asking where our valu
 - id: p17 · type: read · creator: Friedrich Nietzsche · year: 1887 · length: about 6 hours
 - edition: Maudemarie Clark and Alan Swensen's translation (Hackett, 1998).
 - access: free-and-paid | Horace Samuel's 1913 translation is free on Project Gutenberg; Clark-Swensen is paid
+- link: https://www.gutenberg.org/cache/epub/52319/pg52319-images.html
 
 ### Introduction
 Where do our ideas of good and evil come from? Nietzsche tells a provocative story: the "master morality" of the strong was overturned by a "slave morality" born of resentment, which turned weakness into virtue. Three essays, written with ferocious energy, that ask whether our values are good for us at all.
@@ -824,6 +838,7 @@ A clear, authoritative one-volume history by an Oxford philosopher, organised bo
 ## Stanford Encyclopedia of Philosophy
 - id: p22 · type: read · creator: Stanford University · length: reference, ongoing
 - access: free | free online at plato.stanford.edu
+- link: https://plato.stanford.edu/
 
 ### Introduction
 The best free reference in any academic subject. Every entry is written by a specialist, reviewed, and kept up to date. For every philosopher and topic in this path, read the encyclopedia entry; it will tell you where today's debates stand.
@@ -852,6 +867,7 @@ The best free reference in any academic subject. Every entry is written by a spe
 ## History of Philosophy without any gaps
 - id: p23 · type: listen · creator: Peter Adamson · year: 2010 onwards · length: hundreds of short episodes
 - access: free | free podcast; also published as books
+- link: https://historyofphilosophy.net/
 
 ### Introduction
 A podcast that tries to cover the whole history of philosophy, leaving nothing out, in short episodes of about twenty minutes. Unusually, it gives full series to Indian philosophy, Africana philosophy and philosophy in the Islamic world. Listen to the series on any tradition you want to explore further.

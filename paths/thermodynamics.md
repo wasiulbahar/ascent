@@ -92,6 +92,7 @@ A chemist explains the zeroth, first, second and third laws simply, from tempera
 ## Crash Course Physics: thermodynamics
 - id: th2 · type: watch · creator: Shini Somara, Crash Course · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://thecrashcourse.com/courses/thermodynamics-crash-course-physics-23/
 
 ### Introduction
 Episodes on temperature, heat, the ideal gas law, the first and second laws, and engines.
@@ -120,6 +121,7 @@ Episodes on temperature, heat, the ideal gas law, the first and second laws, and
 ## PhET gas and states of matter simulations
 - id: th3 · type: course · creator: University of Colorado Boulder · length: about 3 hours
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/gases-intro
 
 ### Introduction
 Heat, cool and squeeze virtual gases and watch molecules move faster, collide and change state.
@@ -148,6 +150,7 @@ Heat, cool and squeeze virtual gases and watch molecules move faster, collide an
 ## The Most Misunderstood Concept in Physics
 - id: th4 · type: watch · creator: Veritasium · year: 2023 · length: about 30 minutes
 - access: free | free online
+- link: https://www.veritasium.com/videos/2023/7/18/the-most-misunderstood-concept-in-physics
 
 ### Introduction
 A popular explanation of entropy, why energy spreads out, and how low entropy from the Sun powers life on Earth.
@@ -242,6 +245,7 @@ A standard engineering textbook on energy analysis, properties of substances, cy
 ## Joule's paddle-wheel experiment
 - id: th7 · type: read · creator: Historical accounts and Joule's papers · year: 1845 · length: about 2 hours
 - access: free | free online
+- link: https://www.aps.org/apsnews/2015/06/joule-mechanical-equivalent-heat
 
 ### Introduction
 Joule used a falling weight to spin paddles in water and measured the tiny warming, showing work and heat are forms of the same energy.
@@ -270,6 +274,7 @@ Joule used a falling weight to spin paddles in water and measured the tiny warmi
 ## Reflections on the Motive Power of Fire
 - id: th8 · type: read · creator: Sadi Carnot · year: 1824 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/78610/pg78610-images.html
 
 ### Introduction
 Carnot showed an engine's maximum efficiency depends only on the temperatures of its hot and cold reservoirs.
@@ -314,6 +319,7 @@ This stage explores entropy: Boltzmann's statistical view, Maxwell's demon, free
 ## Boltzmann's entropy
 - id: th9 · type: read · creator: Free explainers and university notes · year: 1877 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/0808.0012
 
 ### Introduction
 Entropy counts the number of molecular arrangements that look the same from outside; disorder wins because it has far more arrangements.
@@ -342,6 +348,7 @@ Entropy counts the number of molecular arrangements that look the same from outs
 ## Maxwell's demon
 - id: th10 · type: read · creator: Free explainers and historical accounts · year: 1867 · length: about 2 hours
 - access: free | free online
+- link: https://aps.org/apsnews/2002/06/maxwell
 
 ### Introduction
 A tiny demon sorting fast and slow molecules seems to break the second law; resolving the puzzle linked entropy to information.
@@ -442,6 +449,7 @@ This stage derives thermodynamics from probability: recorded lectures, molecular
 ## Statistical Mechanics lectures
 - id: th13 · type: watch · creator: Leonard Susskind, Stanford · length: about 20 hours
 - access: free | free online
+- link: https://theoreticalminimum.com/courses/statistical-mechanics/2013/spring
 
 ### Introduction
 Lectures deriving temperature, entropy and the Boltzmann distribution from basic probability.
@@ -570,6 +578,7 @@ This stage applies thermodynamics: power cycles, heat pumps, the numbers behind 
 ## Engineering thermodynamics
 - id: th17 · type: watch · creator: NPTEL (Indian Institutes of Technology) · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/112106310
 
 ### Introduction
 Free university lectures on properties of steam and gases, Rankine and Brayton cycles, and efficiency analysis.

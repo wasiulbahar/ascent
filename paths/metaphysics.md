@@ -148,6 +148,7 @@ An encyclopedia entry on how the meaning of “metaphysics” has changed from A
 ## Wireless Philosophy: metaphysics
 - id: mf4 · type: watch · creator: Wi-Phi · length: about 3 hours
 - access: free | free online
+- link: https://www.wi-phi.com/
 
 ### Introduction
 Short animated lessons by philosophers on identity, time, possibility and free will.
@@ -186,6 +187,7 @@ This stage covers Heraclitus on flux, Parmenides against change, Aristotle on su
 ## Fragments
 - id: mf5 · type: read · creator: Heraclitus · year: c. 500 BCE · length: about 2 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Fragments_of_Heraclitus_(annotated)
 
 ### Introduction
 Short, puzzling sayings claiming that everything flows and that opposites belong together.
@@ -242,6 +244,7 @@ A poem arguing that what is cannot come from what is not, so change and pluralit
 ## Metaphysics, Books Zeta and Lambda
 - id: mf7 · type: read · creator: Aristotle · year: c. 350 BCE · length: about 8 hours
 - access: free | free online
+- link: https://classics.mit.edu/Aristotle/metaphysics.html
 
 ### Introduction
 Aristotle studies being as being, asks what substance is, and argues for an unmoved first mover.
@@ -314,6 +317,7 @@ This stage covers Spinoza's one substance, Leibniz's monads, Berkeley's idealism
 ## Ethics, Part I: Of God
 - id: mf9 · type: read · creator: Baruch Spinoza · year: 1677 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/919/pg919-images.html
 
 ### Introduction
 Written in geometric style, it argues that there is only one substance, God or Nature, and everything else is a way it exists.
@@ -342,6 +346,7 @@ Written in geometric style, it argues that there is only one substance, God or N
 ## Monadology
 - id: mf10 · type: read · creator: Gottfried Wilhelm Leibniz · year: 1714 · length: about 2 hours
 - access: free | free online
+- link: https://hume.ucdavis.edu/kant/MONADOLO.HTM
 
 ### Introduction
 A short work describing reality as simple, mind-like substances called monads, in a harmony set up by God.
@@ -370,6 +375,7 @@ A short work describing reality as simple, mind-like substances called monads, i
 ## Three Dialogues between Hylas and Philonous
 - id: mf11 · type: read · creator: George Berkeley · year: 1713 · length: about 5 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/4724/pg4724-images.html
 
 ### Introduction
 Berkeley argues through a conversation that only minds and their ideas exist, and that to be is to be perceived.
@@ -398,6 +404,7 @@ Berkeley argues through a conversation that only minds and their ideas exist, an
 ## The Unreality of Time
 - id: mf12 · type: read · creator: J. M. E. McTaggart · year: 1908 · length: about 2 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/The_Unreality_of_Time
 
 ### Introduction
 McTaggart separates the past-present-future series from the earlier-later series and argues that time is unreal.

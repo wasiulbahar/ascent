@@ -120,6 +120,7 @@ A free step-by-step tutorial that fits survival curves, log-rank tests and hazar
 ## Survival Analysis in R for Public Health
 - id: qnu3 · type: course · creator: Imperial College London on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/survival-analysis-r-public-health
 
 ### Introduction
 A short course using hospital data to teach survival curves, hazard models and model checking.
@@ -186,6 +187,7 @@ This stage covers Bernoulli's smallpox analysis, Greenwood's formula, the Berkso
 ## An attempt at a new analysis of the mortality caused by smallpox
 - id: qnu5 · type: read · creator: Daniel Bernoulli, with free explainers · year: 1760 · length: about 2 hours
 - access: free | free explainers online
+- link: https://www.semel.ucla.edu/sites/default/files/publications/Bernoulli%26Blower.pdf
 
 ### Introduction
 Bernoulli calculated how many years of life inoculation against smallpox would add, an early study of competing causes of death.

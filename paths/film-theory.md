@@ -92,6 +92,7 @@ A clear history of film theory from its beginnings to multiculturalism and digit
 ## The Pervert's Guide to Cinema
 - id: lr2 · type: watch · creator: Sophie Fiennes (presented by Slavoj Žižek) · year: 2006 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://mubi.com/en/bd/films/the-perverts-guide-to-cinema
 
 ### Introduction
 A philosopher reads famous films through psychoanalysis, often sitting inside rebuilt sets, such as the boat from Hitchcock's *The Birds*.
@@ -120,6 +121,7 @@ A philosopher reads famous films through psychoanalysis, often sitting inside re
 ## The Photoplay: A Psychological Study
 - id: lr3 · type: read · creator: Hugo Münsterberg · year: 1916 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/15383/pg15383-images.html
 
 ### Introduction
 A psychologist argues that film imitates the mind: the close-up works like attention, and the flashback like memory.

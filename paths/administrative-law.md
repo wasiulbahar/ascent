@@ -398,6 +398,7 @@ A Tongan man was ordered deported using damaging information he had no chance to
 ## *Blanco*
 - id: ab12 · type: read · creator: French Tribunal des conflits, with free case summaries · year: 1873 · length: about 2 hours
 - access: free | free online
+- link: https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/tribunal-des-conflits-8-fevrier-1873-blanco
 
 ### Introduction
 A girl was hit by a wagon from a state tobacco factory, and the tribunal held that the state's liability follows special public law rules, decided by administrative courts.
@@ -598,6 +599,7 @@ The President brought a medicines law into force before its rules were ready, an
 ## The Swedish Parliamentary Ombudsmen
 - id: ab18 · type: read · creator: Riksdag Ombudsmen (JO), with free English materials · year: 1809 · length: about 2 hours
 - access: free | free online
+- link: https://www.jo.se/en/about-jo/history/
 
 ### Introduction
 Sweden's ombudsmen investigate complaints that officials acted unlawfully or unfairly, a model now copied around the world.

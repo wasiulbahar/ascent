@@ -64,6 +64,7 @@ Begin with a manifesto for a free cyberspace, a judge who doubted cyber law was 
 ## A Declaration of the Independence of Cyberspace
 - id: jy1 · type: read · creator: John Perry Barlow · year: 1996 · length: about 30 minutes
 - access: free | free online
+- link: https://www.eff.org/cyberspace-independence
 
 ### Introduction
 A short manifesto telling governments they have no authority in cyberspace, written in protest at a new US law on online indecency.
@@ -148,6 +149,7 @@ The authors argue that the dream of a borderless internet failed, because govern
 ## The Internet's Own Boy: The Story of Aaron Swartz
 - id: jy4 · type: watch · creator: Brian Knappenberger · year: 2014 · length: about 1.5 hours
 - access: free | free online under a Creative Commons licence
+- link: https://archive.org/details/TheInternetsOwnBoyTheStoryOfAaronSwartz
 
 ### Introduction
 A documentary about the programmer and activist who faced federal hacking charges for downloading academic articles, and the debate over the law used against him.

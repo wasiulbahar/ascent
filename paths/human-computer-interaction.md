@@ -92,6 +92,7 @@ An essay imagining the memex, a desk that stores and links a person's books and 
 ## The Mother of All Demos
 - id: hc2 · type: watch · creator: Douglas Engelbart, Stanford Research Institute · year: 1968 · length: about 2 hours
 - access: free | free online
+- link: https://www.youtube.com/watch?v=UhpTiWyVa6k
 
 ### Introduction
 A live demonstration of the mouse, hypertext, shared editing and video calls, decades ahead of its time.

@@ -148,6 +148,7 @@ Finds that power, water and transport failures cost households and firms in poor
 ## Planning & Design of Sanitation Systems and Technologies
 - id: zd4 · type: course · creator: EPFL and Eawag (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/sanitation
 
 ### Introduction
 A free course on choosing sanitation systems for towns and cities, from toilets and pit emptying to sewers and treatment plants.
@@ -470,6 +471,7 @@ A textbook on collecting, sorting, recycling, burning and landfilling municipal 
 ## Municipal Solid Waste Management in Developing Countries
 - id: zd14 · type: course · creator: Christian Zurbrügg, EPFL and Eawag (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/solid-waste-management
 
 ### Introduction
 A free course on waste collection, recycling, composting and disposal in low- and middle-income cities, including the role of informal waste pickers.

@@ -62,6 +62,7 @@ Begin with practical skills and frameworks: free tutorials, project-based lesson
 ## GCFGlobal
 - id: dl1 · type: course · creator: Goodwill Community Foundation · length: about 10 hours
 - access: free | free online
+- link: https://edu.gcfglobal.org/en/
 
 ### Introduction
 Free tutorials on computer basics, email, internet safety, documents and spreadsheets, in several languages.
@@ -90,6 +91,7 @@ Free tutorials on computer basics, email, internet safety, documents and spreads
 ## Applied Digital Skills
 - id: dl2 · type: course · creator: Google · length: about 8 hours
 - access: free | free online
+- link: https://grow.google/applied-digital-skills
 
 ### Introduction
 Project-based video lessons on everyday digital tasks such as planning a budget, writing a CV and collaborating on documents.
@@ -146,6 +148,7 @@ A global framework of digital skills, from using devices to communication, conte
 ## Crash Course Navigating Digital Information
 - id: dl4 · type: watch · creator: Crash Course with MediaWise · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://thecrashcourse.com/courses/introduction-to-crash-course-navigating-digital-information-1/
 
 ### Introduction
 Short episodes on lateral reading, evaluating sources, photos and videos, and algorithms.
@@ -340,6 +343,7 @@ Use a password manager, long unique passwords or passphrases, and turn on two-fa
 ## Phishing Quiz
 - id: dl10 · type: course · creator: Jigsaw (Google) · length: about 30 minutes
 - access: free | free online
+- link: https://phishingquiz.withgoogle.com/
 
 ### Introduction
 Practise spotting fake emails that try to steal passwords or money by checking senders, links and urgent requests.
@@ -568,6 +572,7 @@ This stage covers prebunking with a game, AI-generated media and content credent
 ## Bad News
 - id: dl17 · type: course · creator: University of Cambridge and DROG · year: 2018 · length: about 30 minutes
 - access: free | free online
+- link: https://www.getbadnews.com/
 
 ### Introduction
 A game where you play a fake news producer, learning the tactics of misinformation so you can resist them.

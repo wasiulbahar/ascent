@@ -442,6 +442,7 @@ This stage covers the story of Cai Lun, a classic history of papermaking, the in
 ## Cai Lun and the invention of paper
 - id: xq13 · type: read · creator: Free histories and museum resources · year: 105 · length: about 1 hour
 - access: free | free online
+- link: https://paper.gatech.edu/index.php/early-papermaking
 
 ### Introduction
 A Han dynasty court official is credited with improving paper made from bark, hemp, rags and old fishing nets.
@@ -498,6 +499,7 @@ An American papermaker traces hand papermaking from China and Japan across the w
 ## The kraft process
 - id: xq15 · type: read · creator: Free histories and engineering explainers · year: 1879 · length: about 2 hours
 - access: free | free online
+- link: https://research.fs.usda.gov/download/treesearch/56522.pdf
 
 ### Introduction
 Carl Dahl's method cooks wood chips in sodium hydroxide and sodium sulphide to make strong pulp, and recovers the chemicals.

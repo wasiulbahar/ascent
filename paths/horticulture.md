@@ -120,6 +120,7 @@ A clear introduction to how plants grow, take in water and nutrients, flower and
 ## Gardeners' Question Time
 - id: hd3 · type: listen · creator: BBC Radio 4 · year: 1947 · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/gardeners-question-time/id325945259
 
 ### Introduction
 One of the world's longest-running radio programmes, in which expert panels answer audiences' gardening questions.
@@ -186,6 +187,7 @@ This stage covers an Andalusian book on farming and gardens, the oldest Japanese
 ## Ibn al-Awwam's Book of Agriculture
 - id: hd5 · type: read · creator: Ibn al-Awwam, with free translations and explainers · year: c. 1200 · length: about 4 hours
 - access: free | free online
+- link: https://www.qdl.qa/en/archive/81055/vdc_100000000042.0x0003d4
 
 ### Introduction
 A writer in Seville gathered knowledge of grafting, irrigation and fruit growing from Arabic, Greek and local sources.
@@ -242,6 +244,7 @@ A translation of the oldest known Japanese garden manual, from about a thousand 
 ## On the Growth of Plants in Closely Glazed Cases
 - id: hd7 · type: read · creator: Nathaniel Bagshaw Ward · year: 1842 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/ongrowthplantsc00ward
 
 ### Introduction
 A London doctor describes the sealed glass cases that let living plants survive long sea voyages.
@@ -270,6 +273,7 @@ A London doctor describes the sealed glass cases that let living plants survive 
 ## Botanical Garden (Orto Botanico), Padua
 - id: hd8 · type: read · creator: UNESCO World Heritage Centre · year: 1545 · length: about 1 hour
 - access: free | free online
+- link: https://whc.unesco.org/en/list/824
 
 ### Introduction
 The world's oldest university botanic garden still in its original place, founded for growing medicinal plants.

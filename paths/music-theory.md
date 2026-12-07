@@ -114,6 +114,7 @@ A musician argues that music is shaped by where and how it is heard: Gothic cath
 ## musictheory.net lessons
 - id: mt3 · type: course · creator: Ricci Adams · length: about 10 hours
 - access: free | free online
+- link: https://www.musictheory.net/lessons
 
 ### Introduction
 Free interactive lessons and exercises on the staff, clefs, note values, time signatures, scales, intervals, key signatures and chords. Do every lesson and exercise; repeat until they feel easy.
@@ -205,6 +206,7 @@ A free textbook by music theory teachers covering fundamentals, diatonic harmony
 ## Chrome Music Lab
 - id: mt6 · type: course · creator: Google Creative Lab · year: 2016 onwards · length: about 3 hours
 - access: free | free online
+- link: https://musiclab.chromeexperiments.com/
 
 ### Introduction
 Playful browser experiments on rhythm, melody, chords, harmonics and sound waves. Use them to hear and see ideas from the textbook: how chords are built, how rhythms layer, what overtones are.
@@ -233,6 +235,7 @@ Playful browser experiments on rhythm, melody, chords, harmonics and sound waves
 ## Ear training exercises
 - id: mt7 · type: course · creator: teoria.com and similar free tools · length: about 20 hours, a little each day
 - access: free | free online
+- link: https://www.teoria.com/en/exercises/
 
 ### Introduction
 Train your ear to recognise intervals, chords and rhythms, a little every day. Theory becomes real only when you can hear it.
@@ -714,6 +717,7 @@ A composer and theorist shows that chords can be mapped as points in geometric s
 ## Learning Music
 - id: mt23 · type: course · creator: Ableton · year: 2017 onwards · length: about 4 hours
 - access: free | free in the browser
+- link: https://learningmusic.ableton.com/
 
 ### Introduction
 Free browser lessons on making music with software: beats, basslines, chords and melodies, using the same ideas as the rest of this path in a modern production setting.

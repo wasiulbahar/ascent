@@ -114,6 +114,7 @@ A global history of women and gender from ancient times to today, comparing fami
 ## Women's writing archives
 - id: wh3 · type: read · creator: Project Gutenberg, the Women Writers Project and the Orlando Project · length: about 5 hours
 - access: free-and-paid | Project Gutenberg is free; some archives need a library
+- link: https://wwp.northeastern.edu/
 
 ### Introduction
 Free collections of women's writing across centuries. Read three short pieces by women from different times and places.
@@ -142,6 +143,7 @@ Free collections of women's writing across centuries. Read three short pieces by
 ## Women's history podcasts
 - id: wh4 · type: listen · creator: The Exploress, Dig and BBC *Woman's Hour* archives · length: about 6 hours
 - access: free | free on podcast apps
+- link: https://podcasts.apple.com/us/podcast/the-exploress/id1414693252
 
 ### Introduction
 Free podcasts telling the stories of women across history, from medieval nuns to factory workers.
@@ -358,6 +360,7 @@ Under English common law “coverture”, a married woman's legal identity merge
 ## Incidents in the Life of a Slave Girl
 - id: wh11 · type: read · creator: Harriet Jacobs · year: 1861 · length: about 8 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/11030/pg11030-images.html
 
 ### Introduction
 Jacobs's autobiography of enslavement in North Carolina, sexual abuse by her enslaver, years hiding in a tiny attic, and escape to freedom.
@@ -430,6 +433,7 @@ This stage studies the movements: Wollstonecraft, suffrage across the world, wom
 ## A Vindication of the Rights of Woman
 - id: wh13 · type: read · creator: Mary Wollstonecraft · year: 1792 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/3420/pg3420-images.html
 
 ### Introduction
 Wollstonecraft argues women only seem less rational because they are denied education, and calls for equal education.

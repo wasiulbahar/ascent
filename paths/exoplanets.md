@@ -120,6 +120,7 @@ A memoir by an exoplanet scientist about grief, family and her search for anothe
 ## Planet Hunters TESS
 - id: ei3 · type: course · creator: Zooniverse · year: 2018 onwards · length: as long as you like
 - access: free | free online
+- link: https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess
 
 ### Introduction
 A citizen-science project where volunteers look at star brightness data from TESS and mark the dips that planets cause.
@@ -148,6 +149,7 @@ A citizen-science project where volunteers look at star brightness data from TES
 ## Super-Earths and Life
 - id: ei4 · type: course · creator: Dimitar Sasselov, Harvard University on edX · length: about 25 hours
 - access: free | free to audit
+- link: https://online-learning.harvard.edu/course/super-earths-and-life
 
 ### Introduction
 An online course on rocky planets larger than Earth and whether they could hold life.
@@ -498,6 +500,7 @@ A brief brightening of a background star, bent by a foreground star and its plan
 ## The Extrasolar Planets Encyclopaedia
 - id: ei15 · type: read · creator: Jean Schneider, Paris Observatory · year: 1995 onwards · length: as long as you like
 - access: free | free online
+- link: https://exoplanet.eu/home/
 
 ### Introduction
 One of the oldest online catalogues of exoplanets, listing each planet with its discovery method and properties.

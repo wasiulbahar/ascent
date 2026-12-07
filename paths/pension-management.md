@@ -64,6 +64,7 @@ Begin with a documentary about fees, a global league table of pension systems, t
 ## The Retirement Gamble
 - id: vh1 · type: watch · creator: Martin Smith, PBS Frontline · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.pbs.org/wgbh/frontline/documentary/retirement-gamble/
 
 ### Introduction
 A documentary showing how high fees in workplace savings accounts can quietly eat a large part of a worker's retirement money.

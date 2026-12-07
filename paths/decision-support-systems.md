@@ -148,6 +148,7 @@ A widely used textbook that covers model-driven DSS, group systems and expert sy
 ## Data, Models, and Decisions (15.060)
 - id: vf4 · type: course · creator: MIT OpenCourseWare · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/
 
 ### Introduction
 A free MIT Sloan course on probability, simulation, regression and optimisation for managerial decisions.

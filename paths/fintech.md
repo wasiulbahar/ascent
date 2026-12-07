@@ -64,6 +64,7 @@ Begin with a free online course, the story of Bitcoin's early days, an investiga
 ## Introduction to FinTech
 - id: jx1 · type: course · creator: University of Hong Kong on edX · length: about 20 hours
 - access: free | free to audit
+- link: https://www.edx.org/learn/fintech/university-of-hong-kong-introduction-to-fintech
 
 ### Introduction
 A free course on how technology is changing finance, from payments and lending to blockchain and regulation, taught by law and finance scholars.

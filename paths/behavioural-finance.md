@@ -64,6 +64,7 @@ People have been losing their heads over money for centuries. This stage gives y
 ## Extraordinary Popular Delusions and the Madness of Crowds
 - id: by1 · type: read · creator: Charles Mackay · year: 1841 · length: about 6 hours for the money chapters
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/24518/pg24518-images.html
 
 ### Introduction
 A famous Victorian account of the Mississippi scheme, the South Sea Bubble and tulip mania. Later historians, such as Anne Goldgar, show that parts of the tulip story were exaggerated.
@@ -120,6 +121,7 @@ A financial journalist explains what brain science and psychology reveal about g
 ## Financial Markets (ECON 252)
 - id: by3 · type: course · creator: Robert J. Shiller, Open Yale Courses · year: 2011 · length: about 25 hours
 - access: free | free online
+- link: https://oyc.yale.edu/economics/econ-252-11/lecture-1
 
 ### Introduction
 Recorded lectures on risk, insurance, banks, shares and bonds, with strong attention to behavioural finance, bubbles and the role of psychology in markets.

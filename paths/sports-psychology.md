@@ -120,6 +120,7 @@ A tennis champion's frank memoir about pressure from his father, self-doubt and 
 ## The Weight of Gold
 - id: rx3 · type: watch · creator: Brett Rapkin · year: 2020 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/the-weight-of-gold/umc.cmc.1w1mf7oz0hvtbkuupfsw6yt5u
 
 ### Introduction
 A documentary, narrated by Michael Phelps, in which Olympians describe depression and isolation after the Games.
@@ -148,6 +149,7 @@ A documentary, narrated by Michael Phelps, in which Olympians describe depressio
 ## Finding Mastery
 - id: rx4 · type: listen · creator: Michael Gervais · length: ongoing
 - access: free | free podcast
+- link: https://podcasts.apple.com/us/podcast/finding-mastery-with-dr-michael-gervais/id1025326955
 
 ### Introduction
 A podcast in which a high-performance psychologist interviews athletes and others about the mental side of excellence.
@@ -654,6 +656,7 @@ A meta-analysis finding that symptoms of anxiety and depression are about as com
 ## It's O.K. Not to Be O.K.
 - id: rx20 · type: read · creator: Naomi Osaka, *Time* · year: 2021 · length: about 15 minutes
 - access: free | free online
+- link: https://time.com/6077128/naomi-osaka-essay-tokyo-olympics/
 
 ### Introduction
 A tennis champion explains why she withdrew from the French Open and asks for more support for athletes' mental health.

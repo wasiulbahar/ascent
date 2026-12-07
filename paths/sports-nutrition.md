@@ -92,6 +92,7 @@ A popular guide, updated many times, on fuelling, hydration, body weight and sup
 ## Sigma Nutrition Radio
 - id: ry2 · type: listen · creator: Danny Lennon · length: ongoing
 - access: free | free podcast
+- link: https://sigmanutrition.com/podcasts/
 
 ### Introduction
 A podcast in which researchers discuss nutrition and performance evidence, with attention to study quality.
@@ -148,6 +149,7 @@ Short, practical sheets on eating for different sports, recovery, travel and spe
 ## The Game Changers
 - id: ry4 · type: watch · creator: Louie Psihoyos · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/the-game-changers/umc.cmc.2f02butgu4h624mwjs7862knj
 
 ### Introduction
 A documentary promoting plant-based diets for athletes, useful for practising how to judge bold nutrition claims against the evidence.

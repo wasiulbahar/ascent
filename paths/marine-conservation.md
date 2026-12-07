@@ -64,6 +64,7 @@ Begin with a film about a remote Antarctic sea, a journalist's tour of the ocean
 ## The Last Ocean
 - id: fv1 · type: watch · creator: Peter Young · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/the-last-ocean/umc.cmc.63mztjcq90s3kl4ms0i2knpfy
 
 ### Introduction
 A documentary about the Ross Sea off Antarctica, one of the least touched seas on Earth, and the campaign to protect it from toothfish fishing.
@@ -120,6 +121,7 @@ A science journalist travels with researchers to see acidification, dead zones a
 ## MPAtlas
 - id: fv3 · type: course · creator: Marine Conservation Institute · length: about 2 hours
 - access: free | free online
+- link: https://mpatlas.org/
 
 ### Introduction
 A free online map of the world's marine protected areas that shows how strongly each one is actually protected.

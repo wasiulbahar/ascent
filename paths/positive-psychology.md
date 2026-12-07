@@ -64,6 +64,7 @@ Begin with the talk that set out the field's aims, a book on activities that may
 ## The new era of positive psychology
 - id: bs1 · type: watch · creator: Martin Seligman (TED) · year: 2004 · length: about 25 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/martin_seligman_the_new_era_of_positive_psychology
 
 ### Introduction
 Seligman argues that psychology should study what makes life worth living, and describes the pleasant life, the good life and the meaningful life.
@@ -120,6 +121,7 @@ Lyubomirsky describes activities such as gratitude and kindness that may raise h
 ## The Happiness Lab
 - id: bs3 · type: listen · creator: Laurie Santos (Pushkin Industries) · year: 2019 · length: about 40 minutes an episode
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-happiness-lab-with-dr-laurie-santos/id1474245040
 
 ### Introduction
 A podcast in which a Yale psychologist explains research on happiness and why our intuitions about what will make us happy are often wrong.
@@ -442,6 +444,7 @@ This stage covers lessons from a study lasting over 75 years, lottery winners an
 ## What makes a good life? Lessons from the longest study on happiness
 - id: bs13 · type: watch · creator: Robert Waldinger (TED) · year: 2015 · length: about 13 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness
 
 ### Introduction
 The director of the Harvard Study of Adult Development explains its main lesson: good relationships keep people happier and healthier.

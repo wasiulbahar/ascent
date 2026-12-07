@@ -398,6 +398,7 @@ The international code for making safe canned foods, covering heat processes, se
 ## Études sur le vin
 - id: xh12 · type: read · creator: Louis Pasteur · year: 1866 · length: about 6 hours
 - access: free | free online (public domain, in French)
+- link: https://digital.sciencehistory.org/works/5tiuqnz
 
 ### Introduction
 Pasteur shows that microbes spoil wine and that gentle heating stops them, the origin of pasteurisation.

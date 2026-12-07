@@ -148,6 +148,7 @@ A professional body explains who therapists help, where they work and which diff
 ## Aphasia: the disorder that makes you lose your words
 - id: sj4 · type: watch · creator: Susan Wortman-Jutt, TED-Ed · length: about 5 minutes
 - access: free | free online
+- link: https://ed.ted.com/lessons/aphasia-the-disorder-that-makes-you-lose-your-words-susan-wortman-jutt
 
 ### Introduction
 A short animated lesson on how brain damage can affect speaking, understanding, reading and writing, and how therapy helps.

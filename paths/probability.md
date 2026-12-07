@@ -92,6 +92,7 @@ How randomness shapes our lives, and why we so often mistake luck for skill and 
 ## Seeing Theory
 - id: pr2 · type: course · creator: Daniel Kunin and colleagues, Brown University · length: about 4 hours
 - access: free | free online
+- link: https://seeing-theory.brown.edu/
 
 ### Introduction
 Interactive visualisations of chance events, distributions, Bayesian inference and regression that you can play with in the browser.
@@ -120,6 +121,7 @@ Interactive visualisations of chance events, distributions, Bayesian inference a
 ## Khan Academy probability
 - id: pr3 · type: course · creator: Khan Academy · length: about 15 hours
 - access: free | free online
+- link: https://www.khanacademy.org/math/statistics-probability/probability-library
 
 ### Introduction
 Lessons and exercises on basic probability, compound events, permutations and combinations, and random variables.
@@ -148,6 +150,7 @@ Lessons and exercises on basic probability, compound events, permutations and co
 ## The Monty Hall problem
 - id: pr4 · type: watch · creator: Numberphile and other explainers · year: 1990 · length: about 1 hour
 - access: free | free online
+- link: https://numberphile.com/videos/monty-hall-problem
 
 ### Introduction
 Behind one of three doors is a car; after the host opens a door with a goat, switching wins two times out of three.
@@ -242,6 +245,7 @@ Harvard's popular probability course, with lectures, problem sets and solutions 
 ## Bayes' theorem
 - id: pr7 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.3blue1brown.com/lessons/bayes-theorem
 
 ### Introduction
 Bayes' theorem updates a belief with evidence; a picture of a population shows why a positive test for a rare disease is often a false alarm.
@@ -314,6 +318,7 @@ This stage teaches random variables, expectation, the common distributions and t
 ## Probabilistic Systems Analysis and Applied Probability
 - id: pr9 · type: watch · creator: John Tsitsiklis, MIT OpenCourseWare · year: 2010 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/
 
 ### Introduction
 MIT lectures on random variables, expectation, variance, joint distributions and Bayesian inference.
@@ -370,6 +375,7 @@ The binomial counts successes, the Poisson counts rare events, the exponential m
 ## The central limit theorem
 - id: pr11 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2023 · length: about 1 hour
 - access: free | free online
+- link: https://www.3blue1brown.com/lessons/clt
 
 ### Introduction
 Add up many independent random values and their total tends towards a normal bell curve, whatever their original distribution.
@@ -570,6 +576,7 @@ This stage goes deeper: Markov chains, random walks and Brownian motion, Kolmogo
 ## Markov chains
 - id: pr17 · type: read · creator: Grinstead and Snell, chapter 11 · year: 1906 · length: about 10 hours
 - access: free | free online
+- link: https://stats.libretexts.org/Bookshelves/Probability_Theory/Introductory_Probability_(Grinstead_and_Snell)/11%3A_Markov_Chains/11.01%3A_Introduction
 
 ### Introduction
 In a Markov chain the next state depends only on the current one; many chains settle into a stationary distribution.
@@ -598,6 +605,7 @@ In a Markov chain the next state depends only on the current one; many chains se
 ## Random walks and Brownian motion
 - id: pr18 · type: read · creator: University notes and Einstein's 1905 paper · year: 1905 · length: about 6 hours
 - access: free | free online
+- link: https://einsteinpapers.press.princeton.edu/vol2-trans/137
 
 ### Introduction
 A random walk takes random steps; in the limit it becomes Brownian motion, which Einstein used to confirm that atoms exist.

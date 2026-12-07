@@ -92,6 +92,7 @@ Teaches groups through pictures called Cayley diagrams, building intuition befor
 ## Group theory and the 196,883-dimensional monster
 - id: aa2 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2020 · length: about 30 minutes
 - access: free | free online
+- link: https://3blue1brown.com/lessons/groups-and-monsters
 
 ### Introduction
 An animated introduction to groups as the language of symmetry, building up to the Monster group.
@@ -214,6 +215,7 @@ A free textbook covering groups, rings and fields, with applications to coding t
 ## Abstract Algebra lectures
 - id: aa6 · type: watch · creator: Benedict Gross, Harvard University · year: 2003 · length: about 40 hours
 - access: free | free online
+- link: https://legacy-www.math.harvard.edu/archive/122_fall_03/index.html
 
 ### Introduction
 A full recorded Harvard course on groups, group actions, rings and fields, given with warmth and clarity.
@@ -442,6 +444,7 @@ This stage covers Galois's story, a classic textbook, impossible constructions, 
 ## Évariste Galois
 - id: aa13 · type: read · creator: MacTutor History of Mathematics · year: 1832 · length: about 2 hours
 - access: free | free online
+- link: https://mathshistory.st-andrews.ac.uk/Biographies/Galois/
 
 ### Introduction
 A brilliant, rebellious young mathematician who linked solving equations to groups before dying in a duel at 20.
@@ -498,6 +501,7 @@ A readable textbook combining history and theory, from polynomial equations to t
 ## Impossible constructions
 - id: aa15 · type: read · creator: Free explainers on Wantzel and ruler-and-compass geometry · year: 1837 · length: about 2 hours
 - access: free | free online
+- link: https://mathshistory.st-andrews.ac.uk/HistTopics/Trisecting_an_angle/
 
 ### Introduction
 Field theory proves you can't trisect every angle or double a cube with ruler and compass alone.
@@ -526,6 +530,7 @@ Field theory proves you can't trisect every angle or double a cube with ruler an
 ## No formula for the quintic
 - id: aa16 · type: read · creator: Free explainers on the Abel–Ruffini theorem · year: 1824 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2011.05162
 
 ### Introduction
 There is no general formula using roots for equations of degree five or higher, because their symmetry groups are not solvable.
@@ -598,6 +603,7 @@ There are 17 wallpaper symmetry groups and 230 crystal space groups, governing p
 ## Noether's theorem
 - id: aa18 · type: read · creator: Free physics explainers and Emmy Noether biographies · year: 1918 · length: about 3 hours
 - access: free | free online
+- link: https://math.ucr.edu/home/baez/noether.html
 
 ### Introduction
 Every continuous symmetry of a physical system gives a conservation law: time symmetry gives energy conservation.
@@ -726,6 +732,7 @@ Representations turn group elements into matrices, linking abstract algebra to l
 ## Emmy Noether and modern algebra
 - id: aa22 · type: read · creator: MacTutor and free biographies · year: 1920s · length: about 2 hours
 - access: free | free online
+- link: https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/
 
 ### Introduction
 Noether reshaped algebra around abstract structures such as rings and ideals, despite barriers to women in academia.
@@ -754,6 +761,7 @@ Noether reshaped algebra around abstract structures such as rings and ideals, de
 ## Computer algebra with GAP and SageMath
 - id: aa23 · type: course · creator: GAP and SageMath projects · length: about 6 hours
 - access: free | free online
+- link: https://www.sagemath.org/
 
 ### Introduction
 Free software for computing with groups, rings and fields, exploring examples too large to do by hand.

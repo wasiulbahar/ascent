@@ -92,6 +92,7 @@ A history of web search that describes the world's searches as a “database of 
 ## Text Retrieval and Search Engines
 - id: ij2 · type: course · creator: ChengXiang Zhai, University of Illinois on Coursera · length: about 30 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/text-retrieval
 
 ### Introduction
 A course on how search engines represent text, rank documents, use feedback and are evaluated.

@@ -92,6 +92,7 @@ An American composer explains the four elements of music and the main forms, so 
 ## Write Like Mozart: An Introduction to Classical Music Composition
 - id: kt2 · type: course · creator: Peter Edwards, National University of Singapore (Coursera) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/introclassicalmusic
 
 ### Introduction
 A free online course that teaches you to write short pieces in the classical style of Mozart and Haydn, step by step.
@@ -120,6 +121,7 @@ A free online course that teaches you to write short pieces in the classical sty
 ## MuseScore Studio handbook
 - id: kt3 · type: course · creator: MuseScore · length: about 6 hours
 - access: free | free online
+- link: https://handbook.musescore.org/
 
 ### Introduction
 The free guide to MuseScore, open-source notation software that lets you write scores, hear them played back and print parts.
@@ -148,6 +150,7 @@ The free guide to MuseScore, open-source notation software that lets you write s
 ## The Unanswered Question
 - id: kt4 · type: watch · creator: Leonard Bernstein (Norton Lectures, Harvard) · year: 1973 · length: about 12 hours
 - access: free | free online
+- link: https://leonardbernstein.com/about/educator/norton-lectures
 
 ### Introduction
 Six filmed lectures in which Bernstein borrows ideas from linguistics to ask how music carries meaning, from Mozart to Stravinsky.
@@ -214,6 +217,7 @@ A dialogue between a teacher and a student that teaches species counterpoint, st
 ## The Art of Fugue
 - id: kt6 · type: listen · creator: Johann Sebastian Bach · year: c. 1745–1750 · length: about 2 hours
 - access: free-and-paid | free scores on IMSLP and free recordings online
+- link: https://www.bachvereniging.nl/en/bwv/bwv-1080
 
 ### Introduction
 A cycle of fugues and canons all built from one simple theme, showing how far counterpoint can go; Bach left the last fugue unfinished.
@@ -314,6 +318,7 @@ This stage learns the orchestra from two composer-teachers, studies a modern orc
 ## Treatise on Instrumentation and Orchestration
 - id: kt9 · type: read · creator: Hector Berlioz · year: 1844 · length: about 10 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/treatiseonmodern00berl
 
 ### Introduction
 The first great orchestration book, describing each instrument's range and character with examples from Gluck, Beethoven and Berlioz himself.
@@ -342,6 +347,7 @@ The first great orchestration book, describing each instrument's range and chara
 ## Principles of Orchestration
 - id: kt10 · type: read · creator: Nikolai Rimsky-Korsakov · year: 1913 · length: about 10 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/33900/pg33900-images.html
 
 ### Introduction
 A master orchestrator explains balance, doubling and colour using examples only from his own works.
@@ -398,6 +404,7 @@ The standard modern textbook on orchestration, with recordings, covering every i
 ## Boléro
 - id: kt12 · type: listen · creator: Maurice Ravel · year: 1928 · length: about 1 hour
 - access: free-and-paid | free scores on IMSLP in some countries and free recordings online
+- link: https://music.apple.com/us/album/ravel-bol%C3%A9ro-m-81/1800714856
 
 ### Introduction
 A single melody repeated over a steady snare-drum rhythm, growing for fifteen minutes only through changing instruments.
@@ -598,6 +605,7 @@ A practical guide to film scoring: spotting a film, timing cues to picture, and 
 ## Score: A Film Music Documentary
 - id: kt18 · type: watch · creator: Matt Schrader · year: 2016 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.score-movie.com/
 
 ### Introduction
 A documentary in which screen composers such as Hans Zimmer, Danny Elfman and Rachel Portman explain how they write for film.
@@ -726,6 +734,7 @@ The lives and music of eight women composers, from Francesca Caccini to Elizabet
 ## Emahoy Tsegué-Maryam Guèbrou: piano music
 - id: kt22 · type: listen · creator: Emahoy Tsegué-Maryam Guèbrou · year: 2006 · length: about 1 hour
 - access: free-and-paid | free on some streaming services
+- link: https://music.apple.com/us/album/%C3%A9thiopiques-vol-21-piano-solo/113757995
 
 ### Introduction
 Gentle, flowing piano pieces by an Ethiopian nun, first widely heard on the *Éthiopiques* series in 2006, which mix Western classical training with Ethiopian modes.
@@ -754,6 +763,7 @@ Gentle, flowing piano pieces by an Ethiopian nun, first widely heard on the *Ét
 ## Meet the Composer
 - id: kt23 · type: listen · creator: Nadia Sirota (WQXR and Q2 Music) · year: 2014–2018 · length: about 10 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/meet-the-composer/id891942714
 
 ### Introduction
 An award-winning podcast in which a violist takes apart pieces by living composers and talks with them about how they were made.

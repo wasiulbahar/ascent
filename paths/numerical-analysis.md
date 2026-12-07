@@ -148,6 +148,7 @@ A modern textbook with runnable code in Julia, MATLAB and Python for every metho
 ## Introduction to Numerical Methods (MIT 18.335J)
 - id: nx4 · type: course · creator: Steven G. Johnson, MIT OpenCourseWare · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/
 
 ### Introduction
 Graduate-level lecture notes and problems on floating point, linear algebra, iterative methods and stability.
@@ -314,6 +315,7 @@ This stage covers Newton's method, conjugate gradients, the standard linear alge
 ## Newton's method and bisection
 - id: nx9 · type: read · creator: Free university notes and explainers · year: 1690 · length: about 3 hours
 - access: free | free online
+- link: https://www.cs.princeton.edu/courses/archive/fall12/cos323/notes/cos323_f12_lecture02_rootfinding.pdf
 
 ### Introduction
 Two ways to find roots: bisection always works slowly, while Newton's method is fast near a root but can fail.
@@ -442,6 +444,7 @@ This stage covers a warning about interpolation, Gauss's integration rule, the s
 ## Runge's phenomenon
 - id: nx13 · type: read · creator: Carl Runge, with free explainers · year: 1901 · length: about 2 hours
 - access: free | free online
+- link: https://blogs.mathworks.com/cleve/2018/12/10/explore-runges-polynomial-interpolation-phenomenon/
 
 ### Introduction
 Fitting a polynomial through many equally spaced points can swing wildly at the ends; better points fix it.
@@ -470,6 +473,7 @@ Fitting a polynomial through many equally spaced points can swing wildly at the 
 ## Gaussian quadrature
 - id: nx14 · type: read · creator: Carl Friedrich Gauss, with free notes · year: 1814 · length: about 2 hours
 - access: free | free online
+- link: https://web.stanford.edu/class/math114/lecture_notes/gauss_quadrature.pdf
 
 ### Introduction
 Choosing both the points and the weights cleverly lets a few samples integrate polynomials exactly.
@@ -570,6 +574,7 @@ This stage covers a key stability condition, the finite element method, early mo
 ## The Courant–Friedrichs–Lewy condition
 - id: nx17 · type: read · creator: Free explainers and university notes · year: 1928 · length: about 2 hours
 - access: free | free online
+- link: https://eudml.org/doc/159283
 
 ### Introduction
 A simulation's time step must be small enough that information does not jump more than one grid cell per step.

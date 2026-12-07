@@ -148,6 +148,7 @@ A therapist and researcher explains sensory processing differences in children a
 ## OT Potential Podcast
 - id: od4 · type: listen · creator: Sarah Lyon, OT Potential · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/ot-potential-podcast-occupational-therapy-ceus/id1457380767
 
 ### Introduction
 An occupational therapist discusses new research articles and what they mean for everyday practice.

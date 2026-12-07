@@ -92,6 +92,7 @@ Charts how often words and phrases appear in millions of scanned books over seve
 ## Corpus Linguistics: Method, Analysis, Interpretation
 - id: nv2 · type: course · creator: Tony McEnery and colleagues, Lancaster University (FutureLearn) · year: 2014 · length: about 40 hours
 - access: free | free to audit
+- link: https://www.futurelearn.com/courses/corpus-linguistics
 
 ### Introduction
 A free online course that teaches corpus methods step by step and applies them to topics from swearing to the news.

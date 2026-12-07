@@ -92,6 +92,7 @@ A brief guide to what comparatists do: compare across languages, follow influenc
 ## Conversations with Eckermann
 - id: fg2 · type: read · creator: Johann Wolfgang von Goethe and Johann Peter Eckermann · year: 1836 · length: about 3 hours for selected conversations
 - access: free | free online in older translations
+- link: https://archive.org/details/conversationswit00goetiala
 
 ### Introduction
 Goethe's secretary records his talk, including the 1827 remark, made after reading a Chinese novel, that the age of world literature was at hand.
@@ -120,6 +121,7 @@ Goethe's secretary records his talk, including the 1827 remark, made after readi
 ## Masterpieces of world literature
 - id: fg3 · type: course · creator: David Damrosch and Martin Puchner, HarvardX (edX) · length: about 20 hours
 - access: free | free to audit
+- link: https://www.harvardonline.harvard.edu/course/masterpieces-world-literature
 
 ### Introduction
 A free course reading great works from many cultures and asking how they travel, are translated and shape one another.
@@ -148,6 +150,7 @@ A free course reading great works from many cultures and asking how they travel,
 ## Shakuntala
 - id: fg4 · type: read · creator: Kalidasa · year: c. 400 · length: about 4 hours
 - access: free | free online in older translations
+- link: https://archive.org/details/translationsofsh16659gut
 
 ### Introduction
 A Sanskrit play about a king who forgets the woman he married; William Jones's 1789 translation thrilled European writers, including Goethe.
@@ -214,6 +217,7 @@ Indian animal fables framed as lessons for princes, which travelled through Pers
 ## Barlaam and Ioasaph
 - id: fg6 · type: read · creator: attributed to John of Damascus, translated by G. R. Woodward and H. Mattingly · year: c. 1000 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/749/pg749-images.html
 
 ### Introduction
 A Greek Christian tale of a prince who renounces his kingdom, built on the life of the Buddha after passing through Persian, Arabic and Georgian versions.
@@ -242,6 +246,7 @@ A Greek Christian tale of a prince who renounces his kingdom, built on the life 
 ## The Rubaiyat of Omar Khayyam
 - id: fg7 · type: read · creator: Edward FitzGerald, after Omar Khayyam · year: 1859 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/rubaiyatfitzgera00omar
 
 ### Introduction
 FitzGerald's free English version of Persian quatrains on wine, time and doubt became one of the best-loved poems in English.

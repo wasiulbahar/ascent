@@ -148,6 +148,7 @@ A free encyclopedia entry on fuzzy logic as a family of logics, its connectives,
 ## Fuzzy Logic and Neural Networks
 - id: kla4 · type: course · creator: Dilip Kumar Pratihar, IIT Kharagpur on NPTEL · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/127105006
 
 ### Introduction
 A free Indian course on fuzzy sets, fuzzy reasoning, fuzzy controllers and their combination with neural networks.

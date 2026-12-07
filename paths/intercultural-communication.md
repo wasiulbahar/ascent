@@ -120,6 +120,7 @@ A short classic article describing the stages people go through after moving to 
 ## Where is home?
 - id: nf3 · type: watch · creator: Pico Iyer, TED · year: 2013 · length: about 15 minutes
 - access: free | free to watch online
+- link: https://www.ted.com/talks/pico_iyer_where_is_home
 
 ### Introduction
 A travel writer of Indian origin, raised in England and the United States and living in Japan, reflects on home in an age of global movement.
@@ -148,6 +149,7 @@ A travel writer of Indian origin, raised in England and the United States and li
 ## Intercultural Communication and Conflict Resolution
 - id: nf4 · type: course · creator: University of California, Irvine (Coursera) · length: about 10 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/intercultural-communication
 
 ### Introduction
 A short online course on how culture shapes conflict styles, and on practical ways to resolve disagreements across cultures.

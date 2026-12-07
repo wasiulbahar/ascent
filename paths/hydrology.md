@@ -470,6 +470,7 @@ A way to predict how a river responds to a storm by scaling a standard response 
 ## HEC-RAS
 - id: hy14 · type: course · creator: US Army Corps of Engineers Hydrologic Engineering Center · length: about 15 hours
 - access: free | free online
+- link: https://www.hec.usace.army.mil/
 
 ### Introduction
 Free software for modelling river flow and flooding, with tutorials and example rivers.

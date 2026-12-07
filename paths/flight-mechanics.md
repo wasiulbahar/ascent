@@ -92,6 +92,7 @@ A free handbook for student pilots on the four forces, stability, controls, perf
 ## Flying the Feathered Edge: The Bob Hoover Project
 - id: vw2 · type: watch · creator: Kim Furst · year: 2014 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/flying-the-feathered-edge-the-bob-hoover-project/umc.cmc.1jcerogoyv944f2s5927r0oau
 
 ### Introduction
 A documentary about the test and display pilot Bob Hoover, famous for flying aircraft at the very edge of their limits with great precision.
@@ -120,6 +121,7 @@ A documentary about the test and display pilot Bob Hoover, famous for flying air
 ## FlightGear
 - id: vw3 · type: course · creator: FlightGear developers · length: about 10 hours
 - access: free | free open-source software
+- link: https://www.flightgear.org/
 
 ### Introduction
 A free, open-source flight simulator in which you can feel how trim, stalls and control inputs change an aircraft's motion.
@@ -186,6 +188,7 @@ This stage covers Lilienthal's study of birds, the Wright brothers' patent on co
 ## Birdflight as the Basis of Aviation
 - id: vw5 · type: read · creator: Otto Lilienthal · year: 1889 · length: about 6 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/001115085
 
 ### Introduction
 A German glider pioneer's careful measurements of birds' wings and curved surfaces, which guided the Wright brothers.
@@ -214,6 +217,7 @@ A German glider pioneer's careful measurements of birds' wings and curved surfac
 ## The Wright brothers' Flying Machine patent
 - id: vw6 · type: read · creator: Orville and Wilbur Wright · year: 1906 · length: about 2 hours
 - access: free | free online
+- link: https://patents.google.com/patent/US821393
 
 ### Introduction
 The patent for controlling roll by twisting the wings, used together with a rudder, the basis of three-axis control.
@@ -242,6 +246,7 @@ The patent for controlling roll by twisting the wings, used together with a rudd
 ## Aerodonetics
 - id: vw7 · type: read · creator: Frederick Lanchester · year: 1908 · length: about 6 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/001039676
 
 ### Introduction
 A British engineer's book on the stability of gliding flight, which described the slow, rolling up-and-down path he named the phugoid.
@@ -270,6 +275,7 @@ A British engineer's book on the stability of gliding flight, which described th
 ## Stability in Aviation
 - id: vw8 · type: read · creator: George Bryan · year: 1911 · length: about 8 hours
 - access: free | free online
+- link: https://archive.org/details/stabilityinaviat00bryarich
 
 ### Introduction
 A mathematician's book setting out the equations of motion for an aircraft, still the basis of stability analysis today.
@@ -398,6 +404,7 @@ A short formula showing that range depends on speed, engine efficiency, lift-to-
 ## JSBSim
 - id: vw12 · type: course · creator: Jon Berndt and the JSBSim developers · length: about 10 hours
 - access: free | free open-source software
+- link: https://jsbsim.sourceforge.net/
 
 ### Introduction
 A free flight dynamics model that solves the equations of motion and is used in research and simulators such as FlightGear.
@@ -498,6 +505,7 @@ A clear textbook on static and dynamic stability that goes on to autopilots and 
 ## Aircraft Stability and Control (NPTEL)
 - id: vw15 · type: course · creator: A. K. Ghosh, IIT Kanpur (NPTEL) · length: about 30 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/101104062
 
 ### Introduction
 A free video course from India on static stability, control surfaces and the dynamic modes of aircraft, with flight-test examples.

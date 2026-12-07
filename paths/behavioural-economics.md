@@ -120,6 +120,7 @@ How having too little money or time captures attention and leads to choices that
 ## Choiceology
 - id: bh3 · type: listen · creator: Katy Milkman · year: 2018 · length: about 5 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/choiceology-with-katy-milkman/id1337886873
 
 ### Introduction
 A podcast pairing real stories with behavioural science research on how people make decisions.

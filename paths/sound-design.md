@@ -64,6 +64,7 @@ Begin with a documentary on cinema sound, free videos with working sound teams, 
 ## Making Waves: The Art of Cinematic Sound
 - id: ls1 · type: watch · creator: Midge Costin · year: 2019 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://releasing.dogwoof.com/makingwaves
 
 ### Introduction
 Sound designers, editors and directors explain how film sound developed and how voice, effects and music work together.
@@ -92,6 +93,7 @@ Sound designers, editors and directors explain how film sound developed and how 
 ## SoundWorks Collection
 - id: ls2 · type: watch · creator: Michael Coleman and SoundWorks Collection · length: about 5 hours for selected videos
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/soundworks-collection/id685229051
 
 ### Introduction
 Short free videos in which sound teams show how they recorded and designed the sound of recent films, series and games.
@@ -342,6 +344,7 @@ A practical guide to recording and editing sound effects: microphones, recorders
 ## Freesound
 - id: ls10 · type: listen · creator: Music Technology Group, Universitat Pompeu Fabra · year: 2005 · length: about 5 hours
 - access: free | free online
+- link: https://freesound.org/
 
 ### Introduction
 A free, shared library of hundreds of thousands of sounds uploaded by users, mostly under Creative Commons licences.
@@ -470,6 +473,7 @@ Ben Burtt recorded real-world sounds to invent the lightsaber, the blaster and t
 ## A Man Escaped
 - id: ls14 · type: watch · creator: Robert Bresson · year: 1956 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://criterionchannel.com/a-man-escaped
 
 ### Introduction
 A French Resistance prisoner plans his escape. Much of the world outside his cell is heard rather than seen: footsteps, keys, trains and gunshots.
@@ -498,6 +502,7 @@ A French Resistance prisoner plans his escape. Much of the world outside his cel
 ## Playtime
 - id: ls15 · type: watch · creator: Jacques Tati · year: 1967 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/playtime/umc.cmc.2o6thluq6ef8qfn2d00y3ox3
 
 ### Introduction
 Monsieur Hulot wanders a modern Paris of glass and steel. Dialogue is barely important; the comedy comes from carefully designed noises of chairs, doors and machines.
@@ -526,6 +531,7 @@ Monsieur Hulot wanders a modern Paris of glass and steel. Dialogue is barely imp
 ## Forbidden Planet
 - id: ls16 · type: watch · creator: Fred M. Wilcox (electronic tonalities by Louis and Bebe Barron) · year: 1956 · length: about 1.75 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/forbidden-planet/umc.cmc.6g2tzfazttkt1qz0cqmxjnd9l
 
 ### Introduction
 A science fiction film whose entire soundtrack was made with electronic circuits, credited as “electronic tonalities” rather than music.
@@ -626,6 +632,7 @@ A white paper explaining Atmos, which treats sounds as objects that can be place
 ## Wwise learning and certification
 - id: ls19 · type: course · creator: Audiokinetic · length: about 20 hours
 - access: free | free online, with a free learning licence
+- link: https://www.audiokinetic.com/en/learning/certifications/
 
 ### Introduction
 Free courses for Wwise, middleware that connects sound to game events, teaching how sounds change with player actions and space.
@@ -654,6 +661,7 @@ Free courses for Wwise, middleware that connects sound to game events, teaching 
 ## Sound of Metal
 - id: ls20 · type: watch · creator: Darius Marder (sound by Nicolas Becker and others) · year: 2019 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/32169-sound-of-metal
 
 ### Introduction
 A drummer loses his hearing. The sound puts us inside his ears, muffled and distorted, then hears cochlear implants as he does. It won the Oscar for sound.
@@ -726,6 +734,7 @@ A short essay by a composer of the World Soundscape Project describing the sound
 ## BBC Sound Effects
 - id: ls22 · type: listen · creator: BBC · year: 2018 · length: about 4 hours
 - access: free | free online for personal and educational use
+- link: https://sound-effects.bbcrewind.co.uk/
 
 ### Introduction
 Tens of thousands of BBC sound effects recorded over decades, free to search and use for personal, educational and research work.
@@ -754,6 +763,7 @@ Tens of thousands of BBC sound effects recorded over decades, free to search and
 ## Tonebenders
 - id: ls23 · type: listen · creator: Tim Muirhead and co-hosts · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/tonebenders-podcast/id599310888
 
 ### Introduction
 A free podcast in which working sound designers talk about their tools, methods and recent projects in film, television and games.

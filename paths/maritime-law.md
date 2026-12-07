@@ -92,6 +92,7 @@ A journalist sails on a giant container ship and reveals the hidden world of shi
 ## Captain Phillips
 - id: dq2 · type: watch · creator: Paul Greengrass · year: 2013 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/captain-phillips/umc.cmc.2xxh1lz2120izocwhos2w3k19
 
 ### Introduction
 A film based on the 2009 hijacking of the *Maersk Alabama* by Somali pirates and the capture of its captain.
@@ -186,6 +187,7 @@ This stage covers the freedom of the seas, a collision case on jurisdiction, a t
 ## Mare Liberum
 - id: dq5 · type: read · creator: Hugo Grotius · year: 1609 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/75962/pg75962-images.html
 
 ### Introduction
 A Dutch lawyer's argument that the sea is free to all nations, written to defend the seizure of a Portuguese ship.
@@ -214,6 +216,7 @@ A Dutch lawyer's argument that the sea is free to all nations, written to defend
 ## *The SS Lotus* (France v Turkey)
 - id: dq6 · type: read · creator: Permanent Court of International Justice, with free case summaries · year: 1927 · length: about 2 hours
 - access: free | free online
+- link: https://documents.law.yale.edu/sites/default/files/ss_lotus_-_pcij_-_1927.pdf
 
 ### Introduction
 After a French ship collided with a Turkish one, the Court allowed Turkey to try the French officer, a rule later reversed by treaty.
@@ -314,6 +317,7 @@ This stage covers the Hague and Hamburg Rules, a case protecting dockworkers and
 ## The Hague-Visby Rules
 - id: dq9 · type: read · creator: International conventions of 1924 and 1968, with free texts · year: 1924 · length: about 3 hours
 - access: free | free online
+- link: https://treaties.fcdo.gov.uk/data/Library2/pdf/1984-TS0028.pdf
 
 ### Introduction
 Rules setting carriers' minimum duties for cargo, such as a seaworthy ship, with limits on liability per package.

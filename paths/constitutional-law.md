@@ -120,6 +120,7 @@ A charter limiting the English king, later treated as a symbol of the rule of la
 ## The Federalist Papers
 - id: cl3 · type: read · creator: Alexander Hamilton, James Madison and John Jay · year: 1788 · length: about 15 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/18/pg18-images.html
 
 ### Introduction
 Eighty-five essays defending the proposed US Constitution, arguing that ambition must be made to counteract ambition.
@@ -186,6 +187,7 @@ This stage reads consent, separation of powers, parliamentary sovereignty and a 
 ## Second Treatise of Government
 - id: cl5 · type: read · creator: John Locke · year: 1689 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/7370/pg7370-images.html
 
 ### Introduction
 Government rests on the consent of the governed and may be resisted when it violates natural rights.
@@ -214,6 +216,7 @@ Government rests on the consent of the governed and may be resisted when it viol
 ## The Spirit of the Laws
 - id: cl6 · type: read · creator: Montesquieu · year: 1748 · length: about 8 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)
 
 ### Introduction
 Liberty needs legislative, executive and judicial power held by different hands, so power checks power.
@@ -242,6 +245,7 @@ Liberty needs legislative, executive and judicial power held by different hands,
 ## Introduction to the Study of the Law of the Constitution
 - id: cl7 · type: read · creator: A. V. Dicey · year: 1885 · length: about 8 hours
 - access: free | free online
+- link: https://oll.libertyfund.org/title/dicey-introduction-to-the-study-of-the-law-of-the-constitution-5th-ed
 
 ### Introduction
 The classic account of parliamentary sovereignty, the rule of law and constitutional conventions in Britain.
@@ -314,6 +318,7 @@ This stage covers the origin of judicial review, specialised constitutional cour
 ## *Marbury v. Madison*
 - id: cl9 · type: read · creator: US Supreme Court, with free explainers · year: 1803 · length: about 3 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/5/137
 
 ### Introduction
 Chief Justice John Marshall held that courts may strike down laws that conflict with the constitution.
@@ -342,6 +347,7 @@ Chief Justice John Marshall held that courts may strike down laws that conflict 
 ## Kelsen and constitutional courts
 - id: cl10 · type: read · creator: Free explainers on the Austrian model · year: 1920 · length: about 3 hours
 - access: free | free online
+- link: https://blogs.loc.gov/law/2020/10/100-year-anniversary-of-the-austrian-constitution/
 
 ### Introduction
 Kelsen designed a special court to review laws, a model copied across Europe and beyond.
@@ -598,6 +604,7 @@ How federal countries divide power between national and regional governments, an
 ## Article 48 and the Weimar Republic
 - id: cl18 · type: read · creator: Free histories and explainers · year: 1919 · length: about 2 hours
 - access: free | free online
+- link: https://encyclopedia.ushmm.org/content/en/article/article-48
 
 ### Introduction
 A broad emergency clause let the president rule by decree, a lesson in why emergency powers need limits.
@@ -726,6 +733,7 @@ News and guides on constitution-making around the world, from drafting assemblie
 ## Verfassungsblog
 - id: cl22 · type: read · creator: Verfassungsblog · length: ongoing
 - access: free | free online
+- link: https://verfassungsblog.de/
 
 ### Introduction
 A blog where constitutional scholars debate current cases and crises across Europe and the world.
@@ -754,6 +762,7 @@ A blog where constitutional scholars debate current cases and crises across Euro
 ## I·CONnect
 - id: cl23 · type: read · creator: *International Journal of Constitutional Law* blog · length: ongoing
 - access: free | free online
+- link: https://www.iconnectblog.com/browse
 
 ### Introduction
 The journal's blog, with short comparative pieces on constitutional developments worldwide.

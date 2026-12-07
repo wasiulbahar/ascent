@@ -92,6 +92,7 @@ Hochschild spent five years with Tea Party supporters in Louisiana and describes
 ## Burma VJ
 - id: iz2 · type: watch · creator: Anders Østergaard · year: 2008 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.magichourfilms.dk/burma-vj-1
 
 ### Introduction
 A documentary built from footage secretly shot by video journalists during the 2007 protests led by Buddhist monks in Myanmar.
@@ -186,6 +187,7 @@ This stage reads Marx on a French coup, Michels on why parties become oligarchie
 ## The Eighteenth Brumaire of Louis Bonaparte
 - id: iz5 · type: read · creator: Karl Marx · year: 1852 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1346/pg1346-images.html
 
 ### Introduction
 Marx analyses Louis Bonaparte's 1851 coup in France, arguing that people make their own history, but not under conditions they choose.
@@ -214,6 +216,7 @@ Marx analyses Louis Bonaparte's 1851 coup in France, arguing that people make th
 ## Political parties (Michels)
 - id: iz6 · type: read · creator: Robert Michels · year: 1911 · length: about 10 hours
 - access: free | free online
+- link: https://archive.org/details/in.ernet.dli.2015.15275
 
 ### Introduction
 Studying Germany's Social Democratic Party, Michels argues that every large organisation, however democratic, ends up ruled by a small group.

@@ -64,6 +64,7 @@ Web development begins with seeing how the web works. This stage gives you a fre
 ## The Odin Project
 - id: wd1 · type: course · creator: The Odin Project · year: 2013 onwards · length: used throughout this path
 - access: free | free online
+- link: https://www.theodinproject.com/paths/foundations/courses/foundations
 
 ### Introduction
 A free, project-based curriculum for full-stack web development, from your first page to complete apps.
@@ -120,6 +121,7 @@ Mozilla's free guides to how the web works, installing basic tools, and building
 ## How the internet and web work
 - id: wd3 · type: watch · creator: Code.org's *How the Internet Works* and CS50 lectures · length: about 3 hours
 - access: free | free online
+- link: https://code.org/videos
 
 ### Introduction
 Packets, IP addresses, DNS, HTTP and how a browser loads a page.
@@ -148,6 +150,7 @@ Packets, IP addresses, DNS, HTTP and how a browser loads a page.
 ## Your first web page
 - id: wd4 · type: course · creator: freeCodeCamp Responsive Web Design (first projects) and CodePen · length: about 6 hours
 - access: free | free online
+- link: https://www.freecodecamp.org/news/responsive-web-design-certification-redesigned/
 
 ### Introduction
 Write a page with headings, paragraphs, links and images, and see it in the browser instantly.
@@ -242,6 +245,7 @@ Selectors, the box model, colour, typography and the cascade: how CSS decides wh
 ## Flexbox and Grid
 - id: wd7 · type: course · creator: Flexbox Froggy, Grid Garden and CSS-Tricks guides · length: about 6 hours
 - access: free | free online
+- link: https://flexboxfroggy.com/
 
 ### Introduction
 Modern layout: Flexbox arranges items in a row or column; Grid arranges them in two dimensions. Learn with free games.
@@ -398,6 +402,7 @@ Use fetch with async and await to load data from APIs without reloading the page
 ## Modern JavaScript and tools
 - id: wd12 · type: course · creator: javascript.info, npm docs and Vite guides · length: about 6 hours
 - access: free | free online
+- link: https://javascript.info/
 
 ### Introduction
 Modules, npm packages and build tools such as Vite; and when you don't need them.
@@ -470,6 +475,7 @@ The international standard for accessible web content, built on four principles:
 ## Keyboard and screen readers
 - id: wd14 · type: course · creator: WebAIM guides and web.dev Learn Accessibility · length: about 6 hours
 - access: free | free online
+- link: https://web.dev/learn/accessibility
 
 ### Introduction
 Use your site with only a keyboard and with a screen reader; give images alt text, inputs labels, and keep visible focus.
@@ -498,6 +504,7 @@ Use your site with only a keyboard and with a screen reader; give images alt tex
 ## Accessibility testing
 - id: wd15 · type: course · creator: axe DevTools (free), Lighthouse and WebAIM's WAVE · length: about 3 hours
 - access: free | free online
+- link: https://wave.webaim.org/
 
 ### Introduction
 Automated tools catch some problems, around a third, so combine them with manual keyboard and screen-reader testing.
@@ -570,6 +577,7 @@ This stage covers the server side: how servers work, databases and SQL, building
 ## Servers and Node.js
 - id: wd17 · type: course · creator: The Odin Project (Node path) and Node.js docs · length: about 15 hours
 - access: free | free online
+- link: https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs
 
 ### Introduction
 Run JavaScript on a server with Node.js, handle requests and send responses.
@@ -598,6 +606,7 @@ Run JavaScript on a server with Node.js, handle requests and send responses.
 ## Databases and SQL
 - id: wd18 · type: course · creator: SQLBolt and the SQLite tutorial · length: about 8 hours
 - access: free | free online
+- link: https://sqlbolt.com/
 
 ### Introduction
 Store and query data with SQL: SELECT, WHERE, JOIN, and designing tables.
@@ -726,6 +735,7 @@ Frameworks help build complex interfaces from components. Learn one after the ba
 ## Deploying
 - id: wd22 · type: course · creator: GitHub Pages, Netlify and Cloudflare Pages docs · length: about 4 hours
 - access: free | free online
+- link: https://docs.github.com/en/pages/quickstart
 
 ### Introduction
 Put your site online free with static hosting, connect a domain, and enable HTTPS.

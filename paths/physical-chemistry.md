@@ -120,6 +120,7 @@ The surprising science of liquids, from glue and ink to tears and coffee, told t
 ## Jean Perrin and the reality of atoms
 - id: pq3 · type: read · creator: Free histories and Nobel Prize materials · year: 1908 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1926/perrin/lecture/
 
 ### Introduction
 Perrin measured tiny particles jiggling in water and used them to count molecules, convincing sceptics atoms exist.
@@ -148,6 +149,7 @@ Perrin measured tiny particles jiggling in water and used them to count molecule
 ## ChemCollective virtual labs
 - id: pq4 · type: course · creator: Carnegie Mellon University · length: about 4 hours
 - access: free | free online
+- link: https://chem.libretexts.org/Ancillary_Materials/Interactive_Applications/ChemCollective_Virtual_Labs
 
 ### Introduction
 Free online labs where you mix solutions, measure heat and test equilibria without breaking glassware.
@@ -186,6 +188,7 @@ This stage covers Gibbs's founding work, a textbook built on molecular thinking,
 ## On the Equilibrium of Heterogeneous Substances (selections)
 - id: pq5 · type: read · creator: Josiah Willard Gibbs · year: 1876 · length: about 5 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Scientific_Papers_of_Josiah_Willard_Gibbs,_Volume_1/Chapter_IIIa
 
 ### Introduction
 The founding work of chemical thermodynamics, introducing chemical potential and the phase rule.
@@ -242,6 +245,7 @@ A textbook explaining thermodynamics and equilibrium by counting the arrangement
 ## Thermodynamics and Kinetics (MIT 5.60)
 - id: pq7 · type: course · creator: Moungi Bawendi and Keith Nelson, MIT OpenCourseWare · year: 2008 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/
 
 ### Introduction
 A full lecture course on the laws of thermodynamics, free energy, equilibrium and reaction rates.
@@ -314,6 +318,7 @@ This stage covers temperature and rate, the transition state, a reaction that os
 ## The Arrhenius equation
 - id: pq9 · type: read · creator: Svante Arrhenius, with free explainers · year: 1889 · length: about 2 hours
 - access: free | free online
+- link: https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Kinetics/Modeling_Reaction_Kinetics/Temperature_Dependence_of_Reaction_Rates/The_Arrhenius_Law/Arrhenius_Equation
 
 ### Introduction
 Reaction rates rise steeply with temperature because more molecules have enough energy to cross a barrier.
@@ -442,6 +447,7 @@ This stage covers the first quantum explanation of bonding, a simple model of ri
 ## Heitler, London and the chemical bond
 - id: pq13 · type: read · creator: Free histories and university notes · year: 1927 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/pdf/1309.4647
 
 ### Introduction
 Quantum mechanics explained why two hydrogen atoms share electrons and form a stable molecule.
@@ -626,6 +632,7 @@ Herzberg's measurements of molecular spectra, including free radicals, built muc
 ## The Raman effect
 - id: pq19 · type: read · creator: C. V. Raman, Nobel Prize materials · year: 1928 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1930/raman/lecture/
 
 ### Introduction
 A small part of scattered light shifts in colour by amounts that fingerprint the molecules it meets.

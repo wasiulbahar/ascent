@@ -120,6 +120,7 @@ Fossey's account of thirteen years with mountain gorillas in the Virunga volcano
 ## Chimp Empire
 - id: jzu3 · type: watch · creator: James Reed, Netflix · year: 2023 · length: about 4 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/81311783
 
 ### Introduction
 A documentary series following the unusually large Ngogo chimpanzee community in Uganda's Kibale forest.
@@ -654,6 +655,7 @@ Skulls, calls and genomes showed that the orangutans of Batang Toru in Sumatra a
 ## Virunga
 - id: jzu20 · type: watch · creator: Orlando von Einsiedel · year: 2014 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80009431
 
 ### Introduction
 A documentary about the rangers who protect mountain gorillas in Congo's Virunga National Park amid war and oil exploration.

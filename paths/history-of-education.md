@@ -64,6 +64,7 @@ Begin with two Victorian novels of schooling, a famous history of childhood and 
 ## Hard Times
 - id: qm1 · type: read · creator: Charles Dickens · year: 1854 · length: about 12 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/786/pg786-images.html
 
 ### Introduction
 A novel that opens in a classroom where the schoolmaster Mr Gradgrind demands nothing but facts, satirising utilitarian schooling.
@@ -92,6 +93,7 @@ A novel that opens in a classroom where the schoolmaster Mr Gradgrind demands no
 ## Tom Brown's School Days
 - id: qm2 · type: read · creator: Thomas Hughes · year: 1857 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1480/pg1480-images.html
 
 ### Introduction
 A novel of life at Rugby School under the headmaster Thomas Arnold, which shaped ideas of the English boarding school.
@@ -214,6 +216,7 @@ The classic history of Greek and Roman education, from Homeric heroes to the sch
 ## Institutio Oratoria
 - id: qm6 · type: read · creator: Quintilian · year: c. 95 · length: about 10 hours (selections)
 - access: free | free online
+- link: https://archive.org/details/cu31924075437685
 
 ### Introduction
 A Roman teacher's twelve books on training an orator from early childhood, with advice on motivation, play and avoiding beating.
@@ -242,6 +245,7 @@ A Roman teacher's twelve books on training an orator from early childhood, with 
 ## Instruction of the Student: The Method of Learning
 - id: qm7 · type: read · creator: Burhan al-Din al-Zarnuji · year: c. 1200 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/instruction-of-the-student
 
 ### Introduction
 A short Islamic manual advising students on choosing a teacher, respecting knowledge, repetition and good habits of study.
@@ -342,6 +346,7 @@ The authors show that Renaissance humanist schools, praised for free thinking, o
 ## The Great Didactic
 - id: qm10 · type: read · creator: John Amos Comenius · year: 1657 · length: about 10 hours
 - access: free | free online
+- link: https://archive.org/details/greatdidacticofj00come
 
 ### Introduction
 Comenius sets out the art of teaching all things to all people, including girls and the poor, in graded schools.
@@ -370,6 +375,7 @@ Comenius sets out the art of teaching all things to all people, including girls 
 ## How Gertrude Teaches Her Children
 - id: qm11 · type: read · creator: Johann Heinrich Pestalozzi · year: 1801 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/howgertrudeteach00pestuoft
 
 ### Introduction
 Letters in which the Swiss reformer explains teaching that starts from children's own sense experience of real objects.
@@ -398,6 +404,7 @@ Letters in which the Swiss reformer explains teaching that starts from children'
 ## Improvements in Education
 - id: qm12 · type: read · creator: Joseph Lancaster · year: 1803 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/improvementsined00lancuoft
 
 ### Introduction
 A Quaker teacher's case for the monitorial system, in which older pupils teach younger ones so that one master can run a huge school cheaply.
@@ -442,6 +449,7 @@ This stage covers the common school in the United States, colonial policy in Ind
 ## Twelfth Annual Report of the Secretary of the Board of Education of Massachusetts
 - id: qm13 · type: read · creator: Horace Mann · year: 1848 · length: about 3 hours
 - access: free | free online
+- link: https://archives.lib.state.ma.us/handle/2452/204731
 
 ### Introduction
 The report in which Mann called education the great equalizer of the conditions of men and argued for common schools for all.
@@ -470,6 +478,7 @@ The report in which Mann called education the great equalizer of the conditions 
 ## Minute on Indian Education
 - id: qm14 · type: read · creator: Thomas Babington Macaulay · year: 1835 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/Minutes_201311
 
 ### Introduction
 A notorious colonial memo arguing for English-language education in India and dismissing Indian and Arabic learning.
@@ -498,6 +507,7 @@ A notorious colonial memo arguing for English-language education in India and di
 ## Imperial Rescript on Education
 - id: qm15 · type: read · creator: Emperor Meiji of Japan · year: 1890 · length: about 30 minutes
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Imperial_Rescript_on_Education
 
 ### Introduction
 A short decree setting Confucian virtues and loyalty to the emperor as the moral aims of Japanese schooling until 1948.
@@ -626,6 +636,7 @@ A history of boarding schools that removed Native American children from their f
 ## The High-Caste Hindu Woman
 - id: qm19 · type: read · creator: Pandita Ramabai · year: 1887 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/highcastehinduwo00ramaiala
 
 ### Introduction
 An Indian scholar and reformer describes the lives of high-caste women and widows and raises support for a school for them.

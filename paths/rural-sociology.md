@@ -89,6 +89,7 @@ Short essays by China's leading sociologist on village life, arguing that rural 
 ## Last Train Home
 - id: xf2 · type: watch · creator: Lixin Fan · year: 2009 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/pov/films/lasttrainhome/
 
 ### Introduction
 A documentary following a couple who work in a city garment factory and travel home to their village each New Year, and the daughter they left behind.
@@ -174,6 +175,7 @@ Rural sociology grew from studies of villages and family farms. This stage reads
 ## The Social Anatomy of an Agricultural Community
 - id: xf5 · type: read · creator: Charles J. Galpin · year: 1915 · length: about 2 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/100111176
 
 ### Introduction
 A founding study that mapped where farm families went to trade, worship and go to school, showing that rural communities centre on small towns.

@@ -120,6 +120,7 @@ A satire about a charming spokesman for the tobacco industry who can argue for a
 ## Crystallizing Public Opinion
 - id: jwi3 · type: read · creator: Edward Bernays · year: 1923 · length: about 5 hours
 - access: free | free on the Internet Archive
+- link: https://www.gutenberg.org/cache/epub/61364/pg61364-images.html
 
 ### Introduction
 The first book to describe the “public relations counsel” as a profession, drawing on psychology and crowd theory.

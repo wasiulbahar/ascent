@@ -119,6 +119,7 @@ A free, interactive textbook on counting, sequences, logic, proofs and graph the
 ## Numberphile
 - id: dm3 · type: watch · creator: Brady Haran and mathematicians · length: about 4 hours
 - access: free | free online
+- link: https://www.numberphile.com/videos
 
 ### Introduction
 Short videos on puzzles such as the Königsberg bridges, the pigeonhole principle, prime numbers and the four colour theorem.
@@ -147,6 +148,7 @@ Short videos on puzzles such as the Königsberg bridges, the pigeonhole principl
 ## MIT 6.042J Mathematics for Computer Science
 - id: dm4 · type: watch · creator: Tom Leighton and Marten van Dijk, MIT OpenCourseWare · year: 2010 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/
 
 ### Introduction
 MIT lectures on proofs, induction, number theory, graphs, counting and probability for computer science students.
@@ -469,6 +471,7 @@ A gentle, inexpensive introduction to graphs, planarity, Euler and Hamilton path
 ## The Königsberg bridges
 - id: dm14 · type: read · creator: Free explainers and Euler's 1736 solution · year: 1736 · length: about 2 hours
 - access: free | free online
+- link: https://scholarlycommons.pacific.edu/euler-works/53
 
 ### Introduction
 Euler proved there was no walk crossing each of Königsberg's seven bridges exactly once, because too many land masses had an odd number of bridges.
@@ -497,6 +500,7 @@ Euler proved there was no walk crossing each of Königsberg's seven bridges exac
 ## The four colour theorem
 - id: dm15 · type: watch · creator: Numberphile and free explainers · year: 1976 · length: about 1 hour
 - access: free | free online
+- link: https://www.youtube.com/watch?v=NgbK43jB4rQ
 
 ### Introduction
 Any map can be coloured with four colours so neighbours differ; the 1976 proof relied on computers to check many cases.

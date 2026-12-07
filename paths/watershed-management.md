@@ -92,6 +92,7 @@ A biography of John Wesley Powell, who explored the Colorado River and argued th
 ## Watershed Academy Web
 - id: ze2 · type: course · creator: US Environmental Protection Agency · length: about 15 hours
 - access: free | free online
+- link: https://www.epa.gov/watershedacademy/online-training-watershed-management
 
 ### Introduction
 Free self-paced training modules on watershed ecology, protection and planning, with a certificate for completing them.
@@ -120,6 +121,7 @@ Free self-paced training modules on watershed ecology, protection and planning, 
 ## Watershed: Exploring a New Water Ethic for the New West
 - id: ze3 · type: watch · creator: Mark Decena · year: 2012 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://www.redfordcenter.org/films/watershed/
 
 ### Introduction
 A documentary narrated by Robert Redford about farmers, cities and tribes who share the over-used Colorado River.

@@ -89,6 +89,7 @@ A textbook on how tourism shapes and is shaped by places, from tourist flows and
 ## Gringo Trails
 - id: zp2 · type: watch · creator: Pegi Vail · year: 2013 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://icarusfilms.com/if-gt
 
 ### Introduction
 A documentary following backpacker routes in Bolivia, Thailand, Mali and Bhutan over decades, showing how travellers transform the places they discover.

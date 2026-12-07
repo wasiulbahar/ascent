@@ -92,6 +92,7 @@ A graphic memoir about a girl who loses her hearing as a child and uses a powerf
 ## Sound and Fury
 - id: bb2 · type: watch · creator: Josh Aronson · year: 2000 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/sound-and-fury/umc.cmc.6ttn9wyuggvfesl775ek41xud
 
 ### Introduction
 A documentary following an extended family divided over whether their deaf children should receive cochlear implants.
@@ -120,6 +121,7 @@ A documentary following an extended family divided over whether their deaf child
 ## Journey of Sound to the Brain
 - id: bb3 · type: watch · creator: US National Institute on Deafness and Other Communication Disorders · length: about 5 minutes
 - access: free | free online
+- link: https://www.nidcd.nih.gov/news/multimedia/journey-of-sound-video
 
 ### Introduction
 A short animation following sound from the outer ear through the middle ear to the hair cells of the inner ear and the brain.
@@ -398,6 +400,7 @@ Guidance that babies should have hearing screened by one month, diagnosed by thr
 ## hearWHO
 - id: bb12 · type: course · creator: World Health Organization · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/teams/noncommunicable-diseases/sensory-functions-disability-and-rehabilitation/hearwho
 
 ### Introduction
 A free phone app that checks hearing by playing numbers in background noise, so people can find out whether they need a full test.

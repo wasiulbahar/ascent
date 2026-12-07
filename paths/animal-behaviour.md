@@ -120,6 +120,7 @@ A science writer reports on clever birds: tool-making crows, bowerbirds that bui
 ## The Trials of Life
 - id: aq3 · type: watch · creator: David Attenborough, BBC · year: 1990 · length: about 10 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.primevideo.com/detail/0RS3VE42E7YF808SJHGVCL9AR6
 
 ### Introduction
 A twelve-part series following animal behaviour through life's stages, from finding food and homes to courtship and raising young.
@@ -186,6 +187,7 @@ This stage covers a horse that seemed to count, Tinbergen on instinct, Lorenz on
 ## Clever Hans (The Horse of Mr. von Osten)
 - id: aq5 · type: read · creator: Oskar Pfungst · year: 1907 · length: about 5 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/33936/pg33936-images.html
 
 ### Introduction
 A horse in Berlin seemed to do arithmetic, until careful experiments showed he was reading tiny unconscious cues from his questioners.

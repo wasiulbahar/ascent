@@ -439,6 +439,7 @@ Every map must simplify, and every simplification can mislead: projections, scal
 ## QGIS Training Manual
 - id: gg14 · type: course · creator: QGIS project · length: about 20 hours
 - access: free | free software and manual
+- link: https://docs.qgis.org/3.4/en/docs/training_manual/
 
 ### Introduction
 Free, open-source GIS software and its training manual. Learn layers, vector and raster data, coordinate systems and making a simple thematic map of your area.
@@ -492,6 +493,7 @@ The story of the 1854 London cholera outbreak, and of how John Snow mapped death
 ## OpenStreetMap and LearnOSM
 - id: gg16 · type: course · creator: OpenStreetMap Foundation and volunteers · year: 2004 onwards · length: about 4 hours
 - access: free | free online
+- link: https://learnosm.org/
 
 ### Introduction
 A free map of the world made by volunteers, used by humanitarian groups after disasters. Learn how it works and, if you like, map a few buildings or paths in your own area.

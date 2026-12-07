@@ -120,6 +120,7 @@ Two botanists trace the apple from wild forests in Central Asia along the Silk R
 ## USDA Pomological Watercolor Collection
 - id: qpu3 · type: read · creator: US National Agricultural Library · year: 1886 · length: about 2 hours
 - access: free | free online
+- link: https://archivesspace.nal.usda.gov/repositories/4/resources/651
 
 ### Introduction
 More than 7,000 paintings of fruit varieties, made to record new and old cultivars before photography was common.
@@ -148,6 +149,7 @@ More than 7,000 paintings of fruit varieties, made to record new and old cultiva
 ## The Fruit Hunters
 - id: qpu4 · type: watch · creator: Yung Chang · year: 2012 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://nfb.ca/film/fruit-hunters
 
 ### Introduction
 A documentary following people who travel the world to find, save and grow rare fruits, based on Adam Leith Gollner's book.
@@ -314,6 +316,7 @@ This stage covers the Malling rootstocks, a reference on rootstocks for many fru
 ## The Malling rootstocks
 - id: qpu9 · type: read · creator: East Malling Research Station, with free histories · year: 1917 · length: about 2 hours
 - access: free | free online
+- link: https://applesandpeople.org.uk/stories/paradise/
 
 ### Introduction
 English researchers sorted and named apple rootstocks by how big they made a tree, leading to the dwarfing M9 used in orchards worldwide.

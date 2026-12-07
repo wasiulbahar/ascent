@@ -64,6 +64,7 @@ Begin with a strange and famous essay on marionettes, the makers of the War Hors
 ## On the Marionette Theatre
 - id: ll1 · type: read · creator: Heinrich von Kleist · year: 1810 · length: about 1 hour
 - access: free | free online (public domain)
+- link: https://libcom.org/library/marionette-theatre-heinrich-von-kleist
 
 ### Introduction
 A short dialogue in which a dancer claims that marionettes move with more grace than human dancers, because they have no self-consciousness.
@@ -92,6 +93,7 @@ A short dialogue in which a dancer claims that marionettes move with more grace 
 ## The genius puppetry behind War Horse
 - id: ll2 · type: watch · creator: Basil Jones and Adrian Kohler, Handspring Puppet Company (TED) · year: 2011 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/handspring_puppet_co_the_genius_puppetry_behind_war_horse
 
 ### Introduction
 The founders of a South African puppet company show their life-size horse puppet and explain how breath and small movements make it live.
@@ -120,6 +122,7 @@ The founders of a South African puppet company show their life-size horse puppet
 ## Being Elmo: A Puppeteer's Journey
 - id: ll3 · type: watch · creator: Constance Marks · year: 2011 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/independentlens/documentaries/being-elmo/
 
 ### Introduction
 A documentary about Kevin Clash, who grew up making puppets in Baltimore and became the performer of Elmo on *Sesame Street*.
@@ -526,6 +529,7 @@ A free online encyclopedia by the world puppetry union, with entries on traditio
 ## Muppet Guys Talking
 - id: ll16 · type: watch · creator: Frank Oz · year: 2018 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://muppetguystalking.com/
 
 ### Introduction
 Five original Muppet performers sit around a table and talk about how they built characters with Jim Henson.
@@ -598,6 +602,7 @@ Research on how *Sesame Street* was designed with educators and tested with chil
 ## The Dark Crystal
 - id: ll18 · type: watch · creator: Jim Henson and Frank Oz · year: 1982 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/the-dark-crystal/umc.cmc.299wff8slu38cf9u7xy0xk35n
 
 ### Introduction
 A fantasy film with no human actors on screen, in which every creature is a puppet or animatronic figure.
@@ -726,6 +731,7 @@ Essays by scholars and artists from many countries on puppets, objects and mater
 ## The Walk with Little Amal
 - id: ll22 · type: watch · creator: Good Chance Theatre and Handspring Puppet Company · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.goodchance.org.uk/stories/the-walk-film
 
 ### Introduction
 Films and records of a giant puppet of a young Syrian refugee girl who walked from Turkey across Europe, welcomed by towns along the way.

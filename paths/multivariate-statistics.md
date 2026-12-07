@@ -120,6 +120,7 @@ An interactive web explainer where you rotate clouds of points and watch princip
 ## STAT 505: Applied Multivariate Statistical Analysis
 - id: kma3 · type: course · creator: Penn State Department of Statistics · length: about 40 hours
 - access: free | free online
+- link: https://online.stat.psu.edu/stat505/
 
 ### Introduction
 A complete free online course on multivariate methods, with worked examples in statistical software.
@@ -186,6 +187,7 @@ This stage covers Pearson's best-fitting planes, Hotelling's principal component
 ## On lines and planes of closest fit to systems of points in space
 - id: kma5 · type: read · creator: Karl Pearson, *Philosophical Magazine* · year: 1901 · length: about 2 hours
 - access: free | free online
+- link: https://zenodo.org/records/1430636
 
 ### Introduction
 Pearson showed how to find the line or plane that fits a cloud of points most closely, the geometric idea behind principal components.
@@ -314,6 +316,7 @@ This stage covers the Wishart distribution, Hotelling's T², and two classic the
 ## The generalised product moment distribution in samples from a normal multivariate population
 - id: kma9 · type: read · creator: John Wishart, *Biometrika* · year: 1928 · length: about 3 hours
 - access: free | free explainers online
+- link: https://doi.org/10.1093/biomet/20A.1-2.32
 
 ### Introduction
 Wishart found the distribution of the sample covariance matrix, the multivariate version of the chi-squared distribution.

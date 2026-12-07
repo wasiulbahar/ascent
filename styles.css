@@ -586,3 +586,12 @@ details.more>summary::before{content:"+ "}details.more[open]>summary::before{con
 .tlist a b{font-weight:700}.tlist a span{color:var(--muted);font-size:12.5px;font-weight:700;white-space:nowrap}
 .tlist a.soonl{opacity:.5}
 .tree .tlist li{padding:0}.tree .tlist li::before,.tree .tlist li::after{display:none}
+/* a long option (e.g. in the reset-path list) must not widen the page on phones */
+.stack>*,.section>*,.field>*{min-width:0}.field select{width:100%}
+/* loading bar: shown when a page takes more than a moment */
+body.loading::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;z-index:100;background:linear-gradient(90deg,transparent,var(--lilac-ink,#3B2F86),transparent);background-size:40% 100%;background-repeat:no-repeat;animation:loadbar 1s ease-in-out infinite}
+body.loading #view{opacity:.55;transition:opacity .2s .1s}
+body.loading::after{content:"Loading…";position:fixed;left:50%;top:45%;transform:translateX(-50%);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;box-shadow:0 6px 20px #0002;z-index:99}
+@keyframes loadbar{from{background-position:-40% 0}to{background-position:140% 0}}
+@media (prefers-reduced-motion:reduce){body.loading::before{animation:none;background:var(--lilac-ink,#3B2F86);opacity:.6}}
+.openlink{justify-self:start}.hero .openlink{margin-top:2px}

@@ -92,6 +92,7 @@ An early Western account of just-in-time production and kanban, arguing that low
 ## An Introduction to Operations Management
 - id: jtu2 · type: course · creator: Christian Terwiesch, Wharton on Coursera · year: 2012 · length: about 20 hours
 - access: free-and-paid | free to audit; certificates are paid
+- link: https://www.coursera.org/learn/wharton-operations
 
 ### Introduction
 A free online course on process flow, inventory, Little's law and matching supply with demand, with many business examples.

@@ -1,15 +1,15 @@
 // Ascent app: hash router and screens. Content comes from paths/*.md (parsed by content.js).
-import { parsePath, blankOk, parseGuide } from "./content.js?v=33";
-import { PATHS, DOMAINS } from "./paths.js?v=33";
-import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=33";
+import { parsePath, blankOk, parseGuide } from "./content.js?v=34";
+import { PATHS, DOMAINS } from "./paths.js?v=34";
+import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=34";
 // approved map edits (supabase/week7.sql) are applied on top of the published map for everyone
 hooks.changes = async () => { if (!sb) return []; const { data, error } = await sb.from("tax_changes").select("id,kind,target,payload,note").eq("status", "approved").order("id"); return error ? [] : data; };
-import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=33";
+import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=34";
 // Admin and reviewer screens load only when someone opens them (most visitors never do).
 let adminMod = null;
-const admin = () => adminMod ||= import("./admin.js?v=33").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
-import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=33";
-import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=33";
+const admin = () => adminMod ||= import("./admin.js?v=34").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
+import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=34";
+import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=34";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -55,7 +55,7 @@ function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; 
 const cache = new Map();
 async function getPath(slug) {
   if (!cache.has(slug)) {
-    cache.set(slug, fetch(`paths/${slug}.md?v=33`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath));
+    cache.set(slug, fetch(`paths/${slug}.md?v=34`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath));
   }
   return cache.get(slug);
 }
@@ -81,6 +81,9 @@ function linkPathNames(html, here) {
   }
   return html;
 }
+// the work's direct link (free copy, video, course page…), opening in a new tab
+const OPEN = { watch: "Watch it now", listen: "Listen now", course: "Open the course", read: "Read it now" };
+const openBtn = (w, cls = "btn") => w.link ? `<a class="${cls} openlink" href="${esc(w.link)}" target="_blank" rel="noopener noreferrer">${ico(w.type)}${w.type === "read" && /hour/.test(w.length) ? "Read the free copy" : OPEN[w.type] || "Open it"}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>` : "";
 const accessBadge = a => ACCESS[a.key] ? `<span class="acc ${ACCESS[a.key][0]}">${ACCESS[a.key][1]}</span>` : "";
 const stageColor = s => STAGE_COLORS[s.index % STAGE_COLORS.length];
 const doneCount = (slug, works) => works.filter(w => isDone(slug, w.id)).length;
@@ -307,7 +310,7 @@ const legend = () => `<div class="legend" aria-label="What the dots mean">
   <span>${sdot("draft")}<b>Draft</b> · usable, not yet checked</span><span>${sdot("soon")}<b>Coming soon</b> · no path yet</span></div>`;
 // data/index.json (tools/build_index.mjs): every path's stages, works and free-work count
 let ixP = null;
-const loadIx = () => ixP ||= fetch("data/index.json?v=33").then(r => r.json()).catch(() => ({}));
+const loadIx = () => ixP ||= fetch("data/index.json?v=34").then(r => r.json()).catch(() => ({}));
 const freeLine = (ix, slug) => ix[slug] ? `${ix[slug].s.length} stages · ${ix[slug].f} of ${ix[slug].w.length} works free` : "6 stages";
 const touched = () => { const s = new Set(); for (const k of [...progress.done, ...progress.best.keys(), ...progress.skips]) s.add(k.split(":")[0]); return s; };
 async function liveStats() {
@@ -511,9 +514,9 @@ let guideIndex = null;
 const LEVEL_TEXT = { beginner: "Start here", intermediate: "Next", advanced: "Go deeper" };
 async function mountGuide(id) {
   const box = $("#guidesec"); if (!box) return;
-  guideIndex ||= await fetch("guides/index.json?v=33").then(r => r.json()).catch(() => ({}));
+  guideIndex ||= await fetch("guides/index.json?v=34").then(r => r.json()).catch(() => ({}));
   if (!guideIndex[id]) return box.remove();
-  const g = parseGuide(await fetch(`guides/${id}.md?v=33`).then(r => r.text()));
+  const g = parseGuide(await fetch(`guides/${id}.md?v=34`).then(r => r.text()));
   box.innerHTML = `<h2>Starter guide <span class="pill draft">Draft</span></h2>
     <div class="txt">${md(g.intro)}</div>
     <ol class="guideworks">${g.works.map(w => `<li><span class="chip">${esc(LEVEL_TEXT[w.level] || w.level)}</span> <b>${inline(w.title)}</b>${accessBadge({ key: w.access })}<br><small class="muted">${esc([w.creator, w.year].filter(Boolean).join(" · "))}</small><br>${inline(w.why)}</li>`).join("")}</ol>
@@ -671,7 +674,7 @@ const centuryText = c => c === -1e9 ? "Before 3000 BCE" : c < -500 ? `${ordinal(
 function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function exploreData() {
   const [t, p] = await Promise.all([loadTax(), loadPoi()]);
-  ex.ww ||= await fetch("data/poi/when-where.json?v=33").then(r => r.json()).catch(() => ({}));
+  ex.ww ||= await fetch("data/poi/when-where.json?v=34").then(r => r.json()).catch(() => ({}));
   let items = ex.field ? poisUnder(t, p, ex.field) : p.items;
   if (ex.type) items = items.filter(i => i.ty === ex.type);
   return { t, p, items: items.map(i => ({ i, w: ex.ww[i.id] })).filter(x => x.w) };
@@ -1131,7 +1134,7 @@ async function workView(slug, id) {
   const color = stageColor(s);
   return `<div class="stack lesson">
     <div class="crumbs"><a href="#/path/${slug}">${esc(p.title)}</a>›<a href="#/path/${slug}/stage/${s.num}">Stage ${s.num}</a></div>
-    <div class="hero" style="${C(color)}"><span class="blob">${ico(w.type)}</span><small style="font-weight:700">${esc(facts)}</small><h1>${esc(w.title)}${accessBadge(w.access)}</h1>${await poiLinksForWork(w)}</div>
+    <div class="hero" style="${C(color)}"><span class="blob">${ico(w.type)}</span><small style="font-weight:700">${esc(facts)}</small><h1>${esc(w.title)}${accessBadge(w.access)}</h1>${openBtn(w)}${await poiLinksForWork(w)}</div>
     ${statuses(slug, p)[s.index].state === "locked" ? `<div class="status lock"><b>This work is in a locked stage.</b> You can explore it, but Stage ${s.num} opens properly once Stage ${s.num - 1} is passed.</div>` : ""}
     <ol class="steps" aria-label="Lesson steps">${steps.map((st, k) => {
       const href = st.id === "story" ? "" : `#/path/${slug}/work/${w.id}/${st.id}`, cur = st === nextStep;
@@ -1155,7 +1158,7 @@ async function stepView(slug, id, step) {
   if (step === "quiz") return `<div class="stack steppage">${head}<div class="quizrun" data-quizrun="${w.id}"></div></div>`;
   if (step === "get") {
     const done = isDone(slug, w.id);
-    return `<div class="stack steppage">${head}<p class="kick" style="color:var(--${color}-ink)">${esc(steps[k].title)}</p><h1>${esc(w.title)}</h1>
+    return `<div class="stack steppage">${head}<p class="kick" style="color:var(--${color}-ink)">${esc(steps[k].title)}</p><h1>${esc(w.title)}</h1>${openBtn(w, "btn wide")}
       <div class="getcard">${[["Length", esc(w.length)], ["Edition", w.edition && inline(w.edition)], ["Where to get it", w.access.note && `${accessBadge(w.access)} ${inline(w.access.note)}`], ["Note", w.note && inline(w.note)]].filter(([, v]) => v).map(([t, v]) => `<div><small>${t}</small><p>${v}</p></div>`).join("")}</div>
       <p class="muted">Take your time with it. Come back and tick it off when you've finished.</p>
       <button class="btn wide ${done ? "ghost " : ""}donebtn" type="button" data-done="${w.id}" aria-pressed="${done}">${done ? ico("check") + DONE_VERB[w.type] : `I've finished it: mark as ${DONE_VERB[w.type].toLowerCase()}`}</button>
@@ -1475,7 +1478,7 @@ function storyCards(w) {
   }
   const cards = [{ kicker: `${VERB[w.type]} · ${w.creator || w.stage.name}`, title: w.title, html: md(image) + md(text.join("\n")) }];
   trivia.forEach(t => cards.push({ kicker: "Did you know?", title: "", html: `<p>${inline(t)}</p>` }));
-  cards.push({ kicker: "Your turn", title: w.length ? `${w.length}` : "Over to you", html: `<p>${w.access.note ? inline(w.access.note) : "Enjoy it, then come back."}</p>`, last: true });
+  cards.push({ kicker: "Your turn", title: w.length ? `${w.length}` : "Over to you", html: `<p>${w.access.note ? inline(w.access.note) : "Enjoy it, then come back."}</p>${openBtn(w)}`, last: true });
   return cards;
 }
 const story = { w: null, n: 0, cards: [], slug: "" };
@@ -1670,10 +1673,14 @@ async function route({ keepScroll = false } = {}) {
   const [m, fn, tab] = hit || [null, notFound, "home"];
   renderNav(tab);
   const view = $("#view"), y = scrollY;
+  // a page that takes more than a moment (a path file on a slow connection) shows the loading bar
+  const slow = setTimeout(() => mySeq === routeSeq && document.body.classList.add("loading"), 150);
   let html;
   try { html = await fn(m || []); }
   catch (e) { html = `<p class="status">${esc(e.message)} Refresh the page to try again.</p>`; }
+  clearTimeout(slow);
   if (mySeq !== routeSeq) return; // a newer page was asked for while this one loaded: don't overwrite it
+  document.body.classList.remove("loading");
   view.innerHTML = html;
   if (hash !== lastRoute) { view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter"); window.scrollTo(0, restoreY || 0); lastRoute = hash;
     if (restoreY) setTimeout(() => { if (lastRoute === hash && Math.abs(scrollY - restoreY) > 4) window.scrollTo(0, restoreY); }, 350); } // again once late content has loaded
@@ -1724,6 +1731,10 @@ document.addEventListener("submit", async e => {
 
 document.addEventListener("click", e => { const dot = e.target.closest?.("#mapsvg .dot"); if (dot) mapCard(dot.dataset.pt); });
 document.addEventListener("change", e => { if (e.target.id === "ex-from" || e.target.id === "ex-to") { ex.from = +$("#ex-from").value || -3000; ex.to = +$("#ex-to").value || 2025; drawMap(); } });
+// start downloading a path as soon as a finger or pointer lands on a link to it, before the tap ends
+const prefetch = e => { const a = e.target.closest?.('a[href^="#/path/"]'), m = a?.getAttribute("href").match(/^#\/path\/([\w-]+)/); if (m && PATHS.some(p => p.slug === m[1])) getPath(m[1]).catch(() => {}); };
+document.addEventListener("pointerdown", prefetch, { passive: true });
+document.addEventListener("mouseover", prefetch, { passive: true });
 document.addEventListener("click", async e => {
   const t = e.target.closest("button, a, [data-close]"); if (!t) return;
   const d = t.dataset, slug = (location.hash.match(/#\/path\/([\w-]+)/) || [])[1];

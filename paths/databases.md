@@ -64,6 +64,7 @@ Start by asking questions of data. This stage gives you a detective game in SQL,
 ## SQL Murder Mystery
 - id: db1 · type: course · creator: Northwestern University Knight Lab · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://mystery.knightlab.com/
 
 ### Introduction
 Solve a murder by writing SQL queries against a town's database of people, interviews and records.
@@ -92,6 +93,7 @@ Solve a murder by writing SQL queries against a town's database of people, inter
 ## CMU 15-445 Database Systems
 - id: db2 · type: watch · creator: Andy Pavlo, Carnegie Mellon University · length: about 30 hours
 - access: free | free online
+- link: https://15445.courses.cs.cmu.edu/fall2025/
 
 ### Introduction
 Popular recorded lectures on how database systems are built: storage, indexes, query execution, concurrency and recovery.
@@ -120,6 +122,7 @@ Popular recorded lectures on how database systems are built: storage, indexes, q
 ## Intro to SQL
 - id: db3 · type: course · creator: Khan Academy · length: about 5 hours
 - access: free | free online
+- link: https://www.khanacademy.org/computing/computer-programming/sql
 
 ### Introduction
 Interactive lessons on creating tables, querying, joining and changing data.
@@ -654,6 +657,7 @@ An engineer accidentally deleted a production database, and several backup metho
 ## Data modelling for document databases
 - id: db20 · type: course · creator: MongoDB University · length: about 6 hours
 - access: free | free online
+- link: https://learn.mongodb.com/learning-paths/data-modeling-for-mongodb
 
 ### Introduction
 How to model data as documents, when to embed and when to reference, and how access patterns drive design.

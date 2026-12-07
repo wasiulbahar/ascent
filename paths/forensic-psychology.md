@@ -64,6 +64,7 @@ Begin with the founder of the field, a podcast that reopened a murder case, a do
 ## On the Witness Stand
 - id: fc1 · type: read · creator: Hugo Münsterberg · year: 1908 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/onwitnessstandes00mnst
 
 ### Introduction
 Essays arguing that psychology can help courts, with experiments showing how unreliable witness memory can be and why people confess falsely.
@@ -92,6 +93,7 @@ Essays arguing that psychology can help courts, with experiments showing how unr
 ## Serial (season one)
 - id: fc2 · type: listen · creator: Sarah Koenig (This American Life) · year: 2014 · length: about 9 hours
 - access: free | free online
+- link: https://serialpodcast.org/season-one
 
 ### Introduction
 A podcast reinvestigating the 1999 murder of Hae Min Lee in Baltimore and the conviction of Adnan Syed, raising questions about memory and evidence.
@@ -120,6 +122,7 @@ A podcast reinvestigating the 1999 murder of Hae Min Lee in Baltimore and the co
 ## Making a Murderer
 - id: fc3 · type: watch · creator: Laura Ricciardi and Moira Demos · year: 2015 · length: about 10 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80000770
 
 ### Introduction
 A documentary series about Steven Avery, freed by DNA evidence after 18 years and later convicted of murder, and his nephew's disputed confession.
@@ -370,6 +373,7 @@ The manual behind the Reid technique, a guilt-presuming style of interrogation t
 ## The Central Park Five
 - id: fc11 · type: watch · creator: Ken Burns, Sarah Burns and David McMahon · year: 2012 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/show/central-park-five
 
 ### Introduction
 A documentary about five teenagers who confessed after long interrogations to a 1989 attack in New York, and were cleared in 2002.
@@ -654,6 +658,7 @@ A study of mock juries comparing unanimous and majority rules, finding that juri
 ## 12 Angry Men
 - id: fc20 · type: watch · creator: Sidney Lumet · year: 1957 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/27871-12-angry-men
 
 ### Introduction
 A film in which one juror's doubt slowly persuades eleven others, often used to teach minority influence and reasonable doubt.

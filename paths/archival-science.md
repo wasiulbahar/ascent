@@ -120,6 +120,7 @@ A historian reads the file East Germany's secret police kept on him, then tracks
 ## Universal Declaration on Archives
 - id: in3 · type: read · creator: International Council on Archives · year: 2010 · length: about 30 minutes
 - access: free | free online in many languages
+- link: https://www.ica.org/resource/universal-declaration-on-archives-uda/
 
 ### Introduction
 A one-page international statement on why archives matter for accountability, memory and rights, later endorsed by UNESCO.
@@ -186,6 +187,7 @@ This stage covers the Dutch manual, Jenkinson's English manual, Schellenberg's A
 ## Manual for the Arrangement and Description of Archives
 - id: in5 · type: read · creator: Samuel Muller, Johan Feith and Robert Fruin · year: 1898 · length: about 6 hours
 - access: free | free online
+- link: https://catalog.hathitrust.org/Record/003866580
 
 ### Introduction
 The “Dutch manual” set out one hundred rules, including keeping each body of records together and in the order its creator used.
@@ -214,6 +216,7 @@ The “Dutch manual” set out one hundred rules, including keeping each body of
 ## A Manual of Archive Administration
 - id: in6 · type: read · creator: Hilary Jenkinson · year: 1922 · length: about 10 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/manualofarchivea00iljenk
 
 ### Introduction
 Jenkinson saw the archivist as an impartial keeper who protects records as evidence and should not choose what to destroy.

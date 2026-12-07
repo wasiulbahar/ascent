@@ -120,6 +120,7 @@ A short biography of Newton: his solitary work, his feuds and how he built the l
 ## The Mechanical Universe
 - id: km3 · type: watch · creator: Caltech, presented by David Goodstein · year: 1985 · length: about 13 hours
 - access: free | free online
+- link: https://www.pma.caltech.edu/news/pioneering-physics-show-mechanical-universe-now-youtube-53331
 
 ### Introduction
 A classic television course mixing history, animation and lectures to explain motion, energy and orbits.
@@ -148,6 +149,7 @@ A classic television course mixing history, animation and lectures to explain mo
 ## PhET simulations: forces and motion
 - id: km4 · type: course · creator: University of Colorado Boulder · length: about 3 hours
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/forces-and-motion-basics
 
 ### Introduction
 Push boxes, launch projectiles and swing pendulums in free interactive simulations, and watch the forces as arrows.
@@ -186,6 +188,7 @@ This stage covers Galileo's experiments, a rigorous first textbook, a full unive
 ## Dialogues Concerning Two New Sciences (selections)
 - id: km5 · type: read · creator: Galileo Galilei · year: 1638 · length: about 5 hours
 - access: free | public-domain translation
+- link: https://archive.org/details/dialoguesconcern00gali_0
 
 ### Introduction
 Galileo's dialogue on falling bodies and projectiles, showing that falling objects speed up steadily.
@@ -242,6 +245,7 @@ A demanding first-year textbook on vectors, Newton's laws, momentum, energy and 
 ## Fundamentals of Physics I (PHYS 200)
 - id: km7 · type: course · creator: Ramamurti Shankar, Open Yale Courses · year: 2006 · length: about 40 hours
 - access: free | free online
+- link: https://oyc.yale.edu/physics/phys-200
 
 ### Introduction
 A full recorded lecture course on Newtonian mechanics, with clear derivations and humour.
@@ -314,6 +318,7 @@ This stage covers Feynman's public lectures, a problem-rich textbook, the theore
 ## The Character of Physical Law
 - id: km9 · type: watch · creator: Richard Feynman · year: 1964 · length: about 7 hours
 - access: free-and-paid | lectures are free online; the book is paid
+- link: https://www.feynmanlectures.caltech.edu/messenger.html
 
 ### Introduction
 Feynman's public lectures at Cornell on gravitation, conservation laws, symmetry and how physical laws are found.
@@ -398,6 +403,7 @@ A gentle guide to Noether's theorem: every continuous symmetry of a system gives
 ## Foucault's pendulum
 - id: km12 · type: read · creator: Free histories and explainers · year: 1851 · length: about 2 hours
 - access: free | free online
+- link: https://aps.org/apsnews/2007/02/foucault-earth-rotates
 
 ### Introduction
 A long pendulum slowly turns its swing during the day, showing that the Earth rotates beneath it.
@@ -470,6 +476,7 @@ A reconstructed Feynman lecture proving with simple geometry that planets move i
 ## The rocket equation
 - id: km14 · type: read · creator: Konstantin Tsiolkovsky, with free explainers · year: 1903 · length: about 2 hours
 - access: free | free online
+- link: https://web.stanford.edu/~cantwell/AA283_Course_Material/AA283_Resources/Tsiolkovsky,%20Exploration%20of%20the%20Universe%20with%20Reaction%20Machines%201898.pdf
 
 ### Introduction
 A rocket's change in speed depends on its exhaust speed and how much of its starting mass is fuel.
@@ -526,6 +533,7 @@ An engineering textbook on two-body orbits, orbit transfers and interplanetary t
 ## Kerbal Space Program
 - id: km16 · type: course · creator: Squad · year: 2015 · length: about 15 hours
 - access: paid | buy, or borrow from a library
+- link: https://store.steampowered.com/app/220200/Kerbal_Space_Program/
 
 ### Introduction
 A space flight game in which you build rockets and learn, often by failure, how orbits and transfers really work.
@@ -698,6 +706,7 @@ The final stage covers the chaotic three-body problem, the discovery of determin
 ## Poincaré and the three-body problem
 - id: km21 · type: read · creator: Free histories and explainers · year: 1890 · length: about 2 hours
 - access: free | free online
+- link: https://www.mittag-leffler.se/about-us/history/prize-competition/
 
 ### Introduction
 While answering a prize question on the stability of the solar system, Poincaré found that three bodies can move unpredictably.

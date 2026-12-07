@@ -92,6 +92,7 @@ Plain-language guides to common scans and treatments, what happens on the day an
 ## George de Hevesy and radioactive tracers
 - id: nc2 · type: read · creator: Nobel Prize materials and free histories · year: 1913 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1943/hevesy/facts/
 
 ### Introduction
 A chemist found that radioactive atoms can be followed through living things, an idea that won the 1943 Nobel Prize in Chemistry.

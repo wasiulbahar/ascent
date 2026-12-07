@@ -120,6 +120,7 @@ The official chart of the International Phonetic Alphabet. Click any symbol to h
 ## Seeing Speech
 - id: pi3 · type: watch · creator: University of Glasgow (Eleanor Lawson, Jane Stuart-Smith, James Scobbie and colleagues) · length: about 5 hours
 - access: free | free online
+- link: https://www.seeingspeech.ac.uk/
 
 ### Introduction
 MRI and ultrasound videos of speakers producing the sounds of the IPA chart, so you can watch the tongue, lips and soft palate move.
@@ -242,6 +243,7 @@ The official guide to using the IPA, with an explanation of every symbol and sho
 ## UCLA Phonetics Lab Archive
 - id: pi7 · type: listen · creator: UCLA Phonetics Laboratory (Peter Ladefoged and colleagues) · length: about 5 hours
 - access: free | free online
+- link: https://archive.phonetics.ucla.edu/
 
 ### Introduction
 Recordings of hundreds of languages made over decades of fieldwork, with word lists and transcriptions. Listen to sounds you have read about.
@@ -342,6 +344,7 @@ A clear textbook on the physics of speech sounds and how the ear analyses them, 
 ## Praat: doing phonetics by computer
 - id: pi10 · type: course · creator: Paul Boersma and David Weenink, University of Amsterdam · year: 1992 · length: about 12 hours
 - access: free | free online
+- link: https://www.fon.hum.uva.nl/praat/
 
 ### Introduction
 Free software used by phoneticians worldwide. Record your voice, make spectrograms and measure pitch and formants with the built-in tutorials.
@@ -654,6 +657,7 @@ The standard account of how pitch rises and falls across sentences in different 
 ## Speech Accent Archive
 - id: pi20 · type: listen · creator: Steven Weinberger, George Mason University · year: 1999 · length: about 4 hours
 - access: free | free online
+- link: https://accent.gmu.edu/
 
 ### Introduction
 Thousands of speakers from around the world read the same English paragraph, with phonetic transcriptions of each recording.
@@ -754,6 +758,7 @@ A textbook for speech therapists on transcribing disordered speech, with extra s
 ## Common Voice
 - id: pi23 · type: listen · creator: Mozilla Foundation · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://commonvoice.mozilla.org/en
 
 ### Introduction
 An open collection of recorded sentences donated by volunteers in over a hundred languages, used to train speech recognition for languages big companies ignore.

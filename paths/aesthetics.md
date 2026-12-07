@@ -148,6 +148,7 @@ A free encyclopedia article on what makes a judgment, experience or quality aest
 ## Why Beauty Matters
 - id: at4 · type: watch · creator: Roger Scruton (BBC) · year: 2009 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://www.bbc.co.uk/programmes/b00p6tsd
 
 ### Introduction
 A television essay arguing that modern art and architecture have turned away from beauty, and that we need it; many critics disagree.
@@ -314,6 +315,7 @@ This stage covers Hutcheson's sense of beauty, Hume's standard of taste, Burke o
 ## An Inquiry into the Original of Our Ideas of Beauty and Virtue
 - id: at9 · type: read · creator: Francis Hutcheson · year: 1725 · length: about 6 hours
 - access: free | free online
+- link: https://wellcomecollection.org/works/f4hgf4cp
 
 ### Introduction
 Hutcheson argues we have an inner sense of beauty that responds to uniformity amidst variety.
@@ -342,6 +344,7 @@ Hutcheson argues we have an inner sense of beauty that responds to uniformity am
 ## Of the Standard of Taste
 - id: at10 · type: read · creator: David Hume · year: 1757 · length: about 2 hours
 - access: free | free online
+- link: https://davidhume.org/texts/empl1/st
 
 ### Introduction
 Hume asks how taste can vary yet some judgments be better, and finds the standard in the verdicts of true judges.
@@ -370,6 +373,7 @@ Hume asks how taste can vary yet some judgments be better, and finds the standar
 ## A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful
 - id: at11 · type: read · creator: Edmund Burke · year: 1757 · length: about 6 hours
 - access: free | free online
+- link: https://viscomi.sites.oasis.unc.edu/viscomi/Burke/burke.htm
 
 ### Introduction
 Burke traces the sublime to terror felt at a safe distance and beauty to love of small, smooth and delicate things.
@@ -398,6 +402,7 @@ Burke traces the sublime to terror felt at a safe distance and beauty to love of
 ## Critique of Judgment
 - id: at12 · type: read · creator: Immanuel Kant · year: 1790 · length: about 20 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/48433/pg48433-images.html
 
 ### Introduction
 Kant argues that judgments of beauty are disinterested yet claim everyone's agreement, and analyses the sublime of nature.
@@ -442,6 +447,7 @@ This stage covers Schiller on play and freedom, Nietzsche on tragedy, Tolstoy on
 ## Letters on the Aesthetic Education of Man
 - id: at13 · type: read · creator: Friedrich Schiller · year: 1795 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/6798/pg6798-images.html
 
 ### Introduction
 Schiller argues that a play drive uniting sense and reason is the path to human and political freedom.
@@ -470,6 +476,7 @@ Schiller argues that a play drive uniting sense and reason is the path to human 
 ## The Birth of Tragedy
 - id: at14 · type: read · creator: Friedrich Nietzsche · year: 1872 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/51356/pg51356-images.html
 
 ### Introduction
 Nietzsche explains Greek tragedy as the meeting of the Apollonian, order and dream, with the Dionysian, ecstasy and intoxication.
@@ -498,6 +505,7 @@ Nietzsche explains Greek tragedy as the meeting of the Apollonian, order and dre
 ## What Is Art? (Tolstoy)
 - id: at15 · type: read · creator: Leo Tolstoy · year: 1897 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/64908/pg64908-images.html
 
 ### Introduction
 Tolstoy argues that art infects others with the feelings the artist lived through, and attacks art made only for an elite.
@@ -526,6 +534,7 @@ Tolstoy argues that art infects others with the feelings the artist lived throug
 ## Art (Clive Bell)
 - id: at16 · type: read · creator: Clive Bell · year: 1914 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/16917/pg16917-images.html
 
 ### Introduction
 Bell argues that what all visual art shares is significant form, lines and colours arranged to stir an aesthetic emotion.

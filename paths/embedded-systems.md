@@ -92,6 +92,7 @@ A practical guide to designing embedded software: architecture, hardware interfa
 ## Embedded.fm
 - id: es2 · type: listen · creator: Elecia White and Christopher White · length: about 5 hours
 - access: free | free online
+- link: https://embedded.fm/
 
 ### Introduction
 A long-running podcast interviewing engineers who build gadgets, from medical devices to toys.
@@ -120,6 +121,7 @@ A long-running podcast interviewing engineers who build gadgets, from medical de
 ## Embedded Systems – Shape the World
 - id: es3 · type: course · creator: Jonathan Valvano and Ramesh Yerraballi, University of Texas at Austin on edX · length: about 60 hours
 - access: free-and-paid | audit free
+- link: https://users.ece.utexas.edu/~valvano/Volume1/E-Book
 
 ### Introduction
 A hands-on course building real systems on a low-cost board, from switches and LEDs to interrupts and networking.
@@ -148,6 +150,7 @@ A hands-on course building real systems on a low-cost board, from switches and L
 ## Wokwi
 - id: es4 · type: course · creator: Wokwi · length: about 4 hours
 - access: free | free online
+- link: https://wokwi.com/
 
 ### Introduction
 An online simulator for microcontroller boards, so you can write code and wire virtual circuits without hardware.
@@ -186,6 +189,7 @@ This stage covers programming microcontrollers in C, memory-mapped registers, a 
 ## Modern Embedded Systems Programming
 - id: es5 · type: watch · creator: Miro Samek · year: 2013 · length: about 20 hours
 - access: free | free online
+- link: https://www.state-machine.com/video-course
 
 ### Introduction
 A video course starting from bare metal: how C becomes machine code, registers, the stack, interrupts and state machines.

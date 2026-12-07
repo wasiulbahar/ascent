@@ -148,6 +148,7 @@ Friedman uses the giant stone money of Yap, which changed owners without moving,
 ## The Invention of Money
 - id: mw4 · type: listen · creator: *This American Life* with *Planet Money* · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://www.thisamericanlife.org/423/the-invention-of-money
 
 ### Introduction
 A radio episode on Yap's stones, a Brazilian plan that tamed inflation with an imaginary currency, and the Fed's crisis-era money creation.
@@ -186,6 +187,7 @@ This stage covers Fisher's quantity theory, Friedman and Schwartz's monetary his
 ## The Purchasing Power of Money
 - id: mw5 · type: read · creator: Irving Fisher · year: 1911 · length: about 10 hours (selected chapters)
 - access: free | free online
+- link: https://archive.org/details/purchasingpower00fish
 
 ### Introduction
 Fisher set out the equation of exchange, MV = PT, and the quantity theory: more money, at a given speed of spending, means higher prices.
@@ -342,6 +344,7 @@ The Fed chair's memoir of the 2007–2009 financial crisis, explaining emergency
 ## Speech at the Global Investment Conference
 - id: mw10 · type: read · creator: Mario Draghi, European Central Bank · year: 2012 · length: about 30 minutes
 - access: free | free online
+- link: https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html
 
 ### Introduction
 In London the ECB president said the bank would do “whatever it takes” to preserve the euro, and the crisis eased sharply.

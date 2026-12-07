@@ -92,6 +92,7 @@ A Harvard expert explains that a test is only a small sample of a wider domain, 
 ## Assessment for Learning: 10 Principles
 - id: qk2 · type: read · creator: Assessment Reform Group · year: 2002 · length: about 30 minutes
 - access: free | free online
+- link: https://www.storre.stir.ac.uk/handle/1893/32458
 
 ### Introduction
 A short leaflet defining assessment for learning as using evidence to decide where learners are, where they need to go and how to get there.
@@ -214,6 +215,7 @@ A history of China's imperial examinations under the Ming and Qing, showing how 
 ## The statistics of examinations
 - id: qk6 · type: read · creator: F. Y. Edgeworth, *Journal of the Royal Statistical Society* · year: 1888 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1111/j.2397-2335.1888.tb00089.x
 
 ### Introduction
 An economist shows that marks given by different examiners to the same work vary so much that chance plays a large part.
@@ -782,6 +784,7 @@ Experts discuss using simulations, games and digital tasks to assess skills such
 ## Reading current research
 - id: qk24 · type: read · creator: *Assessment in Education*, *Educational Measurement: Issues and Practice* and *Journal of Educational Measurement* · length: ongoing
 - access: free-and-paid | many papers are free
+- link: https://www.tandfonline.com/journals/caie20
 
 ### Introduction
 Choose a question from this path and read a recent paper, noting the assessment studied, the learners, the evidence of reliability and validity, and the consequences.

@@ -64,6 +64,7 @@ Begin with PR's most famous founder and its sharpest critics: Bernays's own mani
 ## Propaganda
 - id: dj1 · type: read · creator: Edward Bernays · year: 1928 · length: about 4 hours
 - access: free-and-paid | free copies online; modern editions are paid
+- link: https://www.gutenberg.org/cache/epub/78634/pg78634-images.html
 
 ### Introduction
 A short book by a founder of public relations, nephew of Sigmund Freud, arguing that organised persuasion of the public is necessary in a democracy. Read it critically.

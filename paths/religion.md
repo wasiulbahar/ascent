@@ -205,6 +205,7 @@ A scholarly survey organised by Smart's seven dimensions of religion: ritual, na
 ## The Elementary Forms of Religious Life
 - id: re6 · type: read · creator: Émile Durkheim · year: 1912 · length: about 10 hours for selected chapters
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/41360/pg41360-images.html
 
 ### Introduction
 Studying Aboriginal Australian religion through others' reports, the founder of sociology argued that religion divides the world into sacred and profane, unites people into a moral community, and that in ritual people feel “collective effervescence”.
@@ -230,6 +231,7 @@ Studying Aboriginal Australian religion through others' reports, the founder of 
 ## The Varieties of Religious Experience
 - id: re7 · type: read · creator: William James · year: 1902 · length: about 12 hours for selected lectures
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/621/pg621-images.html
 
 ### Introduction
 A psychologist and philosopher studies religion through individual experience: conversion, saintliness and mysticism, judging religious beliefs by their fruits in people's lives.
@@ -465,6 +467,7 @@ A Sri Lankan monk and scholar explains the Buddha's teaching from early texts: t
 ## Tao Te Ching
 - id: re15 · type: read · creator: attributed to Laozi · year: c. 4th century BCE · length: about 2 hours
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/216/pg216-images.html
 
 ### Introduction
 A short, poetic Chinese classic on the Tao, “the Way”, which cannot be fully named, and on living simply, yielding like water, and acting without forcing (wu wei). A founding text of Daoism.
@@ -537,6 +540,7 @@ This stage reads the classic arguments: Hume's dialogue on the design argument, 
 ## Dialogues Concerning Natural Religion
 - id: re17 · type: read · creator: David Hume · year: 1779 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/4583/pg4583-images.html
 
 ### Introduction
 Three characters debate whether the order of nature proves a wise designer. Hume's sceptic, Philo, raises famous objections to the design argument, published only after Hume's death.
@@ -562,6 +566,7 @@ Three characters debate whether the order of nature proves a wise designer. Hume
 ## The Protestant Ethic and the Spirit of Capitalism
 - id: re18 · type: read · creator: Max Weber · year: 1905 · length: about 8 hours
 - access: free | free online (out of copyright translations)
+- link: https://standardebooks.org/ebooks/max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons
 
 ### Introduction
 Weber argued that Protestant, especially Calvinist, ideas of a calling and disciplined work helped create the spirit of modern capitalism. Historians still debate the claim.

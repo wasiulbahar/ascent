@@ -174,6 +174,7 @@ Early medical geographers studied where diseases live. This stage reads a doctor
 ## The Prevention of Malaria
 - id: yi5 · type: read · creator: Ronald Ross · year: 1910 · length: about 10 hours (selected chapters)
 - access: free | free online (public domain)
+- link: https://wellcomecollection.org/works/vygbrfuc
 
 ### Introduction
 The Nobel-winning doctor who showed that mosquitoes carry malaria explains how to control it by attacking mosquitoes where they breed, and sketches mathematical models of its spread.
@@ -456,6 +457,7 @@ Free software and the method behind it for finding unusual clusters of disease i
 ## GIS, Mapping, and Spatial Analysis
 - id: yi15 · type: course · creator: University of Toronto (Coursera) · length: about 40 hours
 - access: free | free to audit
+- link: https://www.coursera.org/specializations/gis-mapping-spatial-analysis
 
 ### Introduction
 A free series of courses teaching geographic information systems, map design and spatial analysis with real projects.

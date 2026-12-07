@@ -341,6 +341,7 @@ Measuring blood loss with a drape and treating bleeding promptly with a bundle o
 ## Semmelweis and handwashing
 - id: mn10 · type: read · creator: Historical accounts and WHO hand hygiene materials · year: 1847 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11568873/
 
 ### Introduction
 In Vienna, doctors coming from autopsies spread childbed fever; handwashing with chlorine cut deaths, though Semmelweis was ignored.
@@ -441,6 +442,7 @@ This stage covers newborn resuscitation, kangaroo care, breastfeeding, and newbo
 ## Helping Babies Breathe
 - id: mn13 · type: course · creator: American Academy of Pediatrics and partners · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.aap.org/en/aap-global/helping-babies-survive/our-programs/helping-babies-breathe/
 
 ### Introduction
 A simple programme teaching birth attendants to dry, stimulate and, if needed, ventilate babies in the “Golden Minute” after birth.

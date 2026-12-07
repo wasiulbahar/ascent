@@ -90,6 +90,7 @@ The story of Okonkwo, a proud Igbo man in a Nigerian village, as British mission
 ## The Danger of a Single Story
 - id: af2 · type: watch · creator: Chimamanda Ngozi Adichie · year: 2009 · length: about 20 minutes
 - access: free | free on the TED website
+- link: https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story
 
 ### Introduction
 A famous talk by the Nigerian novelist on how hearing only one story about a people or place creates stereotypes, “and the problem with stereotypes is not that they are untrue, but that they are incomplete”.
@@ -225,6 +226,7 @@ A historian tells the story of medieval Africa, from the eighth to the fifteenth
 ## The Travels of Ibn Battuta (Mali chapters)
 - id: af7 · type: read · creator: Ibn Battuta · year: 1355 (written down) · length: about 3 hours
 - access: free | free online in older translations
+- link: https://wellcomecollection.org/works/vvpem8g6
 
 ### Introduction
 The great Moroccan traveller describes his visit to the Mali Empire in 1352–53: the court of Mansa Sulayman, the justice and safety of the land, Islamic learning, and things he found strange.
@@ -288,6 +290,7 @@ This stage studies the centuries that reshaped Africa: a famous narrative by a f
 ## The Interesting Narrative of the Life of Olaudah Equiano
 - id: af9 · type: read · creator: Olaudah Equiano · year: 1789 · length: about 10 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/15399/pg15399-images.html
 
 ### Introduction
 The autobiography of a man who described being kidnapped as a child in Igbo country, enslaved, then buying his freedom and campaigning against the slave trade in Britain. Some scholars debate his birthplace.

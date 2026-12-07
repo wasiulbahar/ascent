@@ -186,6 +186,7 @@ This stage covers the treaty that divided the world, the exchange of plants, ani
 ## The Treaty of Tordesillas
 - id: ey5 · type: read · creator: Treaty text and free histories · year: 1494 · length: about 2 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/15th_century/mod001.asp
 
 ### Introduction
 Spain and Portugal agreed a line on the map dividing newly encountered lands between them, ignoring the people who lived there.
@@ -342,6 +343,7 @@ A detailed narrative of how European powers divided almost all of Africa between
 ## Letter to Queen Victoria
 - id: ey10 · type: read · creator: Lin Zexu, with free histories · year: 1839 · length: about 1 hour
 - access: free | free online
+- link: https://sourcebooks.web.fordham.edu/mod/1839lin2.asp
 
 ### Introduction
 The Chinese commissioner asked why Britain sold opium in China when it was forbidden in Britain, shortly before the Opium War.
@@ -370,6 +372,7 @@ The Chinese commissioner asked why Britain sold opium in China when it was forbi
 ## The Herero and Nama genocide
 - id: ey11 · type: read · creator: Free histories and the 2021 Germany–Namibia declaration · year: 1904 · length: about 3 hours
 - access: free | free online
+- link: https://www.bundesregierung.de/breg-en/federal-government/commemoration-herero-and-nama-2350762
 
 ### Introduction
 German colonial forces killed most of the Herero and about half the Nama in Namibia; Germany formally recognised it as genocide in 2021.
@@ -442,6 +445,7 @@ This stage covers an early economic critique of imperialism, Césaire's indictme
 ## Imperialism: A Study
 - id: ey13 · type: read · creator: J. A. Hobson · year: 1902 · length: about 10 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/hobson/1902/imperialism/preface.htm
 
 ### Introduction
 Hobson argued that empire served a narrow group of investors seeking profits abroad rather than the nation as a whole.

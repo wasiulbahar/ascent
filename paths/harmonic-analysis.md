@@ -92,6 +92,7 @@ A rich, readable book of short chapters mixing theory with stories and applicati
 ## The Fourier Transform and Its Applications (EE261)
 - id: jwu2 · type: course · creator: Brad Osgood, Stanford University · year: 2007 · length: about 40 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-fourier-transforms-and-its-applications/id384232849
 
 ### Introduction
 Recorded Stanford lectures and free notes on Fourier series, the Fourier transform, sampling and applications in engineering.
@@ -186,6 +187,7 @@ This stage covers the vibrating string debate, Dirichlet's convergence proof, Ri
 ## The vibrating string controversy
 - id: jwu5 · type: read · creator: Daniel Bernoulli, Leonhard Euler and Jean d'Alembert, with free explainers · year: 1753 · length: about 3 hours
 - access: free | free explainers online
+- link: https://www.britannica.com/science/analysis-mathematics/Trigonometric-series-solutions
 
 ### Introduction
 Bernoulli claimed any string motion is a sum of sine waves; Euler and d'Alembert disagreed, starting a debate about what a function is.
@@ -214,6 +216,7 @@ Bernoulli claimed any string motion is a sum of sine waves; Euler and d'Alembert
 ## On the convergence of trigonometric series
 - id: jwu6 · type: read · creator: Peter Gustav Lejeune Dirichlet, with free explainers · year: 1829 · length: about 3 hours
 - access: free | free explainers online
+- link: https://arxiv.org/abs/0806.1294
 
 ### Introduction
 Dirichlet gave the first rigorous proof that Fourier series converge for functions with finitely many jumps and turns.
@@ -242,6 +245,7 @@ Dirichlet gave the first rigorous proof that Fourier series converge for functio
 ## On the representability of a function by a trigonometric series
 - id: jwu7 · type: read · creator: Bernhard Riemann, with free translations · year: 1854 · length: about 4 hours
 - access: free | free online
+- link: https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Trig
 
 ### Introduction
 Riemann's habilitation thesis defined the Riemann integral in order to study which functions have trigonometric series.
@@ -570,6 +574,7 @@ This stage covers the Peter–Weyl theorem, Pontryagin duality, Tate's thesis an
 ## The Peter–Weyl theorem
 - id: jwu17 · type: read · creator: Fritz Peter and Hermann Weyl, with free explainers · year: 1927 · length: about 3 hours
 - access: free | free explainers online
+- link: https://eudml.org/doc/182662
 
 ### Introduction
 Peter and Weyl extended Fourier series to compact groups, using matrix entries of representations in place of sines and cosines.

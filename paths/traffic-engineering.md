@@ -92,6 +92,7 @@ A professor and traffic engineer argues that many standard design rules rest on 
 ## The first traffic signals
 - id: joi2 · type: read · creator: Free histories and museum explainers · year: 1868 · length: about 2 hours
 - access: free | free online
+- link: https://londonist.com/london/history/here-s-what-the-world-s-first-traffic-lights-in-westminster-looked-like
 
 ### Introduction
 From J. P. Knight's gas-lit semaphore in London to electric signals in the United States and Garrett Morgan's three-position signal patent of 1923.
@@ -498,6 +499,7 @@ A free guide to counting traffic: where to put counters, how to classify and wei
 ## SUMO: Simulation of Urban MObility
 - id: joi15 · type: course · creator: German Aerospace Center (DLR) and Eclipse Foundation · year: 2001 · length: about 10 hours
 - access: free | free online
+- link: https://eclipse.dev/sumo/
 
 ### Introduction
 Free, open-source software that simulates every vehicle, pedestrian and signal in a road network, with tutorials to build your own model.

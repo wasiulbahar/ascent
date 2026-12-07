@@ -92,6 +92,7 @@ How the standard shipping container made global trade cheap, reshaped ports and 
 ## Supply Chain Fundamentals
 - id: sc2 · type: course · creator: MIT Center for Transportation and Logistics on edX · length: about 40 hours
 - access: free | free to audit
+- link: https://openlearning.mit.edu/courses-programs/mitx-courses/supply-chain-fundamentals-0
 
 ### Introduction
 MIT's course on demand forecasting, inventory management and transportation, part of its supply chain MicroMasters.
@@ -120,6 +121,7 @@ MIT's course on demand forecasting, inventory management and transportation, par
 ## The Beer Game
 - id: sc3 · type: course · creator: Free online versions of MIT's classic simulation · year: 1960s · length: about 2 hours
 - access: free | free online
+- link: https://mitsloan.mit.edu/teaching-resources-library/mit-sloan-beer-game-online
 
 ### Introduction
 Players run a brewery, distributor, wholesaler and retailer; small changes in customer orders grow into huge swings upstream.

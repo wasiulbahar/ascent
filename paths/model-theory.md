@@ -214,6 +214,7 @@ Löwenheim showed that a first-order sentence with an infinite model also has a 
 ## Skolem's paradox
 - id: kdu6 · type: read · creator: Thoralf Skolem, with free explainers · year: 1922 · length: about 2 hours
 - access: free | free explainers online
+- link: https://plato.stanford.edu/entries/paradox-skolem/
 
 ### Introduction
 Skolem pointed out that set theory, which proves uncountable sets exist, has a countable model if it has any model.

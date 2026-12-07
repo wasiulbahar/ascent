@@ -64,6 +64,7 @@ Start with stories and hands-on use. This stage gives you a fast video introduct
 ## Crash Course Computer Science: operating systems
 - id: os1 · type: watch · creator: Carrie Anne Philbin, Crash Course · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://thecrashcourse.com/courses/operating-systems-crash-course-computer-science-18/
 
 ### Introduction
 Episodes on what operating systems do, from batch processing to multitasking, memory protection and file systems.
@@ -148,6 +149,7 @@ A free book on using the shell: files, permissions, processes, pipes and scripts
 ## The Missing Semester of Your CS Education
 - id: os4 · type: watch · creator: MIT · year: 2020 · length: about 12 hours
 - access: free | free online
+- link: https://missing.csail.mit.edu/2020/
 
 ### Introduction
 Lectures on the shell, scripting, editors, version control, debugging and other tools that university courses often skip.

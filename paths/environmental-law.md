@@ -64,6 +64,7 @@ Begin with a film about a long fight against a chemical company, a famous essay 
 ## Dark Waters
 - id: ew1 · type: watch · creator: Todd Haynes · year: 2019 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://focusfeatures.com/dark-waters
 
 ### Introduction
 A drama based on lawyer Rob Bilott's years-long fight against DuPont over toxic PFAS chemicals in a West Virginia community's water.
@@ -148,6 +149,7 @@ A worldwide survey finding that environmental laws have multiplied since 1972 bu
 ## InforMEA e-learning courses
 - id: ew4 · type: course · creator: UN Environment Programme · length: about 20 hours
 - access: free | free online
+- link: https://elearning.informea.org/
 
 ### Introduction
 Free short courses on the main environmental treaties, from biodiversity and chemicals to climate change and environmental law basics.

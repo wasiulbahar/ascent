@@ -460,6 +460,7 @@ Postman argues that television turned politics, news, religion and education int
 ## Public Opinion
 - id: jo15 · type: read · creator: Walter Lippmann · year: 1922 · length: about 8 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/6456/pg6456-images.html
 
 ### Introduction
 A journalist argues that people act on “the pictures in our heads”, simplified images and stereotypes of a world too big to know directly, and that the press cannot fully supply the truth democracy needs.

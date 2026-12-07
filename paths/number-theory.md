@@ -92,6 +92,7 @@ The story of the Riemann hypothesis and the mathematicians who tried to find the
 ## Visualizing the Riemann zeta function
 - id: nt2 · type: watch · creator: Grant Sanderson, 3Blue1Brown · year: 2016 · length: about 30 minutes
 - access: free | free online
+- link: https://www.3blue1brown.com/lessons/zeta
 
 ### Introduction
 An animated look at the zeta function and analytic continuation, the heart of the Riemann hypothesis.
@@ -148,6 +149,7 @@ The 358-year quest to prove that xⁿ + yⁿ = zⁿ has no whole-number solution
 ## Project Euler
 - id: nt4 · type: course · creator: Project Euler · length: ongoing
 - access: free | free online
+- link: https://projecteuler.net/
 
 ### Introduction
 Hundreds of mathematical programming problems, many about number theory, to solve with clever maths and code.
@@ -214,6 +216,7 @@ A free textbook combining number theory with computation in SageMath and applica
 ## The Euclidean algorithm
 - id: nt6 · type: read · creator: Free explainers and Stein, chapter 1 · year: c. 300 BCE · length: about 3 hours
 - access: free | free online
+- link: https://wstein.org/ent/
 
 ### Introduction
 Repeatedly dividing and taking remainders finds the greatest common divisor fast, one of the oldest algorithms still used.
@@ -242,6 +245,7 @@ Repeatedly dividing and taking remainders finds the greatest common divisor fast
 ## Modular arithmetic and Fermat's little theorem
 - id: nt7 · type: read · creator: Stein, chapter 2, and free explainers · year: 1640 · length: about 5 hours
 - access: free | free online
+- link: https://wstein.org/ent/
 
 ### Introduction
 Clock arithmetic: if p is prime, aᵖ leaves the same remainder as a when divided by p, a fact at the heart of primality tests.
@@ -342,6 +346,7 @@ The number of primes up to n is roughly n divided by its natural logarithm, so p
 ## Great Internet Mersenne Prime Search
 - id: nt10 · type: course · creator: GIMPS · year: 1996 onwards · length: ongoing
 - access: free | free online
+- link: https://www.mersenne.org/
 
 ### Introduction
 Volunteers' computers search for primes of the form 2ᵖ − 1; the project has found every record prime since 1996.
@@ -398,6 +403,7 @@ Yitang Zhang proved infinitely many prime pairs lie within 70 million of each ot
 ## The Riemann hypothesis
 - id: nt12 · type: read · creator: Clay Mathematics Institute · year: 1859 · length: about 2 hours
 - access: free | free online
+- link: https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf
 
 ### Introduction
 A conjecture about the zeros of the zeta function that would sharpen our knowledge of how primes are spread out; it carries a $1 million prize.
@@ -442,6 +448,7 @@ This stage covers Pell's equation, quadratic reciprocity, continued fractions, a
 ## Pell's equation
 - id: nt13 · type: read · creator: Free explainers and the history of Brahmagupta and Bhāskara · year: 628 · length: about 3 hours
 - access: free | free online
+- link: https://mathshistory.st-andrews.ac.uk/HistTopics/Pell
 
 ### Introduction
 Equations like x² − 2y² = 1 have infinitely many integer solutions; Indian mathematicians solved them centuries before Europe.
@@ -470,6 +477,7 @@ Equations like x² − 2y² = 1 have infinitely many integer solutions; Indian m
 ## Disquisitiones Arithmeticae and quadratic reciprocity
 - id: nt14 · type: read · creator: Carl Friedrich Gauss (free Latin original; English translations) · year: 1801 · length: about 4 hours
 - access: free-and-paid | original free online
+- link: https://archive.org/details/disquisitionesa00gaus
 
 ### Introduction
 Gauss's masterpiece introduced congruence notation and proved quadratic reciprocity, which he called the “golden theorem”.
@@ -754,6 +762,7 @@ Barred from universities as a woman, she corresponded under a male name and made
 ## The On-Line Encyclopedia of Integer Sequences
 - id: nt23 · type: read · creator: OEIS Foundation (founded by Neil Sloane) · year: 1964 onwards · length: ongoing
 - access: free | free online
+- link: https://oeis.org/
 
 ### Introduction
 A database of over 350,000 number sequences; type in a few terms to discover what is known about them.

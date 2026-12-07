@@ -92,6 +92,7 @@ A fast tour through Ruby, Io, Prolog, Scala, Erlang, Clojure and Haskell, showin
 ## Wat
 - id: lx2 · type: watch · creator: Gary Bernhardt · year: 2012 · length: about 5 minutes
 - access: free | free online
+- link: https://www.destroyallsoftware.com/talks/wat
 
 ### Introduction
 A short, very funny lightning talk on the surprising results JavaScript and Ruby give for odd expressions.
@@ -148,6 +149,7 @@ Builds two complete interpreters for a small language, first a tree-walking one 
 ## Programming Languages (University of Washington)
 - id: lx4 · type: course · creator: Dan Grossman, Coursera · length: about 40 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/programming-languages
 
 ### Introduction
 A popular course that teaches language concepts through ML, Racket and Ruby, covering closures, pattern matching and dynamic typing.
@@ -242,6 +244,7 @@ A short letter arguing that unrestricted jumps make programs hard to understand,
 ## Null References: The Billion Dollar Mistake
 - id: lx7 · type: watch · creator: Tony Hoare · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://www.infoq.com/presentations/null-references-the-billion-dollar-mistake-tony-hoare/
 
 ### Introduction
 Hoare reflects on inventing the null reference in 1965 and the crashes and security holes it has caused since.
@@ -654,6 +657,7 @@ A paper arguing that mutable state is the main source of complexity in software,
 ## Simple Made Easy
 - id: lx20 · type: watch · creator: Rich Hickey · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://www.infoq.com/presentations/Simple-Made-Easy/
 
 ### Introduction
 The creator of Clojure separates “simple”, meaning not tangled together, from “easy”, meaning familiar.

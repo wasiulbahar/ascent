@@ -370,6 +370,7 @@ Explains occupancy, average daily rate and revenue per available room, the three
 ## Le Guide Culinaire
 - id: ru11 · type: read · creator: Auguste Escoffier · year: 1903 · length: about 30 hours
 - access: free | a free online edition is available
+- link: https://archive.org/details/leguideculinaire00esco_0
 
 ### Introduction
 The French chef's huge collection of recipes and methods, which shaped the modern professional kitchen and its brigade of specialised cooks.

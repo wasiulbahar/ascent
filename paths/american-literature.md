@@ -64,6 +64,7 @@ Begin with a free university course on the novel since 1945, a raft trip down th
 ## The American novel since 1945
 - id: ox1 · type: course · creator: Amy Hungerford, Open Yale Courses · year: 2008 · length: about 20 hours
 - access: free | free online
+- link: https://oyc.yale.edu/node/673
 
 ### Introduction
 A free lecture course on postwar American fiction, from Nabokov's *Lolita* to Morrison and McCarthy, with full videos and transcripts.
@@ -92,6 +93,7 @@ A free lecture course on postwar American fiction, from Nabokov's *Lolita* to Mo
 ## Adventures of Huckleberry Finn
 - id: ox2 · type: read · creator: Mark Twain · year: 1884 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/76/pg76-images.html
 
 ### Introduction
 A boy escaping his violent father floats down the Mississippi on a raft with Jim, a man escaping slavery, in a story told in Huck's own voice.
@@ -120,6 +122,7 @@ A boy escaping his violent father floats down the Mississippi on a raft with Jim
 ## The great Gatsby
 - id: ox3 · type: read · creator: F. Scott Fitzgerald · year: 1925 · length: about 5 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/64317/pg64317-images.html
 
 ### Introduction
 Nick Carraway tells of his mysterious rich neighbour Jay Gatsby and Gatsby's hopeless dream of winning back Daisy Buchanan.
@@ -186,6 +189,7 @@ Read the first published poet of English North America, a woman's account of cap
 ## The tenth muse lately sprung up in America
 - id: ox5 · type: read · creator: Anne Bradstreet · year: 1650 · length: about 4 hours
 - access: free | free online
+- link: https://quod.lib.umich.edu/e/eebo2/A77237.0001.001?view=toc
 
 ### Introduction
 Poems by a Puritan wife and mother in Massachusetts, on history, the seasons and faith; later poems speak of her husband and children.
@@ -214,6 +218,7 @@ Poems by a Puritan wife and mother in Massachusetts, on history, the seasons and
 ## The sovereignty and goodness of God
 - id: ox6 · type: read · creator: Mary Rowlandson · year: 1682 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/851/pg851-images.html
 
 ### Introduction
 A Puritan woman's account of her eleven weeks as a captive during King Philip's War, read as a test of her faith.
@@ -242,6 +247,7 @@ A Puritan woman's account of her eleven weeks as a captive during King Philip's 
 ## Poems on various subjects, religious and moral
 - id: ox7 · type: read · creator: Phillis Wheatley · year: 1773 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/409/pg409-images.html
 
 ### Introduction
 The first book of poems by an African American, written by a young enslaved woman in Boston and printed in London.
@@ -270,6 +276,7 @@ The first book of poems by an African American, written by a young enslaved woma
 ## The legend of Sleepy Hollow
 - id: ox8 · type: read · creator: Washington Irving · year: 1820 · length: about 1 hour
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/41/pg41-images.html
 
 ### Introduction
 A comic ghost story about the schoolteacher Ichabod Crane and the Headless Horseman in a Dutch village on the Hudson.
@@ -314,6 +321,7 @@ Read Emerson's essay on trusting yourself, Hawthorne's tale of Puritan shame, Me
 ## Self-reliance
 - id: ox9 · type: read · creator: Ralph Waldo Emerson · year: 1841 · length: about 1 hour
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2944/pg2944-images.html
 
 ### Introduction
 An essay urging readers to trust their own minds rather than custom, the past or the crowd.
@@ -342,6 +350,7 @@ An essay urging readers to trust their own minds rather than custom, the past or
 ## The scarlet letter
 - id: ox10 · type: read · creator: Nathaniel Hawthorne · year: 1850 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/33/pg33-images.html
 
 ### Introduction
 In Puritan Boston, Hester Prynne must wear a red letter A as punishment for adultery, while her secret lover, a minister, hides his guilt.
@@ -370,6 +379,7 @@ In Puritan Boston, Hester Prynne must wear a red letter A as punishment for adul
 ## Moby-Dick
 - id: ox11 · type: read · creator: Herman Melville · year: 1851 · length: about 25 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/15/pg15-images.html
 
 ### Introduction
 Ishmael joins the whaling ship *Pequod*, whose captain, Ahab, is obsessed with killing the white whale that took his leg.
@@ -398,6 +408,7 @@ Ishmael joins the whaling ship *Pequod*, whose captain, Ahab, is obsessed with k
 ## Leaves of grass
 - id: ox12 · type: read · creator: Walt Whitman · year: 1855 · length: about 10 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1322/pg1322-images.html
 
 ### Introduction
 Long lines of free verse celebrating the self, the body, workers and democracy, including "Song of Myself".
@@ -442,6 +453,7 @@ Read Henry James's story of an American girl in Europe, Kate Chopin's novel of a
 ## Daisy Miller
 - id: ox13 · type: read · creator: Henry James · year: 1878 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/208/pg208-images.html
 
 ### Introduction
 A free-spirited young American woman shocks the American community in Switzerland and Rome, with tragic results.
@@ -470,6 +482,7 @@ A free-spirited young American woman shocks the American community in Switzerlan
 ## The awakening
 - id: ox14 · type: read · creator: Kate Chopin · year: 1899 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/160/pg160-images.html
 
 ### Introduction
 On holiday on Grand Isle, Louisiana, a wife and mother, Edna Pontellier, begins to want a life of her own.
@@ -498,6 +511,7 @@ On holiday on Grand Isle, Louisiana, a wife and mother, Edna Pontellier, begins 
 ## The weary blues
 - id: ox15 · type: read · creator: Langston Hughes · year: 1926 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/74745/pg74745-images.html
 
 ### Introduction
 Hughes's first book, poems that use the rhythms of blues and jazz, including "The Negro Speaks of Rivers".

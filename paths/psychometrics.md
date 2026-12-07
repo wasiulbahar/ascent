@@ -148,6 +148,7 @@ A free open textbook whose chapters on measurement explain reliability, validity
 ## New methods for the diagnosis of the intellectual level of subnormals
 - id: jk4 · type: read · creator: Alfred Binet and Théodore Simon · year: 1905 · length: about 2 hours
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Binet/binet1.htm
 
 ### Introduction
 Binet and Simon describe a series of tasks of rising difficulty, made to find French schoolchildren who needed extra help.
@@ -186,6 +187,7 @@ This stage covers the birth of general intelligence, four kinds of measurement s
 ## General intelligence, objectively determined and measured
 - id: jk5 · type: read · creator: Charles Spearman, *American Journal of Psychology* · year: 1904 · length: about 3 hours
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Spearman/
 
 ### Introduction
 Spearman noticed that children's scores on different school subjects were all correlated and proposed one general ability, g.

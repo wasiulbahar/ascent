@@ -174,6 +174,7 @@ This stage reads the founding stories: the *Iliad*, Hesiod's story of the gods, 
 ## The Iliad
 - id: cl5 · type: read · creator: Homer · year: c. 8th century BCE · length: about 15 hours
 - access: free | free in older translations online
+- link: https://www.gutenberg.org/cache/epub/2199/pg2199-images.html
 
 ### Introduction
 The epic of a few weeks in the tenth year of the Trojan War, beginning with the rage of Achilles. It is about honour, grief and the cost of war, ending with the Trojan king Priam begging Achilles for his son Hector's body.
@@ -202,6 +203,7 @@ The epic of a few weeks in the tenth year of the Trojan War, beginning with the 
 ## Theogony
 - id: cl6 · type: read · creator: Hesiod · year: c. 700 BCE · length: about 2 hours
 - access: free | free online (out of copyright translations)
+- link: https://sacred-texts.com/cla/hesiod/theogony.htm
 
 ### Introduction
 A short poem telling the birth of the gods: from Chaos and Earth to the Titans and the victory of Zeus and the Olympians. One of the oldest Greek accounts of how the world was ordered.
@@ -230,6 +232,7 @@ A short poem telling the birth of the gods: from Chaos and Earth to the Titans a
 ## Metamorphoses
 - id: cl7 · type: read · creator: Ovid · year: 8 CE · length: about 14 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/21765/pg21765-images.html
 
 ### Introduction
 A Roman poem of about 250 myths of transformation, from the creation of the world to Julius Caesar becoming a star: Daphne into a laurel, Narcissus into a flower, Arachne into a spider. It inspired artists for two thousand years.
@@ -255,6 +258,7 @@ A Roman poem of about 250 myths of transformation, from the creation of the worl
 ## Introduction to Ancient Greek History
 - id: cl8 · type: course · creator: Donald Kagan, Open Yale Courses · year: 2007 · length: about 20 hours
 - access: free | free online
+- link: https://oyc.yale.edu/classics/clcv-205
 
 ### Introduction
 A free university lecture course from the Dark Ages and Homer's world to the Peloponnesian War, covering the rise of the polis, Sparta, Athens and the Persian Wars.
@@ -293,6 +297,7 @@ This stage reads classical Athens: the first historian, a great tragedy, the tri
 ## The Histories
 - id: cl9 · type: read · creator: Herodotus · year: c. 430 BCE · length: about 25 hours for selected books
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/2707/pg2707-images.html
 
 ### Introduction
 The “father of history” sets out to record the great deeds of Greeks and non-Greeks and the causes of the Persian Wars, travelling widely and recording customs from Egypt to Scythia.
@@ -321,6 +326,7 @@ The “father of history” sets out to record the great deeds of Greeks and non
 ## Oedipus the King
 - id: cl10 · type: read · creator: Sophocles · year: c. 429 BCE · length: about 2 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/27673/pg27673-images.html
 
 ### Introduction
 King Oedipus investigates the cause of a plague in Thebes and discovers that he himself killed his father and married his mother, fulfilling the prophecy he tried to escape. Aristotle thought it the model tragedy.
@@ -349,6 +355,7 @@ King Oedipus investigates the cause of a plague in Thebes and discovers that he 
 ## Apology
 - id: cl11 · type: read · creator: Plato · year: 4th century BCE · length: about 2 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/1656/pg1656-images.html
 
 ### Introduction
 Plato's account of Socrates' defence at his trial in 399 BCE, accused of corrupting the young and not believing in the city's gods. Socrates argues that the unexamined life is not worth living, and is condemned to death.
@@ -415,6 +422,7 @@ This stage reads Rome: Virgil's national epic, gossiping lives of the first empe
 ## The Aeneid
 - id: cl13 · type: read · creator: Virgil · year: c. 19 BCE · length: about 14 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/228/pg228-images.html
 
 ### Introduction
 The epic of Aeneas, a Trojan who escapes the fall of Troy and, after loving and leaving Dido of Carthage, founds the people who will become Rome. Written under Augustus, it celebrates empire while counting its human cost.
@@ -443,6 +451,7 @@ The epic of Aeneas, a Trojan who escapes the fall of Troy and, after loving and 
 ## The Twelve Caesars
 - id: cl14 · type: read · creator: Suetonius · year: c. 121 CE · length: about 10 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/6400/pg6400-images.html
 
 ### Introduction
 Lively, gossipy biographies of Julius Caesar and the first eleven emperors, from Augustus to Domitian, including Caligula and Nero. Entertaining, but historians treat its scandals with care.
@@ -471,6 +480,7 @@ Lively, gossipy biographies of Julius Caesar and the first eleven emperors, from
 ## Agricola
 - id: cl15 · type: read · creator: Tacitus · year: 98 CE · length: about 2 hours
 - access: free | free online (out of copyright translations)
+- link: https://sourcebooks.web.fordham.edu/ancient/tacitus-agricola.asp
 
 ### Introduction
 Tacitus's life of his father-in-law, governor of Britain. In it the Caledonian leader Calgacus says of the Romans: “they make a desert and call it peace”, a famous critique of empire written by a Roman.

@@ -120,6 +120,7 @@ A doctor and writer shows how physicians solve puzzling cases by listening, exam
 ## The Principles and Practice of Medicine
 - id: ih3 · type: read · creator: William Osler · year: 1892 · length: about 4 hours (selections)
 - access: free | free online
+- link: https://archive.org/details/principlespract00osle
 
 ### Introduction
 The textbook that defined internal medicine for a generation, written by one physician who taught at the bedside.
@@ -148,6 +149,7 @@ The textbook that defined internal medicine for a generation, written by one phy
 ## The Curbsiders Internal Medicine Podcast
 - id: ih4 · type: listen · creator: Matthew Watto, Paul Williams and colleagues · year: 2017 · length: about 5 hours
 - access: free | free online
+- link: https://thecurbsiders.com/
 
 ### Introduction
 Internists interview experts on common problems such as high blood pressure, diabetes and anaemia, with practical clinical pearls.
@@ -214,6 +216,7 @@ A standard guide to taking a history and examining each body system, with photog
 ## Stanford Medicine 25
 - id: ih6 · type: watch · creator: Abraham Verghese and Stanford Medicine · length: about 4 hours
 - access: free | free online
+- link: https://stanfordmedicine25.stanford.edu/
 
 ### Introduction
 Short videos teaching 25 bedside examination skills, from the eye to the pulse, and the value of the physical exam.
@@ -270,6 +273,7 @@ A classic text, free on the NCBI Bookshelf, explaining each symptom, sign and ba
 ## Videos in Clinical Medicine
 - id: ih8 · type: watch · creator: *New England Journal of Medicine* · year: 2006 · length: about 4 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.nejm.org/learning
 
 ### Introduction
 Peer-reviewed videos showing procedures and examinations, such as taking blood pressure correctly or placing a line.

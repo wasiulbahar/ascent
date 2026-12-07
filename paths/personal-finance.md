@@ -92,6 +92,7 @@ Short stories about how people's experiences, emotions and luck shape their mone
 ## Personal finance basics
 - id: pf2 · type: course · creator: Khan Academy personal finance and Money Helper / national financial education sites · length: about 10 hours
 - access: free | free online
+- link: https://www.khanacademy.org/college-careers-more/financial-literacy
 
 ### Introduction
 Free lessons on budgeting, saving, credit, interest and investing basics.
@@ -148,6 +149,7 @@ A history of money, credit, bonds, stocks, insurance and housing, and of the bub
 ## Test your financial literacy
 - id: pf4 · type: course · creator: The “Big Three” questions (Lusardi and Mitchell) and OECD/INFE resources · length: about 2 hours
 - access: free | free online
+- link: https://ifdm.stanford.edu/the-big-three/quiz
 
 ### Introduction
 Three simple questions on interest, inflation and diversification reveal financial literacy; only about a third of adults worldwide get them right.
@@ -314,6 +316,7 @@ This stage explains the maths of money: compound interest, inflation, borrowing 
 ## Compound interest
 - id: pf9 · type: course · creator: Khan Academy and online compound interest calculators (e.g. Investor.gov) · length: about 4 hours
 - access: free | free online
+- link: https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator
 
 ### Introduction
 Interest earned on interest grows money faster over time; the same force makes unpaid debts grow. The rule of 72 estimates doubling time.
@@ -623,6 +626,7 @@ The founder of the first index fund for ordinary investors argues that low-cost,
 ## Fees and diversification
 - id: pf19 · type: course · creator: Investor.gov fee calculator; financial education lessons · length: about 3 hours
 - access: free | free online
+- link: https://www.finra.org/investors/tools-and-calculators/finra-fund-analyzer-overview
 
 ### Introduction
 A 1% yearly fee can take a large share of returns over decades; diversification spreads risk across many investments.

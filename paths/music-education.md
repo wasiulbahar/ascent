@@ -92,6 +92,7 @@ A documentary about El Sistema, Venezuela's network of youth orchestras, and the
 ## The transformative power of classical music
 - id: kw2 · type: watch · creator: Benjamin Zander (TED) · year: 2008 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/benjamin_zander_the_transformative_power_of_classical_music
 
 ### Introduction
 A conductor and teacher plays Chopin and argues that everyone, not only the “musical”, can love and understand classical music.
@@ -148,6 +149,7 @@ A bass player's novel in which a mysterious teacher shows a struggling musician 
 ## Musical Futures
 - id: kw4 · type: course · creator: Musical Futures (founded by the Paul Hamlyn Foundation) · year: 2003 onwards · length: about 8 hours
 - access: free | free resources online
+- link: https://www.musicalfutures.org/about/
 
 ### Introduction
 A programme and free resources that bring the informal ways popular musicians learn, by ear and in bands, into school classrooms.
@@ -314,6 +316,7 @@ This stage studies the four great twentieth-century methods: learning rhythm thr
 ## Rhythm, Music and Education
 - id: kw9 · type: read · creator: Émile Jaques-Dalcroze · year: 1921 (English) · length: about 8 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/rhythmmusiceduca00jaqu
 
 ### Introduction
 Dalcroze explains eurhythmics: training rhythm and musical feeling through body movement, along with ear training and improvisation.
@@ -370,6 +373,7 @@ Essays in which Kodály argues that music belongs to everyone, that the voice is
 ## Music for Children (Orff-Schulwerk)
 - id: kw11 · type: listen · creator: Carl Orff and Gunild Keetman · year: 1950–1954 · length: about 5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.schott-music.com/en/music-for-children-no91583.html
 
 ### Introduction
 Five volumes of songs, chants and pieces for voices and simple percussion, inviting children to learn by playing, moving and improvising.
@@ -570,6 +574,7 @@ This stage meets the founder of El Sistema and a sharp critic of it, African app
 ## The El Sistema music revolution (TED Prize talk)
 - id: kw17 · type: watch · creator: José Antonio Abreu · year: 2009 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/jose_antonio_abreu_the_el_sistema_music_revolution
 
 ### Introduction
 The founder of El Sistema explains his vision of orchestras as a way to fight poverty and build community for children.
@@ -654,6 +659,7 @@ African scholars explain the musical arts, where music, dance and drama are one,
 ## Smithsonian Folkways lesson plans
 - id: kw20 · type: course · creator: Smithsonian Folkways · length: about 6 hours
 - access: free | free online
+- link: https://folkways.si.edu/lesson-plans
 
 ### Introduction
 Free lesson plans built on recordings of music from around the world, with background on the people and places behind each song.

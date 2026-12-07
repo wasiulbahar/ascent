@@ -120,6 +120,7 @@ Green warns against “tech goggles” that see every urban problem as a technol
 ## Smart Cities: Management of Smart Urban Infrastructures
 - id: qv3 · type: course · creator: Matthias Finger, EPFL on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/smart-cities
 
 ### Introduction
 A free online course from the Swiss university EPFL on how digital technology changes the management of urban energy, transport, water and governance.

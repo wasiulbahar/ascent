@@ -92,6 +92,7 @@ A textbook built around real biological questions, such as where replication sta
 ## Rosalind
 - id: bo2 · type: course · creator: Rosalind project (Pavel Pevzner and colleagues) · length: about 40 hours
 - access: free | free online
+- link: https://rosalind.info/
 
 ### Introduction
 A website of programming problems in bioinformatics, from counting DNA letters to assembling genomes, checked automatically.
@@ -120,6 +121,7 @@ A website of programming problems in bioinformatics, from counting DNA letters t
 ## EMBL-EBI Training online courses
 - id: bo3 · type: course · creator: European Bioinformatics Institute (EMBL-EBI) · length: about 20 hours
 - access: free | free online
+- link: https://www.ebi.ac.uk/training/online/
 
 ### Introduction
 Free short courses on using biological databases and tools, from finding a protein to exploring gene expression data.
@@ -526,6 +528,7 @@ The story of the race between Craig Venter's company and the public project to s
 ## Galaxy Training Network
 - id: bo16 · type: course · creator: The Galaxy community · length: about 30 hours
 - access: free | free online
+- link: https://training.galaxyproject.org/
 
 ### Introduction
 Free tutorials that teach genome assembly, variant calling and RNA analysis in a web platform, with no programming needed.
@@ -598,6 +601,7 @@ The first report of CASP, a blind contest in which teams predict protein shapes 
 ## The Thinking Game
 - id: bo18 · type: watch · creator: Greg Kohs · year: 2024 · length: about 1.5 hours
 - access: free-and-paid | free on some services
+- link: https://tv.apple.com/us/movie/the-thinking-game/umc.cmc.5xh3uar1a4qhgy5wpf95foi8w
 
 ### Introduction
 A documentary following Demis Hassabis and the DeepMind team, including their work on predicting protein structures.

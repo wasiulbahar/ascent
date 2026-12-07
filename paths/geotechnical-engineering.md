@@ -342,6 +342,7 @@ The classic book that joined theory to field experience, written by Terzaghi wit
 ## Advanced Soil Mechanics (1.361)
 - id: gc10 · type: course · creator: MIT OpenCourseWare · length: about 30 hours
 - access: free | free to study online
+- link: https://ocw.mit.edu/courses/1-361-advanced-soil-mechanics-fall-2004/
 
 ### Introduction
 Free lecture notes and problem sets from MIT on effective stress, consolidation theory and the shear strength of soils.
@@ -754,6 +755,7 @@ In 1963 a huge landslide fell into the reservoir behind Italy's Vajont Dam. The 
 ## The Rankine Lectures
 - id: gc23 · type: watch · creator: British Geotechnical Association · length: about 6 hours
 - access: free-and-paid | some lectures free online
+- link: https://www.britishgeotech.org/prizes/rankine-lecture
 
 ### Introduction
 The most famous annual lecture in geotechnical engineering, given since 1961 by leading engineers and published in *Géotechnique*.

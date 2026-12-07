@@ -92,6 +92,7 @@ Two voice coaches give short exercises for breath, resonance and confidence, mad
 ## A virtual choir 2,000 voices strong
 - id: kx2 · type: watch · creator: Eric Whitacre (TED) · year: 2011 · length: about 15 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/eric_whitacre_a_virtual_choir_2_000_voices_strong
 
 ### Introduction
 A composer explains how he joined thousands of singers who recorded alone at home into one online choir.
@@ -120,6 +121,7 @@ A composer explains how he joined thousands of singers who recorded alone at hom
 ## Bobby McFerrin demonstrates the power of the pentatonic scale
 - id: kx3 · type: watch · creator: Bobby McFerrin (World Science Festival) · year: 2009 · length: about 5 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/bobby_mcferrin_watch_me_play_the_audience
 
 ### Introduction
 A singer jumps between spots on a stage and the audience, with no teaching, sings the right notes of the pentatonic scale.
@@ -270,6 +272,7 @@ A voice scientist's textbook on how the lungs, vocal folds and vocal tract produ
 ## Voice tutorials
 - id: kx8 · type: watch · creator: National Center for Voice and Speech · length: about 3 hours
 - access: free | free online
+- link: https://ncvs.org/archive/ncvs/tutorials/voiceprod/tutorial/index.html
 
 ### Introduction
 Free short videos and pages from a US voice research centre on how the voice works, vocal warm-ups and caring for your voice.
@@ -314,6 +317,7 @@ This stage reads two founding books of the classical singing tradition, hears th
 ## Observations on the Florid Song
 - id: kx9 · type: read · creator: Pier Francesco Tosi · year: 1723 · length: about 4 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/26477/pg26477-images.html
 
 ### Introduction
 An Italian castrato singer and teacher gives advice on ornament, cadenzas and taste, the core of the early bel canto tradition.
@@ -370,6 +374,7 @@ The great teacher of the nineteenth century describes breath, registers and the 
 ## Le Mystère des Voix Bulgares
 - id: kx11 · type: listen · creator: Bulgarian State Radio and Television Female Vocal Choir; compiled by Marcel Cellier · year: 1975 · length: about 1 hour
 - access: free-and-paid | free on some streaming services
+- link: https://music.apple.com/us/album/le-mystere-des-voix-bulgares/151627271
 
 ### Introduction
 Recordings of Bulgarian women's choirs singing folk songs in close, ringing harmonies with a bright, open sound.
@@ -498,6 +503,7 @@ A Danish method that sorts all singing sounds into four “modes”, from soft t
 ## Amazing Grace
 - id: kx15 · type: listen · creator: Aretha Franklin with the Southern California Community Choir · year: 1972 · length: about 1.5 hours
 - access: free-and-paid | free on some streaming services
+- link: https://music.apple.com/us/album/amazing-grace-the-complete-recordings-live/284526020
 
 ### Introduction
 A live gospel album recorded over two nights in a Los Angeles church, the best-selling album of Franklin's career.
@@ -526,6 +532,7 @@ A live gospel album recorded over two nights in a Los Angeles church, the best-s
 ## Qawwali recordings
 - id: kx16 · type: listen · creator: Nusrat Fateh Ali Khan and Party · year: 1970s–1997 · length: about 3 hours
 - access: free-and-paid | free on some streaming services
+- link: https://www.deezer.com/en/artist/241415
 
 ### Introduction
 Long, ecstatic Sufi devotional songs led by a great Pakistani singer, with call-and-response, handclaps and dazzling improvised runs.

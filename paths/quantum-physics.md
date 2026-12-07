@@ -120,6 +120,7 @@ Four public lectures in which Feynman explains how light and electrons interact 
 ## PhET quantum simulations
 - id: qp3 · type: course · creator: University of Colorado Boulder · length: about 4 hours
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/quantum-wave-interference
 
 ### Introduction
 Free interactive simulations: the photoelectric effect, quantum wave interference, models of the hydrogen atom and more.
@@ -214,6 +215,7 @@ Classical physics predicted hot objects would emit infinite ultraviolet light (t
 ## The photoelectric effect
 - id: qp6 · type: course · creator: Khan Academy and PhET · length: about 4 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/physics/quantum-physics/photons/v/photoelectric-effect
 
 ### Introduction
 Light ejects electrons from metal only above a threshold frequency, however bright it is; Einstein explained this with light quanta (photons).
@@ -342,6 +344,7 @@ A rigorous but accessible introduction to the logic of quantum mechanics: states
 ## Superposition and probability
 - id: qp10 · type: watch · creator: MinutePhysics and Susskind's free Stanford lectures · length: about 6 hours
 - access: free | free online
+- link: https://theoreticalminimum.com/courses/quantum-mechanics/2012/winter/lecture-1
 
 ### Introduction
 A quantum system can be in a superposition of states; measurement gives definite results with probabilities set by the wavefunction (the Born rule).
@@ -398,6 +401,7 @@ Position and momentum cannot both be known exactly; this is a property of nature
 ## Quantum tunnelling
 - id: qp12 · type: course · creator: PhET *Quantum Tunneling* simulation and explainer videos · length: about 3 hours
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/quantum-tunneling
 
 ### Introduction
 Particles can pass through barriers they classically couldn't; tunnelling powers the Sun's fusion and is used in some electronics and microscopes.
@@ -442,6 +446,7 @@ This stage introduces the maths: complex numbers and linear algebra, the Schröd
 ## Maths for quantum mechanics
 - id: qp13 · type: watch · creator: 3Blue1Brown *Essence of Linear Algebra*; Khan Academy complex numbers · length: about 10 hours
 - access: free | free online
+- link: https://3blue1brown.com/topics/linear-algebra
 
 ### Introduction
 Quantum states are vectors and measurements are linear operators; complex numbers describe phases.
@@ -498,6 +503,7 @@ The Schrödinger equation describes how the wavefunction changes in time; its so
 ## The particle in a box
 - id: qp15 · type: course · creator: OpenStax *University Physics Volume 3*, chapter 7, and PhET · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-3/pages/7-4-the-quantum-particle-in-a-box
 
 ### Introduction
 A particle trapped in a box can only have certain energies; this simple model explains why confinement leads to quantisation.
@@ -726,6 +732,7 @@ Lasers, transistors, LEDs, atomic clocks and MRI all depend on quantum physics; 
 ## Quantum computing
 - id: qp22 · type: course · creator: IBM Quantum Learning and Qiskit textbook · year: 2017 onwards · length: about 15 hours
 - access: free | free online
+- link: https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information
 
 ### Introduction
 Qubits use superposition and entanglement; quantum computers could break some encryption and simulate molecules, but today's machines are small and error-prone.

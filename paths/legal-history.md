@@ -120,6 +120,7 @@ The oldest known law code, from Sumer, which set fines in silver for many wrongs
 ## The Twelve Tables
 - id: lj3 · type: read · creator: Roman decemvirs, with free translations · year: c. 450 BCE · length: about 1 hour
 - access: free | free online
+- link: https://avalon.law.yale.edu/ancient/twelve_tables.asp
 
 ### Introduction
 Rome's earliest written law, set up in the Forum so citizens could know the rules on debts, families and wrongs.
@@ -186,6 +187,7 @@ This stage covers Justinian's textbook for law students, the afterlife of Roman 
 ## The Institutes of Justinian
 - id: lj5 · type: read · creator: Emperor Justinian's commission, with free translations · year: 533 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/institutesofjust00justiala
 
 ### Introduction
 A textbook for law students that summed up Roman law and later shaped legal education across Europe.
@@ -342,6 +344,7 @@ Argues the Western legal tradition was born in the Papal Revolution of the late 
 ## The *Sachsenspiegel*
 - id: lj10 · type: read · creator: Eike von Repgow, with free digital facsimiles from Heidelberg University · year: c. 1225 · length: about 3 hours
 - access: free | free online
+- link: https://digi.ub.uni-heidelberg.de/diglit/cpg164
 
 ### Introduction
 The first major law book in German, recording Saxon customary law, some copies with vivid picture manuscripts.
@@ -526,6 +529,7 @@ Shows how colonial legal orders were plural and contested, with colonised people
 ## The Constitution of the Empire of Japan
 - id: lj16 · type: read · creator: Meiji government, with free translations · year: 1889 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/613/pg613-images.html
 
 ### Introduction
 Asia's first modern constitution, modelled partly on Prussia's, which gave the emperor wide powers alongside an elected Diet.
@@ -626,6 +630,7 @@ Studies a harsh 1723 law against poaching in royal forests, yet ends by defendin
 ## Brazil's Golden Law (*Lei Áurea*)
 - id: lj19 · type: read · creator: Princess Isabel of Brazil, with free translations · year: 1888 · length: about 1 hour
 - access: free | free online
+- link: https://www2.senado.leg.br/bdsf/handle/id/385454
 
 ### Introduction
 A two-article law that ended slavery in Brazil without compensating the formerly enslaved.
@@ -698,6 +703,7 @@ The final stage covers the old forms of action, how the common law grew, critica
 ## The Forms of Action at Common Law
 - id: lj21 · type: read · creator: F. W. Maitland · year: 1909 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/equityalsoformso00mait
 
 ### Introduction
 Lectures explaining the old writs that shaped English procedure; Maitland said the forms of action, though buried, still rule us from their graves.

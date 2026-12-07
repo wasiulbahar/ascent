@@ -120,6 +120,7 @@ A practical introduction to communication, coordination, scalability and resilie
 ## Distributed Systems lecture series
 - id: dy3 · type: watch · creator: Martin Kleppmann, University of Cambridge · year: 2020 · length: about 8 hours
 - access: free | free online
+- link: https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/materials.html
 
 ### Introduction
 A free, clear video course on time, broadcast, replication, consensus and consistency, with lecture notes.

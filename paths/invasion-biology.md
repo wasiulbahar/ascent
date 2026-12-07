@@ -148,6 +148,7 @@ A free booklet profiling one hundred invaders, from rats and water hyacinth to t
 ## Cane Toads: An Unnatural History
 - id: ig4 · type: watch · creator: Mark Lewis · year: 1988 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://criterionchannel.com/cane-toads-an-unnatural-history
 
 ### Introduction
 A darkly comic documentary about the toads released in Queensland to eat beetles in sugar cane, which spread across northern Australia instead.
@@ -398,6 +399,7 @@ A study of how an ornamental shrub from tropical America spread through degraded
 ## Darwin's Nightmare
 - id: ig12 · type: watch · creator: Hubert Sauper · year: 2004 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.bfi.org.uk/film/24cd6e4e-47c7-546b-8a91-f58c9005a418/darwins-nightmare
 
 ### Introduction
 A documentary about the Nile perch in Lake Victoria and the fish export trade around it in Tanzania.
@@ -598,6 +600,7 @@ A moth from South America released in Australia cleared millions of hectares of 
 ## The vedalia beetle and cottony cushion scale
 - id: ig18 · type: read · creator: Albert Koebele and Charles Riley, with free histories · year: 1888 · length: about 2 hours
 - access: free | free online
+- link: https://archive.org/details/reportoftriptoau21koeb
 
 ### Introduction
 A ladybird brought from Australia saved California's citrus orchards from a scale insect, the first great success of classical biological control.

@@ -92,6 +92,7 @@ A retired neurosurgeon reflects on mistakes, risk and death as he works in Nepal
 ## The English Surgeon
 - id: jmi2 · type: watch · creator: Geoffrey Smith · year: 2007 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/pov/films/englishsurgeon/
 
 ### Introduction
 A documentary following a British neurosurgeon who brings equipment and skills to a hospital in Kyiv.
@@ -214,6 +215,7 @@ Ancient Peruvian surgeons cut holes in skulls, often after head wounds, and many
 ## The structure and functions of the cerebellum examined by a new method
 - id: jmi6 · type: read · creator: Victor Horsley and Robert Clarke, *Brain* · year: 1908 · length: about 2 hours
 - access: free | free online
+- link: https://zenodo.org/records/1431633
 
 ### Introduction
 Two British scientists built a frame that used three-dimensional coordinates to reach deep parts of the brain precisely.
@@ -270,6 +272,7 @@ A US surgeon replaced the brain's fluid with air so its cavities showed up on X-
 ## Egas Moniz and cerebral angiography
 - id: jmi8 · type: read · creator: Free histories and explainers · year: 1927 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5610728
 
 ### Introduction
 A Portuguese neurologist injected dye into arteries to show the brain's blood vessels on X-rays; he later won a Nobel Prize for the controversial lobotomy.
@@ -398,6 +401,7 @@ A standard examination of strength and feeling that grades spinal cord injury fr
 ## The Monro–Kellie doctrine
 - id: jmi12 · type: read · creator: Alexander Monro, George Kellie and free explainers · year: 1783 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9835920
 
 ### Introduction
 The idea that the skull is a rigid box, so any swelling or bleeding must push out fluid or blood or raise the pressure.

@@ -92,6 +92,7 @@ How animals sense the world, from bats' echolocation to birds seeing ultraviolet
 ## Crash Course Zoology
 - id: zo2 · type: watch · creator: Crash Course · year: 2021 · length: about 6 hours
 - access: free | free online
+- link: https://www.pbs.org/show/crash-course-zoology
 
 ### Introduction
 Episodes on what makes an animal, the major groups, animal bodies, behaviour and conservation.
@@ -148,6 +149,7 @@ A free encyclopedia of thousands of animal species, with their natural history, 
 ## Merlin Bird ID
 - id: zo4 · type: course · creator: Cornell Lab of Ornithology · length: ongoing
 - access: free | free online
+- link: https://apps.apple.com/us/app/id773457673
 
 ### Introduction
 A free app that identifies birds from photos and songs, with guides for many regions of the world.
@@ -270,6 +272,7 @@ A long-standing zoology textbook covering animal cells, diversity, physiology, b
 ## The Burgess Shale and the Cambrian explosion
 - id: zo8 · type: read · creator: Royal Ontario Museum and Smithsonian · year: 1909 · length: about 2 hours
 - access: free | free online
+- link: https://burgess-shale.rom.on.ca/science/the-burgess-shale/the-locality-today/
 
 ### Introduction
 Fossils from over 500 million years ago record a burst of animal body plans, including strange creatures unlike anything alive today.
@@ -526,6 +529,7 @@ Tracking devices reveal epic journeys, such as Arctic terns flying between poles
 ## Mimicry and coevolution
 - id: zo16 · type: read · creator: Free explainers on Bates and Müller · year: 1862 · length: about 2 hours
 - access: free | free online
+- link: https://www.britannica.com/science/mimicry/The-evolution-of-mimicry
 
 ### Introduction
 Harmless species can evolve to look like dangerous ones, and dangerous species can share warning colours; predators and prey evolve together.

@@ -120,6 +120,7 @@ A free encyclopedia entry mapping the main questions of metaethics: meaning, met
 ## Crash Course Philosophy: Metaethics
 - id: jgu3 · type: watch · creator: Hank Green, Crash Course · year: 2016 · length: about 30 minutes
 - access: free | free online
+- link: https://www.youtube.com/watch?v=FOoffXFpAlU
 
 ### Introduction
 A short, lively video introducing moral realism, relativism and the question of where moral facts could come from.
@@ -186,6 +187,7 @@ This stage covers the is–ought gap, the open question argument, emotivism and 
 ## A Treatise of Human Nature, Book 3: Of Morals
 - id: jgu5 · type: read · creator: David Hume · year: 1740 · length: about 8 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/4705/pg4705-images.html
 
 ### Introduction
 Hume argues that morality rests on sentiment rather than reason, and asks how an “ought” can follow from an “is”.
@@ -214,6 +216,7 @@ Hume argues that morality rests on sentiment rather than reason, and asks how an
 ## Principia Ethica
 - id: jgu6 · type: read · creator: G. E. Moore · year: 1903 · length: about 8 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/53430/pg53430-images.html
 
 ### Introduction
 Moore argues that goodness is a simple, non-natural property and names the mistake of defining it in natural terms.

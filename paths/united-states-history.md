@@ -120,6 +120,7 @@ A free, collaborative college textbook of US history written by hundreds of hist
 ## Crash Course US History
 - id: ui3 · type: watch · creator: John Green · year: 2013 · length: about 8 hours
 - access: free | free online
+- link: https://www.youtube.com/playlist?list=PL8dPuuaLjXtMwmepBjTSG593eG7ObzO7s
 
 ### Introduction
 A free series of short, fast videos covering US history from the colonies to recent times.
@@ -214,6 +215,7 @@ Morgan argues that in colonial Virginia the freedom of white colonists came to r
 ## The Declaration of Independence
 - id: ui6 · type: read · creator: Continental Congress (drafted by Thomas Jefferson) · year: 1776 · length: about 1 hour
 - access: free | free online
+- link: https://www.archives.gov/founding-docs/declaration-transcript
 
 ### Introduction
 The founding statement that all men are created equal, with a list of grievances against King George III.
@@ -270,6 +272,7 @@ Bailyn reads hundreds of pamphlets to show that colonists feared a plot against 
 ## Remember the Ladies (letter to John Adams)
 - id: ui8 · type: read · creator: Abigail Adams · year: 1776 · length: about 1 hour
 - access: free | free online
+- link: https://founders.archives.gov/documents/Adams/04-01-02-0241
 
 ### Introduction
 Abigail Adams asks her husband and the Congress to remember the ladies and limit husbands' power in the new laws.
@@ -314,6 +317,7 @@ This stage covers a famous slave narrative, a Supreme Court case on Cherokee sov
 ## Narrative of the Life of Frederick Douglass
 - id: ui9 · type: read · creator: Frederick Douglass · year: 1845 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/23/pg23-images.html
 
 ### Introduction
 Douglass tells how he learned to read, resisted, and escaped slavery in Maryland to become a leading abolitionist.
@@ -342,6 +346,7 @@ Douglass tells how he learned to read, resisted, and escaped slavery in Maryland
 ## *Worcester v Georgia*
 - id: ui10 · type: read · creator: US Supreme Court, with free case summaries · year: 1832 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/31/515
 
 ### Introduction
 The Court held that the Cherokee Nation was a distinct community where Georgia law had no force, but the ruling was ignored and removal followed.
@@ -398,6 +403,7 @@ A Pulitzer-winning one-volume history of the Civil War era, from the Mexican War
 ## The Gettysburg Address
 - id: ui12 · type: read · creator: Abraham Lincoln · year: 1863 · length: about 1 hour
 - access: free | free online
+- link: https://www.loc.gov/item/mal4277200
 
 ### Introduction
 In 272 words Lincoln recast the war as a test of whether a nation dedicated to equality could endure, with a new birth of freedom.
@@ -470,6 +476,7 @@ Foner shows how freed people fought to make freedom real after 1865, and how vio
 ## *Plessy v Ferguson*
 - id: ui14 · type: read · creator: US Supreme Court, with free case summaries · year: 1896 · length: about 2 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/Plessy_v._Ferguson
 
 ### Introduction
 The Court upheld racial segregation as separate but equal; Justice Harlan's lone dissent said the Constitution is colour-blind.
@@ -498,6 +505,7 @@ The Court upheld racial segregation as separate but equal; Justice Harlan's lone
 ## Southern Horrors: Lynch Law in All Its Phases
 - id: ui15 · type: read · creator: Ida B. Wells · year: 1892 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/14975/pg14975-images.html
 
 ### Introduction
 A Black journalist exposes lynching with evidence, showing that the excuses given for it were false.
@@ -526,6 +534,7 @@ A Black journalist exposes lynching with evidence, showing that the excuses give
 ## The Chinese Exclusion Act
 - id: ui16 · type: read · creator: US Congress, with free histories · year: 1882 · length: about 1 hour
 - access: free | free online
+- link: https://www.archives.gov/milestone-documents/chinese-exclusion-act
 
 ### Introduction
 A law suspending the immigration of Chinese workers and barring Chinese immigrants from citizenship; it was repealed in 1943.
@@ -654,6 +663,7 @@ Writing from jail to white clergymen who urged patience, King defends nonviolent
 ## Eyes on the Prize
 - id: ui20 · type: watch · creator: Henry Hampton (Blackside) · year: 1987 · length: about 6 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/wgbh/americanexperience/films/eyesontheprize/
 
 ### Introduction
 A documentary series on the civil rights movement from 1954 to 1965, built on archive film and interviews with participants.

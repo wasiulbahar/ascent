@@ -186,6 +186,7 @@ This stage covers the debate over the size of the universe, the star clock that 
 ## Periods of 25 variable stars in the Small Magellanic Cloud
 - id: cf5 · type: read · creator: Henrietta Swan Leavitt and Edward Pickering · year: 1912 · length: about 1 hour
 - access: free | free online
+- link: https://ui.adsabs.harvard.edu/abs/1912HarCi.173....1L/abstract
 
 ### Introduction
 A short report showing that brighter Cepheid stars pulse more slowly, giving astronomers a way to measure great distances.
@@ -214,6 +215,7 @@ A short report showing that brighter Cepheid stars pulse more slowly, giving ast
 ## The Great Debate
 - id: cf6 · type: read · creator: Harlow Shapley and Heber Curtis, with NASA's archive · year: 1920 · length: about 2 hours
 - access: free | free online
+- link: https://apod.nasa.gov/debate/1920/cs_real.html
 
 ### Introduction
 Two astronomers argued over whether spiral nebulae were inside our galaxy or were galaxies of their own.
@@ -242,6 +244,7 @@ Two astronomers argued over whether spiral nebulae were inside our galaxy or wer
 ## Lemaître and the expanding universe
 - id: cf7 · type: read · creator: Georges Lemaître, with free histories · year: 1927 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2007.09459
 
 ### Introduction
 A Belgian priest and physicist used Einstein's equations to predict an expanding universe and later proposed a “primeval atom”.
@@ -270,6 +273,7 @@ A Belgian priest and physicist used Einstein's equations to predict an expanding
 ## A relation between distance and radial velocity among extra-galactic nebulae
 - id: cf8 · type: read · creator: Edwin Hubble · year: 1929 · length: about 1 hour
 - access: free | free online
+- link: https://apod.nasa.gov/diamond_jubilee/1996/hub_1929.html
 
 ### Introduction
 Hubble's short paper shows that more distant galaxies move away faster, the pattern now called Hubble's law.
@@ -654,6 +658,7 @@ A Nobel laureate's advanced textbook on expansion, the microwave background, str
 ## Frontiers and Controversies in Astrophysics
 - id: cf20 · type: watch · creator: Charles Bailyn, Open Yale Courses · year: 2007 · length: about 20 hours
 - access: free | free online
+- link: https://online.yale.edu/courses/frontiers-and-controversies-astrophysics
 
 ### Introduction
 Recorded university lectures on exoplanets, black holes and the dark energy and expansion of the universe.

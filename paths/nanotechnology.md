@@ -148,6 +148,7 @@ A stop-motion film made by moving carbon monoxide molecules on copper, recognise
 ## Nanotechnology: A Maker's Course
 - id: nb4 · type: course · creator: Duke University, North Carolina State University and the University of North Carolina · length: about 25 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/learn/nanotechnology
 
 ### Introduction
 A course that walks through real cleanroom tools for making and measuring nanoscale devices, with optional projects.
@@ -370,6 +371,7 @@ Iijima's electron microscope images of tiny carbon tubes launched worldwide rese
 ## Experimental relations of gold (and other metals) to light
 - id: nb11 · type: read · creator: Michael Faraday · year: 1857 · length: about 3 hours
 - access: free | free online (Royal Society archive)
+- link: https://doi.org/10.1098/rstl.1857.0011
 
 ### Introduction
 Faraday made ruby-red liquids of very finely divided gold and realised their colour came from particles too small to see.
@@ -398,6 +400,7 @@ Faraday made ruby-red liquids of very finely divided gold and realised their col
 ## The Lycurgus Cup
 - id: nb12 · type: read · creator: The British Museum · year: c. 350 CE · length: about 1 hour
 - access: free | free online
+- link: https://www.britishmuseum.org/explore/highlights/highlight_objects/pe_mla/t/the_lycurgus_cup.aspx
 
 ### Introduction
 A Roman glass cup that looks green in reflected light and red when lit from behind, because of tiny gold and silver particles.

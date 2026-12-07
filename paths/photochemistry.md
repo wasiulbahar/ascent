@@ -64,6 +64,7 @@ Begin with a century-old vision of solar chemistry, a free simulation of light m
 ## The Photochemistry of the Future
 - id: ft1 · type: read · creator: Giacomo Ciamician, *Science* · year: 1912 · length: about 1 hour
 - access: free-and-paid | free copies online
+- link: https://doi.org/10.1126/science.36.926.385
 
 ### Introduction
 An Italian chemist urged industry to replace coal with chemistry powered by sunlight, a lecture now seen as the start of solar fuels.
@@ -92,6 +93,7 @@ An Italian chemist urged industry to replace coal with chemistry powered by sunl
 ## Molecules and Light
 - id: ft2 · type: course · creator: PhET Interactive Simulations, University of Colorado Boulder · length: about 1 hour
 - access: free | free online
+- link: https://phet.colorado.edu/en/simulations/molecules-and-light
 
 ### Introduction
 A free simulation in which microwaves, infrared, visible and ultraviolet light hit molecules that rotate, vibrate, glow or break apart.
@@ -186,6 +188,7 @@ This stage covers the naming of fluorescence, the first law of photochemistry, o
 ## On the change of refrangibility of light
 - id: ft5 · type: read · creator: George Stokes, *Philosophical Transactions of the Royal Society* · year: 1852 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.1098/rstl.1852.0022
 
 ### Introduction
 Stokes showed that a quinine solution turns invisible ultraviolet into blue light of longer wavelength, and named the effect fluorescence.

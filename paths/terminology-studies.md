@@ -186,6 +186,7 @@ This stage covers Linnaeus's plant names, the chemical naming reform, Wüster's 
 ## Species Plantarum
 - id: xx5 · type: read · creator: Carl Linnaeus (Biodiversity Heritage Library) · year: 1753 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/speciesplantar01linn
 
 ### Introduction
 The book that made two-part Latin names, such as *Bellis perennis*, the standard way of naming plants.
@@ -214,6 +215,7 @@ The book that made two-part Latin names, such as *Bellis perennis*, the standard
 ## Méthode de nomenclature chimique
 - id: xx6 · type: read · creator: Guyton de Morveau, Lavoisier, Berthollet and Fourcroy · year: 1787 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://wellcomecollection.org/works/cmscune6
 
 ### Introduction
 Four French chemists proposed naming substances by what they are made of, creating names like oxygen compounds and sulfates still used today.

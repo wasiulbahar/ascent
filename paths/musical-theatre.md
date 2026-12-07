@@ -64,6 +64,7 @@ Begin with a documentary history of Broadway, a classic film musical, a book on 
 ## Broadway: The American Musical
 - id: mr1 · type: watch · creator: Michael Kantor (PBS) · year: 2004 · length: about 6 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/wnet/broadway/
 
 ### Introduction
 A six-part documentary history of the Broadway musical from vaudeville to the present, presented by Julie Andrews, with rare footage.
@@ -92,6 +93,7 @@ A six-part documentary history of the Broadway musical from vaudeville to the pr
 ## West Side Story
 - id: mr2 · type: watch · creator: Robert Wise and Jerome Robbins · year: 1961 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.westsidestory.com/1961-film
 
 ### Introduction
 The film of the stage musical that moves *Romeo and Juliet* to rival New York gangs, with music by Leonard Bernstein and lyrics by Stephen Sondheim.
@@ -186,6 +188,7 @@ This stage covers a ballad opera from 1728, Gilbert and Sullivan, a Viennese ope
 ## The Beggar's Opera
 - id: mr5 · type: read · creator: John Gay · year: 1728 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2421/pg2421-images.html
 
 ### Introduction
 A satire of London's criminals and politicians in which the highwayman Macheath sings new words set to popular tunes of the day.
@@ -214,6 +217,7 @@ A satire of London's criminals and politicians in which the highwayman Macheath 
 ## HMS Pinafore
 - id: mr6 · type: read · creator: W. S. Gilbert and Arthur Sullivan · year: 1878 · length: about 2 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/H.M.S._Pinafore
 
 ### Introduction
 A comic opera mocking class and the navy, in which a man with no sea experience runs the Admiralty. Read the libretto and listen to a recording.
@@ -270,6 +274,7 @@ A Viennese operetta about a rich widow courted for her money, whose waltzes swep
 ## In Dahomey
 - id: mr8 · type: read · creator: Bert Williams, George Walker, Will Marion Cook and Paul Laurence Dunbar · year: 1903 · length: about 2 hours
 - access: free | free online
+- link: https://imslp.org/wiki/In_Dahomey_(Cook,_Will_Marion)
 
 ### Introduction
 The first full-length Broadway musical written and performed by Black Americans, which also played for the British royal family. Scores are free at the Library of Congress.
@@ -698,6 +703,7 @@ The final stage covers a rock musical about young artists and AIDS, a feminist h
 ## Rent
 - id: mr21 · type: listen · creator: Jonathan Larson · year: 1996 · length: about 2.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://music.apple.com/album/1106808362
 
 ### Introduction
 A rock musical about young artists in New York living with poverty and AIDS, based on Puccini's *La bohème*.

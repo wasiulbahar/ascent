@@ -92,6 +92,7 @@ The story of a 1993 outbreak linked to undercooked hamburgers, the children it h
 ## The Jungle
 - id: fz2 · type: read · creator: Upton Sinclair · year: 1906 · length: about 12 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/140/pg140-images.html
 
 ### Introduction
 A novel about immigrant workers in Chicago's meatpacking plants whose descriptions of filthy meat led to new food laws.
@@ -186,6 +187,7 @@ This stage covers the first exposé of food adulteration, a review after the hor
 ## A Treatise on Adulterations of Food, and Culinary Poisons
 - id: fz5 · type: read · creator: Friedrich Accum · year: 1820 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/19031/pg19031-images.html
 
 ### Introduction
 A chemist named the London traders who coloured, diluted and poisoned food and drink, causing a sensation.

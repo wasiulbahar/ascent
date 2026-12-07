@@ -120,6 +120,7 @@ A short, lively book arguing that the small chance of extreme warming should dri
 ## Resources Radio
 - id: er3 · type: listen · creator: Resources for the Future · year: 2018 · length: about 30 minutes an episode
 - access: free | free online
+- link: https://www.resources.org/resources-radio/
 
 ### Introduction
 A weekly podcast in which researchers discuss energy, climate and conservation policy in plain language.
@@ -186,6 +187,7 @@ This stage covers Pigou's taxes, Coase's bargaining, Weitzman's choice between p
 ## The Economics of Welfare
 - id: er5 · type: read · creator: Arthur Cecil Pigou · year: 1920 · length: about 6 hours (selected chapters)
 - access: free | free online
+- link: https://archive.org/details/economicsofwelfa00pigouoft
 
 ### Introduction
 Pigou showed that private and social costs can differ, as with sparks from railway engines setting fire to farms, and proposed taxes to close the gap.

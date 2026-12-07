@@ -224,6 +224,7 @@ The founder of regional science brought location theory into mainstream economic
 ## The Increasing Returns Revolution in Trade and Geography (Nobel lecture)
 - id: xe7 · type: watch · creator: Paul Krugman · year: 2008 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2008/krugman/lecture/
 
 ### Introduction
 In his Nobel lecture, Krugman explains how economies of scale and transport costs can make industry gather in some regions, creating a rich core and a poorer periphery.

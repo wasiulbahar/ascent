@@ -92,6 +92,7 @@ Nike's co-founder tells how he started by importing running shoes from Japan, an
 ## How I Built This
 - id: en2 · type: listen · creator: Guy Raz (NPR) · year: 2016 onwards · length: about 8 hours
 - access: free | free on podcast apps
+- link: https://www.npr.org/about-npr/491072721/how-i-built-this
 
 ### Introduction
 Interviews with founders of companies large and small about how they started, struggled and grew. Listen to five from different countries and industries.
@@ -120,6 +121,7 @@ Interviews with founders of companies large and small about how they started, st
 ## How to Start a Startup
 - id: en3 · type: watch · creator: Y Combinator and Stanford (Sam Altman's 2014 lecture series) · year: 2014 · length: about 15 hours
 - access: free | free online
+- link: https://startupclass.github.io/
 
 ### Introduction
 Free lectures by founders and investors on ideas, products, teams and fundraising. Strongly focused on high-growth tech startups.
@@ -242,6 +244,7 @@ How to interview customers without getting false encouragement: ask about their 
 ## Design thinking
 - id: en7 · type: course · creator: IDEO U free resources and Stanford d.school · length: about 6 hours
 - access: free | free online
+- link: https://designthinking.ideo.com/resources/ideo-u
 
 ### Introduction
 A human-centred process: empathise, define, ideate, prototype and test, starting from people's real needs.
@@ -342,6 +345,7 @@ The Business Model Canvas maps a business on one page: customers, value proposit
 ## Value proposition design
 - id: en10 · type: course · creator: Strategyzer free canvases and videos · length: about 4 hours
 - access: free | free online
+- link: https://www.strategyzer.com/library/value-proposition-canvas-a-tool-to-understand-what-customers-really-want
 
 ### Introduction
 Match what you offer to customers' jobs, pains and gains.
@@ -470,6 +474,7 @@ Nineteen channels for finding customers, from search and social to partnerships 
 ## Free marketing for small businesses
 - id: en14 · type: course · creator: Google Digital Garage and Meta Blueprint · length: about 10 hours
 - access: free | free online
+- link: https://skillshop.withgoogle.com/
 
 ### Introduction
 Free courses on getting online, search, social media and email marketing on a small budget.
@@ -570,6 +575,7 @@ This stage covers money: costs, cash flow and break-even, bootstrapping and smal
 ## Cash flow and break-even
 - id: en17 · type: course · creator: Small-business agencies' guides (e.g. US SBA, UK Business Support) and Khan Academy · length: about 6 hours
 - access: free | free online
+- link: https://www.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs
 
 ### Introduction
 Profit isn't cash. A business that sells on credit can run out of cash; break-even is where revenue covers costs.

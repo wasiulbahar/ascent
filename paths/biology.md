@@ -164,6 +164,7 @@ You are not alone: trillions of microbes live in and on your body, and most of t
 ## Crash Course Biology
 - id: b4 · type: watch · creator: Crash Course (2012 series, presented by Hank Green) · length: short episodes, about 12 minutes each
 - access: free | free on YouTube
+- link: https://thecrashcourse.com/topic/biology-2012/
 
 ### Introduction
 A quick, funny video tour of biology: chemistry of life, cells, DNA, genetics, evolution and ecology. Watch the matching episode whenever a topic in Stages 2 and 3 is new to you.
@@ -225,6 +226,7 @@ A complete introductory university textbook, free. Work through units 1 to 3: th
 ## Khan Academy Biology
 - id: b6 · type: course · creator: Khan Academy · length: about 20 hours, as needed
 - access: free | free online
+- link: https://www.khanacademy.org/science/biology
 
 ### Introduction
 Free videos and practice exercises that match the textbook. Use the practice sets to check yourself on cell structure, energy and photosynthesis, and genetics. Wherever you score below 80%, rewatch that unit.
@@ -253,6 +255,7 @@ Free videos and practice exercises that match the textbook. Use the practice set
 ## On the Origin of Species (selections)
 - id: b7 · type: read · creator: Charles Darwin · year: 1859 · length: about 8 hours for chapters 1 to 4 and 14
 - access: free-and-paid | free on Project Gutenberg; modern annotated editions are paid
+- link: https://www.gutenberg.org/cache/epub/1228/pg1228-images.html
 
 ### Introduction
 The book that changed biology. Darwin starts with pigeon breeders, who change their birds by choosing which ones breed, and argues that nature does the same, over far longer times: the struggle for existence selects the variations that help organisms survive and reproduce. Read the first four chapters and the last, where Darwin sums up what he called "one long argument".
@@ -281,6 +284,7 @@ The book that changed biology. Darwin starts with pigeon breeders, who change th
 ## HHMI BioInteractive
 - id: b8 · type: course · creator: Howard Hughes Medical Institute · length: about 10 hours of selected films and activities
 - access: free | free online
+- link: https://www.biointeractive.org/
 
 ### Introduction
 Free short films, interactive activities and real data sets made by scientists. Watch the films on the evolution of stickleback fish, of lactose tolerance in humans and of rock pocket mice; each shows natural selection caught in the act, with the evidence.
@@ -492,6 +496,7 @@ How did Earth come to hold millions of species, and how fast are we losing them?
 - id: b15 · type: watch · creator: Robert Sapolsky, Stanford University · year: 2010 · length: 25 lectures, about 40 hours
 - edition: the lectures grew into Sapolsky's book *Behave* (2017).
 - access: free-and-paid | the lectures are free on YouTube; the book is paid
+- link: https://podcasts.apple.com/ca/podcast/human-behavioral-biology/id404310362
 
 ### Introduction
 One of the most popular lecture series online. Sapolsky, a neuroscientist who studied baboons in Kenya for decades, explains human behaviour through evolution, genes, hormones, the brain and culture together, and warns against explaining it by any one of them alone.
@@ -520,6 +525,7 @@ One of the most popular lecture series online. Sapolsky, a neuroscientist who st
 ## The Life and Work of Sir Jagadis C. Bose
 - id: b16 · type: read · creator: Patrick Geddes · year: 1920 · length: about 8 hours
 - access: free | the 1920 edition is free on the Internet Archive
+- link: https://archive.org/details/b29930534
 
 ### Introduction
 Jagadish Chandra Bose (1858–1937), an Indian scientist, was a pioneer twice over: first of radio waves, then of plant physiology. His delicate instruments, such as the crescograph, recorded the tiny growth and electrical responses of plants. The Scottish biologist and town planner Patrick Geddes wrote this biography while Bose was alive.

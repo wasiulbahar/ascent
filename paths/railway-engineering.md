@@ -120,6 +120,7 @@ A short history of how railways were built in colonial India, who paid for and w
 ## The Rainhill Trials
 - id: qxi3 · type: read · creator: Science Museum Group and free histories · year: 1829 · length: about 2 hours
 - access: free | free online
+- link: https://collection.sciencemuseumgroup.org.uk/objects/co26704
 
 ### Introduction
 A competition to choose locomotives for the Liverpool and Manchester Railway. Stephenson's *Rocket* won with a multi-tube boiler and a blast pipe.
@@ -398,6 +399,7 @@ Cone-shaped wheels let a wheelset steer itself back to the centre. Klingel showe
 ## Siemens's first electric railway
 - id: qxi12 · type: read · creator: Siemens Historical Institute and free histories · year: 1879 · length: about 2 hours
 - access: free | free online
+- link: https://www.siemens.com/global/en/company/about/history/stories/from-berlin-to-budapest-to-the-world.html
 
 ### Introduction
 At the Berlin trade fair, Werner von Siemens ran a small electric locomotive on a circular track, powered through a third rail, carrying thousands of visitors.

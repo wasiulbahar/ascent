@@ -119,6 +119,7 @@ Short, research-based articles on negotiation skills, tactics, mediation and dis
 ## Successful Negotiation: Essential Strategies and Skills
 - id: ng3 · type: course · creator: George Siedel, University of Michigan on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/negotiation-skills
 
 ### Introduction
 A course on planning, conducting and evaluating negotiations, with a real negotiation exercise.
@@ -147,6 +148,7 @@ A course on planning, conducting and evaluating negotiations, with a real negoti
 ## The Evolution of Trust
 - id: ng4 · type: course · creator: Nicky Case · year: 2017 · length: about 30 minutes
 - access: free | free online
+- link: https://ncase.me/trust/
 
 ### Introduction
 An interactive game based on the repeated prisoner's dilemma, showing when trust and cooperation grow or collapse.
@@ -753,6 +755,7 @@ Research typical pay, know your alternatives, negotiate the whole package, and p
 ## Negotiation role plays
 - id: ng23 · type: course · creator: Program on Negotiation Teaching Materials and free classroom exercises · length: about 6 hours
 - access: free-and-paid | some exercises free
+- link: https://www.pon.harvard.edu/tag/teaching-negotiation-resource-center/
 
 ### Introduction
 Practise with realistic role plays, then debrief: what did each side want, and what was left on the table?

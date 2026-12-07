@@ -120,6 +120,7 @@ A free textbook chapter on signalling molecules, receptors, signal relay inside 
 ## How bacteria “talk”
 - id: jua3 · type: watch · creator: Bonnie Bassler, TED · year: 2009 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/bonnie_bassler_how_bacteria_talk
 
 ### Introduction
 A lively talk showing that bacteria release and detect chemical signals so they can act together once there are enough of them.

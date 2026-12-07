@@ -92,6 +92,7 @@ A prize-winning history of how autism was discovered, misunderstood and reclaime
 ## Crip Camp: A Disability Revolution
 - id: ip2 · type: watch · creator: Nicole Newnham and James LeBrecht · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.netflix.com/bd/title/81001496
 
 ### Introduction
 A documentary following teenagers from a 1970s summer camp who went on to lead protests that won disability rights laws.
@@ -186,6 +187,7 @@ This stage covers a doctor's attempt to teach a boy raised in the wild, the phys
 ## The Wild Boy of Aveyron
 - id: ip5 · type: read · creator: Jean-Marc Gaspard Itard · year: 1801 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://wellcomecollection.org/works/yaqhvngx
 
 ### Introduction
 A young doctor describes five years of teaching Victor, a boy found living wild in France, founding methods later used in special education.
@@ -214,6 +216,7 @@ A young doctor describes five years of teaching Victor, a boy found living wild 
 ## Idiocy: and its Treatment by the Physiological Method
 - id: ip6 · type: read · creator: Édouard Séguin · year: 1866 · length: about 8 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/cu31924012161810
 
 ### Introduction
 Séguin, a student of Itard, set out a method of training the senses and muscles of children with intellectual disabilities that later inspired Montessori.
@@ -242,6 +245,7 @@ Séguin, a student of Itard, set out a method of training the senses and muscles
 ## The Story of My Life
 - id: ip7 · type: read · creator: Helen Keller · year: 1903 · length: about 6 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/2397/pg2397-images.html
 
 ### Introduction
 Keller, deaf and blind from infancy, describes how her teacher Anne Sullivan spelled words into her hand until she understood the word for water.

@@ -148,6 +148,7 @@ A library of recorded heart sounds and murmurs with short lessons on what each o
 ## CardioNerds
 - id: ci4 · type: listen · creator: CardioNerds team · year: 2019 · length: about 6 hours
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/the-cardionerds/id1491359985
 
 ### Introduction
 A podcast by trainee and senior cardiologists discussing cases, landmark trials and careers in heart medicine.
@@ -186,6 +187,7 @@ This stage covers Harvey's proof of circulation, the invention of the stethoscop
 ## De Motu Cordis (On the Motion of the Heart and Blood)
 - id: ci5 · type: read · creator: William Harvey · year: 1628 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/67065/pg67065-images.html
 
 ### Introduction
 Harvey used experiments and simple arithmetic to show that blood moves in a circle, pumped by the heart.
@@ -214,6 +216,7 @@ Harvey used experiments and simple arithmetic to show that blood moves in a circ
 ## René Laennec and the stethoscope
 - id: ci6 · type: read · creator: Free histories and explainers · year: 1816 · length: about 1 hour
 - access: free | free online
+- link: https://www.lindahall.org/about/news/scientist-of-the-day/rene-theophile-hyacinthe-laennec
 
 ### Introduction
 A French doctor rolled paper into a tube to listen to a patient's heart, then built a wooden stethoscope and described chest sounds.
@@ -242,6 +245,7 @@ A French doctor rolled paper into a tube to listen to a patient's heart, then bu
 ## Willem Einthoven and the electrocardiogram
 - id: ci7 · type: read · creator: Nobel Prize 1924 materials · year: 1903 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1924/einthoven/facts/
 
 ### Introduction
 A Dutch physiologist built a string galvanometer that recorded the heart's electrical activity clearly, naming the P, QRS and T waves.
@@ -270,6 +274,7 @@ A Dutch physiologist built a string galvanometer that recorded the heart's elect
 ## Werner Forssmann and cardiac catheterisation
 - id: ci8 · type: read · creator: Nobel Prize 1956 materials · year: 1929 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1956/forssmann/facts/
 
 ### Introduction
 A young German doctor pushed a thin tube through a vein in his own arm into his heart and proved it with an X-ray.
@@ -314,6 +319,7 @@ This stage covers a free online ECG course, a classic short ECG book, the first 
 ## ECG Learning Center
 - id: ci9 · type: course · creator: Frank Yanowitz, University of Utah · length: about 8 hours
 - access: free | free online
+- link: https://ecg.utah.edu/introduction
 
 ### Introduction
 A free online course that teaches step by step how to read an electrocardiogram, with many example tracings.

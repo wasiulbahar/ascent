@@ -120,6 +120,7 @@ A work of reporting about families in Annawadi, a settlement beside Mumbai's air
 ## Urbanized
 - id: ua3 · type: watch · creator: Gary Hustwit · year: 2011 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.hustwit.com/urbanized
 
 ### Introduction
 A documentary about the design of cities, visiting places such as Mumbai, Bogotá, Santiago and Detroit to ask who shapes urban life.
@@ -214,6 +215,7 @@ Tönnies contrasts close, personal community (Gemeinschaft) with the impersonal,
 ## The Philadelphia Negro
 - id: ua6 · type: read · creator: W. E. B. Du Bois · year: 1899 · length: about 15 hours
 - access: free | free online
+- link: https://archive.org/details/philadelphianegr00dubo
 
 ### Introduction
 Du Bois surveyed every household in Philadelphia's Seventh Ward, linking Black poverty to discrimination rather than to supposed inborn traits.
@@ -242,6 +244,7 @@ Du Bois surveyed every household in Philadelphia's Seventh Ward, linking Black p
 ## The City
 - id: ua7 · type: read · creator: Robert E. Park, Ernest W. Burgess and Roderick D. McKenzie · year: 1925 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/73285/pg73285-images.html
 
 ### Introduction
 Essays from the Chicago School, including Burgess's model of the city as rings of zones spreading out from the centre.

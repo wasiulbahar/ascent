@@ -92,6 +92,7 @@ Explains how derivatives let firms and investors move risk cheaply, and argues t
 ## Introduction to Futures
 - id: jqu2 · type: course · creator: CME Group Education · length: about 5 hours
 - access: free | free online
+- link: https://www.cmegroup.com/education/courses/introduction-to-futures.html
 
 ### Introduction
 A free set of short lessons from a major exchange on what futures are, how margin works and how hedgers and speculators use them.

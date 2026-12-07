@@ -92,6 +92,7 @@ The standard textbook, covering word recognition, reading, sentence understandin
 ## MIT 9.59J Psycholinguistics
 - id: pj2 · type: course · creator: Edward Gibson, MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://dspace.mit.edu/handle/1721.1/113342
 
 ### Introduction
 A free university course with lecture notes and readings on how people produce and understand language, with an emphasis on experiments.

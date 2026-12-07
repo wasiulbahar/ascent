@@ -120,6 +120,7 @@ Seven ways memory fails, such as transience, absent-mindedness and suggestibilit
 ## PsyToolkit
 - id: cq3 · type: course · creator: Gijsbert Stoet · length: about 3 hours
 - access: free | free online
+- link: https://www.psytoolkit.org/
 
 ### Introduction
 A free website for running classic cognitive experiments such as the Stroop task and visual search in your browser.
@@ -314,6 +315,7 @@ This stage covers the forgetting curve, limits of short-term memory, very brief 
 ## Memory: A Contribution to Experimental Psychology
 - id: cq9 · type: read · creator: Hermann Ebbinghaus · year: 1885 · length: about 4 hours
 - access: free | public-domain translations
+- link: https://psychclassics.yorku.ca/Ebbinghaus/
 
 ### Introduction
 Ebbinghaus learned lists of nonsense syllables himself and measured how fast he forgot them, producing the forgetting curve.

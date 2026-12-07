@@ -214,6 +214,7 @@ A dialogue arguing that great actors keep a cool head and copy feeling through c
 ## Art and the Actor
 - id: ky6 · type: read · creator: Constant Coquelin · year: 1880 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/artandactor01algegoog
 
 ### Introduction
 A great French comic actor argues that the actor has two selves: one that performs, and one that watches and controls the performance.

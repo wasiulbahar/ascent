@@ -120,6 +120,7 @@ Draws on interviews with tens of thousands of poor people in dozens of countries
 ## Living on One Dollar
 - id: yc3 · type: watch · creator: Chris Temple and Zach Ingrasci · year: 2013 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/living-on-one-dollar/umc.cmc.906qxpq81ix6mbsnl5ng4462
 
 ### Introduction
 Four friends try to live on about a dollar a day for two months in rural Guatemala and learn about loans, savings and insecurity.
@@ -186,6 +187,7 @@ This stage covers the report behind the workhouse, a classic history of the welf
 ## Report of the Royal Commission on the Poor Laws
 - id: yc5 · type: read · creator: Royal Commission into the Operation of the Poor Laws, with free histories · year: 1834 · length: about 3 hours
 - access: free | free online
+- link: https://www.econlib.org/library/YPDBooks/Reports/rptPLC.html
 
 ### Introduction
 The report that led to the workhouse, arguing that relief should be less attractive than the worst paid work.

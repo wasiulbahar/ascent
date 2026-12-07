@@ -64,6 +64,7 @@ Begin with a free course, a practical book, a social scientist's view of explana
 ## Explainable AI (XAI) Specialization
 - id: qki1 · type: course · creator: Duke University on Coursera · length: about 30 hours
 - access: free-and-paid | free to audit
+- link: https://www.coursera.org/specializations/explainable-artificial-intelligence-xai
 
 ### Introduction
 A course series on interpretable models, explanation methods and the responsible use of explainable AI.

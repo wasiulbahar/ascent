@@ -120,6 +120,7 @@ A free online guide with identification tips, photos, sounds and life histories 
 ## The Life of Birds
 - id: qpa3 · type: watch · creator: David Attenborough, BBC · year: 1998 · length: about 8 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/show/life-of-birds/umc.cmc.1erg69ht6ikkfwu5xw969ls2m
 
 ### Introduction
 A ten-part series filmed around the world on how birds fly, feed, sing, court and raise their young.
@@ -148,6 +149,7 @@ A ten-part series filmed around the world on how birds fly, feed, sing, court an
 ## Bird Cams
 - id: qpa4 · type: watch · creator: Cornell Lab of Ornithology · length: as long as you like
 - access: free | free online
+- link: https://www.allaboutbirds.org/cams/
 
 ### Introduction
 Live cameras on nests and feeders, from hawks to albatrosses, with archived highlights and explanations.
@@ -442,6 +444,7 @@ This stage covers a global library of bird sounds, a textbook on birdsong, jays 
 ## xeno-canto
 - id: qpa13 · type: listen · creator: xeno-canto Foundation · length: as long as you like
 - access: free | free online
+- link: https://xeno-canto.org/
 
 ### Introduction
 A free, worldwide collection of bird sound recordings shared by volunteers, searchable by species and place.

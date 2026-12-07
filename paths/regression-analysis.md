@@ -92,6 +92,7 @@ A modern, story-driven textbook on regression with real examples, simulation and
 ## Regression Models
 - id: qgo2 · type: course · creator: Brian Caffo, Johns Hopkins University on Coursera · length: about 20 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/regression-models
 
 ### Introduction
 A short course on linear models, residuals, multiple regression and generalised linear models, taught with R.
@@ -120,6 +121,7 @@ A short course on linear models, residuals, multiple regression and generalised 
 ## STAT 501: Regression Methods
 - id: qgo3 · type: course · creator: Penn State Department of Statistics · length: about 40 hours
 - access: free | free online
+- link: https://online.stat.psu.edu/stat501/
 
 ### Introduction
 A complete free online course covering simple and multiple regression, model building, diagnostics and remedies.
@@ -214,6 +216,7 @@ An appendix to this book on comets gave the first published account of the metho
 ## Theory of the motion of heavenly bodies
 - id: qgo6 · type: read · creator: Carl Friedrich Gauss · year: 1809 · length: about 4 hours
 - access: free | free online
+- link: https://archive.org/details/theoryofmotionof00gaus
 
 ### Introduction
 Gauss justified least squares using the normal distribution of errors and claimed he had used the method since 1795.
@@ -242,6 +245,7 @@ Gauss justified least squares using the normal distribution of errors and claime
 ## On the theory of correlation
 - id: qgo7 · type: read · creator: George Udny Yule, *Journal of the Royal Statistical Society* · year: 1897 · length: about 2 hours
 - access: free | free online
+- link: https://zenodo.org/record/1449703
 
 ### Introduction
 Yule linked correlation to least squares and developed regression with several explanatory variables, later used to study poverty.

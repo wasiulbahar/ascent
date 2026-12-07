@@ -92,6 +92,7 @@ A lively book on the psychology and engineering of traffic: why we merge badly, 
 ## Not Just Bikes
 - id: ta2 · type: watch · creator: Jason Slaughter · length: about 6 hours
 - access: free | free online
+- link: https://www.youtube.com/@NotJustBikes
 
 ### Introduction
 A popular video channel comparing street design in the Netherlands and North America, showing how design shapes safety, cycling and city life.
@@ -120,6 +121,7 @@ A popular video channel comparing street design in the Netherlands and North Ame
 ## Traffic simulation in your browser
 - id: ta3 · type: course · creator: Martin Treiber (traffic-simulation.de) · length: about 3 hours
 - access: free | free online
+- link: https://traffic-simulation.de/
 
 ### Introduction
 A free interactive simulator where you add ramps, lane closures and traffic lights, and watch stop-and-go waves form and travel backwards.

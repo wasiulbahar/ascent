@@ -92,6 +92,7 @@ A short free essay explaining what intellectual historians study and how the fie
 ## History of Ideas
 - id: kg2 · type: listen · creator: David Runciman, *Talking Politics* podcast · year: 2020 · length: about 12 hours
 - access: free | free online
+- link: https://www.lrb.co.uk/podcasts-and-videos/podcasts/history-of-ideas
 
 ### Introduction
 Podcast lectures on modern political ideas, from Hobbes to Gandhi, Fanon and MacKinnon.
@@ -120,6 +121,7 @@ Podcast lectures on modern political ideas, from Hobbes to Gandhi, Fanon and Mac
 ## The Idea of Progress
 - id: kg3 · type: read · creator: J. B. Bury · year: 1920 · length: about 8 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/4557/pg4557-images.html
 
 ### Introduction
 Traces how Europeans came to believe that humanity moves steadily forward, a belief Bury thought was new in history.
@@ -314,6 +316,7 @@ This stage covers Kant's answer to what Enlightenment is, Condorcet's hopes for 
 ## An Answer to the Question: What is Enlightenment?
 - id: kg9 · type: read · creator: Immanuel Kant · year: 1784 · length: about 1 hour
 - access: free | free online (out of copyright)
+- link: https://archive.org/stream/what-is-enlightenment/What_is_Enlightenment_djvu.txt
 
 ### Introduction
 Kant defines enlightenment as leaving self-imposed immaturity and urges readers to have the courage to use their own understanding.
@@ -342,6 +345,7 @@ Kant defines enlightenment as leaving self-imposed immaturity and urges readers 
 ## Sketch for a Historical Picture of the Progress of the Human Mind
 - id: kg10 · type: read · creator: Nicolas de Condorcet · year: 1795 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.earlymoderntexts.com/assets/pdfs/condorcet1795_2.pdf
 
 ### Introduction
 Written while hiding during the Terror, it sets out ten stages of human progress and predicts equality between nations and between the sexes.
@@ -626,6 +630,7 @@ Argues that European categories are indispensable yet inadequate for understandi
 ## Nationalism
 - id: kg19 · type: read · creator: Rabindranath Tagore · year: 1917 · length: about 3 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/40766/pg40766-images.html
 
 ### Introduction
 Lectures given in Japan and the United States warning that the modern nation, organised for power and profit, threatens humanity.

@@ -92,6 +92,7 @@ A neuroscientist who grew up cross-eyed describes learning to see in three dimen
 ## How do glasses help us see?
 - id: of2 · type: watch · creator: Andrew Bastawrous, TED-Ed · length: about 5 minutes
 - access: free | free online
+- link: https://ed.ted.com/lessons/how-do-glasses-help-us-see-andrew-bastawrous-and-clare-gilbert
 
 ### Introduction
 A short animated lesson on how the eye focuses light and how lenses correct short and long sight.
@@ -242,6 +243,7 @@ Kepler showed that the lens of the eye forms an upside-down image on the retina,
 ## On the mechanism of the eye
 - id: of7 · type: read · creator: Thomas Young, *Philosophical Transactions of the Royal Society* · year: 1801 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/79069/pg79069-images.html
 
 ### Introduction
 A physician studies how his own eye focuses and describes astigmatism for the first time.
@@ -270,6 +272,7 @@ A physician studies how his own eye focuses and describes astigmatism for the fi
 ## On the Anomalies of Accommodation and Refraction of the Eye
 - id: of8 · type: read · creator: Franciscus Donders · year: 1864 · length: about 10 hours
 - access: free | free online
+- link: https://wellcomecollection.org/works/e2rfjzyu
 
 ### Introduction
 A Dutch eye doctor's book that explained short sight, long sight and age-related loss of focus, founding the science of refraction.
@@ -626,6 +629,7 @@ A study estimating that about 1.8 billion people have presbyopia, and that many 
 ## Get your next eye exam on a smartphone
 - id: of19 · type: watch · creator: Andrew Bastawrous, TED · year: 2014 · length: about 10 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/andrew_bastawrous_get_your_next_eye_exam_on_a_smartphone
 
 ### Introduction
 An eye surgeon describes Peek, a smartphone kit that lets health workers test vision in remote communities.

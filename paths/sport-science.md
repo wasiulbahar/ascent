@@ -139,6 +139,7 @@ Global recommendations on how much activity people of all ages, including those 
 ## Science of Sport and evidence podcasts
 - id: ss4 · type: listen · creator: Ross Tucker and others · length: about 6 hours
 - access: free | free on podcast apps
+- link: https://podcasts.apple.com/us/podcast/id1461719225
 
 ### Introduction
 Free podcasts by sport scientists that test popular claims about training, supplements and performance against the evidence.
@@ -262,6 +263,7 @@ A standard university textbook. Read the chapters on energy metabolism, cardiore
 ## A. V. Hill and the birth of exercise physiology
 - id: ss8 · type: read · creator: The Physiological Society and historical reviews · year: 1920s · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11908475/
 
 ### Introduction
 In the 1920s Nobel laureate A. V. Hill measured runners' oxygen use, introducing the ideas of maximum oxygen uptake and oxygen debt.

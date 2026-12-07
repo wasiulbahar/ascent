@@ -120,6 +120,7 @@ A free introductory book that teaches cryptography by showing how to break it, f
 ## CrypTool
 - id: cr3 · type: course · creator: CrypTool project · length: about 5 hours
 - access: free | free online
+- link: https://www.cryptool.org/en/
 
 ### Introduction
 Free tools to try classical ciphers and break them with frequency analysis in the browser.
@@ -186,6 +187,7 @@ This stage covers Kerckhoffs's principle, perfect secrecy, a famous online cours
 ## Kerckhoffs's principle
 - id: cr5 · type: read · creator: Auguste Kerckhoffs, with free explainers · year: 1883 · length: about 1 hour
 - access: free | free online
+- link: https://www.petitcolas.net/kerckhoffs/crypto_militaire_1.pdf
 
 ### Introduction
 A system should stay secure even if the enemy knows everything about it except the key.
@@ -242,6 +244,7 @@ Shannon proved the one-time pad perfectly secret and showed perfect secrecy need
 ## Cryptography I
 - id: cr7 · type: course · creator: Dan Boneh, Stanford University on Coursera · length: about 30 hours
 - access: free-and-paid | audit free
+- link: https://www.coursera.org/learn/crypto
 
 ### Introduction
 A rigorous course on stream ciphers, block ciphers, integrity, authenticated encryption and key exchange.
@@ -626,6 +629,7 @@ A missing bounds check in OpenSSL let attackers read server memory, including pr
 ## The Cryptopals crypto challenges
 - id: cr19 · type: course · creator: NCC Group · length: about 40 hours
 - access: free | free online
+- link: https://cryptopals.com/
 
 ### Introduction
 Coding exercises that make you break real-world cryptographic mistakes, from padding oracles to bad randomness.

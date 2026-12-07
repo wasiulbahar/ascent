@@ -186,6 +186,7 @@ This stage covers the first canning, fermentation without cells, the scientist w
 ## The Art of Preserving All Kinds of Animal and Vegetable Substances for Several Years
 - id: gj5 · type: read · creator: Nicolas Appert · year: 1810 · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/52551/pg52551-images.html
 
 ### Introduction
 A confectioner describes sealing food in bottles and heating them, the first canning method, long before microbes were understood.
@@ -214,6 +215,7 @@ A confectioner describes sealing food in bottles and heating them, the first can
 ## Eduard Buchner and cell-free fermentation
 - id: gj6 · type: read · creator: Eduard Buchner, with Nobel Prize materials · year: 1897 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1907/buchner/lecture/
 
 ### Introduction
 Juice squeezed from yeast turned sugar into alcohol with no living cells present, showing that enzymes do the work.
@@ -242,6 +244,7 @@ Juice squeezed from yeast turned sugar into alcohol with no living cells present
 ## The Prolongation of Life
 - id: gj7 · type: read · creator: Élie Metchnikoff · year: 1907 · length: about 8 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/51521/pg51521-images.html
 
 ### Introduction
 A Nobel-winning immunologist suggested that lactic acid bacteria in soured milk could slow ageing, inspiring the idea of probiotics.
@@ -270,6 +273,7 @@ A Nobel-winning immunologist suggested that lactic acid bacteria in soured milk 
 ## Van Ermengem and the cause of botulism
 - id: gj8 · type: read · creator: Émile van Ermengem, with free histories · year: 1897 · length: about 2 hours
 - access: free | free online
+- link: https://zenodo.org/records/2520455
 
 ### Introduction
 After musicians fell ill from raw ham at a funeral meal in Belgium, van Ermengem isolated the spore-forming bacterium that makes botulinum toxin.
@@ -398,6 +402,7 @@ Scott showed that the water available to microbes, measured as water activity, d
 ## The thermal death point in relation to time of typical thermophilic organisms
 - id: gj12 · type: read · creator: Willard Bigelow and James Esty, *Journal of Infectious Diseases* · year: 1920 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1093/infdis/27.6.602
 
 ### Introduction
 Measurements of how long spores survive at different temperatures gave canners a scientific basis for safe heat processing.
@@ -470,6 +475,7 @@ The laboratory methods used to detect bacteria, yeasts, moulds, viruses and toxi
 ## ComBase
 - id: gj14 · type: course · creator: UK Institute of Food Research, US Department of Agriculture and partners · year: 2003 · length: about 4 hours
 - access: free | free online
+- link: https://combase.ars.usda.gov/Default.aspx
 
 ### Introduction
 A free database and set of models that predict how fast microbes grow or die in foods under different conditions.

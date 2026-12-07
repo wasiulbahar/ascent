@@ -148,6 +148,7 @@ A free, regularly updated list of every recognised mammal species, with names, r
 ## Instant Wild
 - id: jyo4 · type: course · creator: Zoological Society of London · length: as long as you like
 - access: free | free online
+- link: https://apps.apple.com/us/app/-/id1290294097
 
 ### Introduction
 A free project where anyone can help identify wild mammals in photos from camera traps around the world.
@@ -526,6 +527,7 @@ A wide survey of mammal social systems, from solitary animals to cooperative bre
 ## ElephantVoices
 - id: jyo16 · type: listen · creator: Joyce Poole and Petter Granli · length: about 3 hours
 - access: free | free online
+- link: https://www.elephantvoices.org/
 
 ### Introduction
 A free site with recordings, videos and explanations of how African elephants call, rumble and gesture to each other.

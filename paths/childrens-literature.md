@@ -64,6 +64,7 @@ Begin with Wonderland, a famous picturebook, a short guide to the field and a fr
 ## Alice's Adventures in Wonderland
 - id: cu1 · type: read · creator: Lewis Carroll · year: 1865 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/11/pg11-images.html
 
 ### Introduction
 Alice falls down a rabbit hole into a world of nonsense, logic games and rude creatures. Read it with John Tenniel's original pictures.
@@ -186,6 +187,7 @@ This stage covers the first picture book for children, an early English book sol
 ## Orbis Pictus
 - id: cu5 · type: read · creator: John Amos Comenius · year: 1658 · length: about 3 hours (selections)
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/28299/pg28299-images.html
 
 ### Introduction
 A Czech educator's illustrated book that taught children Latin words through pictures of the world, often called the first children's picture book.
@@ -214,6 +216,7 @@ A Czech educator's illustrated book that taught children Latin words through pic
 ## A Little Pretty Pocket-Book
 - id: cu6 · type: read · creator: John Newbery · year: 1744 · length: about 2 hours
 - access: free | free online
+- link: https://www.loc.gov/item/22005880/
 
 ### Introduction
 An early English book meant to amuse as well as instruct, sold with a ball for boys or a pincushion for girls.
@@ -242,6 +245,7 @@ An early English book meant to amuse as well as instruct, sold with a ball for b
 ## Stories or Tales from Past Times
 - id: cu7 · type: read · creator: Charles Perrault · year: 1697 · length: about 3 hours
 - access: free | free online
+- link: https://archive.org/details/bim_eighteenth-century_histories-or-tales-of-p_perrault-charles_1741
 
 ### Introduction
 The French collection, also called *Tales of Mother Goose*, that fixed versions of Cinderella, Sleeping Beauty and Puss in Boots, each with a moral in verse.
@@ -314,6 +318,7 @@ This stage covers four sisters in America, a puppet in Italy, animals on an Engl
 ## Little Women
 - id: cu9 · type: read · creator: Louisa May Alcott · year: 1868 · length: about 15 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/514/pg514-images.html
 
 ### Introduction
 The four March sisters grow up during the American Civil War; Jo, who wants to be a writer, became a model for generations of readers.
@@ -342,6 +347,7 @@ The four March sisters grow up during the American Civil War; Jo, who wants to b
 ## The Adventures of Pinocchio
 - id: cu10 · type: read · creator: Carlo Collodi · year: 1883 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/500/pg500-images.html
 
 ### Introduction
 A wooden puppet carved by Geppetto keeps running into trouble before he becomes a real boy; much darker than later film versions.
@@ -370,6 +376,7 @@ A wooden puppet carved by Geppetto keeps running into trouble before he becomes 
 ## The Wind in the Willows
 - id: cu11 · type: read · creator: Kenneth Grahame · year: 1908 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/289/pg289-images.html
 
 ### Introduction
 Mole, Rat, Badger and the boastful Toad share adventures on an English riverbank, mixing comedy with a strong sense of home.
@@ -526,6 +533,7 @@ A wordless graphic novel about a man who leaves his family to start a new life i
 ## Tell Them Anything You Want: A Portrait of Maurice Sendak
 - id: cu16 · type: watch · creator: Spike Jonze and Lance Bangs · year: 2009 · length: about 40 minutes
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/tell-them-anything-you-want-a-portrait-of-maurice-sendak/umc.cmc.1t3ilj1lnuhn9h7vb1e7ea7ly
 
 ### Introduction
 A documentary in which Sendak talks frankly about childhood, fear, death and making picturebooks.

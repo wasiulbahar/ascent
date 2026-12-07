@@ -92,6 +92,7 @@ A short, famous essay on why the same wait can feel long or short, with rules su
 ## Why the other line is likely to move faster
 - id: qii2 · type: watch · creator: Bill Hammack, engineerguy · length: about 10 minutes
 - access: free | free online
+- link: https://engineerguy.com/comm/4022.htm
 
 ### Introduction
 A short video showing why a single line feeding several cashiers beats separate lines, and why your line so often seems slowest.
@@ -148,6 +149,7 @@ Free lecture notes covering Little's law, the M/M/1 queue, the M/G/1 queue and p
 ## Discrete Stochastic Processes (6.262)
 - id: qii4 · type: course · creator: Robert Gallager, MIT OpenCourseWare · year: 2011 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-262-discrete-stochastic-processes-spring-2011/
 
 ### Introduction
 Free MIT lectures on Poisson processes, Markov chains and renewal theory, the probability tools behind queues.

@@ -148,6 +148,7 @@ The website of the world body for family doctors, with statements on what family
 ## The AFP Podcast
 - id: gk4 · type: listen · creator: *American Family Physician* and family medicine residents · length: about 5 hours
 - access: free | free online
+- link: https://www.aafp.org/afp/podcasts-videos/afp-podcast
 
 ### Introduction
 Family medicine residents discuss articles from the journal *American Family Physician* on everyday problems in primary care.

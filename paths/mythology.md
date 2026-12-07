@@ -114,6 +114,7 @@ A lively retelling of the Norse myths, from the creation of the nine worlds to T
 ## The Power of Myth
 - id: my3 · type: watch · creator: Joseph Campbell with Bill Moyers · year: 1988 · length: about 6 hours (six episodes), or the book
 - access: paid | streaming, DVD or the book
+- link: https://billmoyers.com/series/joseph-campbell-and-the-power-of-myth-1988/
 
 ### Introduction
 A famous television conversation in which the mythologist Joseph Campbell discusses myths from around the world, the hero's journey, and his advice to “follow your bliss”.
@@ -324,6 +325,7 @@ The epic of Sundiata Keita, founder of the Mali Empire in the thirteenth century
 ## Kojiki
 - id: my10 · type: read · creator: compiled by Ō no Yasumaro · year: 712 · length: about 6 hours for the myth sections
 - access: free | free online in older translations
+- link: https://sacred-texts.com/shi/kojiki.htm
 
 ### Introduction
 Japan's oldest surviving book, recording the creation of the islands by the gods Izanagi and Izanami, the sun goddess Amaterasu hiding in a cave, and the descent of the imperial line.
@@ -421,6 +423,7 @@ This stage studies folk and fairy tales: the Grimms' collection, Propp's discove
 ## Children's and Household Tales
 - id: my13 · type: read · creator: Jacob and Wilhelm Grimm · year: 1812 onwards · length: about 8 hours for selected tales
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/5314/pg5314-images.html
 
 ### Introduction
 The Grimms' collection of German folk tales, including “Cinderella”, “Hansel and Gretel”, “Snow White” and “Rumpelstiltskin”. Their early versions were darker than later children's editions.
@@ -734,6 +737,7 @@ A folklorist collects modern “urban legends”, such as the vanishing hitchhik
 ## Intangible Cultural Heritage lists and current research
 - id: my24 · type: read · creator: UNESCO and folklore journals · length: ongoing
 - access: free-and-paid | UNESCO's lists are free; some journals need a library
+- link: https://ich.unesco.org/en/RL
 
 ### Introduction
 Explore UNESCO's lists of intangible cultural heritage, living traditions such as storytelling, epic singing and festivals, then find one recent scholarly article on a tradition you choose.

@@ -92,6 +92,7 @@ A history and argument that RNA, not protein alone, is the main carrier of regul
 ## Central dogma: DNA to RNA to protein
 - id: qri2 · type: course · creator: Khan Academy · length: about 4 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/biology/gene-expression-central-dogma
 
 ### Introduction
 Free video lessons on how DNA is copied into RNA and how RNA is read to make protein.

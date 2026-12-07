@@ -92,6 +92,7 @@ A journalist explores how people react in disasters, moving through denial, deli
 ## Fire in Paradise
 - id: tm2 · type: watch · creator: Zackary Canepari and Drea Cooper · year: 2019 · length: about 40 minutes
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/nl-en/title/81050375
 
 ### Introduction
 A short documentary in which residents and first responders recount the 2018 Camp Fire that destroyed the town of Paradise, California.
@@ -314,6 +315,7 @@ This stage covers the Incident Command System, international search and rescue, 
 ## IS-100: Introduction to the Incident Command System
 - id: tm9 · type: course · creator: US Federal Emergency Management Agency, Emergency Management Institute · length: about 3 hours
 - access: free | free online course
+- link: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
 
 ### Introduction
 A free course on the Incident Command System, a common structure that lets many agencies work together under one plan.

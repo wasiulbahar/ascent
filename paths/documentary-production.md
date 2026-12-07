@@ -64,6 +64,7 @@ Begin with an intimate observational classic, a practical handbook, a long-runni
 ## Grey Gardens
 - id: jpo1 · type: watch · creator: Albert and David Maysles, Ellen Hovde and Muffie Meyer · year: 1975 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/664-grey-gardens
 
 ### Introduction
 An observational portrait of a mother and daughter living in a crumbling mansion, made with no narration and a tiny crew.
@@ -120,6 +121,7 @@ A practical guide with interviews on every step from idea and funding to shootin
 ## POV
 - id: jpo3 · type: watch · creator: American Documentary, on PBS · year: 1988 · length: about 5 hours for selected films
 - access: free-and-paid | some films are free to stream online
+- link: https://www.pbs.org/pov/
 
 ### Introduction
 A long-running public television series of independent documentaries, with filmmaker interviews and teaching guides.
@@ -148,6 +150,7 @@ A long-running public television series of independent documentaries, with filmm
 ## This Is Not a Film
 - id: jpo4 · type: watch · creator: Jafar Panahi and Mojtaba Mirtahmasb · year: 2011 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://criterionchannel.com/this-is-not-a-film
 
 ### Introduction
 Banned from making films, an Iranian director records a day in his flat on a phone and a small camera, describing the film he is not allowed to make.
@@ -314,6 +317,7 @@ This stage covers the film that launched direct cinema, a technical bible for fi
 ## Primary
 - id: jpo9 · type: watch · creator: Robert Drew with Richard Leacock, D. A. Pennebaker and Albert Maysles · year: 1960 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://drewassociates.com/films/primary/
 
 ### Introduction
 A film following two US politicians in a primary election, made with new lightweight cameras and sync sound that let crews follow people closely.
@@ -498,6 +502,7 @@ An editor's guide to logging, building scenes, shaping character arcs and making
 ## Senna
 - id: jpo15 · type: watch · creator: Asif Kapadia · year: 2010 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.asifkapadia.com/portfolio/senna
 
 ### Introduction
 The life of the Brazilian racing driver Ayrton Senna told almost entirely through archive footage, with interviews heard but not seen.
@@ -526,6 +531,7 @@ The life of the Brazilian racing driver Ayrton Senna told almost entirely throug
 ## Searching for Sugar Man
 - id: jpo16 · type: watch · creator: Malik Bendjelloul · year: 2012 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.sonyclassics.com/searchingforsugarman/
 
 ### Introduction
 Two South African fans search for a forgotten American singer who was famous in South Africa; critics debate what the film leaves out.
@@ -698,6 +704,7 @@ The final stage covers a film about a beekeeper in North Macedonia, a film about
 ## Honeyland
 - id: jpo21 · type: watch · creator: Ljubomir Stefanov and Tamara Kotevska · year: 2019 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/movie/umc.cmc.4xer3cysydqx11snjksid299r
 
 ### Introduction
 An observational film about a wild-bee keeper in rural North Macedonia whose way of life is threatened by new neighbours, cut from over 400 hours of footage.
@@ -726,6 +733,7 @@ An observational film about a wild-bee keeper in rural North Macedonia whose way
 ## Writing with Fire
 - id: jpo22 · type: watch · creator: Rintu Thomas and Sushmit Ghosh · year: 2021 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/independentlens/documentaries/writing-with-fire/
 
 ### Introduction
 A film following Dalit women reporters at the newspaper Khabar Lahariya as they move from print to smartphone video journalism.
@@ -754,6 +762,7 @@ A film following Dalit women reporters at the newspaper Khabar Lahariya as they 
 ## Field of Vision
 - id: jpo23 · type: watch · creator: Laura Poitras, AJ Schnack and Charlotte Cook · year: 2015 · length: about 3 hours for selected films
 - access: free | free online
+- link: https://fieldofvision.org/
 
 ### Introduction
 A free platform that commissions short documentaries on current events from filmmakers around the world.

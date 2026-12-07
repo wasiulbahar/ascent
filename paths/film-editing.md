@@ -314,6 +314,7 @@ This stage watches four films that changed editing: a Soviet city symphony, the 
 ## Man with a Movie Camera
 - id: lo9 · type: watch · creator: Dziga Vertov (edited by Elizaveta Svilova) · year: 1929 · length: about 1 hour
 - access: free | free online (out of copyright)
+- link: https://flickeralley.vhx.tv/videos/man-with-the-movie-camera
 
 ### Introduction
 A day in Soviet cities with no actors or story, built from fast cutting, split screens and freeze frames. It even shows its editor at work.
@@ -342,6 +343,7 @@ A day in Soviet cities with no actors or story, built from fast cutting, split s
 ## Battleship Potemkin
 - id: lo10 · type: watch · creator: Sergei Eisenstein · year: 1925 · length: about 1.25 hours
 - access: free | free online (out of copyright)
+- link: https://commons.wikimedia.org/wiki/File:Battleship_Potemkin.webm
 
 ### Introduction
 Sailors mutiny against their officers in 1905. In the Odessa Steps sequence, soldiers fire on a crowd and the cutting stretches time and builds horror.
@@ -370,6 +372,7 @@ Sailors mutiny against their officers in 1905. In the Odessa Steps sequence, sol
 ## Breathless
 - id: lo11 · type: watch · creator: Jean-Luc Godard (edited by Cécile Decugis) · year: 1960 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/268-breathless
 
 ### Introduction
 A young criminal and an American student drift through Paris. Godard cut out pieces of continuous shots, creating jump cuts that announced the French New Wave.
@@ -398,6 +401,7 @@ A young criminal and an American student drift through Paris. Godard cut out pie
 ## Hiroshima mon amour
 - id: lo12 · type: watch · creator: Alain Resnais (edited by Henri Colpi and others) · year: 1959 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.criterion.com/films/217-hiroshima-mon-amour
 
 ### Introduction
 A French actress and a Japanese architect meet in Hiroshima. Short flashes of her wartime past cut suddenly into the present, as memory does.
@@ -498,6 +502,7 @@ Interviews with American editors from the studio era to the 1980s, including Ded
 ## Raging Bull
 - id: lo15 · type: watch · creator: Martin Scorsese (edited by Thelma Schoonmaker) · year: 1980 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/raging-bull/umc.cmc.1b4fm4n7ysgazalrhn1deyhce
 
 ### Introduction
 The life of the boxer Jake LaMotta. The fights are cut from many short, violent shots, while the home scenes play out in long, tense takes.
@@ -526,6 +531,7 @@ The life of the boxer Jake LaMotta. The fights are cut from many short, violent 
 ## Mad Max: Fury Road
 - id: lo16 · type: watch · creator: George Miller (edited by Margaret Sixel) · year: 2015 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://tv.apple.com/us/movie/mad-max-fury-road/umc.cmc.6xerenwn1999cjd2y6421r2ex
 
 ### Introduction
 A desert chase with thousands of cuts. Sixel kept the main action near the centre of the frame so viewers could follow even very fast editing.
@@ -598,6 +604,7 @@ Free official books, videos and practice footage for DaVinci Resolve, a professi
 ## Kdenlive
 - id: lo18 · type: course · creator: KDE community · length: about 10 hours with the free manual
 - access: free | free and open-source software
+- link: https://docs.kdenlive.org/en/
 
 ### Introduction
 An open-source video editor with a free manual, good for learning timelines, trimming, transitions and exporting on any computer.

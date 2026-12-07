@@ -120,6 +120,7 @@ Follows speakers of endangered languages from Nepal, Central Asia and the Americ
 ## The Linguists
 - id: oq3 · type: watch · creator: Seth Kramer, Daniel A. Miller and Jeremy Newberger · year: 2008 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/thelinguists
 
 ### Introduction
 A documentary following two linguists recording the last speakers of endangered languages in Siberia, India and Bolivia.
@@ -626,6 +627,7 @@ Draws on the revival of Hebrew and on work with the Barngarla people of South Au
 ## We Still Live Here (Âs Nutayuneân)
 - id: oq19 · type: watch · creator: Anne Makepeace · year: 2010 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://www.pbs.org/independentlens/films/we-still-live-here/
 
 ### Introduction
 A documentary about Wampanoag people in Massachusetts reviving their language, Wôpanâak, from old written records.

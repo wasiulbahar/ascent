@@ -120,6 +120,7 @@ A historian visits the Internet Archive and asks what is lost when web pages cha
 ## Digital Amnesia
 - id: wr3 · type: watch · creator: Bregtje van der Haak, VPRO Backlight · year: 2014 · length: about 50 minutes
 - access: free | free online
+- link: https://vimeo.com/105705326
 
 ### Introduction
 A Dutch documentary that visits archivists, libraries and the Internet Archive to ask whether the digital age will be the best-documented or the most forgotten era.
@@ -148,6 +149,7 @@ A Dutch documentary that visits archivists, libraries and the Internet Archive t
 ## Digital Preservation Management: Implementing Short-term Strategies for Long-term Problems
 - id: wr4 · type: course · creator: Anne R. Kenney and Nancy Y. McGovern, Cornell University Library · year: 2003 · length: about 15 hours
 - access: free | free online tutorial
+- link: https://www.dpworkshop.org/dpm-eng/node/28.html
 
 ### Introduction
 A free online tutorial that teaches the basics of a preservation programme, including the “three-legged stool” of organisation, technology and resources.

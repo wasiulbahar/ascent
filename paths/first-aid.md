@@ -91,6 +91,7 @@ Evidence-based guidelines for first aid worldwide, written to be adapted by nati
 ## First Aid app
 - id: fa2 · type: course · creator: Red Cross and Red Crescent national societies · length: about 2 hours
 - access: free | free online
+- link: https://www.redcross.org.uk/first-aid/first-aid-apps
 
 ### Introduction
 Free apps with step-by-step advice, videos and quizzes for common emergencies, available in many countries and languages.
@@ -147,6 +148,7 @@ Clear, illustrated advice on what to do in common emergencies, starting with che
 ## RevivR
 - id: fa4 · type: course · creator: British Heart Foundation · length: about 15 minutes
 - access: free | free online
+- link: https://www.bhf.org.uk/revivr
 
 ### Introduction
 A free 15-minute online course that teaches hands-only CPR using your phone's camera to give feedback on your compressions with a cushion.
@@ -241,6 +243,7 @@ Encourage coughing; if that fails, give back blows and then abdominal thrusts fo
 ## Stop the Bleed
 - id: fa7 · type: course · creator: American College of Surgeons · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://stopthebleed.org/training/online-course
 
 ### Introduction
 Severe bleeding can kill in minutes: apply firm, direct pressure, pack deep wounds, and use a tourniquet on limbs if trained and needed.

@@ -214,6 +214,7 @@ A short history of libraries from Mesopotamian clay tablets to Greek, Roman and 
 ## Advice on Establishing a Library
 - id: lf6 · type: read · creator: Gabriel Naudé · year: 1627 · length: about 3 hours
 - access: free | free online (public domain)
+- link: https://www.loc.gov/item/03008554
 
 ### Introduction
 A young French scholar argued that a great library should collect widely, be well arranged and be open to all serious readers.
@@ -314,6 +315,7 @@ This stage covers Dewey's decimal classification, Cutter's rules for catalogues,
 ## A Classification and Subject Index for Cataloguing and Arranging the Books and Pamphlets of a Library
 - id: lf9 · type: read · creator: Melvil Dewey · year: 1876 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/12513/pg12513-images.html
 
 ### Introduction
 Dewey's short pamphlet divided all knowledge into ten classes numbered with decimals, the start of the most widely used library classification.
@@ -342,6 +344,7 @@ Dewey's short pamphlet divided all knowledge into ten classes numbered with deci
 ## Rules for a Printed Dictionary Catalogue
 - id: lf10 · type: read · creator: Charles A. Cutter · year: 1876 · length: about 4 hours
 - access: free | free online (public domain)
+- link: https://archive.org/details/rulesfordictiona00cutt
 
 ### Introduction
 Cutter set out what a catalogue is for: to help a reader find a book by author, title or subject, and to show what the library has.

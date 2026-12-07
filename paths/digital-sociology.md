@@ -120,6 +120,7 @@ Turkle argues that sociable robots and constant connection lead people to expect
 ## The Social Dilemma
 - id: jd3 · type: watch · creator: Jeff Orlowski · year: 2020 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.thesocialdilemma.com/the-film
 
 ### Introduction
 Former technology insiders warn that social media is designed to capture attention; critics say the film overstates the evidence and ignores earlier research.

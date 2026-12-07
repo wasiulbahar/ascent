@@ -91,6 +91,7 @@ Builds a simple computer step by step from gates, showing how memory, the CPU an
 ## Build an 8-bit breadboard computer
 - id: ca2 · type: watch · creator: Ben Eater · length: about 15 hours
 - access: free | free online
+- link: https://eater.net/8bit/
 
 ### Introduction
 A video series building a working computer on breadboards from simple chips, explaining every wire.
@@ -119,6 +120,7 @@ A video series building a working computer on breadboards from simple chips, exp
 ## Crash Course Computer Science: the CPU
 - id: ca3 · type: watch · creator: Carrie Anne Philbin, Crash Course · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://thecrashcourse.com/courses/the-central-processing-unit-cpu-crash-course-computer-science-7/
 
 ### Introduction
 Episodes on the arithmetic logic unit, registers, the CPU's fetch-decode-execute cycle and advanced CPU designs.
@@ -147,6 +149,7 @@ Episodes on the arithmetic logic unit, registers, the CPU's fetch-decode-execute
 ## Logisim Evolution
 - id: ca4 · type: course · creator: Logisim Evolution open-source project · length: about 6 hours
 - access: free | free online
+- link: https://github.com/logisim-evolution/logisim-evolution
 
 ### Introduction
 A free digital logic simulator where you wire gates into adders, registers and eventually a small CPU.
@@ -313,6 +316,7 @@ This stage explains how processors overlap and predict work: free ETH lectures, 
 ## Digital Design and Computer Architecture lectures
 - id: ca9 · type: watch · creator: Onur Mutlu, ETH Zürich · length: about 40 hours
 - access: free | free online
+- link: https://safari.ethz.ch/digitaltechnik/spring2020/doku.php?id=start
 
 ### Introduction
 A complete recorded course from logic to pipelining, out-of-order execution, memory and research topics.

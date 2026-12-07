@@ -92,6 +92,7 @@ A history of precision from Wilkinson's cylinders and Maudslay's lathe to jet en
 ## Titans of CNC Academy
 - id: mq2 · type: course · creator: Titan Gilroy and Titans of CNC · length: about 15 hours
 - access: free | free online
+- link: https://titansofcncacademy.com/
 
 ### Introduction
 Free video lessons on CNC machining: reading drawings, setting up a mill or lathe, choosing tools and writing simple programs.
@@ -120,6 +121,7 @@ Free video lessons on CNC machining: reading drawings, setting up a mill or lath
 ## The moving assembly line
 - id: mq3 · type: read · creator: The Henry Ford museum and free histories · year: 1913 · length: about 3 hours
 - access: free | free online
+- link: https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-assembly-line
 
 ### Introduction
 At Highland Park in 1913, Ford moved the work to the workers. Assembly time fell sharply, prices dropped, and work became faster and more repetitive.
@@ -186,6 +188,7 @@ This stage teaches the main families of process: removing material, shaping it i
 ## Design and Manufacturing II (2.008)
 - id: mq5 · type: course · creator: MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/
 
 ### Introduction
 Free lectures from MIT on machining, injection moulding, thermoforming and process physics. Students famously design and mass-produce yo-yos.
@@ -598,6 +601,7 @@ The classic method for cutting cost by reducing part counts and making parts eas
 ## How to Make (Almost) Anything
 - id: mq18 · type: course · creator: Neil Gershenfeld, MIT · length: about 20 hours
 - access: free | free class pages online
+- link: https://architecture.mit.edu/classes/how-make-almost-anything
 
 ### Introduction
 MIT's famous class in digital fabrication: laser cutting, CNC milling, 3D printing, electronics and moulding, which inspired the worldwide network of fab labs.
@@ -754,6 +758,7 @@ A report on remanufacturing, refurbishment, repair and direct reuse, showing how
 ## Shenzhen: The Silicon Valley of Hardware
 - id: mq23 · type: watch · creator: WIRED UK · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://www.youtube.com/watch?v=SGJ5cZnoodY
 
 ### Introduction
 A documentary on how Shenzhen's markets, suppliers and small factories let inventors turn an idea into a manufactured product in weeks.

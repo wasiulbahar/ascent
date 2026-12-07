@@ -138,6 +138,7 @@ A lively history of pop music from the 1950s to the 2000s, through rock and roll
 ## Tiny Desk Concerts
 - id: pm4 · type: watch · creator: NPR Music · year: 2008 onwards · length: about 4 hours (ten concerts)
 - access: free | free on YouTube
+- link: https://www.npr.org/series/tiny-desk-concerts
 
 ### Introduction
 Short live concerts filmed at a desk in an office, featuring artists from every genre and many countries. Watch ten from at least five countries and notice what live, unpolished performance reveals.
@@ -251,6 +252,7 @@ The first volume of a great biography of Elvis Presley, from his childhood to 19
 ## The Alan Lomax Archive and the Global Jukebox
 - id: pm8 · type: listen · creator: Association for Cultural Equity · length: about 6 hours of listening
 - access: free | free online
+- link: https://www.culturalequity.org/Articles/Topics/global-jukebox
 
 ### Introduction
 Thousands of field recordings made by the folklorist Alan Lomax from the 1930s to the 1990s, from the US South to the Caribbean, Spain, Italy and beyond. Listen to songs from five places and compare them.

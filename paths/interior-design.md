@@ -114,6 +114,7 @@ An architect traces how ideas of comfort, privacy and domesticity grew, from cro
 ## The Decoration of Houses
 - id: kl3 · type: read · creator: Edith Wharton and Ogden Codman Jr. · year: 1897 · length: about 6 hours
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/40367/pg40367-images.html
 
 ### Introduction
 A novelist and an architect attack the cluttered Victorian room and argue that interiors should follow architectural proportion, with fewer, well-placed pieces. A founding text of interior design.
@@ -315,6 +316,7 @@ A survey of interiors from prehistoric dwellings to the present, covering Egypt,
 ## Sir John Soane's Museum
 - id: kl10 · type: watch · creator: Sir John Soane's Museum (virtual tour) · year: 1833 · length: about 2 hours
 - access: free | free online
+- link: https://explore.soane.org/
 
 ### Introduction
 Take the free online tour of the London house of the architect Sir John Soane, crowded with ancient fragments, paintings and mirrors, and lit by clever skylights. It has been kept as he left it since 1833.
@@ -340,6 +342,7 @@ Take the free online tour of the London house of the architect Sir John Soane, c
 ## The House in Good Taste
 - id: kl11 · type: read · creator: Elsie de Wolfe · year: 1913 · length: about 5 hours
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/14715/pg14715-images.html
 
 ### Introduction
 The first famous professional decorator's guide to light, airy, comfortable rooms, against dark Victorian heaviness. Notice who she imagines as her readers and clients.
@@ -365,6 +368,7 @@ The first famous professional decorator's guide to light, airy, comfortable room
 ## The Book of Tea
 - id: kl12 · type: read · creator: Okakura Kakuzō · year: 1906 · length: about 3 hours
 - access: free | free on Project Gutenberg
+- link: https://www.gutenberg.org/cache/epub/769/pg769-images.html
 
 ### Introduction
 A Japanese writer explains the tea ceremony to Western readers, including the small, plain tea room, where emptiness, natural materials and imperfection create calm. Read the chapter on the tea room.
@@ -431,6 +435,7 @@ A guide to the materials of interiors: wood, stone, tile, glass, metals, textile
 ## Gray Matters
 - id: kl14 · type: watch · creator: Marco Antonio Orsini · year: 2014 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://firstrunfeatures.com/graymatters.html
 
 ### Introduction
 A documentary on Eileen Gray, the Irish designer of lacquer screens, furniture and the villa E-1027, whose work was long overshadowed by famous male architects.
@@ -600,6 +605,7 @@ Essays on how interiors express and shape identity: class, gender, nation and ta
 ## The Damascus Room
 - id: kl20 · type: read · creator: The Metropolitan Museum of Art · year: 1707 · length: about 1 hour
 - access: free | free online
+- link: https://metmuseum.org/about-the-met/collection-areas/islamic-art/damascus-room
 
 ### Introduction
 A winter reception room from a wealthy house in Ottoman Damascus, with painted and gilded wood panels, a raised seating area and a fountain. Read the Met's pages on how it was made and later moved and restored.

@@ -64,6 +64,7 @@ Begin with a free MIT course, a history of taxing the rich, a short introduction
 ## Public Finance and Public Policy (MIT 14.41)
 - id: bn1 · type: course · creator: Jonathan Gruber, MIT OpenCourseWare · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/14-41-public-finance-and-public-policy-fall-2024/
 
 ### Introduction
 A free MIT course on public goods, social insurance, health care, pensions and taxation, taught with real policy examples.
@@ -148,6 +149,7 @@ A short guide to what taxes do, who really bears them and how income, sales and 
 ## The Price We Pay
 - id: bn4 · type: watch · creator: Harold Crooks · year: 2014 · length: about 1.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.filmoptioninternational.com/the-price-we-pay
 
 ### Introduction
 A documentary on how multinational companies and wealthy people use tax havens, and what it costs public budgets.

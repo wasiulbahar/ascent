@@ -92,6 +92,7 @@ A survey analysis of 106 countries finding that, in many of them, younger adults
 ## The Religious Studies Project
 - id: sz2 · type: listen · creator: Religious Studies Project (David G. Robertson, Christopher R. Cotter and others) · year: 2012 · length: about 45 minutes an episode
 - access: free | free online
+- link: https://www.religiousstudiesproject.com/category/podcasts/
 
 ### Introduction
 A podcast of interviews with scholars about religion as a social and cultural phenomenon, including debates about the word “religion” itself.
@@ -120,6 +121,7 @@ A podcast of interviews with scholars about religion as a social and cultural ph
 ## Wild Wild Country
 - id: sz3 · type: watch · creator: Maclain Way and Chapman Way · year: 2018 · length: about 6.5 hours
 - access: paid | buy, or borrow from a library
+- link: https://media.netflix.com/en/only-on-netflix/80145240
 
 ### Introduction
 A documentary series about the followers of Bhagwan Shree Rajneesh, who built a city in rural Oregon in the 1980s and clashed with their neighbours.
@@ -186,6 +188,7 @@ This stage reads Marx on religion and suffering, Du Bois on Black churches, Webe
 ## Introduction to a contribution to the critique of Hegel's philosophy of right
 - id: sz5 · type: read · creator: Karl Marx · year: 1844 · length: about 1 hour
 - access: free | free online
+- link: https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm
 
 ### Introduction
 A short essay in which Marx calls religion “the sigh of the oppressed creature” and argues that it eases suffering that society should end.
@@ -214,6 +217,7 @@ A short essay in which Marx calls religion “the sigh of the oppressed creature
 ## The Negro Church
 - id: sz6 · type: read · creator: W. E. B. Du Bois · year: 1903 · length: about 6 hours
 - access: free | free online
+- link: https://archive.org/details/negrochurchrepor00dubo
 
 ### Introduction
 An Atlanta University study of the history, finances and social work of Black churches, showing them as centres of community life.

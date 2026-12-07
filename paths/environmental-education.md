@@ -120,6 +120,7 @@ Essays arguing that all education is environmental education, because every subj
 ## Severn Cullis-Suzuki at the Rio Earth Summit
 - id: xw3 · type: watch · creator: Severn Cullis-Suzuki · year: 1992 · length: about 10 minutes
 - access: free | free online
+- link: https://media.un.org/avlibrary/en/asset/d199/d1991366
 
 ### Introduction
 A 12-year-old Canadian girl tells world leaders that children will inherit the damage they leave behind.

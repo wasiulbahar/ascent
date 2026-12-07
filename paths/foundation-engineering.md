@@ -398,6 +398,7 @@ A study of nearly a hundred buildings that linked cracking to the difference in 
 ## The Transcona grain elevator failure
 - id: qqa12 · type: read · creator: Free histories and the 1951 re-analysis by Peck and Bryant · year: 1913 · length: about 2 hours
 - access: free | free online
+- link: https://cgs.ca/pdf/heritage/Rev5-CGA19-Transcona-EN.pdf
 
 ### Introduction
 A newly filled grain elevator tilted about 27 degrees in one day when the clay beneath it failed in bearing. It was later jacked upright and used for decades.

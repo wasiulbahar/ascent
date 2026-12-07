@@ -148,6 +148,7 @@ A large free encyclopedia of construction terms, roles, contracts and processes,
 ## Plan a small project with GanttProject
 - id: gu4 · type: course · creator: GanttProject (free, open-source software) · length: about 4 hours
 - access: free | free online
+- link: https://www.ganttproject.biz/
 
 ### Introduction
 Use free scheduling software to plan a small building job, such as a garden shed: list the tasks, link them in order and find which ones decide the finish date.

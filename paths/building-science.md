@@ -186,6 +186,7 @@ This stage covers a free MIT course on energy in buildings, a standard text on b
 ## Fundamentals of Energy in Buildings (4.42J)
 - id: qu5 · type: course · creator: Leon Glicksman, MIT OpenCourseWare · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/4-42j-fundamentals-of-energy-in-buildings-fall-2010/
 
 ### Introduction
 A free MIT course on heat transfer, ventilation, solar gain and energy use in buildings, with problem sets that turn physics into design decisions.
@@ -242,6 +243,7 @@ A standard text on the physics of walls, roofs and windows: heat flow, air leaka
 ## The Analytical Theory of Heat
 - id: qu7 · type: read · creator: Joseph Fourier · year: 1822 · length: about 4 hours for selected chapters
 - access: free | free online
+- link: https://archive.org/details/FourierHeat
 
 ### Introduction
 Fourier's founding work on heat conduction, stating that heat flows in proportion to the temperature gradient, the basis of every U-value calculation today.

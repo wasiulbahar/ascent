@@ -186,6 +186,7 @@ This stage covers an English call to plant trees, the German origin of sustained
 ## Sylva, or A Discourse of Forest-Trees
 - id: fb5 · type: read · creator: John Evelyn · year: 1664 · length: about 6 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/20778/pg20778-images.html
 
 ### Introduction
 Written for the Royal Society, Evelyn's book urged landowners to plant oaks and other trees for a navy short of timber.
@@ -214,6 +215,7 @@ Written for the Royal Society, Evelyn's book urged landowners to plant oaks and 
 ## Sylvicultura oeconomica
 - id: fb6 · type: read · creator: Hans Carl von Carlowitz, with free summaries · year: 1713 · length: about 3 hours
 - access: free | free summaries online
+- link: https://de.wikisource.org/wiki/Sylvicultura_oeconomica
 
 ### Introduction
 A mining official in Saxony argued that forests should be used only as fast as they regrow, the first clear statement of sustained yield.

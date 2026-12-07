@@ -64,6 +64,7 @@ Begin with a famous advert case, a free university course, a deal written on a r
 ## *Carlill v Carbolic Smoke Ball Co*
 - id: ko1 · type: read · creator: English Court of Appeal, with free case summaries · year: 1892 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/ew/cases/EWCA/Civ/1892/1.html
 
 ### Introduction
 A company promised £100 to anyone who caught flu after using its smoke ball, and the court made it pay.
@@ -92,6 +93,7 @@ A company promised £100 to anyone who caught flu after using its smoke ball, an
 ## Contracts: From Trust to Promise to Contract
 - id: ko2 · type: course · creator: Charles Fried, HarvardX · year: 2014 · length: about 20 hours
 - access: free | free to audit
+- link: https://www.edx.org/es/learn/business-law/harvard-university-contract-law-from-trust-to-promise-to-contract
 
 ### Introduction
 A free online course on why we keep promises, how contracts are formed and what courts do when they are broken.
@@ -442,6 +444,7 @@ This stage covers the limits of damages, the hairy hand case, and two cases on e
 ## *Hadley v Baxendale*
 - id: ko13 · type: read · creator: English Court of Exchequer, with free case summaries · year: 1854 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/ew/cases/EWHC/Exch/1854/J70.html
 
 ### Introduction
 A late delivery of a mill shaft led to the rule that damages cover only losses both sides could foresee.
@@ -470,6 +473,7 @@ A late delivery of a mill shaft led to the rule that damages cover only losses b
 ## *Hawkins v McGee*
 - id: ko14 · type: read · creator: Supreme Court of New Hampshire, with free case summaries · year: 1929 · length: about 2 hours
 - access: free | free online
+- link: https://opencasebook.org/casebooks/9515-contracts-2023/resources/1.1.1-hawkins-v-mcgee/
 
 ### Introduction
 A surgeon promised a perfect hand but left it hairy, and the court set damages to give the patient what was promised.
@@ -498,6 +502,7 @@ A surgeon promised a perfect hand but left it hairy, and the court set damages t
 ## *Taylor v Caldwell*
 - id: ko15 · type: read · creator: English Court of Queen's Bench, with free case summaries · year: 1863 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/ew/cases/EWHC/QB/1863/J1.html
 
 ### Introduction
 A music hall hired for concerts burned down, and the court excused both sides because performance had become impossible.
@@ -526,6 +531,7 @@ A music hall hired for concerts burned down, and the court excused both sides be
 ## *Krell v Henry*
 - id: ko16 · type: read · creator: English Court of Appeal, with free case summaries · year: 1903 · length: about 2 hours
 - access: free | free online
+- link: https://trans-lex.org/311100
 
 ### Introduction
 A flat rented to watch a coronation parade was no longer needed when the parade was cancelled, and the contract was ended.

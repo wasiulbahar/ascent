@@ -204,6 +204,7 @@ A complete free university textbook. Read the chapters on the organisation of th
 ## Crash Course Anatomy and Physiology
 - id: md6 · type: watch · creator: Hank Green · year: 2015 · length: about 8 hours (47 short episodes)
 - access: free | free on YouTube
+- link: https://thecrashcourse.com/topic/anatomy/
 
 ### Introduction
 Short, fast, illustrated videos covering every body system. Watch them alongside the textbook: each episode takes one system and explains how its parts work together.
@@ -232,6 +233,7 @@ Short, fast, illustrated videos covering every body system. Watch them alongside
 ## Health and medicine (lessons)
 - id: md7 · type: course · creator: Khan Academy · length: about 20 hours for selected units
 - access: free | free online
+- link: https://www.khanacademy.org/science/health-and-medicine
 
 ### Introduction
 Free lessons and practice on the circulatory, respiratory, renal and other systems, made with doctors and nurses. Use them to check that you can explain how blood, breath and filtering actually work.
@@ -425,6 +427,7 @@ Most of the rise in human life expectancy came from clean water, food, vaccines 
 ## Principles of Epidemiology in Public Health Practice
 - id: md13 · type: course · creator: US Centers for Disease Control and Prevention · year: 3rd edition · length: about 20 hours
 - access: free | free online self-study course
+- link: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html
 
 ### Introduction
 A free course from a national public-health agency. It teaches how to count disease, describe outbreaks by person, place and time, calculate rates, and design studies that look for causes.

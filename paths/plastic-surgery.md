@@ -186,6 +186,7 @@ This stage covers Renaissance nose reconstruction, the first small skin grafts, 
 ## De Curtorum Chirurgia per Insitionem
 - id: qpi5 · type: read · creator: Gaspare Tagliacozzi · year: 1597 · length: about 3 hours
 - access: free | a free online edition is available
+- link: https://dlc.library.columbia.edu/catalog/ldpd:113754
 
 ### Introduction
 A Bologna surgeon described rebuilding noses with a flap of skin from the upper arm, left attached until it healed in place.
@@ -214,6 +215,7 @@ A Bologna surgeon described rebuilding noses with a flap of skin from the upper 
 ## Jacques-Louis Reverdin and the first skin grafts
 - id: qpi6 · type: read · creator: Free histories and explainers · year: 1869 · length: about 2 hours
 - access: free | free online
+- link: https://zenodo.org/records/2226640
 
 ### Introduction
 A Swiss surgeon in Paris showed that tiny pieces of skin placed on a wound could grow and cover it.
@@ -242,6 +244,7 @@ A Swiss surgeon in Paris showed that tiny pieces of skin placed on a wound could
 ## Plastic Surgery of the Face
 - id: qpi7 · type: read · creator: Harold Gillies · year: 1920 · length: about 8 hours
 - access: free | free online
+- link: https://archive.org/details/plasticsurgeryof00gilluoft
 
 ### Introduction
 Gillies' book of cases from his wartime unit, showing step by step how shattered faces were rebuilt.

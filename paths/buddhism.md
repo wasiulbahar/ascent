@@ -117,6 +117,7 @@ A Sri Lankan monk and scholar's classic explanation of the core teachings drawn 
 ## The Buddha (PBS documentary)
 - id: bu3 · type: watch · creator: David Grubin · year: 2010 · length: about 2 hours
 - access: free-and-paid | clips free online
+- link: https://tv.apple.com/us/movie/the-buddha-the-story-of-siddhartha/umc.cmc.35o8nxa2opxmqmgeq6iddmncp
 
 ### Introduction
 A documentary on the Buddha's life and teachings, with scholars and practitioners, including the Dalai Lama and W. S. Merwin.
@@ -211,6 +212,7 @@ The Buddha's first teaching, setting out the Middle Way and the Four Noble Truth
 ## The Dhammapada
 - id: bu6 · type: read · creator: Translated by Gil Fronsdal, Valerie Roebuck and others · year: c. 3rd century BCE · length: about 3 hours
 - access: free-and-paid | many translations are free online
+- link: https://www.gutenberg.org/cache/epub/2017/pg2017-images.html
 
 ### Introduction
 Short verses on mind, ethics and liberation, among the most widely read Buddhist texts.

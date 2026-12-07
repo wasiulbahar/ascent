@@ -148,6 +148,7 @@ A brief guide to what viruses are, how they spread and how we fight them.
 ## This Week in Virology
 - id: vr4 · type: listen · creator: Vincent Racaniello and co-hosts · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://podcasts.apple.com/us/podcast/this-week-in-virology/id300973784
 
 ### Introduction
 A long-running podcast where virologists discuss new papers and outbreaks in plain conversation.
@@ -186,6 +187,7 @@ This stage covers the filterable agent of tobacco mosaic, the first cancer virus
 ## Tobacco mosaic and the filterable agent
 - id: vr5 · type: read · creator: Ivanovsky and Beijerinck, with free histories · year: 1892 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1692537
 
 ### Introduction
 Sap from diseased tobacco stayed infectious after passing through filters that trap bacteria, revealing something smaller.
@@ -214,6 +216,7 @@ Sap from diseased tobacco stayed infectious after passing through filters that t
 ## A sarcoma of the fowl transmissible by an agent separable from the tumor cells
 - id: vr6 · type: read · creator: Peyton Rous · year: 1911 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1084/jem.13.4.397
 
 ### Introduction
 Rous passed cancer between chickens with a cell-free filtrate, the first evidence a virus can cause cancer, rewarded with a Nobel Prize 55 years later.
@@ -242,6 +245,7 @@ Rous passed cancer between chickens with a cell-free filtrate, the first evidenc
 ## The discovery of bacteriophages
 - id: vr7 · type: read · creator: Félix d'Herelle, with free histories · year: 1917 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5221746
 
 ### Introduction
 D'Herelle found an invisible agent that killed dysentery bacteria and named it the bacteriophage, the bacteria-eater.

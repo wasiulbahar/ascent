@@ -148,6 +148,7 @@ Case studies of 24 projects, from publishers to musicians, that share their work
 ## The birth of the open-source learning revolution
 - id: zv4 · type: watch · creator: Richard Baraniuk, TED · year: 2006 · length: about 20 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/richard_baraniuk_the_birth_of_the_open_source_learning_revolution
 
 ### Introduction
 The engineer behind Connexions, later OpenStax, explains how open, remixable course materials could reach every learner.
@@ -214,6 +215,7 @@ Calls on governments to openly license teaching materials produced with public m
 ## Defining the “open” in open content and open educational resources
 - id: zv6 · type: read · creator: David Wiley · year: 2014 · length: about 30 minutes
 - access: free | free online
+- link: https://edtechbooks.org/wild/open_definition
 
 ### Introduction
 Sets out the 5Rs, the rights to retain, reuse, revise, remix and redistribute, as the test of open content.

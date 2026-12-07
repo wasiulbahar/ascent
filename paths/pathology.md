@@ -186,6 +186,7 @@ This stage covers a popular review course, virtual slides, programmed cell death
 ## Pathoma
 - id: pa5 · type: watch · creator: Husain A. Sattar · year: 2011 · length: about 35 hours
 - access: paid | buy, or borrow from a library
+- link: https://pathoma.com/
 
 ### Introduction
 A concise video course and book covering cell injury, inflammation, neoplasia and the pathology of each organ system.

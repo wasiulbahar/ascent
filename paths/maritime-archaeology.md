@@ -64,6 +64,7 @@ Begin with a free online course, the search for Shackleton's lost ship, a deep-s
 ## Shipwrecks and Submerged Worlds: Maritime Archaeology
 - id: jn1 · type: course · creator: University of Southampton on FutureLearn · length: about 18 hours
 - access: free-and-paid | free to join; upgrades are paid
+- link: https://www.futurelearn.com/courses/shipwrecks
 
 ### Introduction
 A free online course on wrecks, harbours, drowned landscapes and the methods archaeologists use under water.
@@ -120,6 +121,7 @@ The expedition's director of exploration tells how a team searched the Weddell S
 ## The astonishing hidden world of the deep ocean
 - id: jn3 · type: watch · creator: Robert Ballard, TED · year: 2008 · length: about 18 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/robert_ballard_the_astonishing_hidden_world_of_the_deep_ocean
 
 ### Introduction
 The explorer who found the Titanic argues that the deep ocean holds more history than all the world's museums, and deserves more exploration.

@@ -148,6 +148,7 @@ Short free case studies of failures in space, aviation, industry and medicine, e
 ## Risk assessment: a brief guide
 - id: gy4 · type: course · creator: UK Health and Safety Executive (INDG163) · length: about 2 hours
 - access: free | free online
+- link: https://www.hse.gov.uk/pubns/indg163.pdf
 
 ### Introduction
 A short free guide to the five steps of a workplace risk assessment. Try it on your kitchen or workshop: find hazards, decide who could be harmed and what controls you need.

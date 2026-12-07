@@ -92,6 +92,7 @@ Galanter defines generative art as art made by setting a system in motion with s
 ## Processing
 - id: wl2 · type: course · creator: Casey Reas and Ben Fry (Processing Foundation) · year: 2001 · length: about 15 hours
 - access: free | free online
+- link: https://processing.org/tutorials/
 
 ### Introduction
 Free open-source software and tutorials for coding pictures and animations, designed for artists and designers.
@@ -598,6 +599,7 @@ In a talk, Eno describes music that is never the same twice, made by setting up 
 ## Musikalisches Würfelspiel (musical dice game)
 - id: wl18 · type: read · creator: Attributed to Wolfgang Amadeus Mozart, with free scores · year: 1792 · length: about 1 hour
 - access: free | free online (public domain)
+- link: https://imslp.org/wiki/Dice_Waltz_(Mozart%2C_Wolfgang_Amadeus)
 
 ### Introduction
 Players roll dice to choose bars from a table and assemble a new minuet each time, an early example of chance in composition.
@@ -698,6 +700,7 @@ The final stage covers an artwork trained on tulips, a critique of image dataset
 ## Mosaic Virus
 - id: wl21 · type: watch · creator: Anna Ridler, with free explainers · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://annaridler.com/works/mosaic-2019
 
 ### Introduction
 Ridler photographed and labelled 10,000 tulips to train a network whose blooms change with the price of bitcoin, linking tulip mania to crypto.

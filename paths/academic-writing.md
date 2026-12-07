@@ -147,6 +147,7 @@ A short guide to reading research papers in three passes: skim for the big pictu
 ## Writing in the Sciences
 - id: aw4 · type: course · creator: Kristin Sainani, Stanford Online · length: about 15 hours
 - access: free | free online
+- link: https://www.coursera.org/learn/sciwrite
 
 ### Introduction
 A free course on cutting clutter, using the active voice and strong verbs, and structuring scientific papers; useful in any discipline.

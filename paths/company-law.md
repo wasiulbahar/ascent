@@ -120,6 +120,7 @@ The true story of the 1988 battle for RJR Nabisco, then the largest leveraged bu
 ## The Corporation
 - id: cj3 · type: watch · creator: Mark Achbar, Jennifer Abbott and Joel Bakan · year: 2003 · length: about 2.5 hours
 - access: free-and-paid | the filmmakers have shared it free online
+- link: https://archive.org/details/The_Corporation_
 
 ### Introduction
 A Canadian documentary that treats the corporation as a legal person and asks what kind of personality it would have.
@@ -148,6 +149,7 @@ A Canadian documentary that treats the corporation as a legal person and asks wh
 ## *Salomon v A. Salomon & Co Ltd*
 - id: cj4 · type: read · creator: UK House of Lords, with free case summaries · year: 1897 · length: about 2 hours
 - access: free | free online
+- link: https://sterlinglawqld.com/sterlii/salomon-v-a-salomon-co-ltd-1896-ukhl-1/
 
 ### Introduction
 A bootmaker turned his business into a company; the Lords held the company was a separate person, so he was not personally liable for its debts.

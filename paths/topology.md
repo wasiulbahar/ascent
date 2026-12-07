@@ -92,6 +92,7 @@ An accessible exploration of surfaces and three-dimensional spaces, and how we m
 ## PBS Infinite Series
 - id: tp2 · type: watch · creator: PBS Digital Studios · year: 2017 · length: about 5 hours
 - access: free | free online
+- link: https://www.youtube.com/@PBSInfiniteSeries
 
 ### Introduction
 Videos on topology, knots, higher dimensions and other deep mathematics, explained clearly.
@@ -120,6 +121,7 @@ Videos on topology, knots, higher dimensions and other deep mathematics, explain
 ## Möbius strips and Klein bottles
 - id: tp3 · type: watch · creator: Numberphile (with Cliff Stoll) and free explainers · length: about 1 hour
 - access: free | free online
+- link: https://www.numberphile.com/videos/klein-bottles
 
 ### Introduction
 A Möbius strip has only one side; a Klein bottle has no inside or outside and can't be built in 3D without crossing itself.
@@ -470,6 +472,7 @@ The standard graduate textbook, freely available, covering the fundamental group
 ## The fundamental group
 - id: tp14 · type: read · creator: Hatcher, chapter 1 · year: 1895 · length: about 10 hours
 - access: free | free online
+- link: https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf
 
 ### Introduction
 Loops in a space, up to deformation, form a group that detects holes: a circle has the integers as its fundamental group.

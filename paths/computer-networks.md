@@ -240,6 +240,7 @@ A classic textbook, now free and open source, explaining networks through the de
 ## Wireshark
 - id: cn7 · type: course · creator: Wireshark Foundation · length: about 6 hours
 - access: free | free online
+- link: https://www.wireshark.org/learn.html
 
 ### Introduction
 A free tool to capture and inspect packets on your own network, revealing every layer's headers.

@@ -120,6 +120,7 @@ A free collaborative library of radiology articles and thousands of real cases w
 ## On a new kind of rays
 - id: rd3 · type: read · creator: Wilhelm Röntgen · year: 1895 · length: about 1 hour
 - access: free | free online
+- link: https://archive.org/details/rontgenraysmemoir00ront
 
 ### Introduction
 Röntgen's short report of mysterious rays that passed through flesh but not bone, with the first X-ray photographs.

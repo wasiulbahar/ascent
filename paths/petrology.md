@@ -120,6 +120,7 @@ A free website where you can rotate real thin sections under polarised light and
 ## Petrology (12.109)
 - id: qge3 · type: course · creator: Timothy Grove, MIT OpenCourseWare · year: 2005 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/12-109-petrology-fall-2005/
 
 ### Introduction
 Free MIT lecture notes and problem sets on igneous and metamorphic rocks, phase diagrams and thermodynamics.
@@ -186,6 +187,7 @@ This stage covers Hutton's theory of molten rock, Sorby's thin sections, Goldsch
 ## Theory of the Earth
 - id: qge5 · type: read · creator: James Hutton, *Transactions of the Royal Society of Edinburgh* · year: 1788 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/12861/pg12861-images.html
 
 ### Introduction
 Hutton argued that heat inside the Earth melts and lifts rock, and that granite and basalt formed from molten material.
@@ -214,6 +216,7 @@ Hutton argued that heat inside the Earth melts and lifts rock, and that granite 
 ## On the Microscopical Structure of Crystals, Indicating the Origin of Minerals and Rocks
 - id: qge6 · type: read · creator: Henry Clifton Sorby, *Quarterly Journal of the Geological Society* · year: 1858 · length: about 3 hours
 - access: free-and-paid | free scans are available online
+- link: https://doi.org/10.1144/GSL.JGS.1858.014.01-02.44
 
 ### Introduction
 Sorby studied rocks in slices thin enough to see through, using tiny fluid bubbles in crystals to estimate how they formed.
@@ -442,6 +445,7 @@ This stage covers Barrow's metamorphic zones, paired belts in Japan, coesite in 
 ## On an Intrusion of Muscovite-Biotite Gneiss in the South-Eastern Highlands of Scotland, and Its Accompanying Metamorphism
 - id: qge13 · type: read · creator: George Barrow, *Quarterly Journal of the Geological Society* · year: 1893 · length: about 3 hours
 - access: free-and-paid | free scans are available online
+- link: https://doi.org/10.1144/GSL.JGS.1893.049.01-04.52
 
 ### Introduction
 Barrow mapped zones marked by index minerals such as garnet and sillimanite, now called Barrovian zones.

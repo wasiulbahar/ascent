@@ -120,6 +120,7 @@ Clear free course notes that introduce landscape structure, scale, disturbance a
 ## Timelapse in Google Earth
 - id: le3 · type: watch · creator: Google, with NASA, USGS and European Space Agency imagery · year: 2021 · length: about 1 hour
 - access: free | free online
+- link: https://blog.google/products-and-platforms/products/earth/timelapse-in-google-earth/
 
 ### Introduction
 Satellite images since 1984 stitched into a zoomable time-lapse show forests cleared, cities grown and rivers moved.
@@ -148,6 +149,7 @@ Satellite images since 1984 stitched into a zoomable time-lapse show forests cle
 ## ESA WorldCover
 - id: le4 · type: course · creator: European Space Agency and partners · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://esa-worldcover.org/en
 
 ### Introduction
 A free global land-cover map at 10-metre resolution, made from Sentinel satellites, that you can explore in a browser.
@@ -314,6 +316,7 @@ This stage covers scale in ecology, the problem of pattern and scale, neutral mo
 ## FRAGSTATS
 - id: le9 · type: course · creator: Kevin McGarigal and Barbara Marks · year: 1995 · length: about 6 hours
 - access: free | free online
+- link: https://research.fs.usda.gov/treesearch/3064
 
 ### Introduction
 Free software that computes hundreds of metrics, such as patch size, edge density and contagion, from a land-cover map.
@@ -654,6 +657,7 @@ Bird and tree surveys in Ghana and India compared farming gently over large area
 ## Spatial Data Science with R
 - id: le20 · type: course · creator: Robert Hijmans and contributors (rspatial.org) · length: about 20 hours
 - access: free | free online
+- link: https://rspatial.org/
 
 ### Introduction
 A free online course in handling maps, rasters and satellite data with the R language and the terra package.

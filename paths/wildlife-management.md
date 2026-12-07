@@ -64,6 +64,7 @@ Begin with a film about the ivory trade, a memoir from a game reserve and two fr
 ## The Ivory Game
 - id: wc1 · type: watch · creator: Richard Ladkani and Kief Davidson · year: 2016 · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/gb/title/80117533
 
 ### Introduction
 An undercover documentary following investigators and rangers who try to break the trade in elephant ivory.
@@ -120,6 +121,7 @@ A conservationist tells how he took in a herd of troubled elephants on his South
 ## Snapshot Serengeti
 - id: wc3 · type: course · creator: University of Minnesota Lion Project and Zooniverse · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.zooniverse.org/projects/zooniverse/snapshot-serengeti
 
 ### Introduction
 A citizen-science project where volunteers identify animals in millions of photos from camera traps in Tanzania's Serengeti.
@@ -148,6 +150,7 @@ A citizen-science project where volunteers identify animals in millions of photo
 ## Wildlife Insights
 - id: wc4 · type: course · creator: Conservation International, Google and partners · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.worldwildlife.org/projects/wildlife-insights
 
 ### Introduction
 A free cloud platform where researchers upload camera-trap images and artificial intelligence helps identify species.
@@ -242,6 +245,7 @@ The guide to estimating animal numbers by recording how far each animal is from 
 ## Program MARK
 - id: wc7 · type: course · creator: Gary White and Kenneth Burnham · year: 1999 · length: about 10 hours
 - access: free | free online
+- link: https://sites.warnercnr.colostate.edu/gwhite/program-mark/
 
 ### Introduction
 Free software for estimating survival and population size from animals that are marked, released and later recaptured or resighted.
@@ -270,6 +274,7 @@ Free software for estimating survival and population size from animals that are 
 ## Vortex population viability analysis
 - id: wc8 · type: course · creator: Robert Lacy and the Species Conservation Toolkit Initiative · length: about 8 hours
 - access: free | free online
+- link: https://scti.tools/vortex
 
 ### Introduction
 Free simulation software that projects the chance a small population will survive, given births, deaths, inbreeding and chance events.

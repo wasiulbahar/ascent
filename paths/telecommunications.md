@@ -214,6 +214,7 @@ A standard textbook on analogue and digital modulation, noise, bandwidth and the
 ## Principles of Digital Communication I (6.450)
 - id: tb6 · type: course · creator: Robert Gallager, MIT OpenCourseWare · year: 2006 · length: about 40 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-450-principles-of-digital-communication-i-fall-2009/
 
 ### Introduction
 Free MIT lectures and notes on source coding, quantisation, modulation, detection in noise and the theory behind modern digital links.
@@ -498,6 +499,7 @@ Fibre doped with erbium amplifies light directly, without turning it into electr
 ## Strowger and the automatic exchange
 - id: tb15 · type: read · creator: Free histories and telephone museum resources · year: 1891 · length: about 2 hours
 - access: free | free online
+- link: https://ethw.org/Electromechanical_Telephone-Switching
 
 ### Introduction
 Almon Strowger's stepping switch connected calls without operators. Automatic switching grew from his invention to today's digital exchanges.

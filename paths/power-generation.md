@@ -92,6 +92,7 @@ A history of how electric light spread from Edison's laboratory into streets, ho
 ## Pearl Street Station
 - id: qho2 · type: read · creator: IEEE milestone histories and free museum resources · year: 1882 · length: about 2 hours
 - access: free | free online
+- link: https://ethw.org/Milestones:Pearl_Street_Station,_1882
 
 ### Introduction
 Edison's first commercial central power station in Lower Manhattan, with coal-fired steam engines driving dynamos that sent direct current through underground cables.
@@ -148,6 +149,7 @@ A free, plain-language guide to how generators work, which sources make electric
 ## The Adams Power Plant at Niagara Falls
 - id: qho4 · type: read · creator: IEEE milestone and free histories · year: 1895 · length: about 2 hours
 - access: free | free online
+- link: https://ethw.org/Milestones:Adams_Hydroelectric_Generating_Plant,_1895
 
 ### Introduction
 Westinghouse built large two-phase AC generators using Tesla's ideas at Niagara Falls, and sent power to Buffalo, proving long-distance AC transmission.
@@ -186,6 +188,7 @@ Most of the world's electricity still comes from steam. This stage covers a famo
 ## Steam: Its Generation and Use
 - id: qho5 · type: read · creator: Babcock & Wilcox Company · year: 1875 · length: about 20 hours for selected chapters
 - access: free-and-paid | older editions are free online
+- link: https://www.gutenberg.org/cache/epub/22657/pg22657-images.html
 
 ### Introduction
 A book the boiler company has updated for 150 years, covering combustion, boilers, water treatment and steam cycles; older editions are free online.
@@ -214,6 +217,7 @@ A book the boiler company has updated for 150 years, covering combustion, boiler
 ## Charles Parsons and the steam turbine
 - id: qho6 · type: read · creator: Free histories and ASME landmark materials · year: 1884 · length: about 2 hours
 - access: free | free online
+- link: https://www.asme.org/about-asme/engineering-history/landmarks/73-turbinia
 
 ### Introduction
 Parsons let steam expand through many stages of blades to drive a fast-spinning shaft, an idea that still drives most power stations and once powered ships.
@@ -442,6 +446,7 @@ This stage covers how generators work and how operators decide which plants run:
 ## A New System of Alternating Current Motors and Transformers
 - id: qho13 · type: read · creator: Nikola Tesla, American Institute of Electrical Engineers · year: 1888 · length: about 2 hours
 - access: free | free online
+- link: https://en.wikisource.org/wiki/A_New_System_of_Alternating_Current_Motors_and_Transformers
 
 ### Introduction
 Tesla's lecture describing polyphase alternating current and the rotating magnetic field, the basis of AC generators and induction motors.
@@ -526,6 +531,7 @@ The standard textbook on economic dispatch, unit commitment, hydro-thermal sched
 ## NPTEL power system operation and control lectures
 - id: qho16 · type: course · creator: NPTEL (Indian Institutes of Technology) · length: about 25 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/108101040
 
 ### Introduction
 Free recorded lectures from India's national programme on generator control, frequency regulation, economic dispatch and unit commitment.

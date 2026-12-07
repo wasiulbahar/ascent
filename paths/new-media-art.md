@@ -186,6 +186,7 @@ This stage covers a satellite broadcast, a feminist video, a meeting of art and 
 ## Good Morning, Mr. Orwell
 - id: vy5 · type: watch · creator: Nam June Paik · year: 1984 · length: about 1 hour
 - access: free-and-paid | excerpts are free online
+- link: https://www.eai.org/titles/good-morning-mr-orwell
 
 ### Introduction
 A live satellite broadcast linking New York and Paris with musicians and artists, Paik's hopeful answer to George Orwell's *1984*.
@@ -214,6 +215,7 @@ A live satellite broadcast linking New York and Paris with musicians and artists
 ## Semiotics of the Kitchen
 - id: vy6 · type: watch · creator: Martha Rosler · year: 1975 · length: about 10 minutes
 - access: free | free online
+- link: https://www.eai.org/titles/semiotics-of-the-kitchen
 
 ### Introduction
 In a parody of a cooking show, Rosler names kitchen tools from A to Z with angry gestures, questioning women's roles at home.

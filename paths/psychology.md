@@ -113,6 +113,7 @@ A Harvard psychologist shows, with wit and experiments, that we are bad at predi
 ## Crash Course Psychology
 - id: ps3 · type: watch · creator: Hank Green and Crash Course · year: 2014 · length: short episodes, about 10 minutes each
 - access: free | free on YouTube
+- link: https://thecrashcourse.com/topic/psychology/
 
 ### Introduction
 A fast, friendly video tour of introductory psychology: the brain, perception, memory, learning, emotion, personality, disorders and therapy. Watch the matching episode when a topic in Stages 2 and 3 is new to you.
@@ -207,6 +208,7 @@ A complete introductory textbook, free. Read the chapters on research methods, t
 ## Introduction to Psychology (Yale PSYC 110)
 - id: ps6 · type: course · creator: Paul Bloom, Open Yale Courses · year: 2007 · length: 20 lectures, about 20 hours
 - access: free | free on Open Yale Courses and YouTube
+- link: https://oyc.yale.edu/introduction-psychology/psyc-110
 
 ### Introduction
 One of the best-loved online courses: Bloom covers the brain, development, language, emotion, social behaviour and mental illness with stories, jokes and big questions. It is a little older than the textbook, so note where research has moved on.
@@ -236,6 +238,7 @@ One of the best-loved online courses: Bloom covers the brain, development, langu
 - id: ps7 · type: read · creator: William James · year: 1890 · length: about 6 hours for selected chapters
 - edition: chapters on Habit and The Stream of Thought.
 - access: free | free online (out of copyright), for example on the *Classics in the History of Psychology* website
+- link: https://www.gutenberg.org/cache/epub/57628/pg57628-images.html
 
 ### Introduction
 The founding classic of American psychology, still a pleasure to read. James's chapter on habit explains why we are "bundles of habits", and his "stream of thought" describes consciousness as a flowing river rather than a chain of separate ideas.
@@ -470,6 +473,7 @@ Nisbett reports experiments suggesting that people raised in East Asian cultures
 - id: ps15 · type: read · creator: Sigmund Freud · year: 1899 (dated 1900) · length: about 6 hours for selections
 - edition: A. A. Brill's 1913 translation is out of copyright; modern translations are paid.
 - access: free-and-paid | Brill's translation is free on Project Gutenberg; modern translations are paid
+- link: https://www.gutenberg.org/cache/epub/66048/pg66048-images.html
 
 ### Introduction
 Freud argued that dreams are disguised fulfilments of unconscious wishes, and built psychoanalysis around the unconscious. Read it as one of the most influential books of the twentieth century, and also critically: most of its claims have little support from modern experimental psychology, though ideas about unconscious processes live on in new forms.

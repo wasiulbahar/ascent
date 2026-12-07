@@ -92,6 +92,7 @@ A palliative care doctor's true stories of dying, showing that a gentle, expecte
 ## Extremis
 - id: az2 · type: watch · creator: Dan Krauss · year: 2016 · length: about 25 minutes
 - access: paid | buy, or borrow from a library
+- link: https://www.netflix.com/title/80106307
 
 ### Introduction
 A short documentary filmed in an intensive care unit in California, following families and doctors facing decisions at the end of life.
@@ -120,6 +121,7 @@ A short documentary filmed in an intensive care unit in California, following fa
 ## What really matters at the end of life
 - id: az3 · type: watch · creator: BJ Miller, TED · year: 2015 · length: about 19 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/bj_miller_what_really_matters_at_the_end_of_life
 
 ### Introduction
 A palliative care doctor who survived a severe injury as a student talks about designing care around comfort, beauty and meaning.

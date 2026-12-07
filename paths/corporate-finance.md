@@ -120,6 +120,7 @@ Yearly letters explaining in plain language how one company allocates capital, v
 ## Capital Allocators
 - id: bw3 · type: listen · creator: Ted Seides · year: 2017 · length: about 5 hours for selected episodes
 - access: free | free online
+- link: https://www.capitalallocators.com/shows/capital-allocators/
 
 ### Introduction
 A podcast of long interviews with the people who run university endowments, pension funds and companies, about how they decide where money should go and how they judge risk.
@@ -214,6 +215,7 @@ The standard textbook: net present value, the opportunity cost of capital, risk 
 ## Finance Theory I (15.401)
 - id: bw6 · type: course · creator: Andrew W. Lo, MIT OpenCourseWare · year: 2008 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/
 
 ### Introduction
 Recorded lectures on present value, bonds, shares, risk and return, the capital asset pricing model and capital budgeting, from one of MIT's most popular finance teachers.
@@ -242,6 +244,7 @@ Recorded lectures on present value, bonds, shares, risk and return, the capital 
 ## Introduction to Corporate Finance
 - id: bw7 · type: course · creator: Michael R. Roberts, Wharton on Coursera · length: about 15 hours
 - access: free-and-paid | free to audit; certificates are paid
+- link: https://www.coursera.org/learn/wharton-finance
 
 ### Introduction
 A short course on the time value of money, discounted cash flow and comparing projects using net present value and the internal rate of return.
@@ -342,6 +345,7 @@ A short guide to valuing companies at every stage of life, from start-ups to mat
 ## Damodaran Online lectures and data
 - id: bw10 · type: course · creator: Aswath Damodaran · length: about 20 hours
 - access: free | free online
+- link: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/
 
 ### Introduction
 Free valuation lectures, spreadsheets and yearly data on costs of capital, betas, risk premiums and multiples across industries and countries, including emerging markets.

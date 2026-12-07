@@ -148,6 +148,7 @@ A short guide by an early pioneer, arguing that the key is to manage existing st
 ## The Light Bulb Conspiracy
 - id: bm4 · type: watch · creator: Cosima Dannoritzer · year: 2010 · length: about 1 hour
 - access: free-and-paid | free on some services
+- link: https://www.environmentandsociety.org/mml/light-bulb-conspiracy-2010
 
 ### Introduction
 A documentary on planned obsolescence, from the Phoebus cartel's short-lived bulbs to printers and electronic waste dumped in Ghana.

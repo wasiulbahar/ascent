@@ -64,6 +64,7 @@ Begin with a free online finance course, a warning about optimism in big decisio
 ## Corporate Finance Essentials: Practical Tools for Value Creation
 - id: jhi1 · type: course · creator: Javier Estrada, IESE Business School on Coursera · length: about 15 hours
 - access: free | free to audit
+- link: https://www.coursera.org/learn/corporate-finance-essentials
 
 ### Introduction
 A short course on returns, risk, the cost of capital, net present value and internal rate of return, with practical spreadsheet examples.

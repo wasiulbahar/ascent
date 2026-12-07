@@ -120,6 +120,7 @@ Argues that misogyny is not a feeling of hatred but a system that polices and pu
 ## Judith Butler: Your Behavior Creates Your Gender
 - id: fh3 · type: watch · creator: Big Think · year: 2011 · length: about 3 minutes
 - access: free | free online
+- link: https://www.youtube.com/watch?v=Bo7o2LYATDc
 
 ### Introduction
 A short talk in which Butler explains the idea that gender is performative: produced by repeated acts rather than expressing an inner essence.
@@ -148,6 +149,7 @@ A short talk in which Butler explains the idea that gender is performative: prod
 ## Enfranchisement of Women
 - id: fh4 · type: read · creator: Harriet Taylor Mill · year: 1851 · length: about 2 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/73404/pg73404-images.html
 
 ### Introduction
 An essay arguing that women should have the vote and equal access to education and paid work, inspired by a women's rights convention in the United States.
@@ -186,6 +188,7 @@ This stage reads four free classics: a proposal for a women's college, a Mexican
 ## A Serious Proposal to the Ladies
 - id: fh5 · type: read · creator: Mary Astell · year: 1694 · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/54984/pg54984-images.html
 
 ### Introduction
 Argued that women's apparent weaknesses come from poor education and proposed a residential college where women could study.
@@ -242,6 +245,7 @@ A Mexican nun and poet defends her lifelong study and women's right to learn, af
 ## The Subjection of Women
 - id: fh7 · type: read · creator: John Stuart Mill · year: 1869 · length: about 5 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/27083/pg27083-images.html
 
 ### Introduction
 Argues that the legal subordination of women is wrong and that no one can know women's true nature while they are kept unequal.
@@ -270,6 +274,7 @@ Argues that the legal subordination of women is wrong and that no one can know w
 ## Speech at the Akron women's convention
 - id: fh8 · type: read · creator: Sojourner Truth · year: 1851 · length: about 1 hour
 - access: free | free online
+- link: https://teachingamericanhistory.org/library/document/remarks-at-the-women-rights-convention/
 
 ### Introduction
 A speech at a women's rights convention in Akron, Ohio, by a woman who had escaped slavery, challenging ideas of women as delicate. Compare the 1851 and 1863 versions.

@@ -148,6 +148,7 @@ A trio of satellites that measure Earth's magnetic field from orbit, separating 
 ## MIT 12.201 Essentials of Geophysics
 - id: gh4 · type: course · creator: MIT OpenCourseWare · year: 2004 · length: about 30 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/12-201-essentials-of-geophysics-fall-2004/
 
 ### Introduction
 Free lecture notes and problem sets on gravity, magnetism, seismology, heat flow and the structure of the Earth.
@@ -214,6 +215,7 @@ By measuring how a Scottish mountain pulled plumb lines aside, Maskelyne gave th
 ## Experiments to determine the density of the Earth
 - id: gh6 · type: read · creator: Henry Cavendish, *Philosophical Transactions of the Royal Society* · year: 1798 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1098/rstl.1798.0022
 
 ### Introduction
 Using a torsion balance and lead spheres in a shed, Cavendish measured the tiny pull between masses and found Earth's density.
@@ -442,6 +444,7 @@ This stage covers the liquid core, the standard model of Earth's interior, seism
 ## The rigidity of the Earth's central core
 - id: gh13 · type: read · creator: Harold Jeffreys, *Monthly Notices of the Royal Astronomical Society* · year: 1926 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1111/j.1365-246x.1926.tb05385.x
 
 ### Introduction
 By comparing Earth tides and seismic waves, Jeffreys argued that the core is liquid.
@@ -570,6 +573,7 @@ This stage covers a famous wrong estimate of Earth's age, the idea of mantle plu
 ## On the secular cooling of the earth
 - id: gh17 · type: read · creator: William Thomson (Lord Kelvin) · year: 1862 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1017/S0080456800018512
 
 ### Introduction
 Kelvin estimated Earth's age from how fast it cools, getting far too young an answer because he knew nothing of radioactivity or convection.

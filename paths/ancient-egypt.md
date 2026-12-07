@@ -117,6 +117,7 @@ Explore statues, coffins, papyri, jewellery and everyday objects online. Choose 
 ## Egypt's Golden Empire
 - id: eg3 · type: watch · creator: PBS · year: 2001 · length: about 3 hours
 - access: free-and-paid | clips free online; full series paid
+- link: https://www.pbs.org/empires/egypt/series/index.html
 
 ### Introduction
 A documentary series on the New Kingdom, from the expulsion of the Hyksos to Hatshepsut, Akhenaten and Ramesses II.
@@ -142,6 +143,7 @@ A documentary series on the New Kingdom, from the expulsion of the Hyksos to Hat
 ## The Tomb of Tut.ankh.Amen
 - id: eg4 · type: read · creator: Howard Carter and A. C. Mace · year: 1923 · length: about 8 hours
 - access: free | free online (out of copyright)
+- link: https://archive.org/details/tomboftutankhame01cart
 
 ### Introduction
 The excavator's own account of finding Tutankhamun's nearly intact tomb in 1922. Read it alongside the Egyptian workers' roles, which Carter's account mostly leaves out.

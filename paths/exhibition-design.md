@@ -186,6 +186,7 @@ This stage covers the first world's fair, an avant-garde room, the history of di
 ## The Great Exhibition and the Crystal Palace
 - id: vi5 · type: read · creator: Joseph Paxton, with free histories · year: 1851 · length: about 2 hours
 - access: free | free online
+- link: https://www.vam.ac.uk/articles/the-great-exhibition-of-1851
 
 ### Introduction
 A giant iron and glass hall in London's Hyde Park displayed over 100,000 objects from around the world to about six million visitors.
@@ -214,6 +215,7 @@ A giant iron and glass hall in London's Hyde Park displayed over 100,000 objects
 ## Proun Room
 - id: vi6 · type: read · creator: El Lissitzky, with free explainers (Van Abbemuseum) · year: 1923 · length: about 1 hour
 - access: free | free online
+- link: https://vanabbemuseum.nl/en/collection/prounenraum
 
 ### Introduction
 For a Berlin art show, Lissitzky turned a whole small room into an abstract work, so that walls, floor and ceiling became part of the art.

@@ -92,6 +92,7 @@ A guide to the data engineering lifecycle, from generating and ingesting data to
 ## Data Engineering Zoomcamp
 - id: hv2 · type: course · creator: Alexey Grigorev and DataTalks.Club · year: 2022 · length: about 60 hours
 - access: free | free online
+- link: https://github.com/DataTalksClub/data-engineering-zoomcamp
 
 ### Introduction
 A free hands-on course where you build pipelines with containers, orchestration, a cloud warehouse, batch and stream processing.
@@ -186,6 +187,7 @@ This stage covers Hollerith's tabulating machines, the first data warehouse arch
 ## An electric tabulating system
 - id: hv5 · type: read · creator: Herman Hollerith · year: 1889 · length: about 2 hours
 - access: free | free online (public domain)
+- link: https://columbia.edu/cu/computinghistory/hh/
 
 ### Introduction
 Hollerith describes punching data about each person into cards and counting them by machine, the start of automated data processing.

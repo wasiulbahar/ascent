@@ -92,6 +92,7 @@ A clear introductory textbook on the Earth's heat, geothermal systems, power pla
 ## Larderello and the first geothermal electricity
 - id: jui2 · type: read · creator: Enel Green Power and free histories · year: 1904 · length: about 2 hours
 - access: free | free online
+- link: https://enel.com/stories/a/2018/05/geothermal-industry-200-years-source-clean-energy
 
 ### Introduction
 At Larderello in Tuscany, natural steam had long been used to extract boric acid. In 1904 it drove a small generator, and in 1913 the first geothermal power plant opened.

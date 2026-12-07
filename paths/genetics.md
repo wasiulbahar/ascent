@@ -174,6 +174,7 @@ This stage builds the basics: Mendel's original paper, free lessons on heredity,
 ## Experiments on Plant Hybridization
 - id: ge5 · type: read · creator: Gregor Mendel · year: 1866 · length: about 3 hours
 - access: free | free online (out of copyright translations)
+- link: https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html
 
 ### Introduction
 Mendel's paper on breeding peas, showing that traits pass on in predictable ratios through hidden “factors”, now called genes, some dominant and some recessive.
@@ -199,6 +200,7 @@ Mendel's paper on breeding peas, showing that traits pass on in predictable rati
 ## Heredity and genetics
 - id: ge6 · type: course · creator: Khan Academy · length: about 12 hours
 - access: free | free online
+- link: https://www.khanacademy.org/science/ap-biology/heredity
 
 ### Introduction
 Free lessons on Mendelian genetics, Punnett squares, sex linkage, chromosomes, meiosis and non-Mendelian inheritance, with practice problems.

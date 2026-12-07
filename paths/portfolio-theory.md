@@ -120,6 +120,7 @@ A history of the people who built modern finance theory, from random walks to po
 ## Rational Reminder
 - id: kdi3 · type: listen · creator: Benjamin Felix and Cameron Passmore · year: 2017 · length: about 6 hours
 - access: free | free online
+- link: https://rationalreminder.ca/podcast
 
 ### Introduction
 A podcast that interviews leading finance researchers about diversification, factors and the evidence on investing.

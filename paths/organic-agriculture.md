@@ -92,6 +92,7 @@ A practical guide to small-scale organic vegetable growing, from soil building a
 ## The Power of Community: How Cuba Survived Peak Oil
 - id: wn2 · type: watch · creator: Faith Morgan · year: 2006 · length: about 1 hour
 - access: paid | buy, or borrow from a library
+- link: https://www.environmentandsociety.org/mml/power-community-how-cuba-survived-peak-oil
 
 ### Introduction
 A documentary on how Cuba turned to organic and urban farming after losing cheap fuel and fertiliser in the 1990s.
@@ -186,6 +187,7 @@ This stage covers Steiner's agriculture course, the book that named organic farm
 ## Agriculture Course
 - id: wn5 · type: read · creator: Rudolf Steiner · year: 1924 · length: about 8 hours
 - access: free | free online
+- link: https://wn.rudolfsteinerelib.org/Lectures/GA327/English/BDA1958/Ag1958_index.html
 
 ### Introduction
 Lectures that began biodynamic farming, treating the farm as a self-contained organism; some of its ideas are not supported by science.

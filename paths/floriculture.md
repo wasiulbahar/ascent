@@ -498,6 +498,7 @@ The paper on 1-MCP, a gas that blocks ethylene receptors and stops flowers from 
 ## Tulip breaking virus
 - id: qqu15 · type: read · creator: Free histories and explainers · year: 1928 · length: about 1 hour
 - access: free | free online
+- link: https://www.britannica.com/story/tulip-mania-how-a-plant-virus-fueled-a-speculative-frenzy
 
 ### Introduction
 The flame-like streaks on the most prized tulips of the 1630s were caused by a virus spread by aphids, which also weakened the bulbs.

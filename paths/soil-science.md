@@ -120,6 +120,7 @@ Short illustrated chapters on soils, land use, food, climate and who owns the la
 ## The Formation of Vegetable Mould through the Action of Worms
 - id: ss3 · type: read · creator: Charles Darwin · year: 1881 · length: about 6 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/2355/pg2355-images.html
 
 ### Introduction
 Darwin measured how earthworms mix and bury soil, showing small creatures reshape land over time.
@@ -148,6 +149,7 @@ Darwin measured how earthworms mix and bury soil, showing small creatures reshap
 ## Dokuchaev and the birth of soil science
 - id: ss4 · type: read · creator: Free histories and explainers · year: 1883 · length: about 2 hours
 - access: free | free online
+- link: https://fao.org/fileadmin/user_upload/GSP/RSP/Eurasian/Dokuchaev.pdf
 
 ### Introduction
 Studying the black earths of Russia, Dokuchaev showed soils are natural bodies shaped by climate, life, rock, relief and time.
@@ -370,6 +372,7 @@ Clay and organic matter hold nutrients on charged surfaces, and soil pH controls
 ## Terzaghi and soil mechanics
 - id: ss11 · type: read · creator: Free histories and engineering explainers · year: 1925 · length: about 3 hours
 - access: free | free online
+- link: https://www.asce.org/about-civil-engineering/history-and-heritage/notable-civil-engineers/karl-terzaghi
 
 ### Introduction
 Karl Terzaghi showed water pressure in soil pores controls strength and settlement, founding geotechnical engineering.
@@ -442,6 +445,7 @@ This stage covers soil microbes, a global biodiversity atlas, nitrogen fixation 
 ## Winogradsky and soil microbes
 - id: ss13 · type: read · creator: Free histories and the Winogradsky column experiment · year: 1880s · length: about 3 hours
 - access: free | free online
+- link: https://www.scientificamerican.com/article/bring-science-home-soil-column/
 
 ### Introduction
 Sergei Winogradsky discovered microbes that live on minerals; a sealed column of mud shows microbial layers forming.
@@ -498,6 +502,7 @@ An illustrated atlas of soil organisms, from bacteria to moles, and the services
 ## Nitrogen fixation
 - id: ss15 · type: read · creator: Free university explainers · year: 1888 · length: about 2 hours
 - access: free | free online
+- link: https://bio.libretexts.org/Bookshelves/Microbiology/Microbiology_(Boundless)/05:_Microbial_Metabolism/5.15:_Nitrogen_Fixation/5.15B:_Early_Discoveries_in_Nitrogen_Fixation
 
 ### Introduction
 Bacteria in legume root nodules turn nitrogen from the air into forms plants can use.

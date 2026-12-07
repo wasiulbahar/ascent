@@ -92,6 +92,7 @@ A biography of the chemist whose ammonia process feeds billions, and who also le
 ## The Broadbalk experiment
 - id: xv2 · type: read · creator: Rothamsted Research · year: 1843 · length: about 2 hours
 - access: free | free online
+- link: https://era.rothamsted.ac.uk/Broadbalk
 
 ### Introduction
 The world's oldest continuous field experiment, comparing wheat grown with manure, mineral fertilisers and nothing at all.
@@ -214,6 +215,7 @@ The idea that growth is limited by whichever essential nutrient is scarcest, oft
 ## Organic Chemistry in its Applications to Agriculture and Physiology
 - id: xv6 · type: read · creator: Justus von Liebig · year: 1840 · length: about 8 hours
 - access: free | free online
+- link: https://www.biodiversitylibrary.org/bibliography/24326
 
 ### Introduction
 A famous book arguing that plants take mineral nutrients from the soil, which farmers must replace.
@@ -242,6 +244,7 @@ A famous book arguing that plants take mineral nutrients from the soil, which fa
 ## Lawes and superphosphate
 - id: xv7 · type: read · creator: Rothamsted Research and free histories · year: 1842 · length: about 2 hours
 - access: free | free online
+- link: https://www.rothamsted.ac.uk/history-rothamsted-research
 
 ### Introduction
 An English landowner patented treating bones and rock phosphate with acid, starting the chemical fertiliser industry.
@@ -526,6 +529,7 @@ Two agencies reached different conclusions on the weedkiller glyphosate, showing
 ## Our Daily Poison
 - id: xv16 · type: watch · creator: Marie-Monique Robin · length: about 2 hours
 - access: paid | buy, or borrow from a library
+- link: https://icarusfilms.com/if-pois
 
 ### Introduction
 A French investigative documentary questioning how pesticides and food additives are tested and approved.
@@ -782,6 +786,7 @@ A spray of double-stranded RNA that silences a vital gene in the Colorado potato
 ## Reading current research
 - id: xv24 · type: read · creator: *Journal of Agricultural and Food Chemistry* and *Pest Management Science* · length: ongoing
 - access: free-and-paid | some articles are free
+- link: https://pubs.acs.org/journal/jafcau
 
 ### Introduction
 Choose a question from this path and read a recent paper, noting the chemicals and doses tested, field or laboratory conditions and how results were measured.

@@ -89,6 +89,7 @@ A Nigerian novelist's short essay, adapted from a TEDx talk, arguing that femini
 ## A Room of One's Own
 - id: gs2 · type: read · creator: Virginia Woolf · year: 1929 · length: about 4 hours
 - access: free-and-paid | free online in countries where it is out of copyright; otherwise paid
+- link: https://anthology.lib.virginia.edu/work/Woolf/woolf-room-of-ones-own
 
 ### Introduction
 Lectures arguing that a woman must have money and a room of her own if she is to write fiction, and imagining Shakespeare's equally gifted sister, Judith, whose talent would have had no chance.
@@ -174,6 +175,7 @@ This stage reads founding texts: Wollstonecraft's argument for women's education
 ## A Vindication of the Rights of Woman
 - id: gs5 · type: read · creator: Mary Wollstonecraft · year: 1792 · length: about 8 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/3420/pg3420-images.html
 
 ### Introduction
 Wollstonecraft argues that women appear less rational than men only because they are denied education, and that women should be educated as rational beings and companions, not ornaments.

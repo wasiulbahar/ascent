@@ -257,6 +257,7 @@ Thirty articles, adopted on 10 December 1948, setting out rights every person ha
 ## Free law courses (OpenLearn)
 - id: la8 · type: course · creator: The Open University · length: about 15 hours
 - access: free | free online on OpenLearn
+- link: https://www.open.edu/openlearn/education-development/university-ready/free-online-law-criminology-courses
 
 ### Introduction
 The Open University's free short courses introduce law, legal skills and the courts. Take an introductory course on legal skills, and practise reading a law report: find the facts, the legal question, the decision and the reasoning.
@@ -352,6 +353,7 @@ A free, searchable database of the world's constitutions in English. Compare thr
 ## On Crimes and Punishments
 - id: la11 · type: read · creator: Cesare Beccaria · year: 1764 · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://en.wikisource.org/wiki/An_Essay_on_Crimes_and_Punishments
 
 ### Introduction
 A young Italian thinker argued that punishments should be public, proportionate, certain and no harsher than necessary, and that torture and the death penalty were both cruel and useless. The book influenced criminal law across Europe and the Americas.

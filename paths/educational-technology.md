@@ -148,6 +148,7 @@ UNESCO's global report finds little strong evidence for many technologies and ur
 ## Build a School in the Cloud
 - id: it4 · type: watch · creator: Sugata Mitra, TED · year: 2013 · length: about 25 minutes
 - access: free | free online
+- link: https://www.ted.com/talks/sugata_mitra_build_a_school_in_the_cloud
 
 ### Introduction
 Mitra describes his hole-in-the-wall experiments in India and proposes self-organised learning environments where children explore big questions together.
@@ -442,6 +443,7 @@ This stage covers the declaration that launched open education, UNESCO's recomme
 ## Cape Town Open Education Declaration
 - id: it13 · type: read · creator: Signatories of the Cape Town meeting · year: 2007 · length: about 30 minutes
 - access: free | free online
+- link: https://www.capetowndeclaration.org/read/
 
 ### Introduction
 A short declaration calling on teachers, learners and governments to create, share and use open educational resources.

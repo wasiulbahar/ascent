@@ -120,6 +120,7 @@ The story of the Brooklyn Bridge: John Roebling's design, his son Washington's i
 ## The Zhaozhou Bridge
 - id: kqa3 · type: read · creator: Free histories and engineering explainers · year: c. 600 · length: about 2 hours
 - access: free | free online
+- link: https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/zhaozhou-bridge
 
 ### Introduction
 Built by the craftsman Li Chun around 600 CE, this shallow stone arch has four small openings in its shoulders that lighten it and let floodwater through.
@@ -148,6 +149,7 @@ Built by the craftsman Li Chun around 600 CE, this shallow stone arch has four s
 ## Iron Bridge
 - id: kqa4 · type: read · creator: Ironbridge Gorge Museum Trust and English Heritage, free histories · year: 1779 · length: about 2 hours
 - access: free | free online
+- link: https://www.english-heritage.org.uk/visit/places/iron-bridge/history
 
 ### Introduction
 The first major cast-iron bridge, built across the River Severn at Coalbrookdale with joints copied from carpentry, because nobody yet knew how to join iron.
@@ -270,6 +272,7 @@ A collection of essays by engineers from many countries on how to make bridges b
 ## The Forth Bridge
 - id: kqa8 · type: read · creator: UNESCO World Heritage nomination and free histories · year: 1890 · length: about 3 hours
 - access: free | free online
+- link: https://whc.unesco.org/en/list/1485
 
 ### Introduction
 A huge steel cantilever bridge in Scotland, built after the Tay Bridge disaster. A famous photograph shows three men acting out how its cantilevers carry load.
@@ -398,6 +401,7 @@ Europe's standard load models for road, foot and rail bridges, based on measured
 ## NPTEL bridge engineering lectures
 - id: kqa12 · type: course · creator: NPTEL (Indian Institutes of Technology) · length: about 25 hours
 - access: free | free online
+- link: https://nptel.ac.in/courses/105105216
 
 ### Introduction
 Free recorded lectures from India's national programme on bridge types, loading codes, deck slabs, girders, bearings and substructures.

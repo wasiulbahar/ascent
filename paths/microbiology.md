@@ -89,6 +89,7 @@ A science writer shows how animals, including humans, live in partnership with v
 ## Microbe Hunters
 - id: mb2 · type: read · creator: Paul de Kruif · year: 1926 · length: about 10 hours
 - access: free-and-paid | free in some countries where it is out of copyright; otherwise paid
+- link: https://www.gutenberg.org/cache/epub/77842/pg77842-images.html
 
 ### Introduction
 A classic, dramatic history of the early microbiologists: Leeuwenhoek, Pasteur, Koch, Reed and others. Old-fashioned and sometimes inaccurate, but it inspired generations of scientists.

@@ -148,6 +148,7 @@ A physicist's short, famous essay asking why mathematics invented for its own sa
 ## Is math discovered or invented?
 - id: hx4 · type: watch · creator: Jeff Dekofsky, TED-Ed · year: 2014 · length: about 5 minutes
 - access: free | free online
+- link: https://ed.ted.com/lessons/is-math-discovered-or-invented-jeff-dekofsky
 
 ### Introduction
 A short animation that sets out the main answers to the oldest question in the subject: do we find mathematics or make it?
@@ -186,6 +187,7 @@ This stage covers ancient paradoxes of motion, Aristotle on the infinite, Kant's
 ## Zeno's paradoxes
 - id: hx5 · type: read · creator: Zeno of Elea, with the Stanford Encyclopedia entry by Nick Huggett · year: c. 450 BCE · length: about 2 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/paradox-zeno/
 
 ### Introduction
 Achilles and the tortoise and other puzzles that ask how motion can happen if space can be divided without end.
@@ -214,6 +216,7 @@ Achilles and the tortoise and other puzzles that ask how motion can happen if sp
 ## Physics, Book III (on the infinite)
 - id: hx6 · type: read · creator: Aristotle, with free translations · year: c. 350 BCE · length: about 3 hours
 - access: free | free online
+- link: https://classics.mit.edu/Aristotle/physics.3.iii.html
 
 ### Introduction
 Aristotle distinguishes potential infinity, which can always be extended, from actual infinity, which he denies exists.
@@ -242,6 +245,7 @@ Aristotle distinguishes potential infinity, which can always be extended, from a
 ## Critique of Pure Reason
 - id: hx7 · type: read · creator: Immanuel Kant, with free translations · year: 1781 · length: about 20 hours
 - access: free | free online (older translations)
+- link: https://www.gutenberg.org/cache/epub/4280/pg4280-images.html
 
 ### Introduction
 Kant argues that truths such as 7 + 5 = 12 are known independently of experience yet tell us something new, grounding them in our intuition of space and time.
@@ -270,6 +274,7 @@ Kant argues that truths such as 7 + 5 = 12 are known independently of experience
 ## A System of Logic
 - id: hx8 · type: read · creator: John Stuart Mill · year: 1843 · length: about 6 hours (relevant books)
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/35420/pg35420-images.html
 
 ### Introduction
 Mill argues that even arithmetic and geometry are general truths learned from experience, a bold empiricist view later attacked by Frege.
@@ -314,6 +319,7 @@ This stage covers Frege's attempt to reduce arithmetic to logic, Russell's popul
 ## The Foundations of Arithmetic
 - id: hx9 · type: read · creator: Gottlob Frege · year: 1884 · length: about 8 hours
 - access: free-and-paid | the German original is free online
+- link: https://www.gutenberg.org/cache/epub/48312/pg48312-images.html
 
 ### Introduction
 A sharp, readable attack on earlier views of number, followed by Frege's proposal that numbers can be defined from pure logic.
@@ -342,6 +348,7 @@ A sharp, readable attack on earlier views of number, followed by Frege's proposa
 ## Introduction to Mathematical Philosophy
 - id: hx10 · type: read · creator: Bertrand Russell · year: 1919 · length: about 8 hours
 - access: free | free online (public domain)
+- link: https://www.gutenberg.org/cache/epub/41654/pg41654-images.html
 
 ### Introduction
 Written in prison, Russell's clear account of how numbers, order and infinity can be built from logic and classes.
@@ -370,6 +377,7 @@ Written in prison, Russell's clear account of how numbers, order and infinity ca
 ## Intuitionism and Formalism
 - id: hx11 · type: read · creator: L. E. J. Brouwer · year: 1912 · length: about 1 hour
 - access: free | free online
+- link: https://www.ams.org/bull/2000-37-01/S0273-0979-99-00802-2/
 
 ### Introduction
 Brouwer's inaugural lecture argues that mathematics is a mental construction and attacks formalism, which treats it as a game of symbols.

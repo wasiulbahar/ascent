@@ -120,6 +120,7 @@ A short question-and-answer guide arguing that many fisheries are well managed w
 ## The End of the Line
 - id: bk3 · type: watch · creator: Rupert Murray (from the book by Charles Clover) · year: 2009 · length: about 1.5 hours
 - access: free-and-paid | free on some services
+- link: https://docsociety.org/film/the-end-of-the-line/
 
 ### Introduction
 A documentary warning that overfishing could empty the seas, which helped push retailers and chefs towards sustainable seafood.

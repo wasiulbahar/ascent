@@ -92,6 +92,7 @@ A concise introduction to authority, democracy, freedom, justice, feminism, mult
 ## Justice
 - id: pp2 · type: watch · creator: Michael Sandel (Harvard) · year: 2009 · length: about 12 hours
 - access: free | free online
+- link: https://www.justiceharvard.org/
 
 ### Introduction
 Sandel's famous course uses cases, such as the trolley problem, conscription and affirmative action, to explore utilitarianism, Kant, Rawls and communitarianism.
@@ -148,6 +149,7 @@ Expert entries on justice, liberty, legitimacy, democracy and more. Start with �
 ## Philosophy Bites (political episodes)
 - id: pp4 · type: listen · creator: David Edmonds and Nigel Warburton · year: 2007 onwards · length: about 6 hours
 - access: free | free on podcast apps
+- link: https://philosophybites.libsyn.com/
 
 ### Introduction
 Short interviews with leading philosophers on freedom, equality, democracy and more.
@@ -186,6 +188,7 @@ This stage reads foundations: Plato's *Republic*, Aristotle's *Politics*, Confuc
 ## The Republic
 - id: pp5 · type: read · creator: Plato · year: c. 375 BCE · length: about 15 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/150/pg150-images.html
 
 ### Introduction
 Plato asks what justice is and imagines a city ruled by philosopher-kings, with the allegory of the cave.
@@ -214,6 +217,7 @@ Plato asks what justice is and imagines a city ruled by philosopher-kings, with 
 ## Politics
 - id: pp6 · type: read · creator: Aristotle · year: c. 350 BCE · length: about 12 hours for selected books
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/6762/pg6762-images.html
 
 ### Introduction
 Aristotle calls humans “political animals”, compares constitutions, and favours a mixed government balancing rich and poor.
@@ -242,6 +246,7 @@ Aristotle calls humans “political animals”, compares constitutions, and favo
 ## Confucian and Legalist government
 - id: pp7 · type: read · creator: The *Analects* and *Mencius* (selections); Han Feizi (selections) · year: c. 5th–3rd centuries BCE · length: about 6 hours
 - access: free-and-paid | older translations are free
+- link: https://ctext.org/hanfeizi/ens
 
 ### Introduction
 Confucians argued rulers should govern by virtue and example; Mencius justified removing a tyrant; Legalists argued for laws, rewards and punishments.
@@ -314,6 +319,7 @@ This stage reads the social contract tradition: Hobbes, Locke, Rousseau, and Cha
 ## Leviathan
 - id: pp9 · type: read · creator: Thomas Hobbes · year: 1651 · length: about 10 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/3207/pg3207-images.html
 
 ### Introduction
 Without government, Hobbes argued, life would be a war of all against all; people rationally accept an absolute sovereign for security.
@@ -342,6 +348,7 @@ Without government, Hobbes argued, life would be a war of all against all; peopl
 ## Second Treatise of Government
 - id: pp10 · type: read · creator: John Locke · year: 1689 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/7370/pg7370-images.html
 
 ### Introduction
 Locke argued people have natural rights to life, liberty and property, government exists to protect them, and people may resist a government that violates them.
@@ -370,6 +377,7 @@ Locke argued people have natural rights to life, liberty and property, governmen
 ## The Social Contract
 - id: pp11 · type: read · creator: Jean-Jacques Rousseau · year: 1762 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/46333/pg46333-images.html
 
 ### Introduction
 “Man is born free, and everywhere he is in chains.” Rousseau argued legitimate government follows the “general will” of citizens.
@@ -442,6 +450,7 @@ This stage studies liberty and equality: Mill on liberty, Berlin's two concepts,
 ## On Liberty
 - id: pp13 · type: read · creator: John Stuart Mill · year: 1859 · length: about 5 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/34901/pg34901-images.html
 
 ### Introduction
 Mill's harm principle: the only reason to restrict someone's liberty is to prevent harm to others; he also defends free speech.
@@ -498,6 +507,7 @@ Berlin distinguished negative liberty (freedom from interference) from positive 
 ## A Vindication of the Rights of Woman
 - id: pp15 · type: read · creator: Mary Wollstonecraft · year: 1792 · length: about 6 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/3420/pg3420-images.html
 
 ### Introduction
 Wollstonecraft argued women deserve the same rights and education as men, answering political thinkers who excluded them.

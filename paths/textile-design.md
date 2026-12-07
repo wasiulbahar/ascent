@@ -227,6 +227,7 @@ A classic book of hundreds of weaving drafts for four-shaft looms, the coded dia
 ## Gunta Stölzl and the Bauhaus weaving workshop
 - id: tf7 · type: read · creator: Bauhaus Kooperation (free online) · year: 1927 · length: about 2 hours
 - access: free | free online
+- link: https://bauhauskooperation.de/en/knowledge/the-bauhaus/training/workshops/weaving
 
 ### Introduction
 Stölzl became the first woman master at the Bauhaus and turned the weaving workshop into a place of design for industry, with new yarns, colour studies and fabrics for modern interiors.
@@ -606,6 +607,7 @@ A survey of new textiles: smart fabrics with electronics, materials that change 
 ## Woolmark Learning Centre
 - id: tf20 · type: course · creator: The Woolmark Company · length: about 8 hours
 - access: free | free online
+- link: https://www.woolmarklearningcentre.com/
 
 ### Introduction
 Free online courses on wool: the fibre's structure, how it is spun, woven and knitted, its performance properties and its care, from sheep to finished garment.
