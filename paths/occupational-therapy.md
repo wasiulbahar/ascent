@@ -399,6 +399,7 @@ An interview in which people name the activities they find hard and rate their o
 ## International Classification of Functioning, Disability and Health (ICF)
 - id: od12 · type: read · creator: World Health Organization · year: 2001 · length: about 4 hours
 - access: free | free online
+- link: https://iris.who.int/bitstream/handle/10665/42407/9241545429.pdf
 
 ### Introduction
 A shared language for describing body functions, activities and participation, and the environment around a person.
@@ -627,6 +628,7 @@ An Australian scholar argues that what people do each day shapes their health, f
 ## World report on disability
 - id: od19 · type: read · creator: World Health Organization and World Bank · year: 2011 · length: about 6 hours
 - access: free | free online
+- link: https://www.who.int/teams/noncommunicable-diseases/sensory-functions-disability-and-rehabilitation/world-report-on-disability
 
 ### Introduction
 A global report on the barriers disabled people face in health, education and work, and how to remove them.
@@ -727,6 +729,7 @@ A paper proposing a new academic science devoted to studying humans as occupatio
 ## OTseeker
 - id: od22 · type: read · creator: OTseeker · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://www.otseeker.com/
 
 ### Introduction
 A free database of trials and systematic reviews relevant to occupational therapy, with quality ratings.

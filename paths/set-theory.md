@@ -120,6 +120,7 @@ A lively book by a mathematician and science-fiction writer about the many kinds
 ## Sets, Logic, Computation
 - id: sr3 · type: read · creator: The Open Logic Project · length: about 40 hours
 - access: free | free online
+- link: https://slc.openlogicproject.org/
 
 ### Introduction
 A free open textbook covering sets, relations, functions, the size of sets, and first-order logic, built by logicians who share and remix the text.
@@ -400,6 +401,7 @@ A history of the axiom of choice, from early hidden uses to the fierce debates a
 ## Set Theory
 - id: sr12 · type: read · creator: Joan Bagaria, Stanford Encyclopedia of Philosophy · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/set-theory/
 
 ### Introduction
 A free encyclopedia guide to the axioms, the cumulative hierarchy, independence results and the search for new axioms.
@@ -602,6 +604,7 @@ In a short note, Gödel showed that adding choice and the continuum hypothesis t
 ## The independence of the continuum hypothesis
 - id: sr18 · type: read · creator: Paul J. Cohen · year: 1963 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC300611/
 
 ### Introduction
 Cohen invented forcing to show that the continuum hypothesis cannot be proved from the usual axioms, completing Gödel's result.
@@ -758,6 +761,7 @@ The standard reference on large cardinals, enormous infinities whose existence c
 ## Martin's Maximum++ implies Woodin's axiom (*)
 - id: sr23 · type: read · creator: David Asperó and Ralf Schindler · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1906.10213
 
 ### Introduction
 This paper joined two leading candidate axioms, each of which makes the continuum one step bigger than the smallest infinity.

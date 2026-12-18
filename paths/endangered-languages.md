@@ -149,6 +149,7 @@ A documentary following two linguists recording the last speakers of endangered 
 ## Atlas of the World's Languages in Danger
 - id: oq4 · type: read · creator: UNESCO (Christopher Moseley, editor) · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20151214150659/http://unesdoc.unesco.org/images/0018/001870/187026e.pdf
 
 ### Introduction
 An atlas of about 2,500 endangered languages, rated from vulnerable to extinct, with an online map.
@@ -271,6 +272,7 @@ Proposed an eight-stage scale of disruption and argued that passing a language o
 ## Assessing endangerment: expanding Fishman's GIDS
 - id: oq8 · type: read · creator: M. Paul Lewis and Gary Simons, *Revue Roumaine de Linguistique* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://www.diacronia.ro/indexing/details/A349/pdf
 
 ### Introduction
 Expanded Fishman's scale into 13 levels, from international use to extinct, now used to rate every language in Ethnologue.
@@ -343,6 +345,7 @@ Argued that documenting a language means a lasting record of how people actually
 ## Seven dimensions of portability for language documentation and description
 - id: oq10 · type: read · creator: Steven Bird and Gary Simons, *Language* · year: 2003 · length: about 2 hours
 - access: free-and-paid | free copies are available online
+- link: https://arxiv.org/abs/cs/0204020
 
 ### Introduction
 Gave practical advice so that recordings and data can still be found, opened and used decades later.
@@ -399,6 +402,7 @@ A practical guide to working with speakers: recording, transcribing, eliciting g
 ## ELAN
 - id: oq12 · type: read · creator: Max Planck Institute for Psycholinguistics, The Language Archive · year: 2002 · length: about 4 hours
 - access: free | free software
+- link: https://archive.mpi.nl/tla/elan
 
 ### Introduction
 Free software for adding time-aligned transcriptions and translations to audio and video recordings, in several layers.
@@ -443,6 +447,7 @@ This stage covers archives for the Pacific and Latin America, the ethics of fiel
 ## PARADISEC
 - id: oq13 · type: read · creator: Nick Thieberger, Linda Barwick and colleagues · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://paradisec.org.au/
 
 ### Introduction
 An archive that rescues and preserves recordings of the languages and music of the Pacific and nearby regions.
@@ -471,6 +476,7 @@ An archive that rescues and preserves recordings of the languages and music of t
 ## AILLA: Archive of the Indigenous Languages of Latin America
 - id: oq14 · type: read · creator: University of Texas at Austin · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://ailla.utexas.org/site/mission
 
 ### Introduction
 A digital archive of recordings and texts in Indigenous languages of Latin America, with access controlled by speakers' wishes.
@@ -527,6 +533,7 @@ Reviews the duties of field linguists to communities, including consent, ownersh
 ## CARE Principles for Indigenous Data Governance
 - id: oq16 · type: read · creator: Global Indigenous Data Alliance · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.gida-global.org/careprinciples
 
 ### Introduction
 Four principles, collective benefit, authority to control, responsibility and ethics, so Indigenous peoples control data about them.
@@ -656,6 +663,7 @@ A documentary about Wampanoag people in Massachusetts reviving their language, W
 ## Indigenous Languages Act
 - id: oq20 · type: read · creator: Parliament of Canada · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://laws-lois.justice.gc.ca/eng/acts/I-7.85/
 
 ### Introduction
 A Canadian law recognising Indigenous language rights, funding revitalisation and creating a Commissioner of Indigenous Languages.
@@ -728,6 +736,7 @@ Replied to Krauss that linguists should describe and respect communities' own ch
 ## Global predictors of language endangerment and the future of linguistic diversity
 - id: oq22 · type: read · creator: Lindell Bromham and colleagues, *Nature Ecology & Evolution* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41559-021-01604-y
 
 ### Introduction
 Studied over 6,000 languages and found that more years of schooling and denser roads predict endangerment.
@@ -756,6 +765,7 @@ Studied over 6,000 languages and found that more years of schooling and denser r
 ## Decolonising speech and language technology
 - id: oq23 · type: read · creator: Steven Bird, COLING · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://aclanthology.org/2020.coling-main.313
 
 ### Introduction
 Drawing on work in an Aboriginal community, argues that technology should serve speakers' own goals rather than outsiders' data needs.

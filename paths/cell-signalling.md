@@ -92,6 +92,7 @@ A richly illustrated tour of cells, from membranes and proteins to how cells sen
 ## Cell communication
 - id: jua2 · type: read · creator: OpenStax *Biology 2e*, chapter 9 · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://openstax.org/books/biology-2e/pages/9-introduction
 
 ### Introduction
 A free textbook chapter on signalling molecules, receptors, signal relay inside the cell and the responses that follow.
@@ -149,6 +150,7 @@ A lively talk showing that bacteria release and detect chemical signals so they 
 ## The chemical transmission of nerve impulses
 - id: jua4 · type: read · creator: Otto Loewi and Henry Dale, Nobel Prize 1936 materials · year: 1936 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1936/summary/
 
 ### Introduction
 Loewi bathed one frog heart in fluid from another and slowed it, showing that nerves send chemical messages.
@@ -187,6 +189,7 @@ This stage covers the discovery of cyclic AMP, the growth factor found in a chic
 ## The discovery of cyclic AMP
 - id: jua5 · type: read · creator: Earl Sutherland, Nobel Prize 1971 materials · year: 1971 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1971/summary/
 
 ### Introduction
 Sutherland found that adrenaline works through a small molecule made inside the cell, the first known second messenger.
@@ -215,6 +218,7 @@ Sutherland found that adrenaline works through a small molecule made inside the 
 ## Nerve growth factor and epidermal growth factor
 - id: jua6 · type: read · creator: Rita Levi-Montalcini and Stanley Cohen, Nobel Prize 1986 materials · year: 1986 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1986/summary/
 
 ### Introduction
 The story of two growth factors, one found partly in a home laboratory in wartime Italy, that tell cells to grow and survive.
@@ -315,6 +319,7 @@ This stage covers the receptors behind a third of all medicines, a snapshot of o
 ## G-protein-coupled receptors
 - id: jua9 · type: read · creator: Robert Lefkowitz and Brian Kobilka, Nobel Prize 2012 materials · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2012/summary/
 
 ### Introduction
 How a large family of receptors that cross the membrane seven times senses light, smells, hormones and medicines.
@@ -371,6 +376,7 @@ The first atomic picture of a receptor switched on and holding its G protein, sh
 ## Reversible protein phosphorylation
 - id: jua11 · type: read · creator: Edmond Fischer and Edwin Krebs, Nobel Prize 1992 materials · year: 1992 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1992/summary/
 
 ### Introduction
 Studying how muscle releases sugar, Fischer and Krebs found that adding and removing phosphate switches enzymes on and off.
@@ -499,6 +505,7 @@ A review explaining how small protein modules such as SH2 domains snap signallin
 ## The Wnt homepage
 - id: jua15 · type: read · creator: Roel Nusse, Stanford University · length: about 3 hours
 - access: free | free online
+- link: https://wnt.stanford.edu/
 
 ### Introduction
 A long-running free site that maps the Wnt signalling pathway, its genes and its roles in development, stem cells and cancer.
@@ -571,6 +578,7 @@ This stage covers a gas that relaxes blood vessels, the receptors for heat and t
 ## Nitric oxide as a signalling molecule
 - id: jua17 · type: read · creator: Robert Furchgott, Louis Ignarro and Ferid Murad, Nobel Prize 1998 materials · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1998/summary/
 
 ### Introduction
 A simple gas made by the lining of blood vessels tells muscle to relax, a discovery that explained heart drugs and led to new ones.
@@ -599,6 +607,7 @@ A simple gas made by the lining of blood vessels tells muscle to relax, a discov
 ## Receptors for temperature and touch
 - id: jua18 · type: read · creator: David Julius and Ardem Patapoutian, Nobel Prize 2021 materials · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2021/summary/
 
 ### Introduction
 Using the chilli compound capsaicin and pressure on cells, two teams found the ion channels that sense heat and touch.

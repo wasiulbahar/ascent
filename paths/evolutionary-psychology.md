@@ -572,6 +572,7 @@ This stage covers the classic attack on adaptationist storytelling, a book of cr
 ## The spandrels of San Marco and the Panglossian paradigm
 - id: ez17 · type: read · creator: Stephen Jay Gould and Richard C. Lewontin, *Proceedings of the Royal Society B* · year: 1979 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC23474
 
 ### Introduction
 The authors criticise telling adaptive stories for every trait, arguing that many features are by-products, like spaces between arches.
@@ -628,6 +629,7 @@ Biologists, philosophers and social scientists argue that evolutionary psycholog
 ## Evolutionary psychology (Stanford Encyclopedia of Philosophy)
 - id: ez19 · type: read · creator: Stephen M. Downes · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/evolutionary-psychology/
 
 ### Introduction
 A free philosophical overview of the field's claims and its debates over modules, the ancestral environment and human nature.
@@ -728,6 +730,7 @@ A psychiatrist argues that anxiety and low mood can be useful responses, and tha
 ## Darwin in mind: new opportunities for evolutionary psychology
 - id: ez22 · type: read · creator: Johan J. Bolhuis, Gillian R. Brown, Robert C. Richardson and Kevin N. Laland, *PLoS Biology* · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001109
 
 ### Introduction
 The authors argue the field should drop assumptions about a fixed Stone Age mind and include development, learning and recent human evolution.

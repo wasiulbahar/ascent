@@ -114,6 +114,7 @@ The story of Edison, Tesla and Westinghouse and the battle over direct versus al
 ## Our World in Data: Energy
 - id: en3 · type: read · creator: Hannah Ritchie, Max Roser and others · length: about 4 hours
 - access: free | free online
+- link: https://ourworldindata.org/energy
 
 ### Introduction
 Free charts on energy use, sources, access and emissions for every country, with clear explanations of what the numbers mean.
@@ -177,6 +178,7 @@ This stage teaches the numbers: a famous free book on sustainable energy, free p
 ## Sustainable Energy – Without the Hot Air
 - id: en5 · type: read · creator: David J. C. MacKay · year: 2008 · length: about 15 hours
 - access: free | free online
+- link: https://www.withouthotair.com/
 
 ### Introduction
 A physicist does the sums on energy use and supply, in kilowatt-hours per person per day, to show what it would really take to power a country sustainably. Prices have changed, but the method is a classic.
@@ -259,6 +261,7 @@ A history of how humans have captured energy, from muscles and firewood through 
 ## Energy efficiency
 - id: en8 · type: read · creator: International Energy Agency (IEA) · length: about 3 hours
 - access: free | free online
+- link: https://www.iea.org/topics/saving-energy
 
 ### Introduction
 The IEA calls efficiency the “first fuel”: using less energy for the same service, such as LED lights, insulation and efficient motors. Read about rebound effects too.
@@ -416,6 +419,7 @@ This stage studies the alternatives: the rapid rise of solar and wind, how batte
 ## Renewable Power Generation Costs
 - id: en13 · type: read · creator: International Renewable Energy Agency (IRENA) · length: about 3 hours
 - access: free | free online
+- link: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_in_2025_2026.pdf
 
 ### Introduction
 IRENA's annual report on the falling costs of solar, wind and other renewables, now often the cheapest new electricity in much of the world.
@@ -541,6 +545,7 @@ This stage asks who gets energy and who pays: the 685 million people without ele
 ## Tracking SDG7: The Energy Progress Report
 - id: en17 · type: read · creator: IEA, IRENA, UN, World Bank and WHO · length: about 3 hours
 - access: free | free online
+- link: https://www.iea.org/reports/tracking-sdg7-the-energy-progress-report-2024
 
 ### Introduction
 The annual report on the UN goal of affordable, clean energy for all: about 685 million people without electricity in 2022, and over 2 billion without clean cooking.
@@ -569,6 +574,7 @@ The annual report on the UN goal of affordable, clean energy for all: about 685 
 ## Household air pollution
 - id: en18 · type: read · creator: World Health Organization · length: about 1 hour
 - access: free | free on the WHO website
+- link: https://www.who.int/en/news-room/fact-sheets/detail/household-air-pollution-and-health
 
 ### Introduction
 Cooking with wood, charcoal, dung and kerosene fills homes with smoke. The WHO links household air pollution to millions of deaths each year, mainly women and children.
@@ -597,6 +603,7 @@ Cooking with wood, charcoal, dung and kerosene fills homes with smoke. The WHO l
 ## Off-grid solar
 - id: en19 · type: read · creator: Lighting Global and GOGLA · length: about 2 hours
 - access: free | free online
+- link: https://mtr.esmap.org/
 
 ### Introduction
 Small solar home systems, often paid for by mobile money in instalments, have brought electricity to tens of millions of people beyond the grid, especially in East Africa and South Asia.
@@ -625,6 +632,7 @@ Small solar home systems, often paid for by mobile money in instalments, have br
 ## Just transition
 - id: en20 · type: read · creator: International Labour Organization; Climate Investment Funds · year: 2015 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/topics-and-sectors/just-transition-towards-environmentally-sustainable-economies-and-societies
 
 ### Introduction
 A “just transition” means moving away from fossil fuels while protecting workers and communities who depend on them, and supporting poorer countries. Read the ILO's guidelines and South Africa's Just Energy Transition Partnership.

@@ -148,6 +148,7 @@ Short episodes on what makes something a disorder, and on anxiety, depression, b
 ## Psychological First Aid: guide for field workers
 - id: mh4 · type: read · creator: World Health Organization and partners · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241548205
 
 ### Introduction
 How to help someone in acute distress: look, listen and link, offering safety, calm and practical support without forcing them to talk.
@@ -527,6 +528,7 @@ A therapist writes about her clients and her own therapy, showing what actually 
 ## Doing What Matters in Times of Stress
 - id: mh16 · type: read · creator: World Health Organization · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240003927
 
 ### Introduction
 An illustrated self-help guide with short exercises for managing stress, designed to be usable anywhere and translated into many languages.
@@ -571,6 +573,7 @@ This stage looks beyond the individual: global systems and the treatment gap, a 
 ## World Mental Health Report
 - id: mh17 · type: read · creator: World Health Organization · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240049338
 
 ### Introduction
 The WHO's review of mental health worldwide, showing how few people with conditions receive care and calling for community-based services.
@@ -656,6 +659,7 @@ A history of madness from ancient times through asylums, psychoanalysis and drug
 ## LIVE LIFE: suicide prevention
 - id: mh20 · type: read · creator: World Health Organization · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240026629
 
 ### Introduction
 The WHO's guide to proven suicide prevention: limiting access to means, responsible media reporting, teaching young people life skills, and early support.
@@ -728,6 +732,7 @@ Systematic reviews combine all good trials on a question; Cochrane's plain-langu
 ## The antidepressant evidence
 - id: mh22 · type: read · creator: Cipriani and colleagues, *The Lancet* · year: 2018 · length: about 3 hours
 - access: free-and-paid | summaries free
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5889788/
 
 ### Introduction
 A network meta-analysis of 522 trials found all 21 antidepressants beat placebo for adults with major depression, though effects were modest and varied.

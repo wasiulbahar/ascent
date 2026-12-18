@@ -314,6 +314,7 @@ This stage covers blind auditions, a biased hiring algorithm, the value of refer
 ## Orchestrating impartiality: the impact of “blind” auditions on female musicians
 - id: qga9 · type: read · creator: Claudia Goldin and Cecilia Rouse · year: 2000 · length: about 2 hours
 - access: free-and-paid | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w5903
 
 ### Introduction
 Orchestras that auditioned players behind a screen saw women's chances of advancing rise; later writers have debated how large the effect was.
@@ -398,6 +399,7 @@ Using data from call centres, trucking and technology firms, the authors find re
 ## Discretion in hiring
 - id: qga12 · type: read · creator: Mitchell Hoffman, Lisa B. Kahn and Danielle Li · year: 2018 · length: about 2 hours
 - access: free-and-paid | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w21709
 
 ### Introduction
 When managers overruled the advice of a job test, the people they hired stayed in the job for shorter times.

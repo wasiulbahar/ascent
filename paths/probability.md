@@ -274,6 +274,7 @@ Bayes' theorem updates a belief with evidence; a picture of a population shows w
 ## Introduction to Probability
 - id: pr8 · type: read · creator: Charles Grinstead and J. Laurie Snell · year: 1997 · length: about 30 hours
 - access: free | free online
+- link: https://chance.dartmouth.edu/teaching_aids/books_articles/probabilityccc_book/gnu.pdf
 
 ### Introduction
 A free textbook from the American Mathematical Society with simulation-based examples on combinatorics, conditional probability and more.

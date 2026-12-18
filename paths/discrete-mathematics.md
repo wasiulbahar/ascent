@@ -91,6 +91,7 @@ A friendly guide to reading and writing mathematics, logic, definitions and proo
 ## Discrete Mathematics: An Open Introduction
 - id: dm2 · type: read · creator: Oscar Levin · year: 2013 · length: about 40 hours
 - access: free | free online
+- link: https://discrete.openmathbooks.org/dmoi4/
 
 ### Introduction
 A free, interactive textbook on counting, sequences, logic, proofs and graph theory, with many exercises.
@@ -187,6 +188,7 @@ This stage teaches formal logic and the main proof techniques, with two free tex
 ## forall x: Calgary
 - id: dm5 · type: read · creator: P. D. Magnus, Tim Button, Richard Zach and others · year: 2005 onwards · length: about 30 hours
 - access: free | free online
+- link: https://forallx.openlogicproject.org/
 
 ### Introduction
 A free introduction to formal logic: truth tables, natural deduction and first-order logic with quantifiers.
@@ -215,6 +217,7 @@ A free introduction to formal logic: truth tables, natural deduction and first-o
 ## Mathematics for Computer Science
 - id: dm6 · type: read · creator: Eric Lehman, F. Thomson Leighton and Albert Meyer · year: 2017 · length: about 60 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/
 
 ### Introduction
 MIT's free textbook covering proofs, induction, number theory, graphs, counting, probability and recurrences.
@@ -243,6 +246,7 @@ MIT's free textbook covering proofs, induction, number theory, graphs, counting,
 ## Proof by induction
 - id: dm7 · type: read · creator: Levin, *Discrete Mathematics*, and MIT 6.042J · length: about 5 hours
 - access: free | free online
+- link: https://discrete.openmathbooks.org/dmoi4/
 
 ### Introduction
 Prove a base case, then show that if a statement holds for n it holds for n + 1, like toppling an endless row of dominoes.
@@ -343,6 +347,7 @@ Addition and multiplication rules, permutations, combinations, binomial coeffici
 ## Applied Combinatorics
 - id: dm10 · type: read · creator: Mitchel T. Keller and William T. Trotter · year: 2016 · length: about 40 hours
 - access: free | free online
+- link: https://rellek.net/appcomb/
 
 ### Introduction
 A free textbook on counting, graph theory, partially ordered sets, generating functions and recurrences, with applications.
@@ -399,6 +404,7 @@ Wilf calls a generating function “a clothesline on which we hang up a sequence
 ## Recurrence relations
 - id: dm12 · type: read · creator: MIT 6.042J notes and Levin, chapter 2 · length: about 6 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/18b5495f7408055f9679e3afebb108ab_MIT6_042JF10_chap10.pdf
 
 ### Introduction
 A recurrence defines each term from earlier ones, like the Fibonacci numbers; solving it gives a direct formula.
@@ -601,6 +607,7 @@ Lessons from ancient ciphers to modular arithmetic, primes and public-key crypto
 ## A Method for Obtaining Digital Signatures and Public-Key Cryptosystems
 - id: dm18 · type: read · creator: Ron Rivest, Adi Shamir and Leonard Adleman · year: 1978 · length: about 3 hours
 - access: free | free online
+- link: https://dspace.mit.edu/handle/1721.1/148910
 
 ### Introduction
 The RSA paper: encryption is easy with a public key, but decryption needs the private key, which depends on factoring large numbers.
@@ -701,6 +708,7 @@ The final stage links discrete mathematics to computation: Boolean circuits, aut
 ## A Symbolic Analysis of Relay and Switching Circuits
 - id: dm21 · type: read · creator: Claude Shannon · year: 1937 · length: about 3 hours
 - access: free | free online
+- link: https://dspace.mit.edu/handle/1721.1/11173
 
 ### Introduction
 Shannon's master's thesis showed Boolean algebra can design switching circuits, the basis of digital logic.

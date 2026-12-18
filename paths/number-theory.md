@@ -188,6 +188,7 @@ This stage covers a free textbook, the Euclidean algorithm, modular arithmetic a
 ## Elementary Number Theory: Primes, Congruences, and Secrets
 - id: nt5 · type: read · creator: William Stein · year: 2009 · length: about 30 hours
 - access: free | free online
+- link: https://www.wstein.org/ent/
 
 ### Introduction
 A free textbook combining number theory with computation in SageMath and applications to cryptography.
@@ -375,6 +376,7 @@ Volunteers' computers search for primes of the form 2ᵖ − 1; the project has 
 ## Bounded gaps between primes
 - id: nt11 · type: read · creator: Quanta Magazine and free explainers · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://annals.math.princeton.edu/2014/179-3/p07
 
 ### Introduction
 Yitang Zhang proved infinitely many prime pairs lie within 70 million of each other; collaborators soon cut the bound to 246.
@@ -506,6 +508,7 @@ Gauss's masterpiece introduced congruence notation and proved quadratic reciproc
 ## Continued fractions
 - id: nt15 · type: read · creator: Free explainers and Stein's textbook · length: about 3 hours
 - access: free | free online
+- link: https://www.wstein.org/ent/
 
 ### Introduction
 Writing numbers as nested fractions gives the best rational approximations and solves Pell's equation.
@@ -578,6 +581,7 @@ This stage covers testing primality, cryptography that resists quantum computers
 ## PRIMES is in P
 - id: nt17 · type: read · creator: Manindra Agrawal, Neeraj Kayal and Nitin Saxena · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://annals.math.princeton.edu/2004/160-2/p12
 
 ### Introduction
 Three researchers from IIT Kanpur proved whether a number is prime can be decided in polynomial time, a long-open question.
@@ -662,6 +666,7 @@ A final digit computed with modular arithmetic catches most typing errors in boo
 ## Pseudo-random numbers
 - id: nt20 · type: read · creator: Free explainers and Stein's textbook · length: about 2 hours
 - access: free | free online
+- link: https://www.wstein.org/ent/
 
 ### Introduction
 Computers generate “random” numbers with number-theoretic formulas; good generators matter for simulations and security.
@@ -734,6 +739,7 @@ The life of Srinivasa Ramanujan, the self-taught Indian genius whose letter to H
 ## Sophie Germain
 - id: nt22 · type: read · creator: MacTutor History of Mathematics · year: 1776–1831 · length: about 2 hours
 - access: free | free online
+- link: https://mathshistory.st-andrews.ac.uk/Biographies/Germain/
 
 ### Introduction
 Barred from universities as a woman, she corresponded under a male name and made major progress on Fermat's Last Theorem.

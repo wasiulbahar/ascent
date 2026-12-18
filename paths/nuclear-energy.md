@@ -92,6 +92,7 @@ A documentary following environmentalists who once opposed nuclear power and cam
 ## Nuclear Power in a Clean Energy System
 - id: ro2 · type: read · creator: International Energy Agency · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/nuclear-power-in-a-clean-energy-system
 
 ### Introduction
 Warns that many ageing reactors in advanced economies are closing, which could make cutting emissions harder and costlier.
@@ -315,6 +316,7 @@ This stage covers the world's uranium supplies, the thorium alternative, how lig
 ## Uranium 2022: Resources, Production and Demand
 - id: ro9 · type: read · creator: OECD Nuclear Energy Agency and International Atomic Energy Agency · year: 2023 · length: about 5 hours
 - access: free | free online
+- link: https://oecd-nea.org/jcms/pl_79960/upload/docs/application/pdf/2023-04/7634_uranium_-_resources_production_and_demand_2022.pdf
 
 ### Introduction
 The Red Book, a regular survey of uranium resources, mining and expected demand around the world.
@@ -343,6 +345,7 @@ The Red Book, a regular survey of uranium resources, mining and expected demand 
 ## Thorium fuel cycle: potential benefits and challenges
 - id: ro10 · type: read · creator: International Atomic Energy Agency (IAEA-TECDOC-1450) · year: 2005 · length: about 4 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/Publications/PDF/TE_1450_web.pdf
 
 ### Introduction
 Reviews thorium as a nuclear fuel, which is more plentiful than uranium and produces less long-lived waste but needs new technology.
@@ -399,6 +402,7 @@ A history of how light water reactors, first built for submarines, became the st
 ## Plutonium Separation in Nuclear Power Programs
 - id: ro12 · type: read · creator: International Panel on Fissile Materials · year: 2015 · length: about 5 hours
 - access: free | free online
+- link: https://fissilematerials.org/library/rr14.pdf
 
 ### Introduction
 Compares reprocessing in France, Britain, Japan, Russia and India, and argues that separating plutonium raises costs and weapons risks.
@@ -499,6 +503,7 @@ A historian of Ukraine traces the 1986 explosion to flawed reactor design and a 
 ## What are the safest and cleanest sources of energy?
 - id: ro15 · type: read · creator: Hannah Ritchie, Our World in Data · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://ourworldindata.org/safest-sources-of-energy
 
 ### Introduction
 Compares deaths from accidents and air pollution, and greenhouse gas emissions, per unit of electricity for each source.
@@ -699,6 +704,7 @@ The final stage covers estimates of lives saved by nuclear power, the first fusi
 ## Prevented mortality and greenhouse gas emissions from historical and projected nuclear power
 - id: ro21 · type: read · creator: Pushker Kharecha and James Hansen, *Environmental Science & Technology* · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/citations/20140017100
 
 ### Introduction
 Estimates that nuclear power prevented about 1.8 million air pollution deaths from 1971 to 2009 by replacing fossil fuels.
@@ -755,6 +761,7 @@ Lasers compressed a tiny fuel capsule so that fusion released more energy than t
 ## Nuclear waste from small modular reactors
 - id: ro23 · type: read · creator: Lindsay Krall, Allison Macfarlane and Rodney Ewing, *PNAS* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9191363/
 
 ### Introduction
 Argues that many small modular reactor designs would produce more waste per unit of energy than large reactors.

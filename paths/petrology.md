@@ -92,6 +92,7 @@ A geologist shows how rocks record the Earth's history, treating them as an auto
 ## The Virtual Microscope for Earth Sciences
 - id: qge2 · type: read · creator: The Open University and partners · length: about 10 hours
 - access: free | free online
+- link: https://virtualmicroscope.org/
 
 ### Introduction
 A free website where you can rotate real thin sections under polarised light and examine hand specimens, including Moon rocks.
@@ -658,6 +659,7 @@ An American and a Chinese geochemist estimate the chemical make-up of the upper,
 ## Lunar Sample Compendium
 - id: qge20 · type: read · creator: Charles Meyer, NASA · length: about 10 hours
 - access: free | free online
+- link: https://curator.jsc.nasa.gov/lunar/lsc/
 
 ### Introduction
 A free NASA catalogue describing the Apollo Moon rocks, their minerals, textures, ages and the studies made of them.

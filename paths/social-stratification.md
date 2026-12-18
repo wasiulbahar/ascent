@@ -571,6 +571,7 @@ This stage covers caste discrimination in India today, Dumont's theory of hierar
 ## Hidden Apartheid: Caste Discrimination against India's “Untouchables”
 - id: iu17 · type: read · creator: Human Rights Watch and the Center for Human Rights and Global Justice, New York University · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://www.hrw.org/report/2007/02/12/hidden-apartheid/caste-discrimination-against-indias-untouchables
 
 ### Introduction
 A report to a UN committee documenting how Dalits still face segregation, violence and degrading work such as manual scavenging, despite laws banning untouchability.
@@ -627,6 +628,7 @@ Dumont argues that the caste system rests on the opposition of pure and impure a
 ## World Social Report 2020: Inequality in a Rapidly Changing World
 - id: iu19 · type: read · creator: UN Department of Economic and Social Affairs · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://desapublications.un.org/file/558/download
 
 ### Introduction
 The UN finds that income inequality has grown in countries home to most of the world's people and links it to technology, climate change, cities and migration.
@@ -655,6 +657,7 @@ The UN finds that income inequality has grown in countries home to most of the w
 ## World Development Report 2006: Equity and Development
 - id: iu20 · type: read · creator: World Bank · year: 2005 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/146c5855-c934-52b6-be26-50ff4013c5dc/full
 
 ### Introduction
 The report defines equity as equal opportunity and freedom from extreme deprivation, opening with two babies born to very different families in South Africa.

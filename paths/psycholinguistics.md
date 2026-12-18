@@ -271,6 +271,7 @@ Students given definitions of rare words, such as a small Chinese boat, often kn
 ## Fromkin's Speech Error Database
 - id: pj8 · type: read · creator: Max Planck Institute for Psycholinguistics · length: about 3 hours
 - access: free | free online
+- link: https://www.mpi.nl/dbmpi/sedb/sperco_form4.pl
 
 ### Introduction
 A free searchable collection of thousands of real slips of the tongue gathered by Victoria Fromkin and others. Search for sound swaps and word blends.
@@ -471,6 +472,7 @@ Proposed that the mind first builds a quick structure for a few words at a time 
 ## Thirty Years and Counting: Finding Meaning in the N400
 - id: pj14 · type: read · creator: Marta Kutas and Kara Federmeier · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4052444/
 
 ### Introduction
 A review of the N400, a brain wave that grows when a word is unexpected in its context, and what it shows about meaning and prediction.
@@ -527,6 +529,7 @@ Tracked listeners' eyes as they followed spoken instructions about objects, show
 ## A Probabilistic Earley Parser as a Psycholinguistic Model
 - id: pj16 · type: read · creator: John Hale · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://aclanthology.org/N01-1021.pdf
 
 ### Introduction
 Proposed that a word is hard to process when it is improbable given the words before it, an idea called surprisal.
@@ -755,6 +758,7 @@ A simple recurrent network learned to predict the next word and discovered word 
 ## Assessing the Ability of LSTMs to Learn Syntax-Sensitive Dependencies
 - id: pj23 · type: read · creator: Tal Linzen, Emmanuel Dupoux and Yoav Goldberg · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://aclanthology.org/Q16-1037/
 
 ### Introduction
 Tested whether neural networks learn subject-verb agreement, as in “The keys to the cabinet are”, using methods from psycholinguistics.

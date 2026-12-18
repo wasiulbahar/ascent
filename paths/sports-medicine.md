@@ -528,6 +528,7 @@ The latest international agreement on recognising concussion, removing players f
 ## The training–injury prevention paradox
 - id: sm16 · type: read · creator: Tim Gabbett, *British Journal of Sports Medicine* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4789704/
 
 ### Introduction
 A review arguing that sudden spikes in training cause injuries, while high training built up gradually can protect against them.
@@ -657,6 +658,7 @@ The rules that sports around the world follow on banned substances, testing and 
 ## Exertional heat illnesses position statement
 - id: sm20 · type: read · creator: Douglas Casa and colleagues, National Athletic Trainers' Association · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4639891/
 
 ### Introduction
 Guidance on preventing, recognising and treating heat stroke in athletes, stressing rapid cooling in cold water.

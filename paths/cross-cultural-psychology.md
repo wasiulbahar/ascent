@@ -64,6 +64,7 @@ Begin with a free library of readings, a free chapter on culture, a book on how 
 ## Online Readings in Psychology and Culture
 - id: ji1 · type: read · creator: International Association for Cross-Cultural Psychology (Walter J. Lonner and colleagues, editors) · year: 2002 · length: about 10 hours (selected readings)
 - access: free | free online
+- link: https://scholarworks.gvsu.edu/orpc
 
 ### Introduction
 A free online library of short articles by leading researchers on culture and every area of psychology.
@@ -92,6 +93,7 @@ A free online library of short articles by leading researchers on culture and ev
 ## Culture
 - id: ji2 · type: read · creator: Robert Biswas-Diener and Neil Thin (Noba Project) · length: about 2 hours
 - access: free | free online
+- link: https://nobaproject.com/modules/culture
 
 ### Introduction
 A free chapter on what culture is, how it is learned and how psychologists study cultural differences without stereotyping.
@@ -214,6 +216,7 @@ Hofstede used surveys of IBM employees in dozens of countries to propose dimensi
 ## An overview of the Schwartz theory of basic values
 - id: ji6 · type: read · creator: Shalom H. Schwartz, *Online Readings in Psychology and Culture* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://scholarworks.gvsu.edu/orpc/vol2/iss1/11/
 
 ### Introduction
 Schwartz describes ten basic values, such as security, benevolence and achievement, arranged in a circle of conflict and compatibility.
@@ -342,6 +345,7 @@ A study in many societies finding that people from “carpentered” environment
 ## Culture and systems of thought: holistic versus analytic cognition
 - id: ji10 · type: read · creator: Richard E. Nisbett, Kaiping Peng, Incheol Choi and Ara Norenzayan, *Psychological Review* · year: 2001 · length: about 3 hours
 - access: free-and-paid | free copies are online
+- link: https://public.websites.umich.edu/~nisbett/images/cultureThought.pdf
 
 ### Introduction
 Nisbett and colleagues argue that East Asians tend to reason holistically, attending to context and relationships, while Westerners tend to reason analytically.
@@ -470,6 +474,7 @@ Ekman and Friesen found that the Fore people of Papua New Guinea, with little co
 ## Facial expressions of emotion are not culturally universal
 - id: ji14 · type: read · creator: Rachael E. Jack and colleagues, *PNAS* · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3358835
 
 ### Introduction
 Using computer-generated faces, Jack and colleagues found that East Asian observers represent emotions differently from Western observers, relying more on the eyes.
@@ -498,6 +503,7 @@ Using computer-generated faces, Jack and colleagues found that East Asian observ
 ## Perceptions of emotion from facial expressions are not culturally universal: evidence from a remote culture
 - id: ji15 · type: read · creator: Maria Gendron and colleagues, *Emotion* · year: 2014 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4752367
 
 ### Introduction
 When the Himba of Namibia sorted photos of faces freely, they grouped them by actions such as laughing or looking, not into Western emotion categories.
@@ -754,6 +760,7 @@ Rad and colleagues show that most psychology samples still come from a few Weste
 ## Beyond WEIRD psychology: measuring and mapping scales of cultural and psychological distance
 - id: ji23 · type: read · creator: Michael Muthukrishna and colleagues, *Psychological Science* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7357184
 
 ### Introduction
 Muthukrishna and colleagues use World Values Survey data to measure how far each country's culture is from the United States, and how that predicts psychological differences.

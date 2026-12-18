@@ -245,6 +245,7 @@ Soddy explains how chemically identical atoms with different masses led him to t
 ## Artificial production of radioactive elements
 - id: yy7 · type: read · creator: Irène Joliot-Curie and Frédéric Joliot, Nobel lecture · year: 1935 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/lecture/
 
 ### Introduction
 The Joliot-Curies describe how firing alpha particles at aluminium made a new, radioactive isotope of phosphorus.
@@ -401,6 +402,7 @@ Working in Palermo on a part from a Berkeley cyclotron, Perrier and Segrè ident
 ## The transuranium elements
 - id: yy12 · type: read · creator: Glenn T. Seaborg, Nobel lecture · year: 1951 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1951/seaborg/lecture/
 
 ### Introduction
 Seaborg describes making plutonium and later elements and his idea of an actinide row that reshaped the periodic table.
@@ -445,6 +447,7 @@ This stage covers radiocarbon dating, bomb carbon that dates human cells, nuclea
 ## Radiocarbon dating
 - id: yy13 · type: read · creator: Willard F. Libby, Nobel lecture · year: 1960 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1960/libby/lecture/
 
 ### Introduction
 Libby explains how carbon-14 made by cosmic rays lets chemists date wood, bone and cloth up to tens of thousands of years old.
@@ -529,6 +532,7 @@ A textbook on using radiation to measure tiny amounts of elements, including neu
 ## NuDat: nuclear structure and decay data
 - id: yy16 · type: read · creator: National Nuclear Data Center, Brookhaven National Laboratory · length: about 3 hours
 - access: free | free online
+- link: https://www.nndc.bnl.gov/nudat3/
 
 ### Introduction
 A free interactive chart of nuclides with half-lives, decay modes and radiation energies for thousands of isotopes.
@@ -629,6 +633,7 @@ Australian geochemist Ted Ringwood proposed locking waste inside a synthetic roc
 ## Geological Disposal Facilities for Radioactive Waste (SSG-14)
 - id: yy19 · type: read · creator: International Atomic Energy Agency · year: 2011 · length: about 5 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1483_web.pdf
 
 ### Introduction
 International safety guidance on building deep underground repositories that keep waste isolated for many thousands of years.
@@ -757,6 +762,7 @@ The ALSYMPCA trial showed that radium-223, which behaves like calcium and settle
 ## Nuclear Forensics in Support of Investigations
 - id: yy23 · type: read · creator: International Atomic Energy Agency (Nuclear Security Series 2-G) · year: 2015 · length: about 4 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1687web-74206224.pdf
 
 ### Introduction
 IAEA guidance on how chemists analyse seized nuclear material to find where and how it was made.

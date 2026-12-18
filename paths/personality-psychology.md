@@ -121,6 +121,7 @@ Cain argues that schools and workplaces favour an “extrovert ideal” and unde
 ## International Personality Item Pool
 - id: br3 · type: read · creator: Lewis R. Goldberg and colleagues · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://ipip.ori.org/
 
 ### Introduction
 A free, public-domain collection of thousands of personality questionnaire items, used to build open versions of the Big Five and other tests.
@@ -149,6 +150,7 @@ A free, public-domain collection of thousands of personality questionnaire items
 ## Personality traits
 - id: br4 · type: read · creator: Edward Diener and Richard E. Lucas (Noba Project) · length: about 2 hours
 - access: free | free online
+- link: https://nobaproject.com/modules/personality-traits
 
 ### Introduction
 An open textbook chapter on what traits are, how the Big Five were found and how traits are measured and debated.
@@ -601,6 +603,7 @@ A history of the Myers-Briggs Type Indicator, from a mother and daughter's kitch
 ## Private traits and attributes are predictable from digital records of human behavior
 - id: br18 · type: read · creator: Michal Kosinski, David Stillwell and Thore Graepel, *PNAS* · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3625324/
 
 ### Introduction
 Facebook likes from about 58,000 volunteers predicted personality, politics and other private traits, raising privacy concerns.
@@ -657,6 +660,7 @@ Soto retested 78 published links between Big Five traits and life outcomes and f
 ## The Personality Project
 - id: br20 · type: read · creator: William Revelle · length: about 3 hours to explore
 - access: free | free online
+- link: https://personality-project.org/
 
 ### Introduction
 A long-running free website on personality theory and research, with guides to measurement and free tools for analysing questionnaires.

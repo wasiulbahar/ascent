@@ -215,6 +215,7 @@ A history of human migration from early humans leaving Africa to the present, sh
 ## Slavery and indenture
 - id: mg6 · type: read · creator: Slave Voyages database; histories of Indian and Chinese indenture · length: about 6 hours
 - access: free | free online
+- link: https://www.slavevoyages.org/
 
 ### Introduction
 Over 12 million Africans were forcibly transported across the Atlantic; after abolition, over a million Indian and Chinese indentured labourers worked across empires.
@@ -399,6 +400,7 @@ Money sent home by migrants reached about 656 billion US dollars to low- and mid
 ## Brain drain or brain gain?
 - id: mg12 · type: read · creator: Michael Clemens's research; WHO health worker recruitment code · year: 2010 onwards · length: about 4 hours
 - access: free | free online
+- link: https://cdn.who.int/media/docs/default-source/health-workforce/migration-code/who_global_code_of_practice_en.pdf
 
 ### Introduction
 Does emigration of doctors and nurses harm poor countries? Some research finds migration can also raise skills and investment at home; the WHO code discourages active recruitment from short-staffed countries.
@@ -755,6 +757,7 @@ Diasporas keep ties across borders through families, remittances, media and poli
 ## Climate and migration
 - id: mg23 · type: read · creator: World Bank *Groundswell* reports; Internal Displacement Monitoring Centre · year: 2018–2021 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/2c9150df-52c3-58ed-9075-d78ea56c3267
 
 ### Introduction
 Disasters already displace millions each year, mostly within countries; projections suggest climate change could push over 200 million people to move internally by 2050. Few qualify as refugees under current law.

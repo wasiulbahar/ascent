@@ -344,6 +344,7 @@ A writer follows migrating birds between the Arctic and South America, explainin
 ## Extreme endurance flights by landbirds crossing the Pacific Ocean: ecological corridor rather than barrier?
 - id: qpa10 · type: read · creator: Robert Gill Jr and colleagues, *Proceedings of the Royal Society B* · year: 2009 · length: about 2 hours
 - access: free | free online at PubMed Central
+- link: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2664343/
 
 ### Introduction
 Satellite tags showed bar-tailed godwits flying more than 10,000 kilometres nonstop across the Pacific.
@@ -573,6 +574,7 @@ This stage covers a global report on bird status, the extinction of the passenge
 ## State of the World's Birds
 - id: qpa17 · type: read · creator: BirdLife International · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://birdlife.org/papers-reports/state-of-the-worlds-birds-2022
 
 ### Introduction
 A global report finding that nearly half of bird species are declining, mainly because of farming, logging and invasive species.
@@ -657,6 +659,7 @@ A worldwide review finding that invasive predators, fishing bycatch and climate 
 ## Kākāpō Recovery
 - id: qpa20 · type: read · creator: New Zealand Department of Conservation · length: about 2 hours
 - access: free | free online
+- link: https://www.doc.govt.nz/our-work/kakapo-recovery/
 
 ### Introduction
 The programme that brought a flightless, night-active parrot back from about 50 birds by moving them to predator-free islands.
@@ -757,6 +760,7 @@ When the asteroid wiped out forests, tree-dwelling birds died and ground-dwellin
 ## AVONET: morphological, ecological and geographical data for all birds
 - id: qpa23 · type: read · creator: Joseph Tobias and colleagues, *Ecology Letters* · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://eprints.whiterose.ac.uk/184177
 
 ### Introduction
 An open dataset of body measurements for almost every bird species, built from museum specimens around the world.

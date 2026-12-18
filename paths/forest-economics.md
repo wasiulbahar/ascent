@@ -527,6 +527,7 @@ A review of more than 100 studies finding that roads and high crop prices drive 
 ## Deforestation slowdown in the Brazilian Amazon: prices or policies?
 - id: yq16 · type: read · creator: Juliano Assunção, Clarissa Gandour and Rudi Rocha, *Environment and Development Economics* · year: 2015 · length: about 2 hours
 - access: free-and-paid | a working paper version is free online
+- link: https://climatepolicyinitiative.org/wp-content/uploads/2012/03/Deforestation-Slowdown-in-the-Brazilian-Amazon-Prices-or-Policies-Technical-Paper.pdf
 
 ### Introduction
 Both falling crop and cattle prices and stronger conservation policies helped slow clearing in the Amazon after 2004, with policies avoiding a large share.
@@ -571,6 +572,7 @@ This stage covers the basic design of payments for environmental services, a ran
 ## Payments for environmental services: some nuts and bolts
 - id: yq17 · type: read · creator: Sven Wunder, CIFOR · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://vtechworks.lib.vt.edu/items/06c3d5b1-8d4c-4a88-851a-e77359857c35
 
 ### Introduction
 A short paper defining payments for environmental services as voluntary, conditional deals between buyers and providers of a clear service.
@@ -627,6 +629,7 @@ Paying private forest owners in Uganda not to clear trees roughly halved tree lo
 ## Environmental income and rural livelihoods: a global-comparative analysis
 - id: yq19 · type: read · creator: Arild Angelsen and colleagues, *World Development* · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7220182
 
 ### Introduction
 A survey of about 8,000 households in 24 countries found that income from forests and other natural areas was about a quarter of total income.
@@ -727,6 +730,7 @@ A free book on how countries can design policies to reduce emissions from defore
 ## Overstated carbon emission reductions from voluntary REDD+ projects in the Brazilian Amazon
 - id: yq22 · type: read · creator: Thales West and colleagues, *PNAS* · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7533833
 
 ### Introduction
 Comparing project areas with similar areas outside them showed that most projects did not cut clearing as much as their credits claimed.

@@ -139,6 +139,7 @@ A memoir of being forced to fight as a child soldier in Sierra Leone's civil war
 ## Uppsala Conflict Data Program (UCDP)
 - id: pc4 · type: read · creator: Uppsala University · length: about 3 hours
 - access: free | free online
+- link: https://ucdp.uu.se/
 
 ### Introduction
 The world's leading free database of organised violence since 1946. Explore the maps and trends: how many conflicts, where, and how deaths have changed over time.
@@ -227,6 +228,7 @@ An economist argues that war is costly, so enemies usually prefer bargaining; wa
 ## Greed and Grievance in Civil War
 - id: pc7 · type: read · creator: Paul Collier and Anke Hoeffler · year: 2004 · length: about 3 hours
 - access: free | free online as a World Bank working paper
+- link: https://openknowledge.worldbank.org/bitstreams/b722e9aa-5f2b-5fde-a56b-5fb754917375/download
 
 ### Introduction
 A famous study arguing that civil wars are better predicted by opportunities for rebellion, such as natural resources and poverty, than by grievances. Strongly debated by later research.
@@ -362,6 +364,7 @@ A Pulitzer-winning history of genocide in the 20th century and of the United Sta
 ## Report of the Secretary-General: The Fall of Srebrenica
 - id: pc12 · type: read · creator: United Nations · year: 1999 · length: about 4 hours
 - access: free | free online
+- link: https://documents.un.org/doc/undoc/gen/n99/348/75/pdf/n9934875.pdf
 
 ### Introduction
 The UN's own report on how about 8,000 Bosniak men and boys were killed at Srebrenica in 1995, in a “safe area” it was meant to protect, admitting serious errors.
@@ -429,6 +432,7 @@ Gandhi's own explanation of satyagraha, “truth-force”, nonviolent resistance
 ## From Dictatorship to Democracy
 - id: pc14 · type: read · creator: Gene Sharp · year: 1993 · length: about 3 hours
 - access: free | free online from the Albert Einstein Institution
+- link: https://www.nonviolent-conflict.org/wp-content/uploads/2016/03/FDTD7.pdf
 
 ### Introduction
 A short handbook arguing that rulers depend on the cooperation of the people, and listing methods of nonviolent action. Translated into many languages and used by movements worldwide.

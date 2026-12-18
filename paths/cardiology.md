@@ -120,6 +120,7 @@ A history of heart surgery told through ten operations, from the first stitched 
 ## Easy Auscultation
 - id: ci3 · type: read · creator: MedEdu · length: about 3 hours
 - access: free | free online lessons
+- link: https://easyauscultation.com/
 
 ### Introduction
 A library of recorded heart sounds and murmurs with short lessons on what each one means.
@@ -448,6 +449,7 @@ This stage covers a study comparing heart disease across countries, a global stu
 ## The Seven Countries Study
 - id: ci13 · type: read · creator: Ancel Keys and colleagues, with the study's website · year: 1958 · length: about 3 hours
 - access: free | free online
+- link: https://www.sevencountriesstudy.com/
 
 ### Introduction
 Researchers compared diet, lifestyle and heart disease in groups of men from countries including Japan, Finland, Italy and Greece.
@@ -476,6 +478,7 @@ Researchers compared diet, lifestyle and heart disease in groups of men from cou
 ## INTERHEART
 - id: ci14 · type: read · creator: Salim Yusuf and colleagues, *The Lancet* · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(04)17018-9
 
 ### Introduction
 A study in 52 countries found that nine measurable risk factors explain about 90% of the risk of a first heart attack.
@@ -532,6 +535,7 @@ A trial showed that a cholesterol-lowering statin cut deaths in people with hear
 ## HEARTS technical package
 - id: ci16 · type: read · creator: World Health Organization · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241511377
 
 ### Introduction
 A practical package that helps primary care clinics find and treat high blood pressure and other heart risks with simple protocols.
@@ -604,6 +608,7 @@ The standard reference textbook of cardiology, covering every heart condition, t
 ## ISIS-2
 - id: ci18 · type: read · creator: ISIS-2 Collaborative Group, *The Lancet* · year: 1988 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(88)92833-4
 
 ### Introduction
 A trial of 17,000 people showed that aspirin and a clot-dissolving drug each reduced deaths after a heart attack, and together worked best.
@@ -704,6 +709,7 @@ The final stage covers rheumatic heart disease, valves fitted through a catheter
 ## Rheumatic fever and rheumatic heart disease resolution
 - id: ci21 · type: read · creator: World Health Assembly and WHO fact sheet · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/rheumatic-heart-disease
 
 ### Introduction
 Countries agreed to tackle a preventable heart disease, caused by untreated throat infections, that mostly harms young people in poorer regions.
@@ -732,6 +738,7 @@ Countries agreed to tackle a preventable heart disease, caused by untreated thro
 ## Transcatheter aortic-valve implantation (PARTNER)
 - id: ci22 · type: read · creator: Martin Leon and colleagues, *New England Journal of Medicine* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://pubmed.ncbi.nlm.nih.gov/20961243/
 
 ### Introduction
 A trial showed that a new valve fitted through a catheter saved lives in people too frail for open-heart surgery.

@@ -318,6 +318,7 @@ This stage teaches JavaScript: the language, the DOM and events, fetching data, 
 ## Eloquent JavaScript
 - id: wd9 · type: read · creator: Marijn Haverbeke · year: 2011 onwards · length: about 25 hours for selected chapters
 - access: free-and-paid | free online; print edition paid
+- link: https://eloquentjavascript.net/
 
 ### Introduction
 A free book teaching JavaScript properly: values, functions, objects, higher-order functions and the browser.
@@ -447,6 +448,7 @@ This stage makes accessibility central: WCAG, keyboard and screen readers, testi
 ## Web Content Accessibility Guidelines (WCAG) overview
 - id: wd13 · type: read · creator: W3C Web Accessibility Initiative · year: 1999 onwards · length: about 5 hours
 - access: free | free online
+- link: https://www.w3.org/WAI/standards-guidelines/wcag/
 
 ### Introduction
 The international standard for accessible web content, built on four principles: perceivable, operable, understandable and robust.

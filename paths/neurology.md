@@ -477,6 +477,7 @@ A trial showed that a clot-dissolving drug given within three hours improved rec
 ## Epilepsy: a public health imperative
 - id: no14 · type: read · creator: World Health Organization · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://iris.who.int/server/api/core/bitstreams/86547fff-ceeb-4bfd-9956-14323eaf6194/content
 
 ### Introduction
 A global report showing that about 50 million people have epilepsy and most could be seizure-free with cheap medicines.
@@ -577,6 +578,7 @@ This stage covers a global atlas of neurology services, a WHO action plan, a par
 ## Atlas: country resources for neurological disorders
 - id: no17 · type: read · creator: World Health Organization and World Federation of Neurology · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241565509
 
 ### Introduction
 A survey of neurologists, services and medicines country by country, showing huge gaps between rich and poor nations.
@@ -605,6 +607,7 @@ A survey of neurologists, services and medicines country by country, showing hug
 ## Intersectoral global action plan on epilepsy and other neurological disorders
 - id: no18 · type: read · creator: World Health Organization · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240076624
 
 ### Introduction
 A ten-year plan agreed by countries to improve prevention, diagnosis, treatment and rights for people with neurological conditions.

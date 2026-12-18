@@ -507,6 +507,7 @@ A textbook on chemical bonds, molecular vibrations and rotations, and molecular 
 ## NIST Atomic Spectra Database
 - id: fo15 · type: read · creator: US National Institute of Standards and Technology · length: about 3 hours
 - access: free | free online
+- link: https://physics.nist.gov/asd
 
 ### Introduction
 A free database of energy levels, wavelengths and transition strengths for the atoms and ions of the periodic table.
@@ -607,6 +608,7 @@ The standard graduate book on how light forces slow, cool and trap atoms, from o
 ## The Nobel Prize in Physics 1997
 - id: fo18 · type: read · creator: Nobel Prize outreach materials · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1997/summary/
 
 ### Introduction
 Steven Chu, Claude Cohen-Tannoudji and William Phillips shared the prize for methods to cool and trap atoms with laser light.
@@ -663,6 +665,7 @@ The first magneto-optical trap, which uses laser beams and a magnetic field to h
 ## When atoms behave as waves: Bose–Einstein condensation and the atom laser
 - id: fo20 · type: read · creator: Wolfgang Ketterle, Nobel lecture · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2001/ketterle/lecture/
 
 ### Introduction
 Ketterle's Nobel lecture on cooling sodium gas until its atoms share one quantum state and on making a beam of coherent atoms.
@@ -735,6 +738,7 @@ The first practical caesium clock, built at Britain's National Physical Laborato
 ## Optical atomic clocks
 - id: fo22 · type: read · creator: Andrew Ludlow, Martin Boyd, Jun Ye, Ekkehard Peik and Piet Schmidt, *Reviews of Modern Physics* · year: 2015 · length: about 8 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/1407.3493
 
 ### Introduction
 A review of clocks based on visible light from trapped ions and atoms in optical lattices, now far more precise than caesium.
@@ -763,6 +767,7 @@ A review of clocks based on visible light from trapped ions and atoms in optical
 ## Passion for precision
 - id: fo23 · type: read · creator: Theodor Hänsch, Nobel lecture · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2005/hansch/lecture/
 
 ### Introduction
 Hänsch tells how the laser frequency comb, a ruler made of evenly spaced colours of light, lets scientists count optical frequencies.

@@ -92,6 +92,7 @@ The paper's first issue printed a leaked table of Manchester and Salford schools
 ## The Quartz guide to bad data
 - id: ly2 · type: read · creator: Christopher Groskopf and Quartz contributors · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://github.com/Quartz/bad-data-guide
 
 ### Introduction
 A free checklist of the ways data goes wrong, from missing values and duplicate rows to numbers that are suspiciously round.
@@ -120,6 +121,7 @@ A free checklist of the ways data goes wrong, from missing values and duplicate 
 ## Dollars for Docs
 - id: ly3 · type: read · creator: ProPublica · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://www.propublica.org/series/dollars-for-docs
 
 ### Introduction
 A searchable database of payments from drug companies to doctors, which let readers look up their own doctor.
@@ -148,6 +150,7 @@ A searchable database of payments from drug companies to doctors, which let read
 ## Reading the Riots
 - id: ly4 · type: read · creator: *The Guardian* and the London School of Economics · year: 2011 · length: about 4 hours
 - access: free | free online
+- link: https://eprints.lse.ac.uk/46297
 
 ### Introduction
 A study of the 2011 riots in England that combined hundreds of interviews with analysis of millions of tweets to test popular claims.
@@ -242,6 +245,7 @@ A short guide to the maths reporters use every day: percentages, rates, averages
 ## The Color of Money
 - id: ly7 · type: read · creator: Bill Dedman, *The Atlanta Journal-Constitution* · year: 1988 · length: about 2 hours
 - access: free | free online
+- link: https://powerreporting.com/color
 
 ### Introduction
 An analysis of home-loan records showing that banks lent far more in white neighbourhoods of Atlanta than in Black ones with similar incomes.
@@ -270,6 +274,7 @@ An analysis of home-loan records showing that banks lent far more in white neigh
 ## The Counted
 - id: ly8 · type: read · creator: *The Guardian* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.theguardian.com/us-news/ng-interactive/2015/jun/01/the-counted-police-killings-us-database
 
 ### Introduction
 A database of people killed by police in the United States, built from news reports and checks because no complete official count existed.
@@ -398,6 +403,7 @@ A beginner's book by a data journalist on using SQL databases to sort, join and 
 ## Open Data Barometer
 - id: ly12 · type: read · creator: World Wide Web Foundation · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://opendatabarometer.org/1stEdition/
 
 ### Introduction
 A global study ranking how open, usable and impactful government data is in more than 100 countries.
@@ -526,6 +532,7 @@ A handbook that walks through the design process, from understanding the audienc
 ## The Pudding
 - id: ly16 · type: read · creator: The Pudding · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://pudding.cool/
 
 ### Introduction
 A publication of visual essays that explain culture and society with data, scrolling graphics and interactive charts.
@@ -626,6 +633,7 @@ A data journalist argues against “technochauvinism”, the belief that compute
 ## Iraq Body Count
 - id: ly19 · type: read · creator: Iraq Body Count project · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://www.iraqbodycount.org/
 
 ### Introduction
 A public database of civilian deaths in the Iraq war, built from media reports, hospital and morgue records, and open about its methods and limits.
@@ -654,6 +662,7 @@ A public database of civilian deaths in the Iraq war, built from media reports, 
 ## Surgeon Scorecard
 - id: ly20 · type: read · creator: ProPublica · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://projects.propublica.org/surgeons/
 
 ### Introduction
 A database rating US surgeons by complication rates, which sparked a fierce debate among doctors and statisticians about its methods.
@@ -754,6 +763,7 @@ A history of how journalists have used numbers over a century, warning that data
 ## The Sigma Awards
 - id: ly23 · type: read · creator: The Sigma Awards · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://sigmaawards.org/
 
 ### Introduction
 A yearly global competition for data journalism whose free showcase lets you study winning projects from many countries.

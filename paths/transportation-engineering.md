@@ -150,6 +150,7 @@ A free interactive simulator where you add ramps, lane closures and traffic ligh
 ## Global status report on road safety 2023
 - id: ta4 · type: read · creator: World Health Organization · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240086517
 
 ### Introduction
 The WHO's global picture of road deaths: about 1.19 million a year, most of them in low- and middle-income countries and many among walkers, cyclists and motorcyclists.
@@ -272,6 +273,7 @@ Lighthill and Whitham treated traffic like a fluid, showing how density waves an
 ## Traffic jams without bottlenecks
 - id: ta8 · type: read · creator: Yuki Sugiyama and colleagues, *New Journal of Physics* · year: 2008 · length: about 2 hours
 - access: free | open access
+- link: https://doi.org/10.1088/1367-2630/10/3/033001
 
 ### Introduction
 Researchers in Japan asked 22 drivers to circle a track at steady speed. A jam formed anyway, proving that small fluctuations alone can cause stop-and-go traffic.
@@ -656,6 +658,7 @@ Japan's high-speed railway opened between Tokyo and Osaka in 1964. Dedicated tra
 ## How Shenzhen built the world's largest electric bus fleet
 - id: ta20 · type: read · creator: World Resources Institute · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.wri.org/insights/how-did-shenzhen-china-build-worlds-largest-electric-bus-fleet
 
 ### Introduction
 Shenzhen in China replaced its whole city bus fleet with about 16,000 electric buses, solving charging, finance and maintenance problems along the way.

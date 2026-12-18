@@ -121,6 +121,7 @@ A documentary with time-lapse filming of mushrooms growing and interviews about 
 ## Tom Volk's Fungus of the Month
 - id: jvu3 · type: read · creator: Tom Volk, University of Wisconsin–La Crosse · length: about 5 hours
 - access: free | free online
+- link: https://botit.botany.wisc.edu/toms_fungi/fotm.html
 
 ### Introduction
 A long-running free series of essays, each introducing one remarkable fungus with photos and biology.
@@ -473,6 +474,7 @@ Fleming reports that a mould contaminating a plate killed nearby bacteria, and n
 ## A historical perspective on the discovery of statins
 - id: jvu14 · type: read · creator: Akira Endo, *Proceedings of the Japan Academy, Series B* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3108295/
 
 ### Introduction
 Endo tells how he screened thousands of fungi and found compactin, the first statin, which led to drugs that lower cholesterol.
@@ -529,6 +531,7 @@ The genome of baker's yeast, sequenced by more than 600 scientists, the first co
 ## Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection
 - id: jvu16 · type: read · creator: David Hughes and colleagues, *BMC Ecology* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224/
 
 ### Introduction
 In a Thai rainforest, a fungus made infected ants climb and bite onto leaf veins before killing them and growing from their heads.
@@ -573,6 +576,7 @@ This stage covers the WHO list of dangerous fungi, the hidden toll of human fung
 ## WHO fungal priority pathogens list to guide research, development and public health action
 - id: jvu17 · type: read · creator: World Health Organization · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240060241
 
 ### Introduction
 The first global ranking of 19 fungi that threaten human health, led by *Cryptococcus*, *Candida auris* and *Aspergillus*.
@@ -657,6 +661,7 @@ A review of fungi that are killing frogs, bats, bees, trees and crops, often spr
 ## Simultaneous emergence of multidrug-resistant *Candida auris* on 3 continents confirmed by whole-genome sequencing and epidemiological analyses
 - id: jvu20 · type: read · creator: Shawn Lockhart and colleagues, *Clinical Infectious Diseases* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5215215/
 
 ### Introduction
 Genomes showed that a drug-resistant yeast arose separately in South Asia, South Africa and South America at about the same time.
@@ -729,6 +734,7 @@ DNA from soils at hundreds of sites around the world showed that fungal diversit
 ## Underground Atlas
 - id: jvu22 · type: read · creator: Society for the Protection of Underground Networks (SPUN) · length: about 2 hours
 - access: free | free online
+- link: https://www.spun.earth/underground-atlas
 
 ### Introduction
 A free interactive map predicting where mycorrhizal fungal diversity is richest and most at risk around the world.

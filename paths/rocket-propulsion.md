@@ -93,6 +93,7 @@ Graduate lecture notes on rocket performance, nozzles, heat transfer, chemical, 
 ## Rockets: Educator Guide
 - id: rg2 · type: read · creator: NASA · length: about 5 hours
 - access: free | free online
+- link: https://www.nasa.gov/wp-content/uploads/2012/07/rockets-educator-guide-20.pdf
 
 ### Introduction
 A free NASA guide with clear explanations of Newton's laws of motion applied to rockets, plus classroom activities with paper and water rockets.
@@ -445,6 +446,7 @@ This stage covers the official history of the Saturn rockets, the revival of the
 ## Stages to Saturn: A Technological History of the Apollo/Saturn Launch Vehicles
 - id: rg13 · type: read · creator: Roger Bilstein, NASA · year: 1980 · length: about 15 hours
 - access: free | free online (NASA history)
+- link: https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf
 
 ### Introduction
 NASA's official history of the rockets that carried Apollo, including the struggle to tame unstable burning in the F-1 engine.
@@ -501,6 +503,7 @@ Young NASA engineers took apart an F-1 engine from storage and test-fired its pa
 ## Wings in Orbit: Scientific and Engineering Legacies of the Space Shuttle
 - id: rg15 · type: read · creator: Wayne Hale (editor) and colleagues, NASA · year: 2010 · length: about 20 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20110011792.pdf
 
 ### Introduction
 NASA engineers describe what the Shuttle taught, including its reusable main engines and solid rocket boosters.
@@ -657,6 +660,7 @@ A history of the US nuclear rocket programme of the 1950s to 1970s, which tested
 ## IKAROS, the first interplanetary solar sail
 - id: rg20 · type: read · creator: Osamu Mori and the JAXA team, with free explainers · year: 2010 · length: about 2 hours
 - access: free | free explainers online
+- link: https://doi.org/10.2322/tastj.8.to_4_25
 
 ### Introduction
 A thin spinning sail from Japan's space agency that was pushed by sunlight on its way past Venus and steered by changing its reflectivity.
@@ -729,6 +733,7 @@ A history of how SpaceX learned to land and refly the Falcon 9 first stage and b
 ## Impact of rocket launch and space debris air pollutant emissions on stratospheric ozone and global climate
 - id: rg22 · type: read · creator: Robert Ryan, Eloise Marais and colleagues · year: 2022 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9287058/
 
 ### Introduction
 Models how soot and other emissions from launches and re-entering debris could affect the ozone layer and climate as launches grow.
@@ -757,6 +762,7 @@ Models how soot and other emissions from launches and re-entering debris could a
 ## A roadmap to interstellar flight
 - id: rg23 · type: read · creator: Philip Lubin · year: 2016 · length: about 3 hours
 - access: free | free online (arXiv)
+- link: https://arxiv.org/abs/1604.01356
 
 ### Introduction
 Proposes pushing tiny probes with powerful lasers on Earth to a fifth of the speed of light, the idea behind Breakthrough Starshot.

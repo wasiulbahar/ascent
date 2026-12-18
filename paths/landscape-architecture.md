@@ -64,6 +64,7 @@ Begin with a free guide to designed landscapes, a biography and a film about the
 ## The Cultural Landscape Foundation
 - id: qr1 · type: read · creator: The Cultural Landscape Foundation · year: 1998 · length: about 5 hours of browsing
 - access: free | free online
+- link: https://www.tclf.org/
 
 ### Introduction
 A free online guide to thousands of designed landscapes and the people who made them, with profiles of parks, gardens, campuses and cemeteries.
@@ -371,6 +372,7 @@ An exhibition book on the Brazilian landscape architect who used native tropical
 ## Landschaftspark Duisburg-Nord
 - id: qr11 · type: read · creator: Latz + Partner, with free project pages · year: 1994 · length: about 2 hours
 - access: free | free online
+- link: https://www.latzundpartner.de/en/projekte/postindustrielle-landschaften/landschaftspark-duisburg-nord-de/
 
 ### Introduction
 Peter Latz's team turned a closed ironworks in Germany's Ruhr into a park, keeping the furnaces and letting wild plants grow on polluted ground.
@@ -655,6 +657,7 @@ Essays claiming that landscape, rather than buildings, should organise the moder
 ## Connecting with Country
 - id: qr20 · type: read · creator: Government Architect New South Wales · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.planning.nsw.gov.au/sites/default/files/2023-10/connecting-with-country.pdf
 
 ### Introduction
 A framework, written with Aboriginal knowledge holders, for designing places in Australia in ways that care for Country: land, water, sky and kin.
@@ -727,6 +730,7 @@ Bélanger argues that landscape systems such as rivers, wetlands and soils can d
 ## Waterplein Benthemplein
 - id: qr22 · type: read · creator: De Urbanisten, with free project pages · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.urbanisten.nl/work/benthemplein
 
 ### Introduction
 A water square in Rotterdam that is a sports and play space in dry weather and fills with stormwater in heavy rain, easing pressure on the sewers.
@@ -755,6 +759,7 @@ A water square in Rotterdam that is a sports and play space in dry weather and f
 ## Rebuild by Design
 - id: qr23 · type: read · creator: US Department of Housing and Urban Development and partners · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://rebuildbydesign.org/
 
 ### Introduction
 A design competition after Hurricane Sandy in which teams proposed landscape-led flood defences, such as parks that double as sea walls around Manhattan.

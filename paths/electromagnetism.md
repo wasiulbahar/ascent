@@ -607,6 +607,7 @@ The paper that introduced special relativity, starting from a puzzle about magne
 ## Electromagnetism (lecture notes)
 - id: em18 · type: read · creator: David Tong, University of Cambridge · year: 2015 · length: about 25 hours
 - access: free | free online
+- link: https://davidtong.org/teaching/electromagnetism/
 
 ### Introduction
 Clear free notes on electrostatics, magnetostatics, Maxwell's equations, waves and relativistic electrodynamics.
@@ -736,6 +737,7 @@ A huge solar storm made telegraph lines spark and lit aurorae far from the poles
 ## Space Weather Prediction Center
 - id: em22 · type: read · creator: US National Oceanic and Atmospheric Administration (NOAA) · length: about 3 hours
 - access: free | free online
+- link: https://www.spaceweather.gov/
 
 ### Introduction
 Live forecasts of solar storms that can disturb power grids, satellites and radio, with clear explanations.

@@ -500,6 +500,7 @@ A classic history of British railway accidents showing how each disaster led to 
 ## ERTMS and ETCS
 - id: qxi15 · type: read · creator: European Union Agency for Railways, with free explainers · length: about 5 hours
 - access: free | free online
+- link: https://www.era.europa.eu/system/files/2022-10/ERTMS%20general%20information.pdf
 
 ### Introduction
 The European Rail Traffic Management System sends movement authorities to the train's computer, which supervises speed and brakes the train if the driver does not.
@@ -572,6 +573,7 @@ This stage covers high-speed rail and the power systems behind it: a World Bank 
 ## China's High-Speed Rail Development
 - id: qxi17 · type: read · creator: Martha Lawrence, Richard Bullock and Ziming Liu, World Bank · year: 2019 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/9e48ce28-ef7a-5ff0-a27e-1d744b968c65
 
 ### Introduction
 A free study of how China planned, built and financed the world's largest high-speed network at low cost per kilometre, and what other countries can learn.
@@ -600,6 +602,7 @@ A free study of how China planned, built and financed the world's largest high-s
 ## High Speed Rail: Fast Track to Sustainable Mobility
 - id: qxi18 · type: read · creator: International Union of Railways (UIC) · length: about 2 hours
 - access: free | free online
+- link: https://uic.org/IMG/pdf/2012_high_speed_brochure_2012.pdf
 
 ### Introduction
 A short free overview of high-speed rail around the world: definitions, lines in service and planned, and its energy and climate advantages.
@@ -656,6 +659,7 @@ The standard reference on overhead lines: wire tension, how the pantograph and w
 ## The 2007 TGV world speed record
 - id: qxi20 · type: read · creator: SNCF, Alstom and free explainers · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://www.alstom.com/press-releases-news/2007/4/alstom-rff-and-sncf-set-a-new-world-rail-speed-record-of-574kmh
 
 ### Introduction
 A specially prepared TGV set reached 574.8 km/h on the new eastern high-speed line in France, testing wheels, wire tension and power at the limits.

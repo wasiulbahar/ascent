@@ -372,6 +372,7 @@ A study defined frailty by five signs, including weight loss, weakness, exhausti
 ## Clinical Frailty Scale
 - id: gb11 · type: read · creator: Kenneth Rockwood and colleagues · year: 2005 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1188185/
 
 ### Introduction
 A simple nine-level scale, from very fit to terminally ill, that clinicians use to judge frailty at a glance.
@@ -472,6 +473,7 @@ A list of medicines that are often risky for older people, such as some sleeping
 ## STOPP/START criteria
 - id: gb14 · type: read · creator: Denis O'Mahony, Paul Gallagher and colleagues · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4339726/
 
 ### Introduction
 Two lists from Ireland: medicines older people should often stop, and helpful medicines they are often wrongly not given.
@@ -572,6 +574,7 @@ This stage covers the world's guidance on integrated care, a Dutch nurse-led hom
 ## Integrated care for older people (ICOPE)
 - id: gb17 · type: read · creator: World Health Organization · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241550109
 
 ### Introduction
 Guidelines for community care that keeps older people's abilities, such as mobility, memory, sight and hearing, as strong as possible.
@@ -700,6 +703,7 @@ The final stage covers drugs that target ageing cells, a trial of helping patien
 ## Senolytics in idiopathic pulmonary fibrosis
 - id: gb21 · type: read · creator: Jamie Justice, James Kirkland and colleagues, *EBioMedicine* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6412088/
 
 ### Introduction
 A first small human study of drugs that clear ageing “senescent” cells, an early step that needs much larger trials.
@@ -756,6 +760,7 @@ A trial in Canada found that sending patients and doctors information about risk
 ## Age-Friendly Health Systems: the 4Ms
 - id: gb23 · type: read · creator: Institute for Healthcare Improvement and partners · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.ihi.org/partner/consulting/focus-areas/age-friendly-health-systems-healthy-aging
 
 ### Introduction
 A framework built on four Ms: what matters to the person, medication, mentation and mobility.

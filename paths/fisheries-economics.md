@@ -270,6 +270,7 @@ The classic text applying dynamic optimisation to renewable resources, showing t
 ## Fisheries bioeconomics: theory, modelling and management
 - id: wq8 · type: read · creator: Juan Carlos Seijo, Omar Defeo and Silvia Salas, FAO · year: 1998 · length: about 10 hours
 - access: free | free online
+- link: https://www.fao.org/4/w6914e/w6914e00.htm
 
 ### Introduction
 A free FAO technical paper teaching how to build models that combine fish population growth with the costs and revenues of fishing.
@@ -342,6 +343,7 @@ Data from over 11,000 fisheries suggest that fisheries managed with catch shares
 ## Catch Share Design Manual
 - id: wq10 · type: read · creator: Kate Bonzon and colleagues, Environmental Defense Fund · year: 2010 · length: about 8 hours
 - access: free | free online
+- link: https://www.edf.org/sites/default/files/catch-share-design-manual.pdf
 
 ### Introduction
 A free step-by-step guide for managers and fishers on designing catch shares, from goals and eligibility to trading and monitoring.
@@ -370,6 +372,7 @@ A free step-by-step guide for managers and fishers on designing catch shares, fr
 ## New Zealand's Quota Management System
 - id: wq11 · type: read · creator: Fisheries New Zealand · year: 1986 · length: about 2 hours
 - access: free | free online
+- link: https://www.mpi.govt.nz/fishing-aquaculture/fisheries-management/quota-management-system
 
 ### Introduction
 The first national system of individual transferable quotas, setting total catches and letting owners trade shares of them.
@@ -442,6 +445,7 @@ This stage covers global fisheries subsidies, the economics of high-seas fishing
 ## Updated estimates and analysis of global fisheries subsidies
 - id: wq13 · type: read · creator: U. Rashid Sumaila and colleagues, *Marine Policy* · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6920478/
 
 ### Introduction
 Governments spent about 35 billion US dollars on fisheries subsidies in 2018, most of it on fuel and other support that boosts fishing capacity.
@@ -526,6 +530,7 @@ Developing countries often export high-value seafood and import cheaper fish, wh
 ## Estimating the worldwide extent of illegal fishing
 - id: wq16 · type: read · creator: David Agnew and colleagues, *PLoS ONE* · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2646833/
 
 ### Introduction
 Illegal and unreported fishing was estimated at 11 to 26 million tonnes a year, worth 10 to 23.5 billion US dollars.
@@ -626,6 +631,7 @@ Béné challenges the old view that fishers are poor simply because they fish, a
 ## The Vessel Day Scheme
 - id: wq19 · type: read · creator: Parties to the Nauru Agreement · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://pnatuna.com/content/pna-vessel-day-scheme
 
 ### Introduction
 Pacific island countries sell fishing days to foreign tuna boats at auction, raising their revenue several times over.
@@ -654,6 +660,7 @@ Pacific island countries sell fishing days to foreign tuna boats at auction, rai
 ## Euros vs. Yuan: comparing European and Chinese fishing access in West Africa
 - id: wq20 · type: read · creator: Dyhia Belhabib and colleagues, *PLoS ONE* · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4368511/
 
 ### Introduction
 European and Chinese fleets fish off West Africa under different kinds of deals, and host countries receive only a small share of the catch's value.
@@ -726,6 +733,7 @@ Models of fish stocks under warming suggest that reforms which adapt to shifting
 ## Projected change in global fisheries revenues under climate change
 - id: wq22 · type: read · creator: Vicky Lam and colleagues, *Scientific Reports* · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://www.nature.com/articles/srep32607
 
 ### Introduction
 Models project that warming will cut fisheries revenues worldwide, with the biggest losses in many tropical developing countries.

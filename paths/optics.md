@@ -189,6 +189,7 @@ This stage covers free textbook chapters, the eye and glasses, telescopes and mi
 ## University Physics Volume 3, chapters 1–2
 - id: op5 · type: read · creator: OpenStax · length: about 10 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-3/pages/preface
 
 ### Introduction
 The nature of light, reflection, refraction, total internal reflection, and how mirrors and lenses form images.
@@ -217,6 +218,7 @@ The nature of light, reflection, refraction, total internal reflection, and how 
 ## The eye and vision correction
 - id: op6 · type: read · creator: WHO World Report on Vision and free explainers · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241516570
 
 ### Introduction
 The eye's lens focuses images on the retina; glasses correct short- and long-sightedness, yet a billion people lack the glasses or care they need.
@@ -346,6 +348,7 @@ Light through two slits makes bright and dark fringes, showing it behaves as a w
 ## Polarisation
 - id: op10 · type: read · creator: OpenStax and free explainers · length: about 2 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization
 
 ### Introduction
 Light waves can vibrate in one direction; polarising sunglasses cut glare, and LCD screens control light with polarisers.
@@ -504,6 +507,7 @@ Stimulated emission in a gain medium between mirrors produces intense, coherent 
 ## The blue LED
 - id: op15 · type: read · creator: Nobel Prize 2014 popular information · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2014/popular-information/
 
 ### Introduction
 Efficient blue LEDs made bright, energy-saving white lighting possible and won the 2014 Nobel Prize.
@@ -604,6 +608,7 @@ Light trapped in ultra-pure glass fibres carries almost all long-distance intern
 ## Holography
 - id: op18 · type: read · creator: Nobel Prize 1971 materials (Dennis Gabor) · year: 1947 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1971/gabor/lecture/
 
 ### Introduction
 Holograms record both brightness and phase of light, recreating three-dimensional images; they protect banknotes and cards.
@@ -660,6 +665,7 @@ Solar cells turn light into electricity; falling costs have made solar power the
 ## Optical tweezers and intense laser pulses
 - id: op20 · type: read · creator: Nobel Prize 2018 popular information · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2018/popular-information/
 
 ### Introduction
 Arthur Ashkin's laser “tweezers” hold living cells; Strickland and Mourou's method makes extremely short, intense pulses used in eye surgery.
@@ -732,6 +738,7 @@ Engineered structures can bend light in ways natural materials can't, enabling f
 ## LIGO's interferometers
 - id: op22 · type: read · creator: LIGO Laboratory · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.ligo.caltech.edu/page/ligos-ifo
 
 ### Introduction
 Laser interferometers with 4 km arms detect changes thousands of times smaller than a proton, revealing gravitational waves.

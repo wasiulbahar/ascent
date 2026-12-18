@@ -344,6 +344,7 @@ A one-page letter predicting waves that travel along magnetic field lines in a c
 ## Dynamics of the interplanetary gas and magnetic fields
 - id: aj10 · type: read · creator: Eugene Parker · year: 1958 · length: about 3 hours
 - access: free | free online
+- link: https://articles.adsabs.harvard.edu/pdf/1958ApJ...128..664P
 
 ### Introduction
 Parker predicted that the Sun's hot outer atmosphere flows outward as a supersonic wind carrying a spiral magnetic field.
@@ -600,6 +601,7 @@ Proposed squeezing a tiny fuel pellet with lasers to thousands of times solid de
 ## Achievement of target gain larger than unity in an inertial fusion experiment
 - id: aj18 · type: read · creator: Indirect Drive ICF Collaboration (Abu-Shawareb and colleagues) · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1103/PhysRevLett.132.065102
 
 ### Introduction
 The National Ignition Facility's report of the 2022 shot that released more fusion energy than the laser energy delivered.
@@ -700,6 +702,7 @@ The final stage covers an international fusion outlook, plasmas in chip making, 
 ## World Fusion Outlook
 - id: aj21 · type: read · creator: International Atomic Energy Agency · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/Publications/PDF/FusionOutlook2023_web.pdf
 
 ### Introduction
 A yearly survey of fusion devices, programmes and private companies in countries around the world.

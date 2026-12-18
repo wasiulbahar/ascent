@@ -119,6 +119,7 @@ Mandela's autobiography, from rural childhood through 27 years in prison to lead
 ## Project Aristotle
 - id: ld3 · type: read · creator: Google re:Work · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness
 
 ### Introduction
 Google studied 180 teams and found that how members work together, above all psychological safety, mattered more than who was on the team.
@@ -270,6 +271,7 @@ Greenleaf argued the best leaders are servants first, measured by whether those 
 ## The GLOBE study
 - id: ld8 · type: read · creator: Robert House and colleagues; GLOBE project website · year: 2004 · length: about 4 hours
 - access: free-and-paid | summaries free
+- link: https://globeproject.com/
 
 ### Introduction
 A study of about 17,000 managers in 62 societies found some leader qualities valued everywhere, such as integrity, while others vary by culture.

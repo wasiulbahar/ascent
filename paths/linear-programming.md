@@ -92,6 +92,7 @@ A novel built on real history, following Kantorovich and other Soviet scientists
 ## Mathematics in Economics: Achievements, Difficulties, Perspectives
 - id: jpi2 · type: read · creator: Leonid Kantorovich, Nobel lecture · year: 1975 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/1975/kantorovich/lecture/
 
 ### Introduction
 Kantorovich's Nobel lecture looks back on how he came to optimal planning and what it could and could not do for economies.
@@ -271,6 +272,7 @@ Dantzig recalls planning work for the US Air Force, meeting von Neumann and how 
 ## Concepts of Optimality and Their Uses
 - id: jpi8 · type: read · creator: Tjalling Koopmans, Nobel lecture · year: 1975 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/1975/koopmans/lecture/
 
 ### Introduction
 Koopmans's Nobel lecture explains how efficient production and prices arise together in linear models of an economy.
@@ -501,6 +503,7 @@ Khachiyan adapted the ellipsoid method to prove that linear programs can be solv
 ## Smoothed Analysis of Algorithms: Why the Simplex Algorithm Usually Takes Polynomial Time
 - id: jpi15 · type: read · creator: Daniel Spielman and Shang-Hua Teng, *Journal of the ACM* · year: 2004 · length: about 4 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/cs/0111050
 
 ### Introduction
 Spielman and Teng showed that slightly perturbing any input makes the simplex method fast, explaining its success in practice.
@@ -529,6 +532,7 @@ Spielman and Teng showed that slightly perturbing any input makes the simplex me
 ## Interior Point Methods 25 Years Later
 - id: jpi16 · type: read · creator: Jacek Gondzio, *European Journal of Operational Research* · year: 2012 · length: about 3 hours
 - access: free-and-paid | a free preprint is available
+- link: https://webhomes.maths.ed.ac.uk/~gondzio/reports/ipmXXV.pdf
 
 ### Introduction
 A survey of interior-point methods, which cut through the inside of the feasible region instead of walking along its edges.
@@ -657,6 +661,7 @@ The paper that founded data envelopment analysis, using one linear program per u
 ## JuMP: A Modeling Language for Mathematical Optimization
 - id: jpi20 · type: read · creator: Iain Dunning, Joey Huchette and Miles Lubin, *SIAM Review* · year: 2017 · length: about 3 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/1508.01982
 
 ### Introduction
 The paper behind JuMP, a free modelling language in Julia that lets you write optimisation models close to the mathematics.
@@ -701,6 +706,7 @@ The final stage covers the history of solver speed, an open-source solver from E
 ## A Brief History of Linear and Mixed-Integer Programming Computation
 - id: jpi21 · type: read · creator: Robert Bixby, *Documenta Mathematica* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.4171/DMS/6/16
 
 ### Introduction
 Bixby shows how better algorithms and faster computers together sped up linear programming solvers by millions of times.
@@ -729,6 +735,7 @@ Bixby shows how better algorithms and faster computers together sped up linear p
 ## Parallelizing the Dual Revised Simplex Method
 - id: jpi22 · type: read · creator: Qi Huangfu and Julian Hall, *Mathematical Programming Computation* · year: 2018 · length: about 3 hours
 - access: free | free online (open access)
+- link: https://link.springer.com/article/10.1007/s12532-017-0130-5
 
 ### Introduction
 The paper behind the dual simplex solver in HiGHS, a fast open-source solver developed at the University of Edinburgh.
@@ -757,6 +764,7 @@ The paper behind the dual simplex solver in HiGHS, a fast open-source solver dev
 ## Practical Large-Scale Linear Programming using Primal-Dual Hybrid Gradient
 - id: jpi23 · type: read · creator: David Applegate and colleagues, *Advances in Neural Information Processing Systems* · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://proceedings.neurips.cc/paper/2021/hash/a8fbbd3b11424ce032ba813493d95ad7-Abstract.html
 
 ### Introduction
 The paper behind PDLP, a first-order method that solves very large linear programs using mainly matrix-vector products.

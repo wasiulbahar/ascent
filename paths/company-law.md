@@ -188,6 +188,7 @@ This stage covers a pilot who was his own company's employee, an asbestos group 
 ## *Lee v Lee's Air Farming Ltd*
 - id: cj5 · type: read · creator: Privy Council on appeal from New Zealand, with free case summaries · year: 1960 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKPC/1960/1960_33.html
 
 ### Introduction
 A crop-spraying pilot who controlled his company was also its employee, so his widow could claim workers' compensation after he died in a crash.
@@ -272,6 +273,7 @@ A man hit by a taxi sued the owner, who ran his fleet through many small compani
 ## *Prest v Petrodel Resources*
 - id: cj8 · type: read · creator: UK Supreme Court, with free case summaries · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://www.supremecourt.uk/cases/uksc-2013-0004
 
 ### Introduction
 In a divorce, houses held by a husband's companies were ordered to be transferred, but on trust grounds rather than by piercing the veil.
@@ -316,6 +318,7 @@ This stage covers directors who profited from their position, a board that sold 
 ## *Regal (Hastings) Ltd v Gulliver*
 - id: cj9 · type: read · creator: UK House of Lords, with free case summaries · year: 1942 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1942/1.html
 
 ### Introduction
 Directors who bought shares in a subsidiary and profited had to give up the profit, though they acted honestly and the company lost nothing.
@@ -528,6 +531,7 @@ After UK scandals, the committee recommended splitting the chair and chief execu
 ## The King IV Report on Corporate Governance
 - id: cj16 · type: read · creator: Institute of Directors in Southern Africa · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://www.ecgi.global/sites/default/files/codes/documents/King_Report_On_Corporate_Governance_For_South_Africa_2016.pdf
 
 ### Introduction
 South Africa's governance code asks boards to apply principles and explain how, with a strong focus on ethical leadership and stakeholders.
@@ -628,6 +632,7 @@ Once a company is clearly for sale, the board's duty becomes getting the best pr
 ## *Vedanta Resources v Lungowe*
 - id: cj19 · type: read · creator: UK Supreme Court, with free case summaries · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.supremecourt.uk/cases/uksc-2017-0185
 
 ### Introduction
 Zambian villagers harmed by pollution from a copper mine were allowed to sue the UK parent company in England.
@@ -700,6 +705,7 @@ The final stage covers the claim that shareholder primacy had won, a reply that 
 ## The End of History for Corporate Law
 - id: cj21 · type: read · creator: Henry Hansmann and Reinier Kraakman, *Georgetown Law Journal* · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://openyls.law.yale.edu/entities/publication/47662087-2b0c-4947-8034-e54982ee6590
 
 ### Introduction
 Two scholars argued that company laws around the world were converging on a model run in shareholders' interests.
@@ -756,6 +762,7 @@ A law professor argues that US law does not require companies to maximise shareh
 ## Statement on the Purpose of a Corporation
 - id: cj23 · type: read · creator: Business Roundtable · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.businessroundtable.org/business-roundtable-redefines-the-purpose-of-a-corporation-to-promote-an-economy-that-serves-all-americans
 
 ### Introduction
 Nearly 200 US chief executives committed to serve customers, employees, suppliers, communities and shareholders, prompting debate about whether anything changed.

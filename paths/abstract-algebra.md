@@ -187,6 +187,7 @@ This stage builds group theory with a free textbook, Harvard lectures, Lagrange'
 ## Abstract Algebra: Theory and Applications
 - id: aa5 · type: read · creator: Thomas W. Judson · length: about 50 hours
 - access: free | free online
+- link: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)
 
 ### Introduction
 A free textbook covering groups, rings and fields, with applications to coding theory and cryptography and SageMath exercises.
@@ -244,6 +245,7 @@ A full recorded Harvard course on groups, group actions, rings and fields, given
 ## Lagrange's theorem
 - id: aa7 · type: read · creator: Judson, chapter 6, and free explainers · length: about 4 hours
 - access: free | free online
+- link: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)/06%3A_Cosets_and_Lagrange's_Theorem
 
 ### Introduction
 The size of a subgroup always divides the size of the group, because cosets split the group into equal pieces.
@@ -316,6 +318,7 @@ This stage covers rings and ideals, finite fields and error-correcting codes, a 
 ## Rings and ideals
 - id: aa9 · type: read · creator: Judson, chapters 16–17 · length: about 8 hours
 - access: free | free online
+- link: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)
 
 ### Introduction
 Rings have addition and multiplication, like the integers; ideals play the role that normal subgroups play for groups.
@@ -344,6 +347,7 @@ Rings have addition and multiplication, like the integers; ideals play the role 
 ## Finite fields and error-correcting codes
 - id: aa10 · type: read · creator: Judson's coding theory chapters and Reed–Solomon explainers · year: 1960 · length: about 4 hours
 - access: free | free online
+- link: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)
 
 ### Introduction
 Codes built on finite fields let QR codes, CDs and deep-space probes recover data despite damage.
@@ -400,6 +404,7 @@ A comprehensive reference covering groups, rings, modules, fields and Galois the
 ## Polynomial rings
 - id: aa12 · type: read · creator: Judson, chapter 17, and free notes · length: about 4 hours
 - access: free | free online
+- link: https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)/17%3A_Polynomials
 
 ### Introduction
 Polynomials can be divided with remainder, and irreducible polynomials build new fields, like primes build integers.
@@ -632,6 +637,7 @@ Every continuous symmetry of a physical system gives a conservation law: time sy
 ## Elliptic curve cryptography
 - id: aa19 · type: read · creator: Cloudflare's primer and free explainers · year: 1985 onwards · length: about 3 hours
 - access: free | free online
+- link: https://blog.cloudflare.com/a-relatively-easy-to-understand-primer-on-elliptic-curve-cryptography/
 
 ### Introduction
 Points on elliptic curves form a group; hard problems in that group protect much of today's internet traffic.
@@ -704,6 +710,7 @@ The final stage covers representation theory, Emmy Noether's legacy, computer al
 ## Introduction to Representation Theory
 - id: aa21 · type: read · creator: Pavel Etingof and colleagues · year: 2011 · length: about 30 hours
 - access: free | free online
+- link: https://arxiv.org/abs/0901.0827
 
 ### Introduction
 Representations turn group elements into matrices, linking abstract algebra to linear algebra, physics and chemistry.

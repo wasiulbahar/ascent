@@ -272,6 +272,7 @@ A classic article that defined “hallmark events” and listed their economic, 
 ## Convention for the Safeguarding of the Intangible Cultural Heritage
 - id: rw8 · type: read · creator: UNESCO · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://ich.unesco.org/en/convention
 
 ### Introduction
 A treaty that protects living traditions, including festivals, rituals and festive events, and keeps lists of those in need of protection.
@@ -472,6 +473,7 @@ A guide to crowd density, flow and risk, showing how to plan spaces so that crow
 ## Crowd disasters as systemic failures: analysis of the Love Parade disaster
 - id: rw14 · type: read · creator: Dirk Helbing and Pratik Mukerji, *EPJ Data Science* · year: 2012 · length: about 2 hours
 - access: free | open access
+- link: https://epjdatascience.springeropen.com/articles/10.1140/epjds7
 
 ### Introduction
 An analysis of videos and records showing how many small planning failures together caused the deadly crush in Duisburg in 2010.
@@ -500,6 +502,7 @@ An analysis of videos and records showing how many small planning failures toget
 ## Report of the Technical Investigation of The Station Nightclub Fire
 - id: rw15 · type: read · creator: US National Institute of Standards and Technology · year: 2005 · length: about 4 hours
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar2v1.pdf
 
 ### Introduction
 An investigation into a 2003 fire, started by stage pyrotechnics, that spread through foam on the walls and killed 100 people.
@@ -528,6 +531,7 @@ An investigation into a 2003 fire, started by stage pyrotechnics, that spread th
 ## Manchester Arena Inquiry, Volume 1: Security for the Arena
 - id: rw16 · type: read · creator: Sir John Saunders · year: 2021 · length: about 6 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/manchester-arena-inquiry-volume-1-security-for-the-arena
 
 ### Introduction
 A public inquiry finding missed chances to stop the 2017 bombing after a pop concert, with lessons on security around venues.
@@ -572,6 +576,7 @@ This stage covers the true cost of the Olympics, the politics of hosting, worker
 ## The Oxford Olympics Study 2016: Cost and Cost Overrun at the Games
 - id: rw17 · type: read · creator: Bent Flyvbjerg, Allison Stewart and Alexander Budzier · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1607.04484
 
 ### Introduction
 A study of Games since 1960 finding that every one with data went over budget, with an average overrun of about 156%.
@@ -628,6 +633,7 @@ A former Olympic footballer argues that the Games use the mood of celebration to
 ## Building a Better World Cup: Protecting Migrant Workers in Qatar Ahead of FIFA 2022
 - id: rw19 · type: read · creator: Human Rights Watch · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.hrw.org/report/2012/06/12/building-better-world-cup/protecting-migrant-workers-qatar-ahead-fifa-2022
 
 ### Introduction
 A report on migrant workers building stadiums and hotels, describing debts to recruiters and passports taken by employers.

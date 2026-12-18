@@ -500,6 +500,7 @@ Recordings of children's clinic visits showed many interpreting errors, with ad 
 ## National Standards of Practice for Interpreters in Health Care
 - id: ot15 · type: read · creator: National Council on Interpreting in Health Care (US) · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://www.ncihc.org/assets/media/ncihc%20national%20standards%20of%20practice.pdf
 
 ### Introduction
 Sets out what healthcare interpreters should do, from accuracy and confidentiality to advocating when a patient's safety is at risk.
@@ -528,6 +529,7 @@ Sets out what healthcare interpreters should do, from accuracy and confidentiali
 ## Directive 2010/64/EU on the right to interpretation and translation in criminal proceedings
 - id: ot16 · type: read · creator: European Parliament and Council of the European Union · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://eur-lex.europa.eu/eli/dir/2010/64/oj
 
 ### Introduction
 An EU law giving suspects who do not understand the language the right to a free interpreter and to translations of key documents.
@@ -700,6 +702,7 @@ The final stage covers technology in interpreting, a speech translation model, t
 ## Interpreting and Technology
 - id: ot21 · type: read · creator: Claudio Fantinuoli (editor), Language Science Press · year: 2018 · length: about 8 hours
 - access: free | free online
+- link: https://langsci-press.org/catalog/book/209
 
 ### Introduction
 An open-access book on computer tools for interpreters, remote interpreting and the first steps towards machine interpreting.
@@ -728,6 +731,7 @@ An open-access book on computer tools for interpreters, remote interpreting and 
 ## SeamlessM4T
 - id: ot22 · type: read · creator: Meta AI (Seamless Communication team) · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2308.11596
 
 ### Introduction
 A single AI model that translates speech and text across about 100 languages, including speech to speech.

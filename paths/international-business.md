@@ -120,6 +120,7 @@ A business professor uses data to argue that the world is only semi-globalised a
 ## World Investment Report
 - id: jp3 · type: read · creator: UN Conference on Trade and Development (UNCTAD) · year: 1991 · length: about 4 hours per year (overview)
 - access: free | free online
+- link: https://unctad.org/topic/investment/world-investment-report
 
 ### Introduction
 UNCTAD's yearly report on foreign direct investment flows, the largest multinationals and investment policies around the world.
@@ -148,6 +149,7 @@ UNCTAD's yearly report on foreign direct investment flows, the largest multinati
 ## DHL Global Connectedness Report
 - id: jp4 · type: read · creator: Steven A. Altman and Pankaj Ghemawat, for DHL · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/centers-of-research/center-future-management/dhl-initiative-globalization/dhl-global-connectedness-report
 
 ### Introduction
 A free index that measures flows of trade, capital, information and people between countries, showing how connected the world really is.
@@ -626,6 +628,7 @@ Free data showing how much of a country's exports is really made at home and how
 ## World Development Report 2020: Trading for Development in the Age of Global Value Chains
 - id: jp19 · type: read · creator: World Bank · year: 2019 · length: about 6 hours (overview)
 - access: free | free online
+- link: https://www.worldbank.org/en/publication/wdr2020
 
 ### Introduction
 The World Bank finds that joining global value chains helped many poorer countries grow, while warning about uneven gains and new risks.

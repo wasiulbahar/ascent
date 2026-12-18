@@ -121,6 +121,7 @@ Silent films the Gilbreths made of bricklayers, factory workers and surgeons, wi
 ## What is industrial and systems engineering?
 - id: ii3 · type: read · creator: Institute of Industrial and Systems Engineers (IISE) · length: about 2 hours
 - access: free | free online
+- link: https://www.iise.org/details.aspx?id=716
 
 ### Introduction
 The professional body's free pages on what industrial engineers do, where they work, and the body of knowledge of the field.
@@ -576,6 +577,7 @@ This stage covers where things go and how they flow: facility layout, warehouses
 ## Warehouse & Distribution Science
 - id: ii17 · type: read · creator: John Bartholdi and Steven Hackman, Georgia Tech · length: about 20 hours for selected chapters
 - access: free | free online
+- link: https://www2.isye.gatech.edu/~jjb/wh/book/editions/wh-sci-0.98.pdf
 
 ### Introduction
 A free textbook on how warehouses work and how to design them: storage, order picking, slotting and the flow of goods.
@@ -660,6 +662,7 @@ A workbook teaching value stream mapping: drawing the flow of materials and info
 ## How to Improve: the Model for Improvement
 - id: ii20 · type: read · creator: Institute for Healthcare Improvement · length: about 2 hours
 - access: free | free online
+- link: https://www.ihi.org/resources/how-to-improve
 
 ### Introduction
 A free guide to three simple questions and plan–do–study–act cycles, used to test small changes in hospitals and clinics around the world.
@@ -704,6 +707,7 @@ The final stage looks at the big questions: how automation will change jobs, wha
 ## Industry 5.0: Towards a Sustainable, Human-Centric and Resilient European Industry
 - id: ii21 · type: read · creator: European Commission · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://op.europa.eu/en/publication-detail/-/publication/468a892a-5097-11eb-b59f-01aa75ed71a1/
 
 ### Introduction
 A short policy brief arguing that industry should aim not only at efficiency but at the wellbeing of workers, sustainability and resilience.

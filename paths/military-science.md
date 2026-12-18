@@ -120,6 +120,7 @@ A long history of strategy in war, politics and business, from the Bible and Sun
 ## War on the Rocks
 - id: kai3 · type: read · creator: War on the Rocks · year: 2013 · length: about 5 hours for selected articles
 - access: free | free online
+- link: https://warontherocks.com/
 
 ### Introduction
 An online journal and podcast where officers, scholars and officials debate strategy, defence policy and military affairs.
@@ -148,6 +149,7 @@ An online journal and podcast where officers, scholars and officials debate stra
 ## Modern War Institute
 - id: kai4 · type: read · creator: Modern War Institute at West Point · length: about 5 hours for selected articles
 - access: free | free online
+- link: https://mwi.westpoint.edu/
 
 ### Introduction
 A research centre at the US Military Academy that publishes free articles and podcasts on how wars are fought now and may be fought in future.
@@ -273,6 +275,7 @@ An Italian general predicted that bombers would decide wars by striking cities a
 ## On Guerrilla Warfare
 - id: kai8 · type: read · creator: Mao Zedong · year: 1937 · length: about 3 hours
 - access: free | free online
+- link: https://www.marxists.org/reference/archive/mao/works/1937/guerrilla-warfare/index.htm
 
 ### Introduction
 A short guide to war by small mobile bands that rely on the support of the people, written during the war against Japan and studied by insurgents and armies ever since.
@@ -529,6 +532,7 @@ A report for the Pentagon arguing that precision weapons, sensors and computers 
 ## SIPRI Military Expenditure Database
 - id: kai16 · type: read · creator: Stockholm International Peace Research Institute · length: about 2 hours
 - access: free | free online
+- link: https://www.sipri.org/databases/milex
 
 ### Introduction
 A free database of how much countries spend on their armed forces each year, in money and as a share of their economies.
@@ -729,6 +733,7 @@ A French philosopher argues that armed drones change the ethics of war by removi
 ## Preliminary Lessons in Conventional Warfighting from Russia's Invasion of Ukraine
 - id: kai22 · type: read · creator: Mykhaylo Zabrodskyi, Jack Watling, Oleksandr Danylyuk and Nick Reynolds, RUSI · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://rusi.org/explore-our-research/publications/special-resources/preliminary-lessons-conventional-warfighting-russias-invasion-ukraine-february-july-2022
 
 ### Introduction
 A report by Ukrainian and British researchers on the first months of the war, covering artillery, drones, electronic warfare and command.

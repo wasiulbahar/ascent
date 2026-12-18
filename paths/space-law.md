@@ -120,6 +120,7 @@ A journalist's account of how billionaires such as Elon Musk and Jeff Bezos buil
 ## Declaration of Legal Principles Governing the Activities of States in the Exploration and Use of Outer Space
 - id: dt3 · type: read · creator: UN General Assembly (resolution 1962 (XVIII)) · year: 1963 · length: about 1 hour
 - access: free | free online
+- link: https://www.unoosa.org/oosa/oosadoc/data/resolutions/1963/general_assembly_18th_session/res_1962_xviii.html
 
 ### Introduction
 The UN's first statement of space law: space is free for all, cannot be claimed by any state, and states answer for their companies' activities.
@@ -186,6 +187,7 @@ This stage covers the four treaties that followed the Outer Space Treaty: on res
 ## The Rescue Agreement
 - id: dt5 · type: read · creator: United Nations · year: 1968 · length: about 1 hour
 - access: free | free online
+- link: https://www.unoosa.org/oosa/SpaceLaw/rescue.html
 
 ### Introduction
 States must help astronauts in distress and return them, and return space objects to the state that launched them.
@@ -214,6 +216,7 @@ States must help astronauts in distress and return them, and return space object
 ## The Liability Convention
 - id: dt6 · type: read · creator: United Nations · year: 1972 · length: about 2 hours
 - access: free | free online
+- link: https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/liability-convention.html
 
 ### Introduction
 Launching states are absolutely liable for damage on Earth or to aircraft, but liable in space only if at fault.
@@ -242,6 +245,7 @@ Launching states are absolutely liable for damage on Earth or to aircraft, but l
 ## The Registration Convention
 - id: dt7 · type: read · creator: United Nations · year: 1975 · length: about 1 hour
 - access: free | free online
+- link: https://treaties.un.org/doc/Publication/UNTS/Volume%201023/volume-1023-I-15020-English.pdf
 
 ### Introduction
 States must register the objects they launch with the United Nations, giving basic details of each orbit.
@@ -270,6 +274,7 @@ States must register the objects they launch with the United Nations, giving bas
 ## The Moon Agreement
 - id: dt8 · type: read · creator: United Nations · year: 1979 · length: about 2 hours
 - access: free | free online
+- link: https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/moon-agreement.html
 
 ### Introduction
 A treaty calling the Moon's resources the common heritage of mankind, which few states have joined and no major space power has ratified.
@@ -342,6 +347,7 @@ A Soviet nuclear-powered satellite scattered radioactive debris over northern Ca
 ## The Bogotá Declaration
 - id: dt10 · type: read · creator: Eight equatorial states, with free texts and commentaries · year: 1976 · length: about 1 hour
 - access: free | free online
+- link: https://www.jaxa.jp/library/space_law/chapter_2/2-2-1-2_e.html
 
 ### Introduction
 Equatorial countries claimed the geostationary orbit above them, arguing it was a natural resource and not part of outer space.
@@ -442,6 +448,7 @@ This stage covers national space mining laws in the US and Luxembourg, the Artem
 ## The US Commercial Space Launch Competitiveness Act
 - id: dt13 · type: read · creator: US Congress, with free guides · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/PLAW-114publ90/html/PLAW-114publ90.htm
 
 ### Introduction
 A US law letting citizens own resources they extract from asteroids or the Moon, while saying the US claims no sovereignty.
@@ -470,6 +477,7 @@ A US law letting citizens own resources they extract from asteroids or the Moon,
 ## Luxembourg's space resources law
 - id: dt14 · type: read · creator: Parliament of Luxembourg, with free English texts · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://space-agency.public.lu/en/support/industry-portal/legal-framework/law-of-july-20th-2017.html
 
 ### Introduction
 A small European country's law letting licensed companies own space resources, to attract space mining businesses.
@@ -498,6 +506,7 @@ A small European country's law letting licensed companies own space resources, t
 ## The Artemis Accords
 - id: dt15 · type: read · creator: NASA and the US Department of State, with partner nations · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www3.nasa.gov/specials/artemis-accords/img/Artemis-Accords-signed-13Oct2020.pdf
 
 ### Introduction
 Non-binding principles for Moon exploration, including safety zones and resource extraction, signed by a growing number of countries.
@@ -598,6 +607,7 @@ Guidelines from space agencies to limit debris, such as removing dead satellites
 ## Guidelines for the Long-term Sustainability of Outer Space Activities
 - id: dt18 · type: read · creator: UN Committee on the Peaceful Uses of Outer Space · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.unoosa.org/res/oosadoc/data/documents/2021/stspace/stspace79_0_html/st_space79E.pdf
 
 ### Introduction
 Twenty-one voluntary guidelines on safe operations, sharing data, regulating national activities and international cooperation.
@@ -654,6 +664,7 @@ Experts' statement of how existing international law applies to military space a
 ## UN resolution on destructive anti-satellite missile tests
 - id: dt20 · type: read · creator: UN General Assembly (resolution 77/41) · year: 2022 · length: about 1 hour
 - access: free | free online
+- link: https://digitallibrary.un.org/record/3997622/files/A_RES_77_41-EN.pdf
 
 ### Introduction
 The General Assembly called on all states to commit not to carry out destructive direct-ascent anti-satellite missile tests.

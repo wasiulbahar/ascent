@@ -120,6 +120,7 @@ Watch and read landmark speeches, noting how each speaker uses structure, repeti
 ## speaking.io
 - id: ps3 · type: read · creator: Zach Holman · length: about 2 hours
 - access: free | free online
+- link: https://speaking.io/
 
 ### Introduction
 Short, practical essays on planning, writing, delivering and following up a talk, written for first-time speakers.
@@ -659,6 +660,7 @@ Methods for speaking without preparation, handling questions and small talk, suc
 ## Accessible presentations
 - id: ps20 · type: read · creator: W3C Web Accessibility Initiative · length: about 2 hours
 - access: free | free online
+- link: https://www.w3.org/WAI/teach-advocate/accessible-presentations/
 
 ### Introduction
 How to make talks accessible: describe visuals aloud, use readable slides and captions, and share materials in advance.

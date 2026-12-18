@@ -187,6 +187,7 @@ This stage covers a classic open study of oral literature, a Sesotho novel about
 ## Oral literature in Africa
 - id: fj5 · type: read · creator: Ruth Finnegan · year: 1970 · length: about 20 hours
 - access: free | free online (open access)
+- link: https://books.openedition.org/obp/1154
 
 ### Introduction
 A classic survey of African oral forms, praise poetry, epics, proverbs, riddles, drum language and stories, now free from Open Book Publishers.
@@ -573,6 +574,7 @@ This stage covers an Egyptian Nobel lecture, a Mozambican novel of civil war, an
 ## Naguib Mahfouz's Nobel lecture
 - id: fj17 · type: read · creator: Naguib Mahfouz · year: 1988 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/literature/1988/mahfouz/lecture/
 
 ### Introduction
 Mahfouz describes himself as the son of two civilisations, Pharaonic and Islamic, and speaks of suffering in the developing world.
@@ -729,6 +731,7 @@ Azaro, a spirit child who refuses to leave the human world, watches poverty and 
 ## Brittle Paper
 - id: fj22 · type: read · creator: Ainehi Edoro (founder) · length: about 4 hours
 - access: free | free online
+- link: https://brittlepaper.com/about/
 
 ### Introduction
 A leading online magazine of African literature, with news, reviews, interviews and new fiction and poetry.

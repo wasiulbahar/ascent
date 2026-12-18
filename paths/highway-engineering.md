@@ -187,6 +187,7 @@ This stage learns how engineers shape a road in plan and profile: a free nationa
 ## Design Manual for Roads and Bridges
 - id: jvo5 · type: read · creator: National Highways and the UK overseeing organisations · year: 1992 · length: about 10 hours for selected standards
 - access: free | free online
+- link: https://www.standardsforhighways.co.uk/dmrb
 
 ### Introduction
 The free set of standards for motorways and trunk roads in the United Kingdom, covering alignment, junctions, drainage, pavements and safety barriers.
@@ -371,6 +372,7 @@ A free report that calculates stresses and strains in pavement layers, then uses
 ## Pavement Interactive
 - id: jvo11 · type: read · creator: Pavement Tools Consortium · length: about 10 hours
 - access: free | free online
+- link: https://pavementinteractive.org/
 
 ### Introduction
 A free online encyclopedia of pavements explaining asphalt and concrete materials, mix design, testing, construction and maintenance in short, illustrated articles.
@@ -443,6 +445,7 @@ Most road failures start with water. This stage covers culvert design, a free gu
 ## Hydraulic Design of Highway Culverts (HDS-5)
 - id: jvo13 · type: read · creator: US Federal Highway Administration · year: 1985 · length: about 8 hours
 - access: free | free online
+- link: https://www.fhwa.dot.gov/engineering/hydraulics/pubs/12026/hif12026.pdf
 
 ### Introduction
 A free manual on sizing the pipes and boxes that carry streams under roads, including inlet and outlet control and protecting against scour.
@@ -627,6 +630,7 @@ A guide to the forgiving roadside: clear zones, breakaway posts, crash cushions 
 ## Road Safety Manual
 - id: jvo19 · type: read · creator: PIARC, the World Road Association · year: 2003 · length: about 10 hours for selected chapters
 - access: free | free online
+- link: https://roadsafety.piarc.org/en/introduction/preamble
 
 ### Introduction
 A free international manual on the safe system approach, crash data, safe road design and safety management for countries at every income level.
@@ -756,6 +760,7 @@ Software and manuals used in over 100 countries to predict road condition, user 
 ## The poverty impact of rural roads: evidence from Bangladesh
 - id: jvo23 · type: read · creator: Shahidur Khandker, Zaid Bakht and Gayatri Koolwal, *Economic Development and Cultural Change* · year: 2009 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://openknowledge.worldbank.org/entities/publication/b4c584a1-41c3-5aa7-90f8-cb4fdcdb9b8d/full
 
 ### Introduction
 A study finding that improved rural roads lowered transport costs, raised incomes and increased school enrolment in villages they reached.

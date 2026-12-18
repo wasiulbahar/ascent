@@ -217,6 +217,7 @@ An American foundation ran campaigns against hookworm across the world, shaping 
 ## Constitution of the World Health Organization
 - id: ga6 · type: read · creator: World Health Organization · year: 1946 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/about/governance/constitution
 
 ### Introduction
 The founding document of the WHO, defining health as complete physical, mental and social well-being and the highest standard of health as a right.
@@ -245,6 +246,7 @@ The founding document of the WHO, defining health as complete physical, mental a
 ## Declaration of Alma-Ata
 - id: ga7 · type: read · creator: International Conference on Primary Health Care (WHO and UNICEF) · year: 1978 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/i/item/declaration-of-alma-ata
 
 ### Introduction
 A declaration calling for “health for all by the year 2000” through primary health care, community participation and action on poverty.
@@ -345,6 +347,7 @@ A widely used textbook on the burden of disease, health systems, and the links b
 ## World Development Report 1993: Investing in Health
 - id: ga10 · type: read · creator: World Bank · year: 1993 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/5976
 
 ### Introduction
 A report that brought the disability-adjusted life year into wide use and argued for cost-effective packages of care, with lasting influence and criticism.
@@ -373,6 +376,7 @@ A report that brought the disability-adjusted life year into wide use and argued
 ## The Demographic and Health Surveys Program
 - id: ga11 · type: read · creator: DHS Program (USAID and ICF) · year: 1984 · length: about 4 hours
 - access: free | free online
+- link: https://dhsprogram.com/
 
 ### Introduction
 Large household surveys in over 90 countries that collect data on births, deaths, nutrition, vaccination and more, free for researchers.
@@ -473,6 +477,7 @@ A review of trials found that treated nets save about five or six children's liv
 ## Prevention of HIV-1 infection with early antiretroviral therapy (HPTN 052)
 - id: ga14 · type: read · creator: Myron Cohen and colleagues, *New England Journal of Medicine* · year: 2011 · length: about 2 hours
 - access: free-and-paid | free summaries are available
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3200068/
 
 ### Introduction
 Starting HIV treatment early cut transmission to partners by about 96%, showing that treatment is also prevention.
@@ -501,6 +506,7 @@ Starting HIV treatment early cut transmission to partners by about 96%, showing 
 ## The effect of malaria control on Plasmodium falciparum in Africa between 2000 and 2015
 - id: ga15 · type: read · creator: Samir Bhatt and colleagues, *Nature* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4820050/
 
 ### Introduction
 A modelling study estimated that control efforts prevented hundreds of millions of malaria cases in Africa, with treated nets doing most of the work.
@@ -529,6 +535,7 @@ A modelling study estimated that control efforts prevented hundreds of millions 
 ## Gavi, the Vaccine Alliance
 - id: ga16 · type: read · creator: Gavi · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://www.gavi.org/about-us/mission-vision
 
 ### Introduction
 A partnership of governments, the WHO, UNICEF, the World Bank and foundations that pays for vaccines in lower-income countries.
@@ -573,6 +580,7 @@ This stage covers a renewed call for primary health care, countries that achieve
 ## Declaration of Astana
 - id: ga17 · type: read · creator: World Health Organization and UNICEF · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/i/item/WHO-HIS-SDS-2018.61
 
 ### Introduction
 Forty years after Alma-Ata, countries renewed their commitment to primary health care as the basis of universal health coverage.
@@ -701,6 +709,7 @@ The final stage covers an Ebola vaccine trial, the fight for fair access to COVI
 ## Efficacy and effectiveness of an rVSV-vectored vaccine in preventing Ebola virus disease
 - id: ga21 · type: read · creator: Ana Maria Henao-Restrepo and colleagues, *The Lancet* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5364328/
 
 ### Introduction
 A ring vaccination trial in Guinea, vaccinating contacts of each new case, showed an Ebola vaccine was highly protective.

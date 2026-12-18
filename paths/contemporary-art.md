@@ -141,6 +141,7 @@ A potter and Turner Prize winner gives four funny, thoughtful radio lectures on 
 ## Art Terms
 - id: kq4 · type: read · creator: Tate · length: about 3 hours
 - access: free | free online
+- link: https://www.tate.org.uk/art/art-terms
 
 ### Introduction
 A free glossary of hundreds of art terms, from conceptual art and installation to performance, readymade and relational art, each with examples from Tate's collection.
@@ -347,6 +348,7 @@ Two leading Nigerian-born curators and scholars survey African and African-diasp
 ## Gutai Art Manifesto
 - id: kq11 · type: read · creator: Jirō Yoshihara · year: 1956 · length: about 1 hour
 - access: free | free online
+- link: https://shozoshimamoto.org/en/?p=2291
 
 ### Introduction
 The founder of the Gutai group in Japan calls for art that lets materials speak and the body act: painting with feet, ripping through paper screens and making art outdoors.
@@ -489,6 +491,7 @@ An Australian art historian argues that ‘contemporary’ is not just a period 
 ## In Defense of the Poor Image
 - id: kq16 · type: read · creator: Hito Steyerl (*e-flux journal*) · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://www.e-flux.com/journal/10/61362/in-defense-of-the-poor-image/
 
 ### Introduction
 An artist and writer defends the low-resolution copies of films and images that circulate online, arguing that they spread freely, reach new audiences and create new kinds of value.
@@ -675,6 +678,7 @@ An online exhibition of 100 works of net art from the 1980s onwards, restored so
 ## Arte Útil
 - id: kq22 · type: read · creator: Tania Bruguera and the Association of Arte Útil · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://arte-util.org/about/
 
 ### Introduction
 The Cuban artist Tania Bruguera calls for ‘useful art’ that works as a real tool in society, such as legal advice, schools or community services. Browse the archive of projects.

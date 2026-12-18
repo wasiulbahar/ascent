@@ -690,6 +690,7 @@ A scholar of Islamic studies explains how Muslim scholars have interpreted the Q
 ## The World's Muslims: Religion, Politics and Society
 - id: is22 · type: read · creator: Pew Research Center · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.pewresearch.org/religion/2013/04/30/the-worlds-muslims-religion-politics-society-overview/
 
 ### Introduction
 A survey of Muslims in 39 countries showing both shared beliefs and wide differences in practice and views on religion, politics and society.

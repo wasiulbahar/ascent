@@ -120,6 +120,7 @@ A funny and revealing memoir of a decade working as a valet and front-desk agent
 ## The Ritz-Carlton Gold Standards
 - id: ru3 · type: read · creator: The Ritz-Carlton Hotel Company · length: about 1 hour
 - access: free | free online
+- link: https://ritzcarltonleadershipcenter.com/about-us/about-us-foundations-of-our-brand/
 
 ### Introduction
 A short credo, motto and service values given to every employee, with the motto “We are Ladies and Gentlemen serving Ladies and Gentlemen”.
@@ -270,6 +271,7 @@ Essays on hospitality as an old social duty to strangers, not only a business, d
 ## Introduction to Tourism and Hospitality in BC
 - id: ru8 · type: read · creator: Morgan Westcott (editor), BCcampus · year: 2012 · length: about 12 hours
 - access: free | free open textbook
+- link: https://opentextbc.ca/introtourism/
 
 ### Introduction
 An open textbook on the sectors of tourism and hospitality, from accommodation and food services to customer service and careers.
@@ -527,6 +529,7 @@ An organiser for restaurant workers shows how low pay, no sick leave and discrim
 ## Guidelines on decent work and socially responsible tourism
 - id: ru16 · type: read · creator: International Labour Organization · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/resource/other/ilo-guidelines-decent-work-and-socially-responsible-tourism
 
 ### Introduction
 Guidelines agreed by governments, employers and unions on fair pay, safety, training and equal treatment for hotel and restaurant workers.
@@ -627,6 +630,7 @@ How three founders turned air mattresses in a San Francisco flat into a home-sha
 ## The impact of social media on lodging performance
 - id: ru19 · type: read · creator: Chris K. Anderson, Cornell Center for Hospitality Research · year: 2012 · length: about 1 hour
 - access: free | free online report
+- link: https://ecommons.cornell.edu/entities/publication/d64bbbba-651a-4e13-a058-af3e2e82f4cf
 
 ### Introduction
 A report finding that better online review scores let hotels charge higher prices and sell more rooms.
@@ -655,6 +659,7 @@ A report finding that better online review scores let hotels charge higher price
 ## Hotel Carbon Measurement Initiative
 - id: ru20 · type: read · creator: World Travel & Tourism Council and International Tourism Partnership · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://sustainablehospitalityalliance.org/resource/hotel-carbon-measurement-initiative/
 
 ### Introduction
 A shared method for hotels to calculate the carbon footprint of a night's stay or a meeting, so guests can compare them.
@@ -755,6 +760,7 @@ A review of studies on robots, artificial intelligence and self-service in hotel
 ## Hotel Sustainability Basics
 - id: ru23 · type: read · creator: World Travel & Tourism Council and partners · year: 2022 · length: about 1 hour
 - access: free | free online
+- link: https://wttc.org/initiatives/hotel-sustainability-basics
 
 ### Introduction
 A short set of starting actions, such as measuring energy and removing bulk plastic, that any hotel can take toward sustainability.

@@ -149,6 +149,7 @@ A history of restoration from early prairie plantings to a global science and pr
 ## The SER International Primer on Ecological Restoration
 - id: rc4 · type: read · creator: Society for Ecological Restoration · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://cdn.ymaws.com/www.ser.org/resource/resmgr/custompages/publications/ser_publications/ser_primer.pdf
 
 ### Introduction
 A short free primer that defines ecological restoration and lists the attributes of a restored ecosystem.
@@ -529,6 +530,7 @@ A film about Yacouba Sawadogo, a farmer in Burkina Faso who revived the old zaï
 ## Structural and functional loss in restored wetland ecosystems
 - id: rc16 · type: read · creator: David Moreno-Mateos and colleagues, *PLoS Biology* · year: 2012 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1371/journal.pbio.1001247
 
 ### Introduction
 A global analysis of hundreds of restored wetlands finding that, even after decades, they recover only about three-quarters of their structure and function.
@@ -573,6 +575,7 @@ This stage covers the science of trophic rewilding, a Siberian park meant to bri
 ## Science for a wilder Anthropocene: synthesis and future directions for trophic rewilding research
 - id: rc17 · type: read · creator: Jens-Christian Svenning and colleagues, *PNAS* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4743824
 
 ### Introduction
 A review of trophic rewilding, which restores large animals so their grazing, browsing and hunting reshape ecosystems.
@@ -657,6 +660,7 @@ A nature film about the Oostvaardersplassen in the Netherlands, where deer, hors
 ## Coral restoration – a systematic review of current methods, successes, failures and future directions
 - id: rc20 · type: read · creator: Lisa Boström-Einarsson and colleagues, *PLoS ONE* · year: 2020 · length: about 3 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1371/journal.pone.0226631
 
 ### Introduction
 A review of coral gardening, transplanting and other methods, finding promising survival but projects that are usually small, short and costly.
@@ -757,6 +761,7 @@ A global map showing that restoring 15 percent of converted land in priority are
 ## The Great Green Wall: Implementation Status and Way Ahead to 2030
 - id: rc23 · type: read · creator: UN Convention to Combat Desertification (UNCCD) · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.unccd.int/sites/default/files/2024-08/1551_GGW_Report_ENG_Final_040920.pdf
 
 ### Introduction
 A frank status report finding that Africa's Great Green Wall had restored only a small share of its 100-million-hectare target.

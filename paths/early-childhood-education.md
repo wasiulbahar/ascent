@@ -92,6 +92,7 @@ A developmental psychologist argues that adults should tend children like garden
 ## A World Ready to Learn: Prioritizing Quality Early Childhood Education
 - id: io2 · type: read · creator: UNICEF · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.unicef.org/reports/a-world-ready-to-learn-2019
 
 ### Introduction
 UNICEF's first global report on pre-primary education, showing who misses out and urging governments to fund quality early learning.
@@ -657,6 +658,7 @@ A large study of about 3,000 children in England found that high-quality prescho
 ## Labor market returns to an early childhood stimulation intervention in Jamaica
 - id: io20 · type: read · creator: Paul Gertler and colleagues · year: 2014 · length: about 2 hours
 - access: free-and-paid | copies are often free online
+- link: https://www.nber.org/papers/w19185
 
 ### Introduction
 Toddlers whose mothers were coached in play at home earned about a quarter more as adults, twenty years later.
@@ -701,6 +703,7 @@ The final stage covers a global framework for nurturing care, UNESCO's global re
 ## Nurturing Care Framework for Early Childhood Development
 - id: io21 · type: read · creator: World Health Organization, UNICEF and World Bank Group · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241514064
 
 ### Introduction
 A global framework naming five parts of nurturing care: good health, adequate nutrition, responsive caregiving, safety and early learning.
@@ -729,6 +732,7 @@ A global framework naming five parts of nurturing care: good health, adequate nu
 ## Global report on early childhood care and education: the right to a strong foundation
 - id: io22 · type: read · creator: UNESCO · year: 2024 · length: about 6 hours
 - access: free | free online
+- link: https://www.unicef.org/reports/global-report-early-childhood-care-and-education-right-strong-foundation
 
 ### Introduction
 UNESCO's global review of access, quality, workforce and funding in early education, with progress towards the 2030 goal.
@@ -757,6 +761,7 @@ UNESCO's global review of access, quality, workforce and funding in early educat
 ## Worthy Work, STILL Unlivable Wages
 - id: io23 · type: read · creator: Marcy Whitebook, Deborah Phillips and Carollee Howes · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://cscce.berkeley.edu/publications/report/worthy-work-still-unlivable-wages/
 
 ### Introduction
 A report showing that early educators remained among the lowest-paid workers 25 years after a landmark staffing study, and why this harms quality.

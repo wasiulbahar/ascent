@@ -149,6 +149,7 @@ A documentary series about bribery and power inside football's world governing b
 ## *Flood v Kuhn*
 - id: kd4 · type: read · creator: US Supreme Court, with free case summaries · year: 1972 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/USREPORTS-407/USREPORTS-407-258
 
 ### Introduction
 Baseball player Curt Flood challenged the reserve clause that tied him to his club, but the Court kept baseball's old exemption from antitrust law.
@@ -371,6 +372,7 @@ A footballer and a speed skater challenged CAS; the Court found arbitration was 
 ## *Dutee Chand v Athletics Federation of India and IAAF*
 - id: kd11 · type: read · creator: Court of Arbitration for Sport, with free case summaries · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://jurisprudence.tas-cas.org/Shared%20Documents/3759-PA.pdf
 
 ### Introduction
 An Indian sprinter challenged rules limiting women's natural testosterone; CAS suspended them for lack of evidence that they gave an unfair advantage.
@@ -599,6 +601,7 @@ Footballer Lassana Diarra challenged FIFA rules that made a new club share liabi
 ## *NCAA v Alston*
 - id: kd18 · type: read · creator: US Supreme Court, with free case summaries · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.supremecourt.gov/opinions/20pdf/20-512_gfbh.pdf
 
 ### Introduction
 The Court unanimously held that limits on education-related benefits for college athletes broke antitrust law.
@@ -655,6 +658,7 @@ An independent report on how FIFA should build human rights into its decisions, 
 ## The Ugly Side of the Beautiful Game
 - id: kd20 · type: read · creator: Amnesty International · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.amnesty.org/en/wp-content/uploads/2021/05/MDE2237412016ENGLISH.pdf
 
 ### Introduction
 A report on the exploitation of migrant workers building a World Cup stadium in Qatar, including unpaid wages and confiscated passports.
@@ -727,6 +731,7 @@ A documentary about the journalists and gymnasts who exposed abuse by a USA Gymn
 ## They're Chasing Us Away from Sport
 - id: kd22 · type: read · creator: Human Rights Watch · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.hrw.org/report/2020/12/04/theyre-chasing-us-away-sport/human-rights-violations-sex-testing-elite-women
 
 ### Introduction
 A report on how sex testing rules in athletics have harmed women from the Global South, with testimony from affected athletes.

@@ -149,6 +149,7 @@ A simple rule for fertiliser use: the right source, at the right rate, at the ri
 ## Fertilizers and Their Use
 - id: xv4 · type: read · creator: FAO and the International Fertilizer Industry Association · year: 2000 · length: about 4 hours
 - access: free | free online
+- link: https://www.fertilizer.org/wp-content/uploads/2023/01/2000_IFa_FAO_fertilizeruse.pdf
 
 ### Introduction
 A pocket guide for extension officers on nutrients, types of fertiliser and using them efficiently on small farms.
@@ -473,6 +474,7 @@ A reference describing the chemistry, uses and toxicity of hundreds of crop prot
 ## International Code of Conduct on Pesticide Management
 - id: xv14 · type: read · creator: FAO and WHO · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/3/i3604e/i3604e.pdf
 
 ### Introduction
 A voluntary code for governments and industry on testing, labelling, selling and disposing of pesticides safely.
@@ -574,6 +576,7 @@ This stage covers a treaty on trade in dangerous chemicals, pesticide bans and s
 ## Rotterdam Convention
 - id: xv17 · type: read · creator: United Nations Environment Programme and FAO · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://www.pic.int/TheConvention/Overview/TextoftheConvention/tabid/1048/
 
 ### Introduction
 A treaty requiring a country's prior informed consent before certain hazardous pesticides and chemicals are exported to it.
@@ -630,6 +633,7 @@ A study showing that banning the most toxic pesticides cut suicide deaths in Sri
 ## Worldwide Integrated Assessment of the impact of systemic pesticides on biodiversity and ecosystems
 - id: xv19 · type: read · creator: Task Force on Systemic Pesticides, *Environmental Science and Pollution Research* · year: 2015 · length: about 6 hours
 - access: free | free online
+- link: https://link.springer.com/article/10.1007/s11356-014-3220-1
 
 ### Introduction
 A review of neonicotinoids and fipronil, which spread through whole plants and can harm bees, birds and water life.
@@ -758,6 +762,7 @@ A study comparing how efficiently countries use nitrogen and how much better use
 ## Ledprona, the first sprayable RNA pesticide
 - id: xv23 · type: read · creator: GreenLight Biosciences and US Environmental Protection Agency, with free explainers · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.epa.gov/pesticides/epa-registers-novel-pesticide-technology-potato-crops
 
 ### Introduction
 A spray of double-stranded RNA that silences a vital gene in the Colorado potato beetle and breaks down quickly.

@@ -371,6 +371,7 @@ The latest edition of a classic practitioners' text, first published in 1979, on
 ## M5 accuracy competition: results, findings and conclusions
 - id: jtu11 · type: read · creator: Spyros Makridakis, Evangelos Spiliotis and Vassilios Assimakopoulos · year: 2022 · length: about 2 hours
 - access: free | free open access
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9232271
 
 ### Introduction
 A global forecasting contest using tens of thousands of Walmart sales series, won by machine learning methods.
@@ -471,6 +472,7 @@ Inventories fell steadily over two decades, and firms holding unusually large in
 ## An econometric analysis of inventory turnover performance in retail services
 - id: jtu14 · type: read · creator: Vishal Gaur, Marshall L. Fisher and Ananth Raman · year: 2005 · length: about 2 hours
 - access: free-and-paid | a free working-paper version is available
+- link: https://questrompublish.bu.edu/ren/seminar/vishal%20gaur/retailit%2020040728.pdf
 
 ### Introduction
 Inventory turnover differs among retailers with their profit margins, investment in stores and sales surprises, and fell over time.
@@ -499,6 +501,7 @@ Inventory turnover differs among retailers with their profit margins, investment
 ## Taking stock: a critical assessment of recent research on inventories
 - id: jtu15 · type: read · creator: Alan S. Blinder and Louis J. Maccini · year: 1991 · length: about 2 hours
 - access: free | free in the *Journal of Economic Perspectives*
+- link: https://www.aeaweb.org/articles?id=10.1257/jep.5.1.73
 
 ### Introduction
 Economists show that cuts in inventories account for a large share of the fall in output during recessions.
@@ -627,6 +630,7 @@ An MIT professor shows how firms can prepare for disruptions through redundancy,
 ## The GSCPI: a new barometer of global supply chain pressures
 - id: jtu19 · type: read · creator: Gianluca Benigno, Julian di Giovanni, Jan J. J. Groen and Adam I. Noble, Federal Reserve Bank of New York · year: 2022 · length: about 1 hour
 - access: free | free online
+- link: https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1017.pdf
 
 ### Introduction
 A central bank index combining shipping costs and business surveys to track supply chain pressure, which hit record highs in the pandemic.
@@ -727,6 +731,7 @@ A study of Wal-Mart stores finding that those using radio tags on cases had fewe
 ## The State of Food and Agriculture 2019: moving forward on food loss and waste reduction
 - id: jtu22 · type: read · creator: Food and Agriculture Organization of the United Nations (FAO) · year: 2019 · length: about 5 hours
 - access: free | free online
+- link: https://www.fao.org/interactive/state-of-food-agriculture/2019/en/
 
 ### Introduction
 The FAO estimates that around 14% of food is lost between harvest and retail, much of it from poor storage and handling.
@@ -755,6 +760,7 @@ The FAO estimates that around 14% of food is lost between harvest and retail, mu
 ## The big data newsvendor: practical insights from machine learning
 - id: jtu23 · type: read · creator: Gah-Yi Ban and Cynthia Rudin · year: 2019 · length: about 3 hours
 - access: free-and-paid | a free working-paper version is available
+- link: https://dspace.mit.edu/handle/1721.1/85658
 
 ### Introduction
 The authors use data on many features to choose order quantities directly, tested on nurse staffing in a hospital emergency room.

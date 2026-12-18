@@ -149,6 +149,7 @@ A free, structured course on drawing fundamentals: confident lines, boxes in per
 ## Urban Sketchers
 - id: dr4 · type: read · creator: Urban Sketchers community · year: 2007 onwards · length: about 2 hours
 - access: free | free online
+- link: https://www.urbansketchers.org/
 
 ### Introduction
 A worldwide community that draws on location from direct observation, sharing sketches of everyday life.

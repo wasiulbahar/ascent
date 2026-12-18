@@ -114,6 +114,7 @@ An advertising executive argues that small, “irrational” changes in how thin
 ## Principles of Marketing
 - id: mk3 · type: read · creator: OpenStax · year: 2023 · length: about 25 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/principles-marketing/pages/index
 
 ### Introduction
 A free textbook covering marketing strategy, consumer behaviour, research, segmentation, products, pricing, distribution and promotion.
@@ -724,6 +725,7 @@ Data protection law requires a lawful basis such as consent for using personal d
 ## Advertising to children and health
 - id: mk23 · type: read · creator: WHO recommendations on marketing foods to children; UNICEF and national rules · year: 2010 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/9789241500210
 
 ### Introduction
 The WHO recommends restricting marketing of foods high in fat, sugar and salt to children. Countries such as Chile, Norway and the UK have introduced rules.

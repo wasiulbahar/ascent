@@ -372,6 +372,7 @@ Separated spillovers that change what others can produce from those that only ch
 ## Environmental Regulations, Air and Water Pollution, and Infant Mortality in India
 - id: jju11 · type: read · creator: Michael Greenstone and Rema Hanna, *American Economic Review* · year: 2014 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w17210
 
 ### Introduction
 Found that India's air pollution rules cut pollution and infant deaths, while water rules had little effect, showing that enforcement matters.
@@ -472,6 +473,7 @@ Economists used lighthouses as the textbook public good, but Coase found that Br
 ## Halting Degradation of Natural Resources: Is There a Role for Rural Communities?
 - id: jju14 · type: read · creator: Jean-Marie Baland and Jean-Philippe Platteau, FAO · year: 1996 · length: about 12 hours
 - access: free | free online
+- link: https://www.fao.org/4/x5316e/x5316e00.htm
 
 ### Introduction
 Drawing on forests, pastures and fisheries in Africa and Asia, the authors ask when village communities can manage shared resources better than private owners or the state.
@@ -500,6 +502,7 @@ Drawing on forests, pastures and fisheries in Africa and Asia, the authors ask w
 ## Patent Buyouts: A Mechanism for Encouraging Innovation
 - id: jju15 · type: read · creator: Michael Kremer, *Quarterly Journal of Economics* · year: 1998 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w6304
 
 ### Introduction
 Kremer proposed that governments buy patents at prices set by auction and place the inventions in the public domain, keeping rewards without monopoly prices.
@@ -728,6 +731,7 @@ Demsetz criticised comparing real markets with an ideal government, which he cal
 ## Government Failure versus Market Failure
 - id: jju22 · type: read · creator: Clifford Winston, AEI-Brookings Joint Center · year: 2006 · length: about 4 hours
 - access: free | free online
+- link: https://www.brookings.edu/wp-content/uploads/2016/06/20061003.pdf
 
 ### Introduction
 A review of evidence on many policies, finding that government action often corrects market failures at high cost or makes things worse.

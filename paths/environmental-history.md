@@ -529,6 +529,7 @@ Brown uses archives and interviews in Ukraine and Belarus to argue that the heal
 ## Environment and Society Portal
 - id: ff16 · type: read · creator: Rachel Carson Center for Environment and Society · length: about 6 hours
 - access: free | free online
+- link: https://www.environmentandsociety.org/
 
 ### Introduction
 A free online collection of short illustrated articles, virtual exhibitions and digitised books on environmental history from around the world.
@@ -702,6 +703,7 @@ The final stage covers the proposal of the Anthropocene, a historian on climate 
 ## The Anthropocene
 - id: ff21 · type: read · creator: Paul Crutzen and Eugene Stoermer · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://www.mpic.de/3865097/the-anthropocene
 
 ### Introduction
 A short newsletter article proposing that humans had become a geological force and that the current era should be called the Anthropocene.

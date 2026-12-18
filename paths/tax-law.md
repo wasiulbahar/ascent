@@ -215,6 +215,7 @@ A comparison of tax systems across common-law, civil-law and other traditions, f
 ## *IRC v Duke of Westminster*
 - id: tc6 · type: read · creator: UK House of Lords, with free case summaries · year: 1936 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1935/4.html
 
 ### Introduction
 The Duke paid his gardener through a legal covenant instead of wages to cut his tax, and the Lords held that taxpayers may arrange their affairs to pay less.
@@ -271,6 +272,7 @@ A short-lived company created only to move shares tax-free was ignored, because 
 ## *Vodafone International Holdings v Union of India*
 - id: tc8 · type: read · creator: Supreme Court of India, with free case summaries · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://api.sci.gov.in/jonew/judis/39003.pdf
 
 ### Introduction
 India's Supreme Court held that Vodafone owed no tax on buying a Cayman company that owned an Indian business; Parliament then changed the law retrospectively.
@@ -629,6 +631,7 @@ A journalist's tour of the offshore world where the rich and the corrupt hide mo
 ## *WT Ramsay Ltd v IRC*
 - id: tc19 · type: read · creator: UK House of Lords, with free case summaries · year: 1981 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1981/1.html
 
 ### Introduction
 A company created an artificial loss through a circular, self-cancelling scheme, and the Lords looked at the transaction as a whole.

@@ -148,6 +148,7 @@ A global study of election manipulation, from gerrymandering and vote buying to 
 ## Voting Methods
 - id: eu4 · type: read · creator: Eric Pacuit, *Stanford Encyclopedia of Philosophy* · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/voting-methods/
 
 ### Introduction
 A clear guide to plurality, ranked and approval voting and the puzzles they create, such as Condorcet's paradox.
@@ -270,6 +271,7 @@ Traces European party systems to four social cleavages, such as church against s
 ## Comparative Study of Electoral Systems
 - id: eu8 · type: read · creator: CSES collaborative programme · year: 1996 · length: about 3 hours
 - access: free | free online
+- link: https://cses.org/
 
 ### Introduction
 A shared set of questions added to post-election surveys in dozens of countries, letting researchers compare voters under different rules.
@@ -370,6 +372,7 @@ Cox shows how voters and elites coordinate strategically, so that a district ele
 ## Social Choice and Individual Values
 - id: eu11 · type: read · creator: Kenneth Arrow · year: 1951 · length: about 6 hours
 - access: free | free online from the Cowles Foundation
+- link: https://cowles.yale.edu/sites/default/files/2022-09/m12-2-all.pdf
 
 ### Introduction
 Arrow proved that no ranked voting rule can meet a few reasonable fairness conditions at once, except by making one voter a dictator.
@@ -526,6 +529,7 @@ Builds a database of fake news stories and surveys voters, estimating that the a
 ## Meta Ad Library
 - id: eu16 · type: read · creator: Meta (formerly Facebook) · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://transparency.meta.com/en-gb/researchtools/ad-library-tools/
 
 ### Introduction
 A searchable archive of political and social-issue adverts on Facebook and Instagram, showing who paid and roughly how much.
@@ -598,6 +602,7 @@ Uses expert surveys from many countries to show how flawed elections weaken trus
 ## Declaration of Principles for International Election Observation
 - id: eu18 · type: read · creator: United Nations and international observer organisations · year: 2005 · length: about 1 hour
 - access: free | free online
+- link: https://www.idea.int/publications/catalogue/declaration-principles-international-election-observation-and-code-conduct
 
 ### Introduction
 Common standards, with a code of conduct, for impartial and independent observation of elections around the world.
@@ -626,6 +631,7 @@ Common standards, with a code of conduct, for impartial and independent observat
 ## Statistical Detection of Systematic Election Irregularities
 - id: eu19 · type: read · creator: Peter Klimek, Yuri Yegorov, Rudolf Hanel and Stefan Thurner, *PNAS* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3478593/
 
 ### Introduction
 Plots turnout against vote share to find ‘election fingerprints’, showing patterns consistent with ballot stuffing in some countries.
@@ -754,6 +760,7 @@ A study of 10 million users finding that people's own choices limited exposure t
 ## Forecasting Elections with Non-Representative Polls
 - id: eu23 · type: read · creator: Wei Wang, David Rothschild, Sharad Goel and Andrew Gelman, *International Journal of Forecasting* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://sites.stat.columbia.edu/gelman/research/unpublished/forecasting-with-nonrepresentative-polls.pdf
 
 ### Introduction
 Polling Xbox gamers, who were very unrepresentative, still gave accurate forecasts after careful statistical adjustment.

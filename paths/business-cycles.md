@@ -93,6 +93,7 @@ A simple animated video that explains growth, short debt cycles and long debt cy
 ## Business cycle dating
 - id: qpe2 · type: read · creator: National Bureau of Economic Research, Business Cycle Dating Committee · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/research/business-cycle-dating
 
 ### Introduction
 The NBER committee explains how it decides when US recessions start and end, and lists every peak and trough since the 1850s.
@@ -187,6 +188,7 @@ This stage covers the classic definition of a business cycle, a survey of indica
 ## Measuring Business Cycles
 - id: qpe5 · type: read · creator: Arthur Burns and Wesley Mitchell, NBER · year: 1946 · length: about 20 hours
 - access: free | free online
+- link: https://www.nber.org/books-and-chapters/measuring-business-cycles
 
 ### Introduction
 Defined a business cycle as expansions in many activities followed by general recessions, contractions and revivals, lasting from over a year to about ten years.
@@ -215,6 +217,7 @@ Defined a business cycle as expansions in many activities followed by general re
 ## Business Cycles: Theory, History, Indicators, and Forecasting
 - id: qpe6 · type: read · creator: Victor Zarnowitz, NBER · year: 1992 · length: about 25 hours
 - access: free | free online
+- link: https://www.nber.org/books-and-chapters/business-cycles-theory-history-indicators-and-forecasting
 
 ### Introduction
 A broad survey of business cycle theories and history, with chapters on leading indicators and how well forecasters predict turning points.
@@ -271,6 +274,7 @@ Introduced a widely used filter that splits a data series into a smooth trend an
 ## Business Cycle Fluctuations in US Macroeconomic Time Series
 - id: qpe8 · type: read · creator: James Stock and Mark Watson, *Handbook of Macroeconomics* · year: 1999 · length: about 4 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w6528
 
 ### Introduction
 A careful description of how output, jobs, prices and other series move over the cycle, the basic facts any theory must explain.
@@ -315,6 +319,7 @@ This stage covers debt deflation, the multiplier and accelerator, the politics o
 ## The Debt-Deflation Theory of Great Depressions
 - id: qpe9 · type: read · creator: Irving Fisher, *Econometrica* · year: 1933 · length: about 2 hours
 - access: free | free online
+- link: https://fraser.stlouisfed.org/files/docs/meltzer/fisdeb33.pdf
 
 ### Introduction
 Fisher argued that heavy debts lead to distress selling and falling prices, which raise the real burden of debt and deepen the slump.
@@ -471,6 +476,7 @@ A model with many industries in which shocks to one sector spread through supply
 ## Theory Ahead of Business Cycle Measurement
 - id: qpe14 · type: read · creator: Edward Prescott, Federal Reserve Bank of Minneapolis *Quarterly Review* · year: 1986 · length: about 2 hours
 - access: free | free online
+- link: https://www.minneapolisfed.org/research/quarterly-review/theory-ahead-of-business-cycle-measurement
 
 ### Introduction
 Prescott argued that shocks to technology explain much of the ups and downs in US output, and that theory had moved ahead of measurement.
@@ -499,6 +505,7 @@ Prescott argued that shocks to technology explain much of the ups and downs in U
 ## Some Skeptical Observations on Real Business Cycle Theory
 - id: qpe15 · type: read · creator: Lawrence Summers, Federal Reserve Bank of Minneapolis *Quarterly Review* · year: 1986 · length: about 1 hour
 - access: free | free online
+- link: https://www.minneapolisfed.org/research/quarterly-review/some-skeptical-observations-on-real-business-cycle-theory
 
 ### Introduction
 A sharp reply to Prescott asking where the large technology shocks are and why the model ignores breakdowns in exchange and credit.
@@ -571,6 +578,7 @@ This stage covers a test of whether monetary policy matters, bank failures in th
 ## Does Monetary Policy Matter? A New Test in the Spirit of Friedman and Schwartz
 - id: qpe17 · type: read · creator: Christina Romer and David Romer, *NBER Macroeconomics Annual* · year: 1989 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w2966
 
 ### Introduction
 Using the Federal Reserve's own records to find times it deliberately fought inflation, the Romers showed that output fell sharply afterwards.
@@ -627,6 +635,7 @@ Bernanke argued that bank failures destroyed knowledge about borrowers, cutting 
 ## When Credit Bites Back
 - id: qpe19 · type: read · creator: Òscar Jordà, Moritz Schularick and Alan Taylor, *Journal of Money, Credit and Banking* · year: 2013 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.frbsf.org/research-and-insights/publications/working-papers/when-credit-bites-back-leverage-business-cycles-and-crises
 
 ### Introduction
 Using data for 14 rich countries since 1870, found that recessions that follow credit booms are deeper and longer.
@@ -655,6 +664,7 @@ Using data for 14 rich countries since 1870, found that recessions that follow c
 ## Household Debt and Business Cycles Worldwide
 - id: qpe20 · type: read · creator: Atif Mian, Amir Sufi and Emil Verner, *Quarterly Journal of Economics* · year: 2017 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w21581
 
 ### Introduction
 Using data from 30 countries, found that a rise in household debt predicts slower growth and higher unemployment a few years later.
@@ -699,6 +709,7 @@ The final stage covers cycles in emerging markets, a world business cycle, the p
 ## Emerging Market Business Cycles: The Cycle Is the Trend
 - id: qpe21 · type: read · creator: Mark Aguiar and Gita Gopinath, *Journal of Political Economy* · year: 2007 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w10734
 
 ### Introduction
 In emerging economies such as Mexico, shocks to long-run growth matter more than temporary shocks, which explains why consumption swings so much.

@@ -120,6 +120,7 @@ Regular reports comparing health spending, workforce, access and outcomes across
 ## Global Health Expenditure Database
 - id: ha3 · type: read · creator: World Health Organization · length: about 3 hours
 - access: free | free online
+- link: https://apps.who.int/nha/database/
 
 ### Introduction
 Free data on how much countries spend on health and who pays: governments, insurance, donors or households.
@@ -343,6 +344,7 @@ The standard textbook on comparing the costs and outcomes of health care options
 ## Economics of coronary artery bypass grafting
 - id: ha10 · type: read · creator: Alan Williams, *BMJ* · year: 1985 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1416615/
 
 ### Introduction
 Williams compared heart surgery with other treatments by cost per quality-adjusted life year, an early QALY league table.
@@ -399,6 +401,7 @@ A short questionnaire on five areas of health, used around the world to turn hea
 ## Methods for the estimation of the NICE cost effectiveness threshold
 - id: ha12 · type: read · creator: Karl Claxton and colleagues, *Health Technology Assessment* · year: 2015 · length: about 4 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4781395/
 
 ### Introduction
 A study estimating how much health the English NHS loses elsewhere when it spends more on a new treatment, suggesting a lower threshold than NICE uses.
@@ -471,6 +474,7 @@ A clear framework of the functions of health financing, raising money, pooling i
 ## The Oregon Health Insurance Experiment: evidence from the first year
 - id: ha14 · type: read · creator: Amy Finkelstein, Katherine Baicker and colleagues, *Quarterly Journal of Economics* · year: 2012 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w17190
 
 ### Introduction
 A lottery for public insurance showed that coverage raised use of care, cut financial strain and improved mental health in the first year.

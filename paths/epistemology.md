@@ -575,6 +575,7 @@ This stage covers Indian theories of the sources of knowledge, testimony, disagr
 ## Epistemology in classical Indian philosophy
 - id: ek17 · type: read · creator: Stanford Encyclopedia of Philosophy · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/epistemology-india/
 
 ### Introduction
 Nyāya, Buddhist and other schools debated the valid sources of knowledge, such as perception, inference and testimony.
@@ -731,6 +732,7 @@ Quine argued that epistemology should become part of psychology, studying how pe
 ## Bayesian epistemology
 - id: ek22 · type: read · creator: Stanford Encyclopedia of Philosophy · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/epistemology-bayesian/
 
 ### Introduction
 Beliefs come in degrees, measured as probabilities, and should be updated by Bayes's rule when new evidence arrives.

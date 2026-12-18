@@ -591,6 +591,7 @@ The history of conflict between archaeologists and Native Americans over ancestr
 ## Convention on the Illicit Trafficking of Cultural Property
 - id: ak19 · type: read · creator: UNESCO · year: 1970 · length: about 2 hours
 - access: free | free on the UNESCO website
+- link: https://en.unesco.org/fighttrafficking/1970
 
 ### Introduction
 The international treaty against the theft and illegal export of cultural objects. Read it with a short case of a looted object returned to its country, and note what the treaty can and cannot do.

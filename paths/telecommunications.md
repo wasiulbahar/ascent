@@ -148,6 +148,7 @@ Listen live to radio bands through receivers around the world, in your browser. 
 ## ITU history portal
 - id: tb4 · type: read · creator: International Telecommunication Union · length: about 3 hours
 - access: free | free online
+- link: https://www.itu.int/en/history
 
 ### Introduction
 The history of the ITU, founded in 1865 to agree telegraph rules between countries, and how it grew to coordinate radio, satellites and global standards.
@@ -243,6 +244,7 @@ Free MIT lectures and notes on source coding, quantisation, modulation, detectio
 ## PySDR: A Guide to SDR and DSP using Python
 - id: tb7 · type: read · creator: Marc Lichtman · length: about 15 hours
 - access: free | free online
+- link: https://pysdr.org
 
 ### Introduction
 A free guide to software-defined radio: IQ sampling, modulation, filters, synchronisation and decoding real signals with Python and cheap radio hardware.
@@ -315,6 +317,7 @@ This stage covers wireless links and mobile networks: fading and diversity, the 
 ## Fundamentals of Wireless Communication
 - id: tb9 · type: read · creator: David Tse and Pramod Viswanath · year: 2005 · length: about 40 hours for selected chapters
 - access: free | free online from the authors
+- link: https://web.stanford.edu/~dntse/wireless_book.html
 
 ### Introduction
 A leading textbook on fading channels, diversity, OFDM, multiple antennas and the capacity of wireless systems, free from the authors' website.
@@ -756,6 +759,7 @@ Wu argues that communication industries swing between open competition and close
 ## Connecting Africa Through Broadband
 - id: tb23 · type: read · creator: World Bank · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://documents.worldbank.org/en/publication/documents-reports/documentdetail/131521594177485720
 
 ### Introduction
 A strategy for bringing broadband to everyone in Africa, covering fibre backbones, mobile networks, costs and policy.

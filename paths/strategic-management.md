@@ -628,6 +628,7 @@ Instead of fighting rivals in crowded 'red oceans', firms can create uncontested
 ## The Internet Tidal Wave
 - id: sg19 · type: read · creator: Bill Gates, Microsoft internal memo · year: 1995 · length: about 1 hour
 - access: free | free online
+- link: https://constitutioncenter.org/the-constitution/historic-document-library/detail/the-internet-tidal-wave-1995
 
 ### Introduction
 Gates told Microsoft staff that the internet was the most important development since the IBM PC and must shape every product.
@@ -656,6 +657,7 @@ Gates told Microsoft staff that the internet was the most important development 
 ## 1997 letter to shareholders
 - id: sg20 · type: read · creator: Jeff Bezos, Amazon · year: 1997 · length: about 1 hour
 - access: free | free online
+- link: https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders
 
 ### Introduction
 Amazon's first letter to shareholders, titled 'It's All About the Long Term', explained why it would invest for market leadership over short-term profit.
@@ -756,6 +758,7 @@ McGrath argues that lasting advantage is rare, so firms must keep launching and 
 ## The Testament of a Furniture Dealer
 - id: sg23 · type: read · creator: Ingvar Kamprad, IKEA · year: 1976 · length: about 1 hour
 - access: free | free online
+- link: https://www.ikea.com/my/en/files/pdf/7c/03/7c03f40f/the-testament-of-a-furniture-dealer.pdf
 
 ### Introduction
 IKEA's founder set out its purpose, to create a better everyday life for the many people, and the frugal culture to achieve it.

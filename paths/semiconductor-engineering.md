@@ -121,6 +121,7 @@ A free video channel explaining the history and business of the semiconductor in
 ## Transistor Technology Evokes New Physics (Nobel lecture)
 - id: hl3 · type: read · creator: William Shockley · year: 1956 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1956/shockley/lecture/
 
 ### Introduction
 The Nobel lecture of one of the transistor's inventors, explaining electrons and holes and how the junction transistor works.
@@ -245,6 +246,7 @@ Free MIT lectures and problem sets on semiconductor physics, diodes, MOSFETs and
 ## PVEducation
 - id: hl7 · type: read · creator: Christiana Honsberg and Stuart Bowden · length: about 8 hours
 - access: free | free online
+- link: https://pveducation.org/pvcdrom/welcome-to-pvcdrom
 
 ### Introduction
 A free interactive textbook on solar cells, with excellent chapters on semiconductors, generation and recombination of carriers, and the p–n junction.
@@ -373,6 +375,7 @@ The paper that set out scaling rules: shrink a transistor's dimensions and volta
 ## Chip Hall of Fame
 - id: hl11 · type: read · creator: IEEE Spectrum · length: about 4 hours
 - access: free | free online
+- link: https://spectrum.ieee.org/welcome-to-the-chip-hall-of-fame
 
 ### Introduction
 Short free articles on the most important chips in history, from early logic and memory to microprocessors, image sensors and AI accelerators.
@@ -631,6 +634,7 @@ A project that lets beginners design a small digital circuit with free tools and
 ## SkyWater SKY130 open process design kit
 - id: hl19 · type: read · creator: Google and SkyWater Technology · year: 2020 · length: about 6 hours
 - access: free | free online
+- link: https://skywater-pdk.readthedocs.io/en/main/
 
 ### Introduction
 The first open-source process design kit for a real manufacturing process, publishing the rules and models needed to design chips for a 130 nm process.
@@ -759,6 +763,7 @@ A study showing that no country makes chips alone, but that some steps, especial
 ## Chasing Carbon: The Elusive Environmental Footprint of Computing
 - id: hl23 · type: read · creator: Udit Gupta and colleagues · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2011.02839
 
 ### Introduction
 A study showing that for many devices most carbon emissions come from making the chips, not from using them.

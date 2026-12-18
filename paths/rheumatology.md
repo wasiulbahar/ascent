@@ -345,6 +345,7 @@ The standard reference textbook of rheumatology, from the immune system to every
 ## A screening history and examination of the locomotor system (GALS)
 - id: khe10 · type: read · creator: Michael Doherty and colleagues, *Annals of the Rheumatic Diseases* · year: 1992 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1012427
 
 ### Introduction
 A quick screening of gait, arms, legs and spine that any doctor can use to find joint problems.
@@ -529,6 +530,7 @@ Japanese research on the signalling molecule interleukin-6 led to a medicine fir
 ## EULAR recommendations for the management of rheumatoid arthritis
 - id: khe16 · type: read · creator: Josef Smolen and colleagues, EULAR · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2935329
 
 ### Introduction
 European recommendations, updated regularly, for starting methotrexate early and treating towards a clear target.
@@ -657,6 +659,7 @@ A Turkish dermatologist described a disease of mouth and genital ulcers and eye 
 ## Global, regional, and national burden of gout
 - id: khe20 · type: read · creator: GBD 2021 Gout Collaborators, *The Lancet Rheumatology* · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S2665-9913(24)00117-6
 
 ### Introduction
 A study estimating that gout affects tens of millions worldwide and is rising, linked to obesity and kidney disease.
@@ -701,6 +704,7 @@ The final stage covers CAR T cells for lupus, a large safety trial of JAK inhibi
 ## Anti-CD19 CAR T cell therapy for refractory systemic lupus erythematosus
 - id: khe21 · type: read · creator: Andreas Mackensen, Georg Schett and colleagues, *Nature Medicine* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.nature.com/articles/s41591-022-02017-5
 
 ### Introduction
 A German team used engineered immune cells, first made for cancer, to put severe lupus into drug-free remission.

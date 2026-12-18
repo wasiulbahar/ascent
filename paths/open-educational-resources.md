@@ -187,6 +187,7 @@ This stage covers the declaration from the first World OER Congress, the 5Rs, th
 ## Paris OER Declaration
 - id: zv5 · type: read · creator: UNESCO World OER Congress · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://iite.unesco.org/files/news/639202/Paris%20OER%20Declaration_01.pdf
 
 ### Introduction
 Calls on governments to openly license teaching materials produced with public money.
@@ -344,6 +345,7 @@ MIT's former president explains why it opened its courses and imagines a worldwi
 ## OpenStax
 - id: zv10 · type: read · creator: Rice University · year: 2012 · length: about 10 hours
 - access: free | free online
+- link: https://openstax.org/
 
 ### Introduction
 A non-profit publisher of peer-reviewed, openly licensed textbooks for school and university courses, used by millions of students.
@@ -372,6 +374,7 @@ A non-profit publisher of peer-reviewed, openly licensed textbooks for school an
 ## The Open Textbook Library
 - id: zv11 · type: read · creator: Open Education Network, University of Minnesota · year: 2012 · length: about 5 hours
 - access: free | free online
+- link: https://open.umn.edu/opentextbooks
 
 ### Introduction
 A searchable library of more than a thousand open textbooks, many with reviews by teachers who have used them.
@@ -472,6 +475,7 @@ Studies from 21 countries in South America, Africa and Asia on who uses OER, who
 ## African Storybook
 - id: zv14 · type: read · creator: Saide (South African Institute for Distance Education) · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://africanstorybook.org/
 
 ### Introduction
 An open library of picture stories for young children in many African languages, which anyone can translate and adapt.
@@ -572,6 +576,7 @@ This stage covers teaching that is only possible with OER, students writing open
 ## Defining OER-enabled pedagogy
 - id: zv17 · type: read · creator: David Wiley and John Levi Hilton III, *International Review of Research in Open and Distributed Learning* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.irrodl.org/index.php/irrodl/article/view/3601
 
 ### Introduction
 Defines teaching that is only possible because materials are open, such as students improving a textbook for future classes.
@@ -628,6 +633,7 @@ Teachers describe projects in which students wrote, edited and published open te
 ## Changing our (dis)course: a distinctive social justice aligned definition of open education
 - id: zv19 · type: read · creator: Sarah Lambert, *Journal of Learning for Development* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://jl4d.org/index.php/ejl4d/article/view/290
 
 ### Introduction
 Argues that open education should be judged by whether it helps learners who are excluded, using ideas of fair distribution, recognition and voice.

@@ -121,6 +121,7 @@ Free animated videos that explain the books and big themes of the Bible and how 
 ## Fides et Ratio
 - id: xj3 · type: read · creator: Pope John Paul II · year: 1998 · length: about 4 hours
 - access: free | free online
+- link: https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 
 ### Introduction
 A letter arguing that faith and reason are like two wings on which the human spirit rises towards truth.
@@ -472,6 +473,7 @@ Written as Newman moved from the Church of England to Catholicism, it argues tha
 ## The Barmen Theological Declaration
 - id: xj14 · type: read · creator: The Confessing Church in Germany · year: 1934 · length: about 1 hour
 - access: free | free online
+- link: https://www.ekd.de/en/the-barmen-declaration-133.htm
 
 ### Introduction
 Church leaders rejected Nazi attempts to control the church, insisting that Christ alone, not the state, rules it.
@@ -572,6 +574,7 @@ This stage covers a challenge to apartheid, a feminist theology, a theology from
 ## The Kairos Document
 - id: xj17 · type: read · creator: South African theologians · year: 1985 · length: about 2 hours
 - access: free | free online
+- link: https://www.sahistory.org.za/archive/challenge-church-theological-comment-political-crisis-south-africa-kairos-document-1985
 
 ### Introduction
 Theologians criticised churches that supported or stayed silent on apartheid, and called for a prophetic theology.
@@ -756,6 +759,7 @@ An Islamic statement on caring for the environment, drawing on the Qur'an's idea
 ## Antiqua et Nova
 - id: xj23 · type: read · creator: Vatican Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education · year: 2025 · length: about 3 hours
 - access: free | free online
+- link: https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html
 
 ### Introduction
 A note on artificial intelligence and human intelligence, arguing AI should serve people and never replace human wisdom.

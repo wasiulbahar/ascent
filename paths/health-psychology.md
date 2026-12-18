@@ -121,6 +121,7 @@ McGonigal describes research suggesting that stress was most harmful for people 
 ## The healthy life
 - id: hf3 · type: read · creator: Emily Hooker and Sarah Pressman (Noba Project) · length: about 2 hours
 - access: free | free online
+- link: https://nobaproject.com/modules/the-healthy-life
 
 ### Introduction
 An open textbook chapter on how stress, coping, health habits and positive emotions affect physical health.
@@ -399,6 +400,7 @@ A study of smokers that led to the stages of change model, from not yet thinking
 ## The behaviour change wheel
 - id: hf12 · type: read · creator: Susan Michie, Maartje van Stralen and Robert West, *Implementation Science* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582/
 
 ### Introduction
 The authors combine 19 frameworks into one, centred on the COM-B model: capability, opportunity and motivation produce behaviour.
@@ -527,6 +529,7 @@ Small skin wounds healed about nine days more slowly in women caring for relativ
 ## Social relationships and mortality risk: a meta-analytic review
 - id: hf16 · type: read · creator: Julianne Holt-Lunstad, Timothy B. Smith and J. Bradley Layton, *PLoS Medicine* · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pmed.1000316
 
 ### Introduction
 Across 148 studies, people with stronger social relationships had about a 50% greater likelihood of survival over the study periods.
@@ -599,6 +602,7 @@ The authors proposed a gate in the spinal cord that can open or close pain signa
 ## Placebos without deception
 - id: hf18 · type: read · creator: Ted J. Kaptchuk and colleagues, *PLoS ONE* · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3008733/
 
 ### Introduction
 People with irritable bowel syndrome improved after taking pills they were openly told were placebos, compared with no treatment.
@@ -627,6 +631,7 @@ People with irritable bowel syndrome improved after taking pills they were openl
 ## Adherence to long-term therapies: evidence for action
 - id: hf19 · type: read · creator: World Health Organization · year: 2003 · length: about 4 hours
 - access: free | free online
+- link: https://iris.who.int/items/bf8058c0-03b2-4b47-838f-5534849927fb
 
 ### Introduction
 A report finding that about half of people with long-term illnesses in rich countries do not take treatment as advised, and why.

@@ -92,6 +92,7 @@ How population change shaped history, from Britain's industrial boom to Japan's 
 ## Population growth
 - id: dg2 · type: read · creator: Our World in Data · length: about 3 hours
 - access: free | free online
+- link: https://ourworldindata.org/population-growth
 
 ### Introduction
 Charts of world population over centuries, showing rapid growth in the 20th century and slowing growth today.
@@ -272,6 +273,7 @@ The standard textbook on demographic methods: rates, life tables, fertility, mig
 ## Principles and Recommendations for Population and Housing Censuses
 - id: dg8 · type: read · creator: UN Statistics Division · length: about 3 hours
 - access: free | free online
+- link: https://unstats.un.org/unsd/publication/seriesM/Series_M67Rev3en.pdf
 
 ### Introduction
 How countries count everyone, why censuses are held about every ten years, and how new data sources are changing them.
@@ -344,6 +346,7 @@ South Korea, Japan, Italy and others have fertility far below replacement, linke
 ## Fertility, mortality, migration and population scenarios to 2100
 - id: dg10 · type: read · creator: Stein Emil Vollset and colleagues, *The Lancet* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7561721/
 
 ### Introduction
 Projections suggesting world population may peak this century, earlier than UN estimates, as education and contraception spread.
@@ -444,6 +447,7 @@ This stage covers the epidemiological transition, a database of mortality, pande
 ## The epidemiological transition
 - id: dg13 · type: read · creator: Abdel Omran's theory and later reviews · year: 1971 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2690264
 
 ### Introduction
 As societies develop, the main causes of death shift from infections to chronic diseases such as heart disease and cancer.
@@ -472,6 +476,7 @@ As societies develop, the main causes of death shift from infections to chronic 
 ## Human Mortality Database
 - id: dg14 · type: read · creator: UC Berkeley and the Max Planck Institute for Demographic Research · length: about 3 hours
 - access: free | free online
+- link: https://mortality.org/
 
 ### Introduction
 Detailed mortality data for dozens of countries, some going back to the 18th century, freely available for research.
@@ -500,6 +505,7 @@ Detailed mortality data for dozens of countries, some going back to the 18th cen
 ## Excess mortality during COVID-19
 - id: dg15 · type: read · creator: World Health Organization · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/estimating-global-and-country-specific-excess-mortality-during-the-covid-19-pandemic
 
 ### Introduction
 The WHO estimated about 14.9 million excess deaths linked to the pandemic in 2020 and 2021, far more than reported COVID deaths.
@@ -628,6 +634,7 @@ Argues migration has shaped human progress and examines its economic and social 
 ## World Urbanization Prospects
 - id: dg19 · type: read · creator: UN Department of Economic and Social Affairs · length: about 2 hours
 - access: free | free online
+- link: https://www.un.org/development/desa/pd/world-urbanization-prospects-2025
 
 ### Introduction
 More than half of humanity lives in cities, and urban growth is now fastest in Africa and Asia.
@@ -729,6 +736,7 @@ Malthus argued population would outgrow food, keeping people poor; rising produc
 ## The demographic dividend
 - id: dg22 · type: read · creator: UNFPA · length: about 2 hours
 - access: free | free online
+- link: https://www.unfpa.org/demographic-dividend
 
 ### Introduction
 When fertility falls, the share of working-age people rises, which can boost growth if there are jobs, health and education.

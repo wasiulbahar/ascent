@@ -629,6 +629,7 @@ More than 50,000 video testimonies, mostly from Holocaust survivors, with growin
 ## Survivors Speak
 - id: ol19 · type: read · creator: Truth and Reconciliation Commission of Canada · year: 2015 · length: about 6 hours
 - access: free | free online
+- link: https://publications.gc.ca/collections/collection_2015/trc/IR4-5-2015-eng.pdf
 
 ### Introduction
 Testimony from Indigenous people who were sent as children to residential schools, in their own words.
@@ -729,6 +730,7 @@ Argues that interviewer and narrator share authority over the history they make 
 ## Oral History in the Digital Age
 - id: ol22 · type: read · creator: Doug Boyd and others, with the Institute of Museum and Library Services · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://ohda.matrix.msu.edu/index.html
 
 ### Introduction
 A free online resource on recording, preserving, indexing and sharing interviews with digital tools.

@@ -120,6 +120,7 @@ A tour of dogs, cats, pigs, cattle, horses and other domestic species, showing h
 ## Animal Genetics Training Resource
 - id: yl3 · type: read · creator: International Livestock Research Institute (ILRI) and the Swedish University of Agricultural Sciences · length: about 10 hours
 - access: free | free online
+- link: https://agtr.ilri.org/overview
 
 ### Introduction
 Free modules on breeding programmes, breed characterisation and conservation, with case studies from farmers in Africa, Asia and Latin America.
@@ -401,6 +402,7 @@ Henderson's method, known as BLUP, ranks animals' breeding values while correcti
 ## Guidelines for Uniform Beef Improvement Programs
 - id: yl12 · type: read · creator: Beef Improvement Federation · length: about 6 hours
 - access: free | free online
+- link: https://guidelines.beefimprovement.org/index.php/Guidelines_for_Uniform_Beef_Improvement_Programs
 
 ### Introduction
 A free handbook on recording performance, calculating expected progeny differences and using them to choose bulls.
@@ -445,6 +447,7 @@ This stage covers the cattle genome, genomic selection in dairy cattle, a review
 ## The genome sequence of taurine cattle: a window to ruminant biology and evolution
 - id: yl13 · type: read · creator: Bovine Genome Sequencing and Analysis Consortium, *Science* · year: 2009 · length: about 3 hours
 - access: free | free online through PubMed Central
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2943200
 
 ### Introduction
 The first cattle genome, read from a Hereford cow, revealed genes linked to milk, immunity and digestion in ruminants.
@@ -529,6 +532,7 @@ Breeds with strong selection histories make domestic animals ideal for finding t
 ## Mutations in myostatin (GDF8) in double-muscled Belgian Blue and Piedmontese cattle
 - id: yl16 · type: read · creator: Ravi Kambadur and colleagues, *Genome Research* · year: 1997 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC24998
 
 ### Introduction
 Broken copies of a gene that normally limits muscle growth explain the heavily muscled bodies of two cattle breeds.
@@ -573,6 +577,7 @@ This stage covers the first global report on livestock diversity, the world data
 ## The State of the World's Animal Genetic Resources for Food and Agriculture
 - id: yl17 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2007 · length: about 8 hours
 - access: free | free online
+- link: https://www.fao.org/4/a1250e/a1250e00.htm
 
 ### Introduction
 The first global assessment of livestock breeds, warning that many local breeds were disappearing as farming changed.
@@ -601,6 +606,7 @@ The first global assessment of livestock breeds, warning that many local breeds 
 ## DAD-IS: Domestic Animal Diversity Information System
 - id: yl18 · type: read · creator: Food and Agriculture Organization (FAO) · length: about 2 hours
 - access: free | free online
+- link: https://www.fao.org/dad-is
 
 ### Introduction
 A free database where countries record their livestock breeds, population sizes and risk status.
@@ -657,6 +663,7 @@ Whole genomes of indigenous African cattle show mixed taurine and zebu ancestry 
 ## In vivo conservation of animal genetic resources
 - id: yl20 · type: read · creator: Food and Agriculture Organization (FAO), Animal Production and Health Guidelines · year: 2013 · length: about 5 hours
 - access: free | free online
+- link: https://www.fao.org/4/i3327e/i3327e00.htm
 
 ### Introduction
 Practical guidance on keeping rare breeds alive in herds and flocks, including breeding plans to limit inbreeding and ways to earn income from them.
@@ -729,6 +736,7 @@ Researchers copied a natural hornless gene variant into dairy cattle; a later ch
 ## Precision engineering for PRRSV resistance in pigs
 - id: yl22 · type: read · creator: Christine Burkard and colleagues, *PLoS Pathogens* · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5322883
 
 ### Introduction
 Removing one small part of a pig protein made pig cells fully resistant to a virus that costs pig farmers billions.
@@ -757,6 +765,7 @@ Removing one small part of a pig protein made pig cells fully resistant to a vir
 ## Coordinated international action to accelerate genome-to-phenome with FAANG
 - id: yl23 · type: read · creator: Leif Andersson and colleagues, *Genome Biology* · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4373242
 
 ### Introduction
 The Functional Annotation of Animal Genomes project maps which parts of livestock genomes switch genes on and off.

@@ -372,6 +372,7 @@ A famous review describing two layers of plant immunity and the “zigzag” arm
 ## The Top 10 fungal pathogens in molecular plant pathology
 - id: fx11 · type: read · creator: Ralph Dean and colleagues, *Molecular Plant Pathology* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6638784
 
 ### Introduction
 A survey of plant pathologists ranking fungal pathogens by scientific and economic importance, topped by the rice blast fungus.
@@ -400,6 +401,7 @@ A survey of plant pathologists ranking fungal pathogens by scientific and econom
 ## Top 10 plant pathogenic bacteria in molecular plant pathology
 - id: fx12 · type: read · creator: John Mansfield and colleagues, *Molecular Plant Pathology* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6638704
 
 ### Introduction
 A companion survey ranking bacterial plant pathogens, led by *Pseudomonas syringae*.
@@ -528,6 +530,7 @@ A rust fungus destroyed coffee plantations in Ceylon, now Sri Lanka, within two 
 ## Emergence of wheat blast in Bangladesh was caused by a South American lineage of *Magnaporthe oryzae*
 - id: fx16 · type: read · creator: M. Tofazzal Islam and colleagues, *BMC Biology* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5047043
 
 ### Introduction
 Rapid genome sequencing showed that a wheat disease new to Asia had arrived from South America, probably through trade in grain.
@@ -728,6 +731,7 @@ A bacterium spread by insects was found in southern Italy and has since killed m
 ## The rise and fall of the *Phytophthora infestans* lineage that triggered the Irish potato famine
 - id: fx22 · type: read · creator: Kentaro Yoshida and colleagues, *eLife* · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://elifesciences.org/articles/00731
 
 ### Introduction
 Genomes from pressed herbarium leaves revealed the strain behind the 1840s potato famine and how it was later replaced.

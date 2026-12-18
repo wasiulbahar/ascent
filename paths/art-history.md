@@ -422,6 +422,7 @@ This stage follows European painting from the Renaissance to modern art: the fir
 ## Lives of the Artists
 - id: ar13 · type: read · creator: Giorgio Vasari · year: 1550 (enlarged 1568) · length: about 10 hours for selected lives
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/25326/pg25326-images.html
 
 ### Introduction
 The first great history of art, by a painter and architect who knew many of his subjects. Vasari's lives of Giotto, Leonardo, Raphael and Michelangelo told the Renaissance as a story of progress towards perfection, a story art historians still argue with.
@@ -497,6 +498,7 @@ A critic's history of modern art, from about 1880 to the 1970s, as a television 
 ## Google Arts and Culture
 - id: ar16 · type: read · creator: Google with museums worldwide · year: 2011 onwards · length: about 10 hours of exploring
 - access: free | free online
+- link: https://artsandculture.google.com/
 
 ### Introduction
 Thousands of museums share high-resolution images and virtual tours, letting you zoom closer than you could in a gallery. Explore three museums on three continents and compare how they present their collections.
@@ -591,6 +593,7 @@ A famous essay arguing that the question itself is the problem. Women were not l
 ## The Work of Art in the Age of Mechanical Reproduction
 - id: ar19 · type: read · creator: Walter Benjamin · year: 1935 (published 1936) · length: about 2 hours
 - access: free-and-paid | free online in some translations; the *Illuminations* edition is paid
+- link: https://www.marxists.org/reference/subject/philosophy/works/ge/benjamin.htm
 
 ### Introduction
 A short, influential essay arguing that photography and film change art. An original has an “aura”, its unique presence in one place and time, which copies lack; mass reproduction both weakens that aura and opens art to everyone.
@@ -688,6 +691,7 @@ A curator at Oxford's Pitt Rivers Museum tells how British forces looted the Ben
 ## The Restitution of African Cultural Heritage
 - id: ar22 · type: read · creator: Felwine Sarr and Bénédicte Savoy · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://www.culture.gouv.fr/rechercher-une-publication-du-ministere-de-la-culture/rapports/La-restitution-du-patrimoine-culturel-africain-vers-une-nouvelle-ethique-relationnelle
 
 ### Introduction
 A report commissioned by the French president recommending that African objects taken during colonial rule be returned to their countries of origin when those countries ask. It changed the debate across Europe.

@@ -121,6 +121,7 @@ A course on how search engines represent text, rank documents, use feedback and 
 ## Search User Interfaces
 - id: ij3 · type: read · creator: Marti Hearst · year: 2009 · length: about 15 hours
 - access: free | free online
+- link: https://searchuserinterfaces.com
 
 ### Introduction
 A book on the search box and results page: query suggestions, snippets, faceted navigation and how people actually search.
@@ -187,6 +188,7 @@ This stage covers citation indexing, the first statistical indexing, probabilist
 ## Citation indexes for science
 - id: ij5 · type: read · creator: Eugene Garfield · year: 1955 · length: about 1 hour
 - access: free | free online (author's archive)
+- link: https://garfield.library.upenn.edu/papers/science1955.pdf
 
 ### Introduction
 Garfield proposes indexing papers by the later papers that cite them, so readers can follow ideas forward in time.
@@ -343,6 +345,7 @@ Represents documents and queries as vectors of term weights and ranks documents 
 ## A statistical interpretation of term specificity and its application in retrieval
 - id: ij10 · type: read · creator: Karen Spärck Jones · year: 1972 · length: about 2 hours
 - access: free | free online
+- link: https://www.cl.cam.ac.uk/archive/ksj21/ksjdigipapers/jdoc04.pdf
 
 ### Introduction
 Proposes that words appearing in fewer documents should count for more, the idea now called inverse document frequency.
@@ -371,6 +374,7 @@ Proposes that words appearing in fewer documents should count for more, the idea
 ## The probabilistic relevance framework: BM25 and beyond
 - id: ij11 · type: read · creator: Stephen Robertson and Hugo Zaragoza · year: 2009 · length: about 6 hours
 - access: free | free online (author copy)
+- link: https://staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf
 
 ### Introduction
 A survey of the probabilistic model behind BM25, the ranking formula used for decades by search engines, with its extensions.
@@ -527,6 +531,7 @@ Sorts web queries into navigational, informational and transactional, showing th
 ## Web search for a planet: the Google cluster architecture
 - id: ij16 · type: read · creator: Luiz André Barroso, Jeffrey Dean and Urs Hölzle · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://research.google/pubs/web-search-for-a-planet-the-google-cluster-architecture/
 
 ### Introduction
 Explains how Google answered queries using thousands of cheap computers, splitting the index into shards and copying it for reliability.
@@ -699,6 +704,7 @@ The final stage covers dense retrieval, efficient neural ranking, retrieval-augm
 ## Dense passage retrieval for open-domain question answering
 - id: ij21 · type: read · creator: Vladimir Karpukhin, Barlas Oğuz, Sewon Min and colleagues · year: 2020 · length: about 2 hours
 - access: free | free online (arXiv)
+- link: https://arxiv.org/abs/2004.04906
 
 ### Introduction
 Shows that two neural encoders, one for questions and one for passages, can find answers better than keyword search.
@@ -727,6 +733,7 @@ Shows that two neural encoders, one for questions and one for passages, can find
 ## ColBERT: efficient and effective passage search via contextualized late interaction over BERT
 - id: ij22 · type: read · creator: Omar Khattab and Matei Zaharia · year: 2020 · length: about 2 hours
 - access: free | free online (arXiv)
+- link: https://arxiv.org/abs/2004.12832
 
 ### Introduction
 Keeps one vector per word and matches them late, giving near-neural accuracy at much lower cost.
@@ -755,6 +762,7 @@ Keeps one vector per word and matches them late, giving near-neural accuracy at 
 ## Retrieval-augmented generation for knowledge-intensive NLP tasks
 - id: ij23 · type: read · creator: Patrick Lewis and colleagues · year: 2020 · length: about 2 hours
 - access: free | free online (arXiv)
+- link: https://arxiv.org/abs/2005.11401
 
 ### Introduction
 Combines a retriever with a text generator, so the model looks up passages before writing an answer, an idea used by many AI assistants.

@@ -273,6 +273,7 @@ An inventor with no painting training uses a mirror device to recreate a Vermeer
 ## Discourses on art
 - id: fk8 · type: read · creator: Joshua Reynolds · year: 1769–1790 · length: about 8 hours for selected discourses
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/52436/pg52436-images.html
 
 ### Introduction
 Fifteen lectures by the first president of the Royal Academy in London, urging students to study the old masters and aim for a grand style.

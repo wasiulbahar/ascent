@@ -149,6 +149,7 @@ A short course using hospital data to teach survival curves, hazard models and m
 ## Survival analysis part I: basic concepts and first analyses
 - id: qnu4 · type: read · creator: Taane Clark, Michael Bradburn, Sharon Love and Douglas Altman, *British Journal of Cancer* · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2394262/
 
 ### Introduction
 The first of a free four-part series explaining censoring, survival curves and the log-rank test for clinical researchers.
@@ -344,6 +345,7 @@ Mantel proposed the rank test now known as the log-rank test, the standard way t
 ## Nonparametric inference for a family of counting processes
 - id: qnu10 · type: read · creator: Odd Aalen, *Annals of Statistics* · year: 1978 · length: about 4 hours
 - access: free | free online
+- link: https://www.projecteuclid.org/euclid.aos/1176344247
 
 ### Introduction
 Aalen built survival analysis on counting processes and martingales, giving the Nelson–Aalen estimator a solid theory.
@@ -572,6 +574,7 @@ This stage covers counting process theory, recurrent events, event history analy
 ## Cox's regression model for counting processes: a large sample study
 - id: qnu17 · type: read · creator: Per Kragh Andersen and Richard Gill, *Annals of Statistics* · year: 1982 · length: about 4 hours
 - access: free | free online
+- link: https://projecteuclid.org/euclid.aos/1176345976
 
 ### Introduction
 Andersen and Gill proved large-sample results for hazard regression using counting processes, also handling recurrent events.
@@ -700,6 +703,7 @@ The final stage covers random survival forests, deep learning for survival, the 
 ## Random survival forests
 - id: qnu21 · type: read · creator: Hemant Ishwaran, Udaya Kogalur, Eugene Blackstone and Michael Lauer, *Annals of Applied Statistics* · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1214/08-AOAS169
 
 ### Introduction
 Ishwaran and colleagues adapted random forests to censored data, predicting survival without assuming proportional hazards.
@@ -728,6 +732,7 @@ Ishwaran and colleagues adapted random forests to censored data, predicting surv
 ## DeepSurv: personalized treatment recommender system using a Cox proportional hazards deep neural network
 - id: qnu22 · type: read · creator: Jared Katzman and colleagues, *BMC Medical Research Methodology* · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://link.springer.com/article/10.1186/s12874-018-0482-1
 
 ### Introduction
 DeepSurv replaced the linear part of a hazard model with a neural network and used it to suggest personalised treatments.
@@ -756,6 +761,7 @@ DeepSurv replaced the linear part of a hazard model with a neural network and us
 ## The hazards of hazard ratios
 - id: qnu23 · type: read · creator: Miguel Hernán, *Epidemiology* · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3653612
 
 ### Introduction
 Hernán warns that hazard ratios can change over time and mislead about cause and effect, and urges reporting survival curves instead.

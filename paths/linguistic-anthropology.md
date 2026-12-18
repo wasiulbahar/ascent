@@ -659,6 +659,7 @@ Rosa and Flores argue that ideas of race and language are made together, so raci
 ## Language and superdiversity
 - id: lh20 · type: read · creator: Jan Blommaert and Ben Rampton, *Diversities* (UNESCO) · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://newdiversities.mmg.mpg.de/?p=2056
 
 ### Introduction
 Blommaert and Rampton argue that migration and the internet have made city language so mixed that old ideas of separate languages no longer fit.
@@ -731,6 +732,7 @@ Chapters by community activists and linguists on language nests, master-apprenti
 ## FirstVoices
 - id: lh22 · type: read · creator: First Peoples' Cultural Council · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://www.firstvoices.com/
 
 ### Introduction
 A free Indigenous-led platform where communities build online dictionaries, songs and stories, and keyboard apps for their languages.
@@ -759,6 +761,7 @@ A free Indigenous-led platform where communities build online dictionaries, song
 ## Digital language death
 - id: lh23 · type: read · creator: András Kornai, *PLoS ONE* · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3805564/
 
 ### Introduction
 Kornai estimates that fewer than 5% of the world's languages will be able to thrive online, warning of a new digital divide.

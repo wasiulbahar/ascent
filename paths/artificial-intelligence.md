@@ -328,6 +328,7 @@ A free, top-down course: you train working image and text models in the first le
 ## Attention Is All You Need
 - id: ai10 · type: read · creator: Ashish Vaswani and others (Google) · year: 2017 · length: about 3 hours
 - access: free | free on arXiv
+- link: https://arxiv.org/abs/1706.03762
 
 ### Introduction
 The paper that introduced the transformer, a network built on “attention”, which lets each word weigh every other word in a sentence. Transformers now power most language models. Read it with a guide.
@@ -353,6 +354,7 @@ The paper that introduced the transformer, a network built on “attention”, w
 ## Deep Learning
 - id: ai11 · type: read · creator: Ian Goodfellow, Yoshua Bengio and Aaron Courville · year: 2016 · length: about 30 hours for selected chapters
 - access: free | free to read online
+- link: https://www.deeplearningbook.org/
 
 ### Introduction
 The standard deep-learning textbook: the maths background, feedforward and convolutional networks, training, and regularisation. Read the chapters on deep feedforward and convolutional networks.
@@ -477,6 +479,7 @@ A documentary of the 2016 match in Seoul in which DeepMind's AlphaGo beat the Go
 ## AlphaFold Protein Structure Database
 - id: ai15 · type: read · creator: Google DeepMind and EMBL-EBI · year: 2021 onwards · length: about 3 hours
 - access: free | free online
+- link: https://alphafold.ebi.ac.uk/
 
 ### Introduction
 AlphaFold predicts the 3D shape of proteins from their sequence, a problem biologists worked on for fifty years. Its database holds predicted structures for over 200 million proteins, and its creators shared the 2024 Nobel Prize in Chemistry.
@@ -597,6 +600,7 @@ A documentary following Joy Buolamwini, an MIT researcher who found that face-re
 ## Recommendation on the Ethics of Artificial Intelligence
 - id: ai19 · type: read · creator: UNESCO · year: 2021 · length: about 3 hours
 - access: free | free on the UNESCO website
+- link: https://en.unesco.org/artificial-intelligence/ethics
 
 ### Introduction
 The first global agreement on AI ethics, adopted by UNESCO's member states, covering human rights, fairness, transparency, environmental impact, and a ban on using AI for social scoring and mass surveillance.
@@ -622,6 +626,7 @@ The first global agreement on AI ethics, adopted by UNESCO's member states, cove
 ## The EU Artificial Intelligence Act
 - id: ai20 · type: read · creator: European Union · year: 2024 · length: about 4 hours for the summary and key articles
 - access: free | free online
+- link: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
 
 ### Introduction
 The first comprehensive AI law, which sorts AI systems by risk: some uses are banned, “high-risk” systems in areas like hiring or credit must meet strict rules, and others need transparency.
@@ -688,6 +693,7 @@ The co-author of the standard AI textbook argues that building ever more capable
 ## AI Index Report
 - id: ai22 · type: read · creator: Stanford Institute for Human-Centered Artificial Intelligence · year: yearly · length: about 4 hours
 - access: free | free online
+- link: https://hai.stanford.edu/ai-index/2026-ai-index-report
 
 ### Introduction
 The yearly data report on AI: research output, technical performance, costs of training models, investment, jobs, regulation and public opinion around the world.

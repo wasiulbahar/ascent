@@ -64,6 +64,7 @@ Begin with a World Bank picture of safety nets worldwide, the voices of people l
 ## The State of Social Safety Nets 2018
 - id: yc1 · type: read · creator: World Bank · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/8fef01f3-fb9f-5e6d-b3f3-a9d5d846f5aa/full
 
 ### Introduction
 A global survey of cash transfers, school meals, public works and other safety nets, with data on who they reach.
@@ -92,6 +93,7 @@ A global survey of cash transfers, school meals, public works and other safety n
 ## Voices of the Poor: Can Anyone Hear Us?
 - id: yc2 · type: read · creator: Deepa Narayan and colleagues, World Bank · year: 2000 · length: about 8 hours
 - access: free | free online
+- link: https://documents1.worldbank.org/curated/en/131441468779067441/text/multi0page.txt
 
 ### Introduction
 Draws on interviews with tens of thousands of poor people in dozens of countries about what poverty means and which institutions help or harm them.
@@ -272,6 +274,7 @@ Argues that relief expands during unrest to calm protest and contracts afterward
 ## Social Security (Minimum Standards) Convention, No. 102
 - id: yc8 · type: read · creator: International Labour Organization · year: 1952 · length: about 2 hours
 - access: free | free online
+- link: https://webapps.ilo.org/public/libdoc/ILO_Chronology/C102eng.pdf
 
 ### Introduction
 The ILO's international treaty setting minimum standards for nine branches of social security, from sickness to old age.
@@ -472,6 +475,7 @@ A law giving every rural household in India the right to up to 100 days of paid 
 ## Conditional Cash Transfers: Reducing Present and Future Poverty
 - id: yc14 · type: read · creator: Ariel Fiszbein and Norbert Schady, World Bank · year: 2009 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/db93c3fe-1810-5834-a9da-c1386caa0323/full
 
 ### Introduction
 Reviews programmes such as Mexico's Progresa and Brazil's Bolsa Família that pay poor families if children attend school and health checks.
@@ -500,6 +504,7 @@ Reviews programmes such as Mexico's Progresa and Brazil's Bolsa Família that pa
 ## Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs Worldwide
 - id: yc15 · type: read · creator: Abhijit Banerjee, Rema Hanna, Gabriel Kreindler and Benjamin Olken, *World Bank Research Observer* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/9fa0e601-a8e9-5ae9-8cab-523fec22d5e8/full
 
 ### Introduction
 Reviews seven randomised trials of cash transfers and finds no sign that they reduce how much adults work.
@@ -600,6 +605,7 @@ Explains how pensions paid from taxes, without past contributions, can reduce po
 ## Global strategy and action plan on ageing and health
 - id: yc18 · type: read · creator: World Health Organization · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241513500
 
 ### Introduction
 WHO's plan for helping people stay able to do what they value in old age, including long-term care systems in every country.
@@ -700,6 +706,7 @@ The final stage covers social protection for new kinds of work, the evidence on 
 ## World Development Report 2019: The Changing Nature of Work
 - id: yc21 · type: read · creator: World Bank · year: 2019 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/30435
 
 ### Introduction
 Asks how social protection should change when many people work informally or in gig jobs without employers who pay contributions.
@@ -728,6 +735,7 @@ Asks how social protection should change when many people work informally or in 
 ## Exploring Universal Basic Income: A Guide to Navigating Concepts, Evidence, and Practices
 - id: yc22 · type: read · creator: Ugo Gentilini, Margaret Grosh, Jamele Rigolini and Ruslan Yemtsov (editors), World Bank · year: 2020 · length: about 10 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/32677
 
 ### Introduction
 A balanced guide to the arguments, costs and evidence for basic income, drawing on pilots and programmes around the world.

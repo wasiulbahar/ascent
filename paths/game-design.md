@@ -253,6 +253,7 @@ A book of design challenges, many using paper prototypes: make a game in an hour
 ## MDA: A Formal Approach to Game Design and Game Research
 - id: gd8 · type: read · creator: Robin Hunicke, Marc LeBlanc and Robert Zubek · year: 2004 · length: about 1 hour
 - access: free | free online
+- link: https://users.cs.northwestern.edu/~hunicke/MDA.pdf
 
 ### Introduction
 A short, famous paper: Mechanics (the rules) give rise to Dynamics (behaviour in play), which create Aesthetics (the player's emotional experience). Designers work from mechanics; players experience aesthetics first.
@@ -644,6 +645,7 @@ The final stage looks at the industry and its ethics: research on loot boxes and
 ## Loot boxes are again linked to problem gambling
 - id: gd21 · type: read · creator: David Zendle and Paul Cairns · year: 2019 · length: about 1 hour
 - access: free | free open-access article in *PLOS ONE*
+- link: https://doi.org/10.1371/journal.pone.0213194
 
 ### Introduction
 A study finding a link between spending on loot boxes, paid random rewards in games, and problem gambling. Several countries have since regulated loot boxes; Belgium treats some as illegal gambling.

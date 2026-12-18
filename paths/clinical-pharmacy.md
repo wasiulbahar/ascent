@@ -120,6 +120,7 @@ A short statement defining clinical pharmacy as the area of pharmacy in which ph
 ## WHO Model Formulary
 - id: qai3 · type: read · creator: World Health Organization · year: 2008 · length: about 10 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241547659
 
 ### Introduction
 Information on the use, doses and side effects of each medicine on the WHO essential medicines list.
@@ -599,6 +600,7 @@ A short guide naming the building blocks of a hospital programme to use antibiot
 ## Antimicrobial stewardship across 47 South African hospitals
 - id: qai18 · type: read · creator: Adrian Brink and colleagues, *The Lancet Infectious Diseases* · year: 2016 · length: about 2 hours
 - access: free | free summaries online
+- link: https://repository.up.ac.za/handle/2263/60789
 
 ### Introduction
 Pharmacists led stewardship in private hospitals across South Africa, reducing antibiotic use without harming patients.
@@ -655,6 +657,7 @@ A trial in Alberta, Canada, where pharmacists can prescribe, found that pharmaci
 ## Global action plan on antimicrobial resistance
 - id: qai20 · type: read · creator: World Health Organization · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://who.int/publications/i/item/9789241509763
 
 ### Introduction
 A global plan asking every country to improve awareness, surveillance, infection prevention and the wise use of antimicrobial medicines.
@@ -699,6 +702,7 @@ The final stage covers gene-guided prescribing, dosing vancomycin by blood level
 ## A 12-gene pharmacogenetic panel to prevent adverse drug reactions (PREPARE)
 - id: qai21 · type: read · creator: Jesse Swen and colleagues, *The Lancet* · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(22)01841-4
 
 ### Introduction
 A trial in seven European countries found that testing 12 genes and guiding prescriptions by the results cut serious side effects by about 30 per cent.
@@ -727,6 +731,7 @@ A trial in seven European countries found that testing 12 genes and guiding pres
 ## Therapeutic monitoring of vancomycin for serious MRSA infections
 - id: qai22 · type: read · creator: Michael Rybak and colleagues, *American Journal of Health-System Pharmacy* · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7358040
 
 ### Introduction
 A guideline recommending that vancomycin doses be guided by total drug exposure over a day, often calculated by pharmacists, to protect the kidneys.

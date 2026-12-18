@@ -244,6 +244,7 @@ The world's largest fishery crashed when heavy fishing met a strong El Niño, a 
 ## The Sunken Billions Revisited
 - id: fv7 · type: read · creator: World Bank · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://documents.worldbank.org/en/publication/documents-reports/documentdetail/347431487184280381
 
 ### Introduction
 An economic study estimating that overfishing wastes tens of billions of dollars a year that better management could recover.
@@ -272,6 +273,7 @@ An economic study estimating that overfishing wastes tens of billions of dollars
 ## Illuminating Hidden Harvests
 - id: fv8 · type: read · creator: FAO, Duke University and WorldFish · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/handle/20.500.14283/cc4576en
 
 ### Introduction
 A global study showing that small-scale fisheries land a large share of the world's catch and employ most of the people in fishing.
@@ -344,6 +346,7 @@ Surveys of reserves worldwide found they work best when they are no-take, well e
 ## Phoenix Islands Protected Area
 - id: fv10 · type: read · creator: Government of Kiribati and UNESCO World Heritage Centre · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://whc.unesco.org/uploads/nominations/1325.pdf
 
 ### Introduction
 A Pacific island nation created one of the world's largest marine protected areas, later a World Heritage Site.
@@ -444,6 +447,7 @@ This stage covers a garbage patch, a map of all human impacts on the sea, the de
 ## Evidence that the Great Pacific Garbage Patch is rapidly accumulating plastic
 - id: fv13 · type: read · creator: Laurent Lebreton and colleagues, *Scientific Reports* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.nature.com/articles/s41598-018-22939-w
 
 ### Introduction
 Ship and aerial surveys found tens of thousands of tonnes of plastic in the patch, much of it fishing nets.
@@ -528,6 +532,7 @@ Oceanic sharks and rays have fallen by about 70% since 1970, mainly because of f
 ## Global patterns of marine mammal, seabird, and sea turtle bycatch
 - id: fv16 · type: read · creator: Rebecca Lewison and colleagues, *PNAS* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3986184
 
 ### Introduction
 A global analysis of fisheries data mapping where whales, seabirds and turtles are accidentally caught, and where hotspots overlap.
@@ -600,6 +605,7 @@ The commission voted to pause commercial whaling from 1986, one of the best-know
 ## Agreement on Port State Measures
 - id: fv18 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://faolex.fao.org/docs/pdf/ins193291Eng.pdf
 
 ### Introduction
 The first binding treaty aimed at illegal fishing, letting countries refuse port entry and landing to suspect vessels.

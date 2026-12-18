@@ -502,6 +502,7 @@ Zur Hausen showed that certain papillomaviruses cause cervical cancer, leading t
 ## The discovery of hepatitis C virus
 - id: vr15 · type: read · creator: Nobel Prize 2020 materials (Alter, Houghton and Rice) · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2020/advanced-information/
 
 ### Introduction
 Three scientists found the virus behind many cases of blood-borne hepatitis, leading to tests and drugs that cure most patients.
@@ -574,6 +575,7 @@ This stage covers the first coronavirus genome, global flu surveillance, a histo
 ## A new coronavirus associated with human respiratory disease in China
 - id: vr17 · type: read · creator: Fan Wu and colleagues · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7094943
 
 ### Introduction
 The paper reporting the genome of the virus later named SARS-CoV-2, shared early so tests and vaccines could begin.

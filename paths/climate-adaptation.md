@@ -121,6 +121,7 @@ A yearly report on how far planning, finance and action on adaptation lag behind
 ## ND-GAIN Country Index
 - id: qy3 · type: read · creator: University of Notre Dame Global Adaptation Initiative · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://gain.nd.edu/
 
 ### Introduction
 A free index ranking countries on how vulnerable they are to climate change and how ready they are to adapt.
@@ -315,6 +316,7 @@ This stage covers climate-smart farming, a hundred-year plan for a great river d
 ## Climate-Smart Agriculture Sourcebook
 - id: qy9 · type: read · creator: Food and Agriculture Organization of the UN · year: 2013 · length: about 8 hours
 - access: free | free online
+- link: https://www.fao.org/climate-smart-agriculture-sourcebook
 
 ### Introduction
 A guide to farming that raises yields, helps farms cope with climate change and cuts emissions where possible.
@@ -371,6 +373,7 @@ A long-term plan for managing floods, river erosion, salt water and drought in o
 ## Weathering Uncertainty: Traditional Knowledge for Climate Change Assessment and Adaptation
 - id: qy11 · type: read · creator: Douglas Nakashima and colleagues, UNESCO and UN University · year: 2012 · length: about 8 hours
 - access: free | free online
+- link: https://collections.unu.edu/view/UNU:1511
 
 ### Introduction
 Shows how Indigenous peoples' observations of weather, animals and plants can guide adaptation alongside science.
@@ -443,6 +446,7 @@ This stage covers a UN report on cities and climate change, a pioneering heat ac
 ## Cities and Climate Change: Global Report on Human Settlements 2011
 - id: qy13 · type: read · creator: UN-Habitat · year: 2011 · length: about 8 hours
 - access: free | free online
+- link: https://unhabitat.org/global-report-on-human-settlements-2011-cities-and-climate-change
 
 ### Introduction
 Examines how cities cause and suffer from climate change, with special attention to informal settlements.
@@ -471,6 +475,7 @@ Examines how cities cause and suffer from climate change, with special attention
 ## Ahmedabad Heat Action Plan
 - id: qy14 · type: read · creator: Ahmedabad Municipal Corporation, with the Indian Institute of Public Health and NRDC · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://cdkn.org/resource/ahmedabad-heat-action-plan/
 
 ### Introduction
 A city plan with heat warnings, cool shelters, drinking water and training for health workers, copied across India.
@@ -571,6 +576,7 @@ This stage covers principles for putting local people in charge, transformationa
 ## Principles for Locally Led Adaptation
 - id: qy17 · type: read · creator: World Resources Institute, IIED and the Global Commission on Adaptation · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://iied.org/principles-for-locally-led-adaptation
 
 ### Introduction
 Eight principles asking that decisions and money reach the communities most affected, rather than staying with distant agencies.
@@ -599,6 +605,7 @@ Eight principles asking that decisions and money reach the communities most affe
 ## Transformational adaptation when incremental adaptations to climate change are insufficient
 - id: qy18 · type: read · creator: Robert Kates, William Travis and Thomas Wilbanks, *PNAS* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3358899
 
 ### Introduction
 Argues that small adjustments may not be enough and that some places will need larger changes, such as new crops, places or ways of living.
@@ -627,6 +634,7 @@ Argues that small adjustments may not be enough and that some places will need l
 ## Climate Finance Shadow Report 2023
 - id: qy19 · type: read · creator: Oxfam and CARE · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://policy-practice.oxfam.org/resources/climate-finance-shadow-report-2023
 
 ### Introduction
 Argues that the true value of climate finance from rich countries is far lower than reported, with adaptation especially short of money.
@@ -700,6 +708,7 @@ The final stage covers decision making under deep uncertainty, adaptive pathways
 ## Decision Making under Deep Uncertainty: From Theory to Practice
 - id: qy21 · type: read · creator: Vincent Marchau, Warren Walker, Pieter Bloemen and Steven Popper (editors) · year: 2019 · length: about 15 hours
 - access: free | free open-access book
+- link: https://link.springer.com/book/10.1007/978-3-030-05252-2
 
 ### Introduction
 An open-access book on methods for choosing actions that work across many possible futures rather than one forecast.
@@ -728,6 +737,7 @@ An open-access book on methods for choosing actions that work across many possib
 ## Dynamic adaptive policy pathways
 - id: qy22 · type: read · creator: Marjolijn Haasnoot, Jan Kwakkel, Warren Walker and Judith ter Maat, *Global Environmental Change* · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/j.gloenvcha.2012.12.006
 
 ### Introduction
 A method that maps sequences of actions and the tipping points at which a plan must switch, used in Dutch delta planning.

@@ -347,6 +347,7 @@ A geneticist explains how ancient DNA has rewritten human history: interbreeding
 ## Human Origins
 - id: an11 · type: read · creator: Smithsonian National Museum of Natural History · length: about 5 hours of exploring
 - access: free | free online
+- link: https://humanorigins.si.edu/
 
 ### Introduction
 A free online guide to human evolution: fossils, species, tools and the evidence for how humans evolved in Africa and spread across the world.

@@ -121,6 +121,7 @@ A documentary about product placement and brand deals, paid for entirely by the 
 ## Best Global Brands
 - id: jr3 · type: read · creator: Interbrand · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://interbrand.com/best-global-brands/
 
 ### Introduction
 A free yearly ranking that values brands by combining financial results, the role the brand plays in buying decisions and brand strength.
@@ -471,6 +472,7 @@ Colours, logos, characters and sounds help buyers spot a brand; Romaniuk shows h
 ## Kantar BrandZ Most Valuable Global Brands
 - id: jr14 · type: read · creator: Kantar · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://www.kantar.com/campaigns/brandz/global
 
 ### Introduction
 A free yearly brand value ranking that, unlike some rivals, combines financial data with large surveys of consumers.
@@ -499,6 +501,7 @@ A free yearly brand value ranking that, unlike some rivals, combines financial d
 ## Making a Mark: An Introduction to Trademarks for Small and Medium-sized Enterprises
 - id: jr15 · type: read · creator: World Intellectual Property Organization (WIPO) · length: about 3 hours
 - access: free | free online
+- link: https://www.wipo.int/publications/en/details.jsp?id=4208
 
 ### Introduction
 A free guide explaining what trade marks are, how to register them at home and abroad, and how to avoid copying others' marks.

@@ -180,6 +180,7 @@ This stage gives you a complete free textbook, a famous free university course, 
 ## Psychology 2e
 - id: ps5 · type: read · creator: OpenStax (Rice University) · year: 2020 · length: about 40 hours
 - access: free | free online and as a PDF from OpenStax
+- link: https://openstax.org/books/psychology-2e/pages/preface
 
 ### Introduction
 A complete introductory textbook, free. Read the chapters on research methods, the brain, sensation and perception, learning, memory and thinking. Answer the review questions at the end of each chapter.

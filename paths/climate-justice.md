@@ -120,6 +120,7 @@ A documentary visiting communities from Montana to India and China that resist f
 ## Bali Principles of Climate Justice
 - id: qz3 · type: read · creator: International Climate Justice Network · year: 2002 · length: about 1 hour
 - access: free | free online
+- link: https://corpwatch.org/node/391
 
 ### Introduction
 Twenty-seven principles, based on the environmental justice principles, that framed climate change as a matter of rights and fairness.
@@ -148,6 +149,7 @@ Twenty-seven principles, based on the environmental justice principles, that fra
 ## The Carbon Majors Report
 - id: qz4 · type: read · creator: CDP and the Climate Accountability Institute (Richard Heede) · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://climateaccountability.org/pdf/CarbonMajorsRpt2017%20Jul17.pdf
 
 ### Introduction
 Traced 71% of industrial greenhouse gas emissions since 1988 to 100 fossil fuel producers, naming companies and state firms.
@@ -270,6 +272,7 @@ Argues that emissions needed for survival should be protected, while emissions f
 ## Global Warming in an Unequal World: A Case of Environmental Colonialism
 - id: qz8 · type: read · creator: Anil Agarwal and Sunita Narain, Centre for Science and Environment · year: 1991 · length: about 2 hours
 - access: free | free online
+- link: https://www.cseindia.org/global-warming-in-an-unequal-world-3126
 
 ### Introduction
 Two Indian environmentalists argue that counting all emissions as equal hides the gap between rich countries' luxury and poor countries' survival.
@@ -314,6 +317,7 @@ This stage covers a framework giving everyone a right to development, a sceptica
 ## The Greenhouse Development Rights Framework
 - id: qz9 · type: read · creator: Paul Baer, Tom Athanasiou, Sivan Kartha and Eric Kemp-Benedict · year: 2008 · length: about 4 hours
 - access: free | free online
+- link: https://www.boell.de/en/node/41313
 
 ### Introduction
 Shares out climate duties by each country's capacity and responsibility, protecting people below a development threshold.
@@ -370,6 +374,7 @@ Two legal scholars argue that a climate treaty should focus on cutting emissions
 ## Climate Equality: A Planet for the 99%
 - id: qz11 · type: read · creator: Oxfam · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://policy-practice.oxfam.org/resources/climate-equality-a-planet-for-the-99-621551/
 
 ### Introduction
 Estimates that the richest 1% emitted as much carbon in 2019 as the poorest two-thirds of humanity.
@@ -570,6 +575,7 @@ This stage covers a Pacific islander seeking refugee status, Torres Strait Islan
 ## *Teitiota v New Zealand*
 - id: qz17 · type: read · creator: UN Human Rights Committee, with free case summaries · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/3979204/files/CCPR_C_127_D_2728_2016-EN.pdf
 
 ### Introduction
 A man from Kiribati lost his claim, but the Committee said countries may not return people to places where climate change threatens their lives.
@@ -598,6 +604,7 @@ A man from Kiribati lost his claim, but the Committee said countries may not ret
 ## *Daniel Billy and others v Australia*
 - id: qz18 · type: read · creator: UN Human Rights Committee, with free case summaries · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/4027144/files/CCPR_C_135_D_3624_2019-EN.pdf
 
 ### Introduction
 Torres Strait Islanders won a finding that Australia's weak protection from climate harm violated their rights to culture and family life.
@@ -654,6 +661,7 @@ Twenty-one young people sued over the government's role in climate change; the c
 ## Climate change and poverty
 - id: qz20 · type: read · creator: Philip Alston, UN Special Rapporteur on extreme poverty and human rights · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/3810720/files/A_HRC_41_39-EN.pdf
 
 ### Introduction
 A UN report warning of climate apartheid, in which the rich escape heat and hunger while the poor are left behind.
@@ -726,6 +734,7 @@ A political theorist asks what we owe future generations and whether precaution,
 ## Earth system justice needed to identify and live within Earth system boundaries
 - id: qz22 · type: read · creator: Joyeeta Gupta and colleagues, *Nature Sustainability* · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41893-023-01064-1
 
 ### Introduction
 Argues that safe limits for the planet must also be just limits, protecting people from significant harm and meeting basic needs.
@@ -754,6 +763,7 @@ Argues that safe limits for the planet must also be just limits, protecting peop
 ## The unbearable heaviness of climate coloniality
 - id: qz23 · type: read · creator: Farhana Sultana, *Political Geography* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/j.polgeo.2022.102638
 
 ### Introduction
 A geographer argues that climate harms continue patterns of colonial power, and calls for decolonising climate action and research.

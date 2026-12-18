@@ -346,6 +346,7 @@ When only one sex of a hybrid is sterile or missing, it is the sex with two diff
 ## Dobzhansky, Bateson, and the genetics of speciation
 - id: kuu10 · type: read · creator: H. Allen Orr, *Genetics* · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1207686/
 
 ### Introduction
 How two genes that work fine in their own species can clash when brought together in a hybrid, an idea first seen by Bateson.
@@ -575,6 +576,7 @@ This stage covers butterflies that swap wing-pattern genes, a finch lineage born
 ## Butterfly genome reveals promiscuous exchange of mimicry adaptations among species
 - id: kuu17 · type: read · creator: The *Heliconius* Genome Consortium, *Nature* · year: 2012 · length: about 3 hours
 - access: free | free online at PubMed Central
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3398145/
 
 ### Introduction
 The genome of a tropical butterfly showed that species pass wing-pattern genes to each other through hybridisation.
@@ -659,6 +661,7 @@ Three hybrid sunflower species colonised sand dunes, salt marshes and deserts th
 ## The frequency of polyploid speciation in vascular plants
 - id: kuu20 · type: read · creator: Troy Wood, Loren Rieseberg and colleagues, *PNAS* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2728988/
 
 ### Introduction
 A count across ferns and flowering plants of how many new species arose by doubling their chromosomes.

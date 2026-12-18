@@ -93,6 +93,7 @@ A short film series arguing that all creativity, from songs to smartphones, copi
 ## Bound by Law?
 - id: ia2 · type: read · creator: Keith Aoki, James Boyle and Jennifer Jenkins · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://law.duke.edu/comics/boundbylaw/frontcover
 
 ### Introduction
 A free comic book in which a documentary filmmaker learns how copyright and fair use affect what she can show on screen.
@@ -217,6 +218,7 @@ The founding copyright treaty: works are protected automatically, without regist
 ## *Feist Publications v Rural Telephone Service*
 - id: ia6 · type: read · creator: US Supreme Court, with free case summaries · year: 1991 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-499/pdf/USREPORTS-499-340.pdf
 
 ### Introduction
 An alphabetical list of names in a phone book was not protected, because copyright needs originality, not just hard work.
@@ -245,6 +247,7 @@ An alphabetical list of names in a phone book was not protected, because copyrig
 ## *Infopaq International v Danske Dagblades Forening*
 - id: ia7 · type: read · creator: Court of Justice of the EU, with free case summaries · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/eu/cases/EUECJ/2009/C508.html
 
 ### Introduction
 A media monitoring firm copied eleven-word extracts of news articles; the court said even short extracts can be protected if they are the author's own intellectual creation.
@@ -373,6 +376,7 @@ India refused a patent on a new form of the cancer drug Glivec, because it did n
 ## *Harvard College v Canada (Commissioner of Patents)*
 - id: ia11 · type: read · creator: Supreme Court of Canada, with free case summaries · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://www.wipo.int/wipolex/en/judgments/details/3718
 
 ### Introduction
 Canada's Supreme Court refused a patent on the 'oncomouse', a genetically altered mouse, saying higher life forms are not inventions.
@@ -473,6 +477,7 @@ A green-gold colour used on dry-cleaning press pads could be registered as a tra
 ## *L'Oréal v Bellure*
 - id: ia14 · type: read · creator: Court of Justice of the EU, with free case summaries · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://www.wipo.int/wipolex/en/judgments/details/1695
 
 ### Introduction
 Cheap smell-alike perfumes sold with lists comparing them to famous brands were held to take unfair advantage of the famous marks.
@@ -574,6 +579,7 @@ This stage covers the end of Napster, a decade-long fight over software code, a 
 ## *A&M Records v Napster*
 - id: ia17 · type: read · creator: US Court of Appeals for the Ninth Circuit, with free case summaries · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://cdn.ca9.uscourts.gov/datastore/opinions/2001/02/12/0016401.pdf
 
 ### Introduction
 Record companies won against the file-sharing service Napster, which was held responsible for users' copying of music.
@@ -602,6 +608,7 @@ Record companies won against the file-sharing service Napster, which was held re
 ## *Google LLC v Oracle America*
 - id: ia18 · type: read · creator: US Supreme Court, with free case summaries · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf
 
 ### Introduction
 Google's copying of parts of the Java programming interface for Android was held to be fair use.
@@ -630,6 +637,7 @@ Google's copying of parts of the Java programming interface for Android was held
 ## The Marrakesh Treaty
 - id: ia19 · type: read · creator: World Intellectual Property Organization · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://www.wipo.int/wipolex/en/text/301016
 
 ### Introduction
 A treaty letting accessible copies of books, such as braille and audio versions, be made and shared across borders without permission.
@@ -758,6 +766,7 @@ An economic analysis of how intellectual property balances incentives to create 
 ## *Thaler v Comptroller-General of Patents*
 - id: ia23 · type: read · creator: UK Supreme Court, with free case summaries · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://caselaw.nationalarchives.gov.uk/uksc/2023/49
 
 ### Introduction
 Stephen Thaler's AI system DABUS could not be named as an inventor, because UK patent law requires an inventor to be a natural person.

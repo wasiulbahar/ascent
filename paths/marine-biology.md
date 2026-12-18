@@ -215,6 +215,7 @@ A widely used introductory textbook on ocean organisms, habitats and human impac
 ## World Register of Marine Species (WoRMS)
 - id: mc6 · type: read · creator: WoRMS Editorial Board · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://marinespecies.org/
 
 ### Introduction
 An online list of every known marine species, kept up to date by experts around the world.
@@ -344,6 +345,7 @@ Darwin proposed that atolls form as coral keeps growing upward on the rim of a s
 ## Global warming and recurrent mass bleaching of corals
 - id: mc10 · type: read · creator: Terry Hughes and colleagues, *Nature* · year: 2017 · length: about 2 hours
 - access: free-and-paid | free summaries are available
+- link: https://eprints.whiterose.ac.uk/id/eprint/123989/
 
 ### Introduction
 Surveys of the Great Barrier Reef linked repeated bleaching events to marine heatwaves.
@@ -372,6 +374,7 @@ Surveys of the Great Barrier Reef linked repeated bleaching events to marine hea
 ## The World's Mangroves 1980–2005
 - id: mc11 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/3/a1427e/a1427e00.htm
 
 ### Introduction
 A global assessment of mangrove forests, showing how much was lost to farming, aquaculture and building, and why they matter for coasts.
@@ -600,6 +603,7 @@ An album of recorded humpback whale song that revealed its complex, repeating st
 ## Global Fishing Watch
 - id: mc18 · type: read · creator: Global Fishing Watch · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://globalfishingwatch.org/
 
 ### Introduction
 An open map that uses satellite data to show where fishing vessels operate around the world.
@@ -656,6 +660,7 @@ A one-page essay arguing that each generation of scientists takes the depleted o
 ## Large recovery of fish biomass in a no-take marine reserve
 - id: mc20 · type: read · creator: Octavio Aburto-Oropeza and colleagues, *PLoS ONE* · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pone.0023601
 
 ### Introduction
 At Cabo Pulmo in Mexico, fish biomass rose more than fourfold after local people stopped fishing in the reserve.
@@ -728,6 +733,7 @@ A review of how the ocean absorbs carbon dioxide, becomes more acidic and makes 
 ## Detection of a diverse marine fish fauna using environmental DNA
 - id: mc22 · type: read · creator: Philip Francis Thomsen and colleagues, *PLoS ONE* · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pone.0041732
 
 ### Introduction
 Half a litre of seawater held enough DNA to identify many fish species, a method now used to survey the sea without catching anything.

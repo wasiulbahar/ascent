@@ -446,6 +446,7 @@ This stage covers guidelines for severe head injury, a global trial of a cheap d
 ## Guidelines for the Management of Severe Traumatic Brain Injury, fourth edition
 - id: jmi13 · type: read · creator: Nancy Carney and colleagues, Brain Trauma Foundation · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://braintrauma.org/s/Management_of_Severe_TBI_4th_Edition.pdf
 
 ### Introduction
 Evidence-based guidelines on monitoring pressure, ventilation and surgery after severe head injury.
@@ -474,6 +475,7 @@ Evidence-based guidelines on monitoring pressure, ventilation and surgery after 
 ## Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3)
 - id: jmi14 · type: read · creator: The CRASH-3 trial collaborators, *The Lancet* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(19)32233-0
 
 ### Introduction
 A trial in 29 countries found that a cheap drug that slows bleeding reduced head injury deaths in patients with mild to moderate injury.
@@ -730,6 +732,7 @@ A trial found that a drink that makes tumour cells glow under blue light helped 
 ## Walking naturally after spinal cord injury using a brain–spine interface
 - id: jmi22 · type: read · creator: Henri Lorach, Grégoire Courtine, Jocelyne Bloch and colleagues, *Nature* · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-023-06094-5
 
 ### Introduction
 A Swiss team linked brain implants to spinal cord stimulation so a paralysed man could walk by thinking about it.

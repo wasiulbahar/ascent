@@ -599,6 +599,7 @@ Argues that most loyalty programmes are easy to copy and do little to change beh
 ## Tackling the loyalty penalty
 - id: zy18 · type: read · creator: UK Competition and Markets Authority · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/media/5c194665e5274a4685bfbafa/response_to_super_complaint_pdf.pdf
 
 ### Introduction
 A regulator finds that customers who stay with the same supplier often pay more than new ones in markets such as broadband and insurance.

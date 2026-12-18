@@ -640,6 +640,7 @@ The final stage studies how the ocean is governed and protected: the Law of the 
 ## United Nations Convention on the Law of the Sea (UNCLOS)
 - id: oc21 · type: read · creator: United Nations · year: 1982 (in force 1994) · length: about 3 hours for selected parts
 - access: free | free on the UN website
+- link: https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf
 
 ### Introduction
 The “constitution for the oceans”: territorial seas of 12 nautical miles, exclusive economic zones of 200 nautical miles where states control resources, and rules for the high seas and the deep sea floor.
@@ -665,6 +666,7 @@ The “constitution for the oceans”: territorial seas of 12 nautical miles, ex
 ## The High Seas Treaty (BBNJ Agreement)
 - id: oc22 · type: read · creator: United Nations · year: 2023 · length: about 2 hours
 - access: free | free on the UN website
+- link: https://www.un.org/bbnjagreement/sites/default/files/2024-08/Text%20of%20the%20Agreement%20in%20English.pdf
 
 ### Introduction
 The agreement on marine biodiversity beyond national jurisdiction, covering about two-thirds of the ocean: it allows marine protected areas on the high seas and requires environmental assessments.

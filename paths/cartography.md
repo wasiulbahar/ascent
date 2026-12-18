@@ -120,6 +120,7 @@ Monmonier shows how every map must distort, and how choices of scale, colour and
 ## David Rumsey Map Collection
 - id: ct3 · type: read · creator: David Rumsey Map Center (Stanford) · length: about 5 hours
 - access: free | free online
+- link: https://www.davidrumsey.com/
 
 ### Introduction
 Over 150,000 historic maps online, zoomable and free. Explore maps from five continents and centuries.
@@ -187,6 +188,7 @@ This stage studies mapping traditions: Babylon and Ptolemy, Chinese and Korean m
 ## The History of Cartography
 - id: ct5 · type: read · creator: J. B. Harley and David Woodward (eds.), University of Chicago Press · year: 1987 onwards · length: about 15 hours for selected chapters
 - access: free | the first volumes are free online
+- link: https://press.uchicago.edu/books/HOC/index.html
 
 ### Introduction
 The great multi-volume history covering prehistoric, ancient, medieval, Islamic, Asian, African, American and Pacific mapping; early volumes are free online.
@@ -527,6 +529,7 @@ Thongchai shows how modern mapping created Siam's (Thailand's) idea of fixed nat
 ## Counter-mapping
 - id: ct16 · type: read · creator: Studies of Indigenous counter-mapping; Native Land Digital · length: about 4 hours
 - access: free | free online
+- link: https://native-land.ca/
 
 ### Introduction
 Indigenous communities and activists make their own maps to claim land, show traditional territories and challenge official maps.

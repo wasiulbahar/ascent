@@ -120,6 +120,7 @@ A free university eBook on milk composition, processing, cheese, yoghurt and ice
 ## Gateway to dairy production and products
 - id: wj3 · type: read · creator: Food and Agriculture Organization (FAO) · length: about 4 hours
 - access: free | free online
+- link: https://www.fao.org/dairy-production-products/dairy/en
 
 ### Introduction
 FAO's free guide to dairy animals around the world, from cows and buffalo to goats and camels, and to dairy in small farms.
@@ -148,6 +149,7 @@ FAO's free guide to dairy animals around the world, from cows and buffalo to goa
 ## Archaeology: The milk revolution
 - id: wj4 · type: read · creator: Andrew Curry, *Nature* · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://link.springer.com/article/10.1038/500020a
 
 ### Introduction
 A feature on how early European farmers began to drink milk and how the ability to digest it as adults spread.
@@ -186,6 +188,7 @@ This stage covers the genetics of adult milk digestion in Africa, the earliest m
 ## Convergent adaptation of human lactase persistence in Africa and Europe
 - id: wj5 · type: read · creator: Sarah Tishkoff and colleagues, *Nature Genetics* · year: 2007 · length: about 2 hours
 - access: free | free online through PubMed Central
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2672153
 
 ### Introduction
 East African herders evolved the ability to digest milk as adults through different gene variants from Europeans: the same trait evolved twice.
@@ -242,6 +245,7 @@ Fat residues in thousands of ancient pots show that farmers in Anatolia were pro
 ## Bronze Age population dynamics and the rise of dairy pastoralism on the eastern Eurasian steppe
 - id: wj7 · type: read · creator: Choongwon Jeong and colleagues, *PNAS* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6275519
 
 ### Introduction
 Milk proteins in ancient tooth tartar show that Bronze Age herders in Mongolia drank milk although they lacked the gene variant for digesting it.
@@ -470,6 +474,7 @@ Free guides to udder infection, the most costly disease of dairy cows, and to so
 ## Welfare of dairy cows
 - id: wj14 · type: read · creator: European Food Safety Authority (EFSA) · year: 2023 · length: about 5 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10186071
 
 ### Introduction
 A scientific opinion on the main welfare problems of dairy cows, such as lameness, mastitis and restricted movement, and how to measure them.
@@ -526,6 +531,7 @@ In robotic milking, cows choose when to be milked; the review weighs the effects
 ## Milk and dairy products in human nutrition
 - id: wj16 · type: read · creator: Ellen Muehlhoff, Anthony Bennett and Deirdre McMahon (editors), FAO · year: 2013 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/handle/20.500.14283/i3396e
 
 ### Introduction
 A global review of what milk from cows, buffalo, goats, sheep and camels offers diets, especially for children in poorer countries.
@@ -570,6 +576,7 @@ This stage covers a free industry handbook on dairy processing, a history of che
 ## Dairy Processing Handbook
 - id: wj17 · type: read · creator: Gösta Bylund, Tetra Pak · year: 1995 · length: about 15 hours
 - access: free | free online
+- link: https://www.tetrapak.com/dairyprocessinghandbook
 
 ### Introduction
 A free handbook on separating, homogenising, pasteurising and packaging milk and making cheese, butter and other products.

@@ -472,6 +472,7 @@ Cherlin argues that the social rules guiding marriage have weakened, yet marriag
 ## The Second Demographic Transition: A Concise Overview of Its Development
 - id: jf14 · type: read · creator: Ron J. Lesthaeghe, *PNAS* · year: 2014 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4280616
 
 ### Introduction
 Lesthaeghe explains how values of individual autonomy led to later marriage, cohabitation and low fertility, first in Europe and then in East Asia and Latin America.

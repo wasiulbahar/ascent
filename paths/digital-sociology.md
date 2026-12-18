@@ -149,6 +149,7 @@ Former technology insiders warn that social media is designed to capture attenti
 ## Teens, Social Media and Technology 2023
 - id: jd4 · type: read · creator: Pew Research Center · year: 2023 · length: about 1 hour
 - access: free | free online
+- link: https://www.pewresearch.org/internet/2023/12/11/teens-social-media-and-technology-2023/
 
 ### Introduction
 A survey of American teenagers finds YouTube the most widely used platform and many teens online almost constantly.
@@ -399,6 +400,7 @@ Gray and Suri study people in the United States and India who label data and che
 ## Twitter and Tear Gas
 - id: jd12 · type: read · creator: Zeynep Tufekci · year: 2017 · length: about 10 hours
 - access: free-and-paid | a free edition is available online
+- link: https://www.twitterandteargas.org/
 
 ### Introduction
 Tufekci studies protests from Gezi Park to the Arab uprisings and argues that digital tools help movements grow fast but can leave them without the capacity to last.
@@ -443,6 +445,7 @@ This stage covers differences in online skills, global internet statistics, digi
 ## Second-Level Digital Divide: Differences in People's Online Skills
 - id: jd13 · type: read · creator: Eszter Hargittai, *First Monday* · year: 2002 · length: about 1 hour
 - access: free | free online
+- link: https://www.firstmonday.org/ojs/index.php/fm/article/view/942
 
 ### Introduction
 Hargittai tested people's ability to find information online and showed that, beyond access, large differences in skill divide internet users.
@@ -471,6 +474,7 @@ Hargittai tested people's ability to find information online and showed that, be
 ## Measuring Digital Development: Facts and Figures 2023
 - id: jd14 · type: read · creator: International Telecommunication Union · year: 2023 · length: about 1 hour
 - access: free | free online
+- link: https://www.itu.int/hub/publication/d-ind-ict_mdd-2023-1/
 
 ### Introduction
 The UN's telecommunications agency estimates that about 67 per cent of the world's people used the internet in 2023, with large gaps by income and region.
@@ -571,6 +575,7 @@ This stage covers a free textbook on social research in the digital age, a Twitt
 ## Bit by Bit: Social Research in the Digital Age
 - id: jd17 · type: read · creator: Matthew J. Salganik · year: 2018 · length: about 15 hours
 - access: free-and-paid | a free online edition is available
+- link: https://www.bitbybitbook.com/
 
 ### Introduction
 Salganik explains how to observe behaviour, ask questions, run experiments and collaborate at scale with digital data, and how to do so ethically.
@@ -599,6 +604,7 @@ Salganik explains how to observe behaviour, ask questions, run experiments and c
 ## Exposure to Opposing Views on Social Media Can Increase Political Polarization
 - id: jd18 · type: read · creator: Christopher A. Bail and colleagues, *PNAS* · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6140520/
 
 ### Introduction
 Twitter users paid to follow a bot sharing opposing views for a month did not become more moderate; Republicans became more conservative.
@@ -655,6 +661,7 @@ Hine adapts ethnography to the internet, treating it both as a place where cultu
 ## Experimental Evidence of Massive-Scale Emotional Contagion through Social Networks
 - id: jd20 · type: read · creator: Adam D. I. Kramer, Jamie E. Guillory and Jeffrey T. Hancock, *PNAS* · year: 2014 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473/
 
 ### Introduction
 Facebook altered the news feeds of about 689,000 users and found small emotional effects; the study caused an outcry because users had not been asked.

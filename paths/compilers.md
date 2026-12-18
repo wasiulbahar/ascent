@@ -92,6 +92,7 @@ Hopper argued that computers could be taught to write their own programs from li
 ## Let's Build a Compiler
 - id: cz2 · type: read · creator: Jack Crenshaw · year: 1988 · length: about 15 hours
 - access: free | free online
+- link: https://compilers.iecc.com/crenshaw/
 
 ### Introduction
 An informal series of tutorials that builds a small compiler step by step, skipping heavy theory in favour of working code.
@@ -187,6 +188,7 @@ This stage covers the first FORTRAN compiler, the report that introduced formal 
 ## The FORTRAN automatic coding system
 - id: cz5 · type: read · creator: John Backus and colleagues · year: 1957 · length: about 2 hours
 - access: free | free online
+- link: https://www.softwarepreservation.org/projects/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf
 
 ### Introduction
 The IBM team describes the first widely used compiler and its surprising efforts to produce code as fast as hand-written code.
@@ -215,6 +217,7 @@ The IBM team describes the first widely used compiler and its surprising efforts
 ## Report on the Algorithmic Language ALGOL 60
 - id: cz6 · type: read · creator: Peter Naur (editor) and colleagues · year: 1960 · length: about 3 hours
 - access: free | free online
+- link: https://www.softwarepreservation.org/projects/ALGOL/report/Algol60_report_CACM_1960_June.pdf
 
 ### Introduction
 An international committee defined ALGOL 60 with a precise grammar notation, now called Backus–Naur form, used to define languages ever since.
@@ -243,6 +246,7 @@ An international committee defined ALGOL 60 with a precise grammar notation, now
 ## On the translation of languages from left to right
 - id: cz7 · type: read · creator: Donald Knuth · year: 1965 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0019-9958(65)90426-2
 
 ### Introduction
 Knuth invented LR parsing, a powerful way to read programs in one pass that underlies parser generators such as yacc.
@@ -271,6 +275,7 @@ Knuth invented LR parsing, a powerful way to read programs in one pass that unde
 ## Parsing Techniques: A Practical Guide
 - id: cz8 · type: read · creator: Dick Grune and Ceriel Jacobs · year: 1990 · length: about 40 hours
 - access: free-and-paid | first edition free online
+- link: https://www.dickgrune.com/Books/PTAPG_1st_Edition/
 
 ### Introduction
 A thorough survey of parsing methods, from simple top-down parsers to general algorithms for any grammar.
@@ -471,6 +476,7 @@ Allen showed how to represent a program as a graph of basic blocks and find its 
 ## Efficiently computing static single assignment form and the control dependence graph
 - id: cz14 · type: read · creator: Ron Cytron and colleagues, with free explainers · year: 1991 · length: about 4 hours
 - access: free | free explainers online
+- link: https://cs.brown.edu/research/pubs/techreports/reports/CS-91-21.html
 
 ### Introduction
 This paper made SSA form practical, a representation where each variable is assigned once, now used in most optimising compilers.
@@ -599,6 +605,7 @@ Deutsch and Schiffman translated Smalltalk bytecode to machine code on demand an
 ## An efficient implementation of SELF
 - id: cz18 · type: read · creator: Craig Chambers, David Ungar and Elgin Lee · year: 1989 · length: about 3 hours
 - access: free | free online
+- link: https://bibliography.selflanguage.org/implementation.html
 
 ### Introduction
 The SELF team made a very dynamic language run fast by compiling specialised versions of code for the types actually seen.
@@ -699,6 +706,7 @@ The final stage covers a formally verified compiler, random testing that found h
 ## Formal verification of a realistic compiler
 - id: cz21 · type: read · creator: Xavier Leroy · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://xavierleroy.org/publi/compcert-CACM.pdf
 
 ### Introduction
 Leroy describes CompCert, a C compiler proved correct with a proof assistant, so its output always behaves like its input.
@@ -727,6 +735,7 @@ Leroy describes CompCert, a C compiler proved correct with a proof assistant, so
 ## Finding and understanding bugs in C compilers
 - id: cz22 · type: read · creator: Xuejun Yang, Yang Chen, Eric Eide and John Regehr · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www-old.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf
 
 ### Introduction
 The Csmith tool generated random C programs and found more than 325 bugs in common compilers, but almost none in CompCert's verified core.
@@ -755,6 +764,7 @@ The Csmith tool generated random C programs and found more than 325 bugs in comm
 ## Halide: a language and compiler for optimizing parallelism, locality, and recomputation in image processing pipelines
 - id: cz23 · type: read · creator: Jonathan Ragan-Kelley and colleagues · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://people.csail.mit.edu/jrk/halide-pldi13.pdf
 
 ### Introduction
 Halide separates what an image filter computes from how it is scheduled, letting a compiler try many fast schedules automatically.

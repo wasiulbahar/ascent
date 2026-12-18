@@ -633,6 +633,7 @@ Spinning gyroscopes in orbit measured how Earth warps and drags spacetime around
 ## Relativity in the Global Positioning System
 - id: rl19 · type: read · creator: Neil Ashby, *Living Reviews in Relativity* · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.12942/lrr-2003-1
 
 ### Introduction
 How satellite navigation corrects for both special and general relativistic effects on its clocks.
@@ -762,6 +763,7 @@ A leading relativist's history of black holes, wormholes and gravitational waves
 ## The Hulse–Taylor binary pulsar
 - id: rl23 · type: read · creator: Nobel Prize materials · year: 1974 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1993/hulse/lecture/
 
 ### Introduction
 Two neutron stars spiral together as they lose energy in gravitational waves, exactly as general relativity predicts.

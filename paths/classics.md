@@ -663,6 +663,7 @@ The final stage looks at classics now: the free digital library of Greek and Lat
 ## Perseus Digital Library
 - id: cl21 · type: read · creator: Tufts University · year: 1987 onwards · length: about 4 hours of exploring
 - access: free | free online
+- link: https://www.perseus.tufts.edu/hopper/
 
 ### Introduction
 A free digital library of Greek and Latin texts with English translations, dictionaries and word-by-word tools. Look up one famous line in its original language and see how it is built.

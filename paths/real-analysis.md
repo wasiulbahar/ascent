@@ -148,6 +148,7 @@ Videos on why 0.999… equals 1, different sizes of infinity, and paradoxes of i
 ## An Infinite Descent into Pure Mathematics
 - id: ra4 · type: read · creator: Clive Newstead · year: 2019 · length: about 30 hours
 - access: free | free online
+- link: https://infinitedescent.org/
 
 ### Introduction
 A free introduction to proofs, logic, sets, functions and the real numbers, written for students starting pure mathematics.
@@ -214,6 +215,7 @@ A much-loved first analysis textbook that motivates each idea with a question be
 ## Basic Analysis: Introduction to Real Analysis
 - id: ra6 · type: read · creator: Jiří Lebl · length: about 50 hours
 - access: free | free online
+- link: https://www.jirka.org/ra/
 
 ### Introduction
 A free textbook covering the real numbers, sequences, continuity, derivatives, integrals and sequences of functions.
@@ -316,6 +318,7 @@ This stage proves the main theorems of calculus, meets a monstrous function, and
 ## Continuity with epsilons and deltas
 - id: ra9 · type: read · creator: Lebl, *Basic Analysis*, chapter 3 · length: about 10 hours
 - access: free | free online
+- link: https://www.jirka.org/ra/html/lim_chapter.html
 
 ### Introduction
 A function is continuous at a point if small enough changes in input keep output changes as small as you like.
@@ -474,6 +477,7 @@ Define the integral through upper and lower sums, prove the fundamental theorem 
 ## Series and convergence
 - id: ra14 · type: read · creator: Lebl, *Basic Analysis*, chapter 2, and free notes · length: about 8 hours
 - access: free | free online
+- link: https://www.jirka.org/ra/html/seq_chapter.html
 
 ### Introduction
 Tests for when infinite sums converge; the harmonic series diverges, and rearranging some series can change their sum.
@@ -603,6 +607,7 @@ A free introduction to topological and metric spaces, open sets, compactness and
 ## Measure, Integration & Real Analysis
 - id: ra18 · type: read · creator: Sheldon Axler · year: 2020 · length: about 50 hours
 - access: free | free online
+- link: https://link.springer.com/book/10.1007/978-3-030-33143-6
 
 ### Introduction
 A free, open-access textbook on measure theory and the Lebesgue integral, which handles far more functions than Riemann's.

@@ -447,6 +447,7 @@ This stage covers general relativity, the first black hole images, the black hol
 ## Lecture Notes on General Relativity
 - id: ap13 · type: read · creator: Sean Carroll · year: 1997 · length: about 40 hours
 - access: free | free online
+- link: https://arxiv.org/abs/gr-qc/9712019
 
 ### Introduction
 Free graduate-level notes on spacetime curvature, Einstein's equations, black holes and cosmology.
@@ -475,6 +476,7 @@ Free graduate-level notes on spacetime curvature, Einstein's equations, black ho
 ## First image of a black hole
 - id: ap14 · type: read · creator: Event Horizon Telescope collaboration · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.3847/2041-8213/ab0ec7
 
 ### Introduction
 Radio dishes worldwide combined to image the shadow of the black hole in galaxy M87, and in 2022 the one at the Milky Way's centre.
@@ -503,6 +505,7 @@ Radio dishes worldwide combined to image the shadow of the black hole in galaxy 
 ## The black hole at the centre of our galaxy
 - id: ap15 · type: read · creator: Nobel Prize 2020 popular information (Penrose, Genzel and Ghez) · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2020/popular-information/
 
 ### Introduction
 Tracking stars orbiting the Milky Way's centre revealed a black hole about four million times the Sun's mass.
@@ -603,6 +606,7 @@ Rubin found stars at galaxies' edges orbit too fast for the visible matter, stro
 ## The accelerating universe
 - id: ap18 · type: read · creator: Nobel Prize 2011 popular information (Perlmutter, Schmidt and Riess) · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2011/popular-information/
 
 ### Introduction
 Distant supernovae revealed that the universe's expansion is speeding up, driven by what we call dark energy.
@@ -703,6 +707,7 @@ The final stage covers planets around other stars, exoplanet data, mysterious ra
 ## The first exoplanet around a Sun-like star
 - id: ap21 · type: read · creator: Nobel Prize 2019 popular information (Mayor and Queloz) · year: 1995 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2019/popular-information/
 
 ### Introduction
 Measuring a star's tiny wobble revealed 51 Pegasi b, a giant planet orbiting very close to its star.
@@ -731,6 +736,7 @@ Measuring a star's tiny wobble revealed 51 Pegasi b, a giant planet orbiting ver
 ## NASA Exoplanet Archive
 - id: ap22 · type: read · creator: NASA Exoplanet Science Institute · length: about 2 hours
 - access: free | free online
+- link: https://exoplanetarchive.ipac.caltech.edu/docs/intro.html
 
 ### Introduction
 A database of thousands of confirmed exoplanets, with tools to explore how they were found and what they are like.

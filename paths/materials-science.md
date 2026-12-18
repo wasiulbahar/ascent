@@ -699,6 +699,7 @@ The final stage weighs sustainability: cement and embodied carbon, critical mine
 ## Cement, concrete and embodied carbon
 - id: ms21 · type: read · creator: Chatham House *Making Concrete Change*; IEA cement roadmap · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://www.chathamhouse.org/sites/default/files/publications/2018-06-13-making-concrete-change-cement-lehne-preston-final.pdf
 
 ### Introduction
 Cement production causes about 8% of global CO₂ emissions; options include new cements, less clinker and carbon capture.
@@ -727,6 +728,7 @@ Cement production causes about 8% of global CO₂ emissions; options include new
 ## Critical minerals
 - id: ms22 · type: read · creator: IEA *The Role of Critical Minerals in Clean Energy Transitions* · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions
 
 ### Introduction
 Clean technologies need lithium, cobalt, nickel and rare earths; supply is concentrated in a few countries and mining raises environmental and human rights concerns.

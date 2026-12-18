@@ -216,6 +216,7 @@ The standard textbook on perception, learning, motivation, attitudes, decision m
 ## A Theory of Human Motivation
 - id: bz6 · type: read · creator: Abraham H. Maslow · year: 1943 · length: about 2 hours
 - access: free | free online in *Classics in the History of Psychology*
+- link: https://psychclassics.yorku.ca/Maslow/motivation.htm
 
 ### Introduction
 Maslow's paper proposing a hierarchy of needs, from physiological needs and safety to love, esteem and self-actualisation. Widely taught in marketing, though the strict order has weak evidence.
@@ -345,6 +346,7 @@ In a supermarket, a display of 24 jams drew more shoppers but fewer purchases th
 ## Neural Correlates of Behavioral Preference for Culturally Familiar Drinks
 - id: bz10 · type: read · creator: Samuel M. McClure and colleagues · year: 2004 · length: about 2 hours
 - access: free | free in the journal *Neuron*'s open archive
+- link: https://doi.org/10.1016/j.neuron.2004.09.019
 
 ### Introduction
 Brain scans showed that knowing a drink was Coca-Cola changed both people's stated preferences and their brain activity, compared with blind tasting.
@@ -373,6 +375,7 @@ Brain scans showed that knowing a drink was Coca-Cola changed both people's stat
 ## Marketing Actions Can Modulate Neural Representations of Experienced Pleasantness
 - id: bz11 · type: read · creator: Hilke Plassmann, John O'Doherty, Baba Shiv and Antonio Rangel · year: 2008 · length: about 1 hour
 - access: free | free in *PNAS*
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2242704
 
 ### Introduction
 People tasted the same wine labelled with different prices. They said the “expensive” wine tasted better, and a brain area linked to pleasure was more active.
@@ -529,6 +532,7 @@ A review that named “consumer culture theory”: research on identity, communi
 ## Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market
 - id: bz16 · type: read · creator: Matthew J. Salganik, Peter Sheridan Dodds and Duncan J. Watts · year: 2006 · length: about 1 hour
 - access: free-and-paid | a free copy is available from the authors; *Science* is paid
+- link: https://pdodds.w3.uvm.edu/research/papers/salganik2006a
 
 ### Introduction
 In the “MusicLab” experiment, 14,000 people downloaded songs. When they could see others' downloads, hits became bigger and much less predictable.
@@ -601,6 +605,7 @@ An article arguing that people “hire” products to do a job in their lives, i
 ## The Effect of Word of Mouth on Sales: Online Book Reviews
 - id: bz18 · type: read · creator: Judith A. Chevalier and Dina Mayzlin · year: 2006 · length: about 2 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w10148
 
 ### Introduction
 Comparing the same books on two online shops, the authors found that better reviews raised sales, and that one-star reviews hurt more than five-star reviews helped.
@@ -657,6 +662,7 @@ A designer's guide to the “hook model” of trigger, action, variable reward a
 ## Online Shopping and E-Commerce
 - id: bz20 · type: read · creator: Pew Research Center · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.pewresearch.org/internet/2016/12/19/online-shopping-and-e-commerce/
 
 ### Introduction
 A large survey of how people research, compare and buy online, including how much they trust customer reviews.
@@ -757,6 +763,7 @@ A guide for governments on spotting consumer problems, using insights from behav
 ## Prosperity without Growth
 - id: bz23 · type: read · creator: Tim Jackson · year: 2009 · length: about 8 hours
 - access: free-and-paid | the original 2009 report is free online; the book is paid
+- link: https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/2163/sdc-2009-pwg.pdf
 
 ### Introduction
 An economist argues that rich societies must find ways to live well without ever-rising consumption, and asks what a different economy would look like.

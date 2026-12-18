@@ -63,6 +63,7 @@ Begin with what clouds are made of and how they are defined, with free introduct
 ## The Datacenter as a Computer
 - id: cc1 · type: read · creator: Luiz André Barroso and Urs Hölzle (Google) · year: 2009 · length: about 10 hours
 - access: free | free online
+- link: https://research.google/pubs/the-datacenter-as-a-computer-designing-warehouse-scale-machines/
 
 ### Introduction
 Explains warehouse-scale computers: how huge data centres act as one machine, and how they handle power, cooling and failures.
@@ -120,6 +121,7 @@ A free introductory course on cloud concepts, core services, security, pricing a
 ## The NIST Definition of Cloud Computing
 - id: cc3 · type: read · creator: US National Institute of Standards and Technology (SP 800-145) · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf
 
 ### Introduction
 Defines cloud computing by five characteristics, such as on-demand self-service, and three service models: IaaS, PaaS and SaaS.
@@ -317,6 +319,7 @@ This stage covers the ideas that make clouds work: distributed file systems, lar
 ## MapReduce
 - id: cc9 · type: read · creator: Jeffrey Dean and Sanjay Ghemawat, Google · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://research.google/pubs/pub62/
 
 ### Introduction
 A simple model for processing huge datasets across thousands of machines, handling failures automatically.
@@ -345,6 +348,7 @@ A simple model for processing huge datasets across thousands of machines, handli
 ## The Google File System
 - id: cc10 · type: read · creator: Sanjay Ghemawat, Howard Gobioff and Shun-Tak Leung · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://research.google/pubs/the-google-file-system/
 
 ### Introduction
 A file system built from cheap machines that often fail, keeping data safe by replicating it.
@@ -402,6 +406,7 @@ Lectures and labs on replication, fault tolerance, consistency and real systems 
 ## In Search of an Understandable Consensus Algorithm (Raft)
 - id: cc12 · type: read · creator: Diego Ongaro and John Ousterhout · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://www.usenix.org/node/184041
 
 ### Introduction
 Raft lets a group of servers agree on a shared log even if some fail, designed to be easier to understand than Paxos.
@@ -503,6 +508,7 @@ Run code in response to events without managing servers, paying only while it ru
 ## OpenTelemetry
 - id: cc15 · type: read · creator: Cloud Native Computing Foundation · length: about 3 hours
 - access: free | free online
+- link: https://opentelemetry.io/docs/
 
 ### Introduction
 An open standard for collecting logs, metrics and traces so you can see what distributed systems are doing.
@@ -531,6 +537,7 @@ An open standard for collecting logs, metrics and traces so you can see what dis
 ## AWS Well-Architected Framework
 - id: cc16 · type: read · creator: Amazon Web Services · length: about 5 hours
 - access: free | free online
+- link: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
 
 ### Introduction
 Six pillars for good cloud systems: operational excellence, security, reliability, performance efficiency, cost optimisation and sustainability.
@@ -603,6 +610,7 @@ The provider secures the underlying infrastructure; customers must secure their 
 ## The FinOps Framework
 - id: cc18 · type: read · creator: FinOps Foundation · length: about 3 hours
 - access: free | free online
+- link: https://www.finops.org/framework/
 
 ### Introduction
 Practices for teams to understand and control cloud spending: visibility, ownership, optimisation and budgets.
@@ -703,6 +711,7 @@ The final stage looks at data centres' energy use, where data may legally live, 
 ## Energy and AI
 - id: cc21 · type: read · creator: International Energy Agency · year: 2025 · length: about 3 hours
 - access: free | free online
+- link: https://www.iea.org/reports/energy-and-ai
 
 ### Introduction
 Data centres use around 1.5% of the world's electricity, and demand from AI is growing fast; efficiency and clean power matter.
@@ -759,6 +768,7 @@ Where data is stored and who can access it matter legally; the 2020 ruling struc
 ## The Cloud Native Computing Foundation landscape
 - id: cc23 · type: read · creator: CNCF · year: 2015 onwards · length: about 2 hours
 - access: free | free online
+- link: https://landscape.cncf.io/
 
 ### Introduction
 Open-source projects such as Kubernetes, Prometheus and OpenTelemetry let organisations avoid lock-in to a single provider.

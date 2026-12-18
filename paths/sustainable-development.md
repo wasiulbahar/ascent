@@ -91,6 +91,7 @@ A course and book linking economic development, social inclusion and environment
 ## The 17 Sustainable Development Goals
 - id: sd2 · type: read · creator: United Nations · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://documents.un.org/Doc/Undoc/Gen/N15/291/89/Pdf/N1529189.pdf
 
 ### Introduction
 Goals from ending poverty and hunger to climate action and peace, agreed by all UN member states for 2030.
@@ -147,6 +148,7 @@ Shows that most people's picture of the world is outdated and too gloomy, and te
 ## SDG Tracker
 - id: sd4 · type: read · creator: Our World in Data · length: about 3 hours
 - access: free | free online
+- link: https://ourworldindata.org/sdgs
 
 ### Introduction
 Charts showing progress on every SDG indicator for every country, where data exist.
@@ -213,6 +215,7 @@ Defined sustainable development as meeting present needs without compromising fu
 ## The Limits to Growth
 - id: sd6 · type: read · creator: Donella Meadows, Dennis Meadows, Jørgen Randers and William Behrens · year: 1972 · length: about 6 hours
 - access: free | free online
+- link: https://collections.dartmouth.edu/archive/text/meadows/diplomatic/meadows_ltg-diplomatic.html
 
 ### Introduction
 Computer models suggested that unchecked growth in population and resource use could lead to collapse, sparking decades of debate.
@@ -313,6 +316,7 @@ This stage covers poverty, education, gender equality, and why some countries st
 ## Poverty, Prosperity, and Planet Report
 - id: sd9 · type: read · creator: World Bank · year: 2024 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/e789cf0e-816c-41ef-ad3a-471948f374ce
 
 ### Introduction
 Tracks extreme poverty, shared prosperity and how climate change threatens progress, especially in sub-Saharan Africa.
@@ -441,6 +445,7 @@ This stage covers the climate science summary, clean energy transitions, healthy
 ## IPCC Sixth Assessment Synthesis Report: Summary for Policymakers
 - id: sd13 · type: read · creator: Intergovernmental Panel on Climate Change · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://www.ipcc.ch/site/assets/uploads/2023/03/Doc4_Approved_AR6_SYR_SPM.pdf
 
 ### Introduction
 Human activity has unequivocally warmed the climate; rapid, deep emissions cuts this decade are needed to limit warming to 1.5–2 °C.
@@ -469,6 +474,7 @@ Human activity has unequivocally warmed the climate; rapid, deep emissions cuts 
 ## World Energy Transitions Outlook
 - id: sd14 · type: read · creator: International Renewable Energy Agency · year: annual · length: about 4 hours
 - access: free | free online
+- link: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Nov/IRENA_World_energy_transitions_outlook_2024.pdf
 
 ### Introduction
 Pathways to an energy system based on renewables, efficiency and electrification, and the investment and jobs it needs.
@@ -525,6 +531,7 @@ Proposes a diet that is healthy for people and within planetary limits, rich in 
 ## Kunming–Montreal Global Biodiversity Framework
 - id: sd16 · type: read · creator: Convention on Biological Diversity · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.cbd.int/decisions/cop/15/4
 
 ### Introduction
 A global plan to halt and reverse nature loss, including protecting 30% of land and sea by 2030.
@@ -569,6 +576,7 @@ This stage covers sustainable cities, paying for development, Indigenous peoples
 ## World Cities Report
 - id: sd17 · type: read · creator: UN-Habitat · year: biennial · length: about 4 hours
 - access: free | free online
+- link: https://unhabitat.org/sites/default/files/2022/06/wcr_2022.pdf
 
 ### Introduction
 Most people now live in cities; the report covers housing, informal settlements, transport and resilience.
@@ -625,6 +633,7 @@ Development needs domestic taxes, aid, private investment and fair debt and trad
 ## Forest governance by Indigenous and tribal peoples
 - id: sd19 · type: read · creator: FAO and FILAC · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/server/api/core/bitstreams/6d5d544c-8709-4d64-af2e-593d0ab8d066/content
 
 ### Introduction
 Evidence that forests on Indigenous and tribal lands often have lower deforestation, and that securing land rights helps protect them.

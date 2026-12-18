@@ -64,6 +64,7 @@ Begin with a free pilot's handbook, a documentary about a master of aircraft han
 ## Pilot's Handbook of Aeronautical Knowledge
 - id: vw1 · type: read · creator: US Federal Aviation Administration · length: about 20 hours
 - access: free | free online
+- link: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak
 
 ### Introduction
 A free handbook for student pilots on the four forces, stability, controls, performance charts and weight and balance.
@@ -150,6 +151,7 @@ A free, open-source flight simulator in which you can feel how trim, stalls and 
 ## Glider Flying Handbook
 - id: vw4 · type: read · creator: US Federal Aviation Administration · length: about 12 hours
 - access: free | free online
+- link: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook
 
 ### Introduction
 A free guide to gliders: how they stay up in rising air, glide ratio, speed to fly and safe landings without an engine.
@@ -534,6 +536,7 @@ A free video course from India on static stability, control surfaces and the dyn
 ## The Use of Pilot Rating in the Evaluation of Aircraft Handling Qualities
 - id: vw16 · type: read · creator: George Cooper and Robert Harper, NASA · year: 1969 · length: about 3 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/citations/19690013177
 
 ### Introduction
 The NASA report that set out a ten-point scale for test pilots to judge how easy an aircraft is to fly.
@@ -578,6 +581,7 @@ This stage covers an airline stall, a wind-shear crash, an industry guide to ups
 ## Loss of Control on Approach, Colgan Air Flight 3407
 - id: vw17 · type: read · creator: US National Transportation Safety Board · year: 2010 · length: about 4 hours
 - access: free | free online
+- link: https://www.ntsb.gov/investigations/pages/dca09ma027.aspx
 
 ### Introduction
 The report on a regional airliner that stalled near Buffalo after the captain pulled back when the stall warning sounded.
@@ -606,6 +610,7 @@ The report on a regional airliner that stalled near Buffalo after the captain pu
 ## Delta Air Lines Flight 191 accident report
 - id: vw18 · type: read · creator: US National Transportation Safety Board · year: 1986 · length: about 4 hours
 - access: free | free online
+- link: https://www.faa.gov/sites/faa.gov/files/AAR86-05.pdf
 
 ### Introduction
 A jet flew into a microburst on approach at Dallas; the report spurred wind-shear warning systems and training.
@@ -634,6 +639,7 @@ A jet flew into a microburst on approach at Dallas; the report spurred wind-shea
 ## Airplane Upset Prevention and Recovery Training Aid
 - id: vw19 · type: read · creator: Airlines, manufacturers and aviation regulators · length: about 8 hours
 - access: free | free online
+- link: https://www.icao.int/sites/default/files/safety/LOCI/AUPRTA/full.html
 
 ### Introduction
 An industry guide to why airliners enter unusual attitudes and how pilots should recover, from stall to steep bank.

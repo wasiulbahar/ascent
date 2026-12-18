@@ -254,6 +254,7 @@ A tour of the human genome, one chromosome at a time, using a gene on each to te
 ## Biology 2e (genetics chapters)
 - id: ge8 · type: read · creator: OpenStax · year: 2018 · length: about 15 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/biology-2e/pages/preface
 
 ### Introduction
 A free textbook. Read the chapters on meiosis, Mendel's experiments, modern understandings of inheritance, DNA structure and gene expression.
@@ -468,6 +469,7 @@ A science journalist traces the history of “race science” and shows that gen
 ## MedlinePlus Genetics
 - id: ge15 · type: read · creator: US National Library of Medicine · length: about 4 hours
 - access: free | free online
+- link: https://medlineplus.gov/genetics/
 
 ### Introduction
 Free, reliable information on genetic conditions, genes and inheritance, such as cystic fibrosis, sickle-cell disease and Huntington's disease, and on genetic testing. Not personal medical advice.
@@ -562,6 +564,7 @@ A history of eugenics, the movement to “improve” human populations by contro
 ## Genome Editing and Human Reproduction
 - id: ge18 · type: read · creator: Nuffield Council on Bioethics · year: 2018 · length: about 3 hours for the summary
 - access: free | free online
+- link: https://cdn.nuffieldbioethics.org/wp-content/uploads/Genome-editing-and-human-reproduction-report.pdf
 
 ### Introduction
 A bioethics council concluded that editing the DNA of embryos to influence future people could be ethically acceptable in some circumstances, if it served the future person's welfare and did not increase social division. Many disagree.
@@ -615,6 +618,7 @@ A behaviour geneticist argues that genetic differences partly shape educational 
 ## Human Genome Editing: A Framework for Governance
 - id: ge20 · type: read · creator: World Health Organization Expert Advisory Committee · year: 2021 · length: about 3 hours
 - access: free | free on the WHO website
+- link: https://www.who.int/publications/i/item/9789240030060
 
 ### Introduction
 After a Chinese scientist announced gene-edited babies in 2018, to worldwide condemnation, the WHO's expert committee set out recommendations for governing human genome editing, including a global registry.
@@ -656,6 +660,7 @@ The final stage reaches today's frontier: the first approved CRISPR therapy, pub
 ## The first CRISPR therapy (Casgevy)
 - id: ge21 · type: read · creator: Regulators' announcements (UK MHRA and US FDA) and news analysis · year: 2023 · length: about 2 hours
 - access: free | announcements are free online
+- link: https://www.gov.uk/government/news/mhra-authorises-world-first-gene-therapy-that-aims-to-cure-sickle-cell-disease-and-transfusion-dependent-thalassemia
 
 ### Introduction
 In 2023 Casgevy became the first approved therapy using CRISPR gene editing, for sickle-cell disease and beta thalassaemia, editing patients' own blood stem cells. Its high cost raises questions of access.
@@ -681,6 +686,7 @@ In 2023 Casgevy became the first approved therapy using CRISPR gene editing, for
 ## gnomAD and the 1000 Genomes Project
 - id: ge22 · type: read · creator: Broad Institute and international consortia · year: 2008 onwards · length: about 3 hours
 - access: free | free online
+- link: https://gnomad.broadinstitute.org/
 
 ### Introduction
 Public databases of human genetic variation from many populations, used by researchers and doctors to judge whether a variant is common or rare. Many populations remain under-represented.

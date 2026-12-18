@@ -215,6 +215,7 @@ The story of DENDRAL, which inferred the structure of molecules from mass spectr
 ## The art of artificial intelligence: themes and case studies of knowledge engineering
 - id: kza6 · type: read · creator: Edward Feigenbaum · year: 1977 · length: about 2 hours
 - access: free | free online
+- link: https://ijcai.org/proceedings/1977/231
 
 ### Introduction
 Feigenbaum argues that the power of an AI program lies in its knowledge, and names the craft of capturing it knowledge engineering.
@@ -371,6 +372,7 @@ Clancey shows that many expert systems share one pattern: abstract the data, mat
 ## The Art of Prolog
 - id: kza11 · type: read · creator: Leon Sterling and Ehud Shapiro · year: 1986 · length: about 40 hours
 - access: free-and-paid | a free online edition is available
+- link: https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/1408/1408.pdf?dl=1
 
 ### Introduction
 A classic on logic programming in Prolog, including how to write a small expert system shell.
@@ -399,6 +401,7 @@ A classic on logic programming in Prolog, including how to write a small expert 
 ## CLIPS Basic Programming Guide
 - id: kza12 · type: read · creator: NASA Johnson Space Center and the CLIPS project · length: about 10 hours
 - access: free | free online
+- link: https://www.clipsrules.net/Documentation.html
 
 ### Introduction
 The guide to CLIPS, a free rule-based tool first built at NASA, which uses forward chaining and the Rete algorithm.
@@ -499,6 +502,7 @@ Shafer's theory lets evidence support sets of possibilities and leaves room for 
 ## Bayesian networks without tears
 - id: kza15 · type: read · creator: Eugene Charniak · year: 1991 · length: about 2 hours
 - access: free | free online
+- link: https://ojs.aaai.org/aimagazine/index.php/aimagazine/issue/view/94
 
 ### Introduction
 A gentle magazine introduction to Bayesian networks, using a family coming home to explain how evidence spreads through a graph.
@@ -571,6 +575,7 @@ This stage covers a report that cut AI funding, a philosophers' critique of rule
 ## Artificial Intelligence: A General Survey
 - id: kza17 · type: read · creator: James Lighthill · year: 1973 · length: about 2 hours
 - access: free | free online
+- link: https://www.aiai.ed.ac.uk/events/lighthill1973/lighthill.pdf
 
 ### Introduction
 A government-commissioned report that judged AI had failed its promises, cutting funding and helping cause an “AI winter”.
@@ -627,6 +632,7 @@ The Dreyfus brothers describe five stages from novice to expert and argue that r
 ## Some expert systems need common sense
 - id: kza19 · type: read · creator: John McCarthy · year: 1984 · length: about 1 hour
 - access: free | free online
+- link: https://www-formal.stanford.edu/jmc/someneed/someneed.html
 
 ### Introduction
 McCarthy argues that MYCIN-like systems fail outside their narrow field because they lack everyday knowledge about the world.
@@ -699,6 +705,7 @@ The final stage covers a free classic on AI programming, combining neural and sy
 ## Paradigms of Artificial Intelligence Programming
 - id: kza21 · type: read · creator: Peter Norvig · year: 1992 · length: about 50 hours
 - access: free | free online
+- link: https://github.com/norvig/paip-lisp
 
 ### Introduction
 A classic, now free, that rebuilds famous AI programs in Common Lisp, including an expert system shell modelled on MYCIN.
@@ -727,6 +734,7 @@ A classic, now free, that rebuilds famous AI programs in Common Lisp, including 
 ## Neurosymbolic AI: the 3rd wave
 - id: kza22 · type: read · creator: Artur d'Avila Garcez and Luís Lamb · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2012.05876
 
 ### Introduction
 Garcez and Lamb argue for combining neural learning with symbolic knowledge and reasoning, the tradition of expert systems.

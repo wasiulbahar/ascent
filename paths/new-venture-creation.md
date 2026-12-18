@@ -149,6 +149,7 @@ A free video course teaching founders to get out of the building, talk to custom
 ## How to Get Startup Ideas
 - id: wz4 · type: read · creator: Paul Graham · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://www.paulgraham.com/startupideas.html
 
 ### Introduction
 Graham argues that the best ideas are not dreamed up but noticed, by looking for problems, preferably ones you have yourself.
@@ -371,6 +372,7 @@ An MIT teacher breaks starting a company into 24 steps, beginning with choosing 
 ## Do Things That Don't Scale
 - id: wz11 · type: read · creator: Paul Graham · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.paulgraham.com/ds.html
 
 ### Introduction
 Graham argues that founders should recruit early users by hand, as the Airbnb founders did by visiting hosts in New York.
@@ -399,6 +401,7 @@ Graham argues that founders should recruit early users by hand, as the Airbnb fo
 ## Startup Playbook
 - id: wz12 · type: read · creator: Sam Altman · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://playbook.samaltman.com/
 
 ### Introduction
 Short advice written while Altman ran Y Combinator, on idea, product, team and execution, starting with building something users love.
@@ -656,6 +659,7 @@ An investor travels from Cairo to Amman and Dubai to meet the founders building 
 ## Business Ready (B-READY)
 - id: wz20 · type: read · creator: World Bank · year: 2024 · length: about 4 hours
 - access: free | free online
+- link: https://www.worldbank.org/en/businessready
 
 ### Introduction
 The World Bank's new report on the rules and public services that help or hinder firms, replacing the discontinued Doing Business report.
@@ -700,6 +704,7 @@ The final stage covers what most small businesses really do, patterns of start-u
 ## What Do Small Businesses Do?
 - id: wz21 · type: read · creator: Erik Hurst and Benjamin Pugsley, *Brookings Papers on Economic Activity* · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.brookings.edu/wp-content/uploads/2016/07/2011b_bpea_hurst.pdf
 
 ### Introduction
 Most small businesses, such as plumbers and shops, do not plan to grow or innovate, and many owners value being their own boss.

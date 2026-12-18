@@ -206,6 +206,7 @@ An American diplomat in Moscow explained Soviet behaviour and laid the basis for
 ## The Sinews of Peace (“Iron Curtain” speech)
 - id: cw6 · type: read · creator: Winston Churchill · year: 1946 · length: about 1 hour
 - access: free | free online
+- link: https://sourcebooks.web.fordham.edu/mod/churchill-iron.asp
 
 ### Introduction
 Churchill's speech in Fulton, Missouri, declaring that “an iron curtain has descended across the Continent”, dividing Soviet-controlled Eastern Europe from the West.

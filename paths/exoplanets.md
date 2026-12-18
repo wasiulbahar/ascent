@@ -216,6 +216,7 @@ Tiny changes in a pulsar's ticking revealed the first confirmed planets outside 
 ## Setting new standards with HARPS
 - id: ei6 · type: read · creator: Michel Mayor and colleagues, *The Messenger* (ESO) · year: 2003 · length: about 1 hour
 - access: free | free online
+- link: https://www.hq.eso.org/sci/facilities/lasilla/instruments/harps/science/papers/harps_mess114.pdf
 
 ### Introduction
 A short report on the HARPS spectrograph in Chile, built to measure star wobbles of about a metre per second.
@@ -316,6 +317,7 @@ This stage covers the first transit, the Kepler and TESS missions and how often 
 ## Detection of planetary transits across a Sun-like star
 - id: ei9 · type: read · creator: David Charbonneau, Timothy Brown, David Latham and Michel Mayor · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/astro-ph/9911436
 
 ### Introduction
 The first observation of a planet passing in front of its star, HD 209458, giving the planet's size and density.
@@ -344,6 +346,7 @@ The first observation of a planet passing in front of its star, HD 209458, givin
 ## Kepler and K2
 - id: ei10 · type: read · creator: NASA Ames Research Center · year: 2009–2018 · length: about 3 hours
 - access: free | free online
+- link: https://science.nasa.gov/mission/kepler/
 
 ### Introduction
 A space telescope that watched about 150,000 stars for tiny dips in light and found thousands of planets.
@@ -372,6 +375,7 @@ A space telescope that watched about 150,000 stars for tiny dips in light and fo
 ## Transiting Exoplanet Survey Satellite (TESS)
 - id: ei11 · type: read · creator: NASA and MIT · year: 2018 onwards · length: about 2 hours
 - access: free | free online
+- link: https://science.nasa.gov/mission/tess/
 
 ### Introduction
 A satellite surveying almost the whole sky for planets around bright, nearby stars that are easy to study further.
@@ -400,6 +404,7 @@ A satellite surveying almost the whole sky for planets around bright, nearby sta
 ## Prevalence of Earth-size planets orbiting Sun-like stars
 - id: ei12 · type: read · creator: Erik Petigura, Andrew Howard and Geoffrey Marcy · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3845182
 
 ### Introduction
 Using Kepler data, estimates that about one in five Sun-like stars has an Earth-sized planet in its habitable zone.
@@ -573,6 +578,7 @@ This stage covers the first detected exoplanet atmosphere, a temperature map of 
 ## Detection of an extrasolar planet atmosphere
 - id: ei17 · type: read · creator: David Charbonneau, Timothy Brown, Robert Noyes and Ronald Gilliland · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/astro-ph/0111544
 
 ### Introduction
 Hubble saw sodium in the starlight passing through the air of HD 209458b, the first exoplanet atmosphere detected.
@@ -657,6 +663,7 @@ The James Webb Space Telescope's first clear detection of carbon dioxide on a pl
 ## Ariel
 - id: ei20 · type: read · creator: European Space Agency · year: launch planned for 2029 · length: about 2 hours
 - access: free | free online
+- link: https://www.esa.int/Ariel
 
 ### Introduction
 A planned space telescope that will study the atmospheres of about 1,000 known exoplanets to learn what they are made of.
@@ -729,6 +736,7 @@ The Pale Red Dot campaign found an Earth-mass planet in the habitable zone of th
 ## CHEOPS
 - id: ei22 · type: read · creator: European Space Agency and the University of Bern · year: 2019 onwards · length: about 2 hours
 - access: free | free online
+- link: https://www.esa.int/Our_Activities/Space_Science/Cheops/What_is_Cheops
 
 ### Introduction
 A small space telescope that measures the sizes of already-known planets very precisely, led by Switzerland.

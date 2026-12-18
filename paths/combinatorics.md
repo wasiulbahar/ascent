@@ -64,6 +64,7 @@ Begin with a free textbook that teaches by problems, a film about a wandering ma
 ## Combinatorics Through Guided Discovery
 - id: ck1 · type: read · creator: Kenneth P. Bogart · year: 2004 · length: about 40 hours
 - access: free | free online
+- link: https://bogart.openmathbooks.org/
 
 ### Introduction
 A textbook made almost entirely of carefully ordered problems, so readers discover counting principles for themselves.
@@ -502,6 +503,7 @@ Euler guessed that orthogonal Latin squares of size 6, 10, 14 and so on could ne
 ## Thirty-six entangled officers of Euler
 - id: ck15 · type: read · creator: Suhail Ahmad Rather and colleagues · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2104.05122
 
 ### Introduction
 Euler's 36 officers cannot be arranged classically, but this paper finds a quantum arrangement using entangled states.
@@ -630,6 +632,7 @@ Erdős showed that a random colouring avoids large single-coloured groups, provi
 ## On random graphs I
 - id: ck19 · type: read · creator: Paul Erdős and Alfréd Rényi · year: 1959 · length: about 3 hours
 - access: free | free online
+- link: https://publi.math.unideb.hu/paper/2769
 
 ### Introduction
 Erdős and Rényi studied graphs built by adding edges at random and found sudden thresholds where properties appear.
@@ -702,6 +705,7 @@ The final stage covers the cap set breakthrough, the two-page proof of the sensi
 ## The cap set problem
 - id: ck21 · type: read · creator: Jordan Ellenberg and Dion Gijswijt · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1605.09223
 
 ### Introduction
 Using a new polynomial method, Ellenberg and Gijswijt showed that sets with no three points on a line, as in the card game Set, must be exponentially small.
@@ -730,6 +734,7 @@ Using a new polynomial method, Ellenberg and Gijswijt showed that sets with no t
 ## Induced subgraphs of hypercubes and a proof of the Sensitivity Conjecture
 - id: ck22 · type: read · creator: Hao Huang · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1907.00847
 
 ### Introduction
 In a proof only a few pages long, Huang settled a 30-year-old question about Boolean functions using clever signs on a cube.
@@ -758,6 +763,7 @@ In a proof only a few pages long, Huang settled a 30-year-old question about Boo
 ## An exponential improvement for diagonal Ramsey
 - id: ck23 · type: read · creator: Marcelo Campos, Simon Griffiths, Robert Morris and Julian Sahasrabudhe · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2303.09521
 
 ### Introduction
 The first exponential improvement in nearly 90 years on the upper bound for Ramsey numbers, from a team in Brazil and the United Kingdom.

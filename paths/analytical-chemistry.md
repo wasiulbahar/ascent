@@ -92,6 +92,7 @@ Real poisoning cases and the chemistry that detected each poison.
 ## Analytical Chemistry 2.1
 - id: ay2 · type: read · creator: David Harvey, LibreTexts · year: 2016 · length: about 50 hours
 - access: free | free online
+- link: https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_(Harvey)
 
 ### Introduction
 A free, complete undergraduate textbook covering measurement, statistics, titration, spectroscopy and separations.
@@ -188,6 +189,7 @@ This stage covers stating uncertainty, the statistics of analysis, classic titra
 ## Quantifying Uncertainty in Analytical Measurement
 - id: ay5 · type: read · creator: Eurachem and CITAC · year: 2000 · length: about 6 hours
 - access: free | free online
+- link: https://www.eurachem.org/guides/quam
 
 ### Introduction
 An international guide to estimating and reporting how uncertain a measured result is.
@@ -345,6 +347,7 @@ A Russian botanist separated plant pigments into coloured bands in a column of c
 ## Partition chromatography
 - id: ay10 · type: read · creator: Archer Martin and Richard Synge, Nobel Prize materials · year: 1941 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1952/summary/
 
 ### Introduction
 Separating compounds by how they share between two phases, which led to paper and gas chromatography.
@@ -502,6 +505,7 @@ Measuring the light atoms absorb made it easy to measure metals such as lead in 
 ## Ionising large molecules
 - id: ay15 · type: read · creator: John Fenn and Koichi Tanaka, Nobel Prize materials · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2002/summary/
 
 ### Introduction
 Electrospray and soft laser methods let mass spectrometers weigh whole proteins.

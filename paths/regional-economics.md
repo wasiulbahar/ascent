@@ -89,6 +89,7 @@ An economist argues that innovation jobs cluster in a few brain-hub cities, whic
 ## The revenge of the places that don't matter (and what to do about it)
 - id: xe2 · type: read · creator: Andrés Rodríguez-Pose · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://researchonline.lse.ac.uk/id/eprint/85888/1/Rodriguez-Pose_Revenge%20of%20Places.pdf
 
 ### Introduction
 An open article arguing that long neglect of declining regions has fed political anger, and that every place needs a development strategy suited to it.
@@ -139,6 +140,7 @@ A free report with charts and maps comparing regions across OECD countries on in
 ## Africa's Cities: Opening Doors to the World
 - id: xe4 · type: read · creator: Somik Lall, J. Vernon Henderson and Anthony J. Venables (World Bank) · year: 2017 · length: about 5 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/25896
 
 ### Introduction
 A free World Bank report finding that African cities are crowded, disconnected and costly, which keeps them from attracting the firms that drive regional growth.
@@ -316,6 +318,7 @@ A Swedish economist argues that markets tend to widen gaps between regions, beca
 ## Convergence across States and Regions
 - id: xe10 · type: read · creator: Robert J. Barro and Xavier Sala-i-Martin · year: 1991 · length: about 3 hours
 - access: free | free online
+- link: https://www.brookings.edu/wp-content/uploads/1991/01/1991a_bpea_barro_salaimartin_blanchard_hall.pdf
 
 ### Introduction
 A famous study finding that poorer regions in the United States and Europe did catch up, but slowly, at about two per cent of the gap each year.
@@ -341,6 +344,7 @@ A famous study finding that poorer regions in the United States and Europe did c
 ## Regional inequality in Europe: evidence, theory and policy implications
 - id: xe11 · type: read · creator: Simona Iammarino, Andrés Rodríguez-Pose and Michael Storper · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://eprints.lse.ac.uk/87491/1/Iammarino_Regional%20Inequality%20in%20Europe.pdf
 
 ### Introduction
 An open review showing that, after decades of catching up, gaps between Europe's regions have widened since the 1980s, and proposing different policies for rich, middle and poor regions.
@@ -366,6 +370,7 @@ An open review showing that, after decades of catching up, gaps between Europe's
 ## Fifty years of regional inequality in China
 - id: xe12 · type: read · creator: Ravi Kanbur and Xiaobo Zhang · year: 2005 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://wider.unu.edu/publication/fifty-years-regional-inequality-china
 
 ### Introduction
 A study tracing inequality between China's regions through central planning, reform and opening, linking it to heavy industry, decentralisation and trade.
@@ -432,6 +437,7 @@ A business strategist argues that lasting advantage comes from clusters, groups 
 ## Growth in Cities
 - id: xe14 · type: read · creator: Edward Glaeser, Hedi Kallal, José Scheinkman and Andrei Shleifer · year: 1992 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w3787
 
 ### Introduction
 A study of US city industries finding that variety and local competition helped employment grow more than specialisation in one industry did.
@@ -457,6 +463,7 @@ A study of US city industries finding that variety and local competition helped 
 ## Micro-foundations of urban agglomeration economies
 - id: xe15 · type: read · creator: Gilles Duranton and Diego Puga · year: 2004 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w9931
 
 ### Introduction
 A survey sorting the reasons clustering pays into three groups: sharing inputs and facilities, matching workers to jobs, and learning from others nearby.
@@ -548,6 +555,7 @@ An independent report arguing that regional policy should be place-based, using 
 ## Local economic development, agglomeration economies, and the big push: 100 years of evidence from the Tennessee Valley Authority
 - id: xe18 · type: read · creator: Patrick Kline and Enrico Moretti · year: 2014 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w19293
 
 ### Introduction
 A study of a huge 1930s programme of dams and power in the southern United States, finding lasting gains in manufacturing but little gain for the country as a whole.
@@ -573,6 +581,7 @@ A study of a huge 1930s programme of dams and power in the southern United State
 ## Place-based policies
 - id: xe19 · type: read · creator: David Neumark and Helen Simpson · year: 2015 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w20049
 
 ### Introduction
 A survey of the evidence on enterprise zones, cluster programmes, infrastructure and other place-based policies, and of when they help residents rather than just moving jobs around.
@@ -598,6 +607,7 @@ A survey of the evidence on enterprise zones, cluster programmes, infrastructure
 ## Eighth Cohesion Report
 - id: xe20 · type: read · creator: European Commission · year: 2022 · length: about 5 hours (summary and selected chapters)
 - access: free | free online
+- link: https://ec.europa.eu/regional_policy/sources/reports/cohesion8/8cr.pdf
 
 ### Introduction
 A free report on how the European Union's regions are doing, showing catch-up in the east but stagnation in some middle-income regions caught in a “development trap”.
@@ -639,6 +649,7 @@ The final stage covers measuring growth from night-time satellite images, a book
 ## Measuring Economic Growth from Outer Space
 - id: xe21 · type: read · creator: J. Vernon Henderson, Adam Storeygard and David N. Weil · year: 2012 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w15199
 
 ### Introduction
 A study showing how changes in night-time lights seen from satellites can improve estimates of growth, especially in countries and regions with poor statistics.
@@ -689,6 +700,7 @@ A geographer-economist argues that city regions diverge because of specialisatio
 ## Why Working from Home Will Stick
 - id: xe23 · type: read · creator: José María Barrero, Nicholas Bloom and Steven J. Davis · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w28731
 
 ### Introduction
 A free working paper using large surveys to predict that remote work will stay after the pandemic, with effects on city centres and on where people choose to live.

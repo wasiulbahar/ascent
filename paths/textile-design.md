@@ -485,6 +485,7 @@ An exhibition catalogue showing how textiles moved between India, China, Japan, 
 ## Online collections
 - id: tf16 · type: read · creator: Textile Museum of Canada · length: about 3 hours
 - access: free | free online
+- link: https://collections.textilemuseum.ca/
 
 ### Introduction
 A free online collection of thousands of textiles from more than 200 regions, from Indonesian ikat and Guatemalan huipiles to Indian embroidery. Compare three pieces from different continents.

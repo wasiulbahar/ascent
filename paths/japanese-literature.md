@@ -659,6 +659,7 @@ A long novel about four sisters of a declining Osaka family in the late 1930s, c
 ## Japan, the beautiful and myself
 - id: ja20 · type: read · creator: Kawabata Yasunari · year: 1968 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/literature/1968/kawabata/25542-yasunari-kawabata-nobel-lecture-1968/
 
 ### Introduction
 The first Japanese Nobel lecture in literature, quoting Zen monks and classical poets to describe a Japanese sense of beauty.
@@ -703,6 +704,7 @@ The final stage covers a second Nobel lecture, a novel about a convenience store
 ## Japan, the ambiguous, and myself
 - id: ja21 · type: read · creator: Ōe Kenzaburō · year: 1994 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/literature/1994/oe/lecture/
 
 ### Introduction
 Ōe's Nobel lecture answers Kawabata's title, describing a Japan torn between Asia and the West and the writer's duty after war.

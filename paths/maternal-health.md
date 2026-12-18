@@ -63,6 +63,7 @@ Begin with the global data, the UN's plan, the case for midwives, and a classic 
 ## Trends in maternal mortality
 - id: mn1 · type: read · creator: WHO, UNICEF, UNFPA, World Bank and UN DESA · year: 2025 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240108462
 
 ### Introduction
 About 260,000 women died from maternal causes in 2023; deaths fell since 2000 but progress has slowed, and most occur in sub-Saharan Africa.
@@ -185,6 +186,7 @@ This stage covers antenatal care, nutrition, pre-eclampsia, and the biology of p
 ## WHO recommendations on antenatal care
 - id: mn5 · type: read · creator: World Health Organization · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241549912
 
 ### Introduction
 Recommends at least eight contacts with health workers during pregnancy for a positive experience and early detection of problems.
@@ -269,6 +271,7 @@ High blood pressure in pregnancy can damage organs; checking blood pressure, low
 ## Development and inheritance
 - id: mn8 · type: read · creator: OpenStax *Anatomy and Physiology 2e*, chapter 28 · length: about 4 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/28-introduction
 
 ### Introduction
 From fertilisation to the stages of labour: how the embryo and fetus develop and how the mother's body adapts.
@@ -370,6 +373,7 @@ In Vienna, doctors coming from autopsies spread childbed fever; handwashing with
 ## WHO statement on caesarean section rates
 - id: mn11 · type: read · creator: World Health Organization · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/i/item/WHO-RHR-15.02
 
 ### Introduction
 Caesareans save lives when needed, but rates above what is medically necessary bring risks without benefits; access is too low in some places and too high in others.
@@ -398,6 +402,7 @@ Caesareans save lives when needed, but rates above what is medically necessary b
 ## Intrapartum care for a positive childbirth experience
 - id: mn12 · type: read · creator: World Health Organization · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241550215
 
 ### Introduction
 Recommends respectful care, a companion of choice, good communication and avoiding unnecessary interventions during labour.
@@ -471,6 +476,7 @@ A simple programme teaching birth attendants to dry, stimulate and, if needed, v
 ## Kangaroo mother care
 - id: mn14 · type: read · creator: World Health Organization and the iKMC trial · year: 1978 onwards · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240115910
 
 ### Introduction
 Holding small and preterm babies skin-to-skin, starting immediately, keeps them warm and greatly improves survival.
@@ -499,6 +505,7 @@ Holding small and preterm babies skin-to-skin, starting immediately, keeps them 
 ## The Lancet Breastfeeding Series
 - id: mn15 · type: read · creator: *The Lancet* · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(15)01044-2
 
 ### Introduction
 Breastfeeding protects children against infections and benefits mothers' health; it needs support from families, workplaces and health systems.
@@ -571,6 +578,7 @@ This stage covers the global midwifery workforce, health inequities, family plan
 ## State of the World's Midwifery
 - id: mn17 · type: read · creator: UNFPA, WHO and the International Confederation of Midwives · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.unfpa.org/sowmy
 
 ### Introduction
 The world faces a large shortage of midwives; fully investing in midwifery could avert most maternal and newborn deaths.
@@ -599,6 +607,7 @@ The world faces a large shortage of midwives; fully investing in midwifery could
 ## Inequities in maternal health
 - id: mn18 · type: read · creator: WHO maternal mortality fact sheet and national confidential enquiries · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/maternal-mortality
 
 ### Introduction
 Maternal deaths are far higher in poor countries and, within countries, among poorer, rural and minority women.
@@ -655,6 +664,7 @@ Meeting the need for modern contraception would prevent many unintended pregnanc
 ## Guide for integration of perinatal mental health
 - id: mn20 · type: read · creator: World Health Organization · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240057142
 
 ### Introduction
 Depression and anxiety are common in pregnancy and after birth; they can be identified and treated within maternal care.
@@ -755,6 +765,7 @@ The pill, approved in 1960, and later methods gave many women control over pregn
 ## Global Strategy for Women's, Children's and Adolescents' Health
 - id: mn23 · type: read · creator: Every Woman Every Child · year: 2016–2030 · length: about 2 hours
 - access: free | free online
+- link: https://pmnch.who.int/resources/publications/m/item/global-strategy-for-women-s-children-s-and-adolescents-health-(2016-2030)
 
 ### Introduction
 A strategy built on three aims: survive, thrive and transform, linked to the SDGs.

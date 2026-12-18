@@ -93,6 +93,7 @@ A researcher recorded his home for years and traces how his son's “gaga” bec
 ## How does your child hear and talk?
 - id: ny2 · type: read · creator: American Speech-Language-Hearing Association (ASHA) · length: about 1 hour
 - access: free | free online
+- link: https://www.asha.org/public/speech/development/chart/
 
 ### Introduction
 A free guide to what children usually understand and say from birth to five years, and when to seek advice.
@@ -149,6 +150,7 @@ Explains, for parents, how babies learn language in the first three years and wh
 ## Wordbank
 - id: ny4 · type: read · creator: Michael Frank, Mika Braginsky, Daniel Yurovsky and Virginia Marchman · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://wordbank.stanford.edu/
 
 ### Introduction
 An open database of parent reports of the words thousands of children know, in dozens of languages.
@@ -215,6 +217,7 @@ Explained language as behaviour learned through reinforcement, with categories s
 ## A review of B. F. Skinner's Verbal Behavior
 - id: ny6 · type: read · creator: Noam Chomsky, *Language* · year: 1959 · length: about 3 hours
 - access: free | free online
+- link: https://chomsky.info/1967____/
 
 ### Introduction
 Argued that reinforcement cannot explain how children produce endless new sentences, helping launch the idea of an inborn capacity.
@@ -371,6 +374,7 @@ Swedish and American six-month-olds already responded differently to the vowels 
 ## At 6–9 months, human infants know the meanings of many common nouns
 - id: ny11 · type: read · creator: Elika Bergelson and Daniel Swingley, *PNAS* · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3295309/
 
 ### Introduction
 Eye tracking showed that babies look at the right picture for words like “apple” months before they say any words.
@@ -655,6 +659,7 @@ Describes children who hear two languages from birth, showing they develop both 
 ## Cognitive gains in 7-month-old bilingual infants
 - id: ny20 · type: read · creator: Ágnes Kovács and Jacques Mehler, *PNAS* · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2672482/
 
 ### Introduction
 Babies raised with two languages learned to switch where they looked for a reward faster than babies raised with one.
@@ -699,6 +704,7 @@ The final stage covers a huge online study of grammar learning, language models 
 ## A critical period for second language acquisition: evidence from 2/3 million English speakers
 - id: ny21 · type: read · creator: Joshua Hartshorne, Joshua Tenenbaum and Steven Pinker, *Cognition* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://dspace.mit.edu/entities/publication/a52f82e4-59da-416c-96e8-28257c058ed9
 
 ### Introduction
 An online grammar quiz taken by about two-thirds of a million people suggested grammar learning stays strong until about 17 or 18.
@@ -727,6 +733,7 @@ An online grammar quiz taken by about two-thirds of a million people suggested g
 ## Findings of the BabyLM Challenge
 - id: ny22 · type: read · creator: Alex Warstadt and colleagues · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://aclanthology.org/2023.conll-babylm.1/
 
 ### Introduction
 A competition to train language models on about 100 million words or fewer, roughly what a child hears, to learn about efficient learning.

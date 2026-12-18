@@ -316,6 +316,7 @@ This stage hears Pinter on how his plays begin, Mamet on why we need drama, a pl
 ## Art, Truth and Politics (Nobel lecture)
 - id: kz9 · type: read · creator: Harold Pinter · year: 2005 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/literature/2005/pinter/lecture/
 
 ### Introduction
 Pinter describes how his plays begin from a line or an image, how characters resist their author, and then turns to politics and war.

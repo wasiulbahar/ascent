@@ -442,6 +442,7 @@ This stage covers reporting on children, safe reporting of suicide, a test for h
 ## Principles for ethical reporting on children
 - id: nn13 · type: read · creator: UNICEF · length: about 1 hour
 - access: free | free online
+- link: https://www.unicef.org/media/reporting-guidelines
 
 ### Introduction
 Guidelines for interviewing and reporting on children, putting their best interests first and protecting their identity when they are at risk.
@@ -470,6 +471,7 @@ Guidelines for interviewing and reporting on children, putting their best intere
 ## Preventing suicide: a resource for media professionals
 - id: nn14 · type: read · creator: World Health Organization and the International Association for Suicide Prevention · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://iris.who.int/handle/10665/258814
 
 ### Introduction
 Guidance showing that responsible reporting can save lives: avoid describing methods or sensational headlines, and include where to get help.
@@ -498,6 +500,7 @@ Guidance showing that responsible reporting can save lives: avoid describing met
 ## Hate speech: a five-point test for journalists
 - id: nn15 · type: read · creator: Ethical Journalism Network · length: about 1 hour
 - access: free | free online
+- link: https://ethicaljournalismnetwork.org/5-point-test-hate-speech-media
 
 ### Introduction
 A short test asking about the speaker's status, the reach of the speech, its goals, its content and the surrounding climate before reporting hateful words.
@@ -570,6 +573,7 @@ This stage covers a global charter for journalists, the mix of global and local 
 ## Global Charter of Ethics for Journalists
 - id: nn17 · type: read · creator: International Federation of Journalists · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.ifj.org/fileadmin/user_upload/GLOBAL_CHARTER_OF_ETHICS_FOR_JOURNALISTS_-_EN.pdf
 
 ### Introduction
 A charter adopted by journalists' unions worldwide, covering truth, fair methods, avoiding discrimination and refusing bribes.

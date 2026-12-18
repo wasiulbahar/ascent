@@ -701,6 +701,7 @@ The final stage covers a consumer report on dark patterns, a book on the tricks 
 ## Deceived by Design
 - id: joe21 · type: read · creator: Forbrukerrådet (Norwegian Consumer Council) · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://storage02.forbrukerradet.no/media/2018/06/2018-06-27-deceived-by-design-final.pdf
 
 ### Introduction
 A report showing how privacy settings on large platforms used dark patterns to push people into sharing more data.

@@ -64,6 +64,7 @@ Begin with the proposal for a citation index, a classic on the growth of science
 ## Citation indexes for science: a new dimension in documentation through association of ideas
 - id: xt1 · type: read · creator: Eugene Garfield, *Science* · year: 1955 · length: about 1 hour
 - access: free | free online
+- link: https://garfield.library.upenn.edu/papers/science1955.pdf
 
 ### Introduction
 Garfield proposes indexing papers by the works they cite, so researchers can follow ideas forward through the literature.
@@ -120,6 +121,7 @@ Price showed that the number of scientists and papers had grown exponentially fo
 ## Bibliometrics: The Leiden Manifesto for research metrics
 - id: xt3 · type: read · creator: Diana Hicks, Paul Wouters, Ludo Waltman, Sarah de Rijcke and Ismael Rafols, *Nature* · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1038/520429A
 
 ### Introduction
 Ten principles for using metrics well, starting with the rule that numbers should support, not replace, expert judgement.
@@ -314,6 +316,7 @@ This stage covers the h-index, the history of the impact factor, a classic warni
 ## An index to quantify an individual's scientific research output
 - id: xt9 · type: read · creator: Jorge E. Hirsch, *PNAS* · year: 2005 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1283832
 
 ### Introduction
 Hirsch proposes the h-index, which combines how many papers a researcher has and how often they are cited.
@@ -370,6 +373,7 @@ The inventor of the impact factor explains it was made to help choose journals f
 ## Why the impact factor of journals should not be used for evaluating research
 - id: xt11 · type: read · creator: Per O. Seglen, *BMJ* · year: 1997 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1112900
 
 ### Introduction
 Seglen shows that a journal's citations come from a few papers, so its average says little about any single article.
@@ -470,6 +474,7 @@ Small proposes that two papers are related when later papers cite them together,
 ## Software survey: VOSviewer, a computer program for bibliometric mapping
 - id: xt14 · type: read · creator: Nees Jan van Eck and Ludo Waltman, *Scientometrics* · year: 2010 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2883932
 
 ### Introduction
 The paper introducing free software, made at Leiden University, that draws readable maps of journals, authors and keywords.
@@ -526,6 +531,7 @@ A richly illustrated book of science maps, showing how researchers chart the gro
 ## OpenAlex: a fully-open index of scholarly works, authors, venues, institutions, and concepts
 - id: xt16 · type: read · creator: Jason Priem, Heather Piwowar and Richard Orr · year: 2022 · length: about 1 hour
 - access: free | free online
+- link: https://arxiv.org/abs/2205.01833
 
 ### Introduction
 The founders describe a free, open replacement for closed citation databases, covering hundreds of millions of works.
@@ -626,6 +632,7 @@ Using a large sample of papers, the authors estimate how much research is free t
 ## The oligopoly of academic publishers in the digital era
 - id: xt19 · type: read · creator: Vincent Larivière, Stefanie Haustein and Philippe Mongeon, *PLOS ONE* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4465327
 
 ### Introduction
 The authors show that five large publishers came to publish over half of all papers in many fields.
@@ -654,6 +661,7 @@ The authors show that five large publishers came to publish over half of all pap
 ## Google Scholar, Microsoft Academic, Scopus, Dimensions, Web of Science, and OpenCitations' COCI: a multidisciplinary comparison of coverage via citations
 - id: xt20 · type: read · creator: Alberto Martín-Martín, Mike Thelwall, Enrique Orduña-Malea and Emilio Delgado López-Cózar, *Scientometrics* · year: 2021 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://arxiv.org/abs/2004.14329
 
 ### Introduction
 Comparing six data sources, the authors find Google Scholar finds the most citations and that coverage differs sharply by field.

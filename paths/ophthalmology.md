@@ -92,6 +92,7 @@ A lively history of how eyes evolved, how vision works and how people have tried
 ## EyeWiki
 - id: ob2 · type: read · creator: American Academy of Ophthalmology · year: 2010 · length: about 10 hours
 - access: free | free online
+- link: https://eyewiki.aao.org/Main_Page
 
 ### Introduction
 A free online encyclopedia of eye diseases and treatments written by ophthalmologists.
@@ -120,6 +121,7 @@ A free online encyclopedia of eye diseases and treatments written by ophthalmolo
 ## Community Eye Health Journal
 - id: ob3 · type: read · creator: International Centre for Eye Health · year: 1988 · length: about 6 hours
 - access: free | free online
+- link: https://archive.cehjournal.org/?p=610
 
 ### Introduction
 A free journal for eye health workers worldwide, with practical articles in several languages on cataract, glaucoma, children's eyes and running eye services.
@@ -186,6 +188,7 @@ This stage covers an early Arabic book on the eye, the instrument that let docto
 ## Ten Treatises on the Eye
 - id: ob5 · type: read · creator: Hunayn ibn Ishaq, with free explainers · length: about 2 hours
 - access: free | free online
+- link: https://wellcomecollection.org/works/xxrzwgrq
 
 ### Introduction
 A ninth-century Baghdad scholar wrote one of the earliest systematic books on the eye, its anatomy and its diseases, which shaped eye medicine for centuries.
@@ -727,6 +730,7 @@ A blind man with an inherited retinal disease could locate objects after a light
 ## Clinically applicable deep learning for diagnosis and referral in retinal disease
 - id: ob22 · type: read · creator: Jeffrey De Fauw and colleagues (DeepMind and Moorfields Eye Hospital), *Nature Medicine* · year: 2018 · length: about 2 hours
 - access: free-and-paid | free versions are available
+- link: https://www.nature.com/articles/s41591-018-0107-6
 
 ### Introduction
 A deep learning system read OCT scans and recommended referrals as accurately as experts across more than 50 eye conditions.

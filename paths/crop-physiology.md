@@ -148,6 +148,7 @@ A free online textbook of plant physiology with many examples from crops, from l
 ## Crop yields
 - id: kwa4 · type: read · creator: Hannah Ritchie, Pablo Rosado and Max Roser, Our World in Data · length: about 2 hours
 - access: free | free online
+- link: https://ourworldindata.org/crop-yields
 
 ### Introduction
 Free interactive charts of how yields of wheat, rice, maize and other crops have changed in every country since the 1960s.
@@ -242,6 +243,7 @@ A classic paper showing that crop growth rises in a straight line with the sunli
 ## Photosynthesis by sugar-cane leaves
 - id: kwa7 · type: read · creator: Marshall Hatch and Roger Slack, *Biochemical Journal* · year: 1966 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1270070
 
 ### Introduction
 The paper showing that sugarcane first fixes carbon into four-carbon acids, the discovery of C4 photosynthesis.
@@ -470,6 +472,7 @@ A book on the physiology of drought resistance and how to use it in breeding, in
 ## AquaCrop
 - id: kwa14 · type: read · creator: FAO (Pasquale Steduto, Theodore Hsiao, Dirk Raes and Elias Fereres) · year: 2009 · length: about 10 hours
 - access: free | free online
+- link: https://www.fao.org/aquacrop
 
 ### Introduction
 FAO's free crop model that predicts how yield responds to the water a crop receives, used for irrigation planning worldwide.
@@ -570,6 +573,7 @@ This stage covers a crop simulation model, climate trends in world yields, high-
 ## APSIM
 - id: kwa17 · type: read · creator: APSIM Initiative · length: about 10 hours
 - access: free | free online
+- link: https://www.apsim.info/
 
 ### Introduction
 A free farming systems model that simulates crop growth, soil water and nitrogen day by day, widely used in Australia, Africa and Asia.
@@ -726,6 +730,7 @@ Plants engineered to switch off their protection against bright light faster gre
 ## C4 Rice Project
 - id: kwa22 · type: read · creator: International Rice Research Institute and partners · length: about 3 hours
 - access: free | free online
+- link: https://www.irri.org/c4-rice-project
 
 ### Introduction
 An international project trying to give rice the more efficient C4 photosynthesis of maize, which could raise yields with less water and nitrogen.

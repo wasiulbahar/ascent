@@ -64,6 +64,7 @@ Begin with a global freedom rating, a documentary of a revolution, the story of 
 ## Freedom in the World
 - id: bq1 · type: read · creator: Freedom House · year: 1973 · length: about 3 hours
 - access: free | free online
+- link: https://freedomhouse.org/report/freedom-world
 
 ### Introduction
 An annual report rating countries on political rights and civil liberties, and classing them as Free, Partly Free or Not Free.
@@ -399,6 +400,7 @@ A long-running dataset scoring countries' regimes each year from 1800, on a scal
 ## Arab Barometer
 - id: bq12 · type: read · creator: Arab Barometer, based at Princeton University · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://www.arabbarometer.org/
 
 ### Introduction
 Regular surveys across the Middle East and North Africa on citizens' views of democracy, religion, governance and the economy.
@@ -527,6 +529,7 @@ Ang explains China's growth through ‘directed improvisation’: the centre set
 ## Autocratic Breakdown and Regime Transitions: A New Data Set
 - id: bq16 · type: read · creator: Barbara Geddes, Joseph Wright and Erica Frantz, *Perspectives on Politics* · year: 2014 · length: about 2 hours
 - access: free-and-paid | the dataset is free online
+- link: https://www.cambridge.org/core/journals/perspectives-on-politics/article/abs/autocratic-breakdown-and-regime-transitions-a-new-data-set/EBDB9E5E64CF899AD50B9ACC630B593F
 
 ### Introduction
 A dataset classifying autocracies as dominant-party, military, personalist or monarchic, and tracing how each kind tends to end.
@@ -627,6 +630,7 @@ A study of regime transitions across sub-Saharan Africa in the early 1990s, stre
 ## Latinobarómetro
 - id: bq19 · type: read · creator: Corporación Latinobarómetro · year: 1995 · length: about 3 hours
 - access: free | free online
+- link: https://www.latinobarometro.org/
 
 ### Introduction
 A yearly opinion survey in 18 Latin American countries tracking support for democracy, trust in institutions and views on the economy.
@@ -755,6 +759,7 @@ Mounk argues that liberalism and democracy are coming apart into illiberal democ
 ## Asian Barometer Survey
 - id: bq23 · type: read · creator: Asian Barometer, based at National Taiwan University · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://tesd.survey.sinica.edu.tw/en/database/abs
 
 ### Introduction
 A survey of citizens across East and South Asia on democracy, governance and values, showing how support for democracy varies.

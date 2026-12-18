@@ -64,6 +64,7 @@ Start with intuition. This stage gives you a short overview book, Google's free 
 ## The Hundred-Page Machine Learning Book
 - id: ml1 · type: read · creator: Andriy Burkov · year: 2019 · length: about 8 hours
 - access: free-and-paid | read first, pay later
+- link: https://themlbook.com/
 
 ### Introduction
 A compact overview of the whole field, from supervised learning to neural networks, distributed on a “read first, buy later” basis.
@@ -121,6 +122,7 @@ A free course with videos, interactive visualisations and exercises on regressio
 ## A Visual Introduction to Machine Learning
 - id: ml3 · type: read · creator: Stephanie Yee and Tony Chu, R2D3 · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://r2d3.us/visual-intro-to-machine-learning-part-1/
 
 ### Introduction
 A scrolling animation shows a decision tree learning to tell homes in New York from homes in San Francisco, then explains overfitting.
@@ -188,6 +190,7 @@ This stage builds the foundations: the maths of machine learning, statistics exp
 ## Mathematics for Machine Learning
 - id: ml5 · type: read · creator: Marc Peter Deisenroth, A. Aldo Faisal and Cheng Soon Ong · year: 2020 · length: about 30 hours
 - access: free | free online
+- link: https://mml-book.github.io/
 
 ### Introduction
 The linear algebra, calculus, probability and optimisation behind machine learning, in one free book.
@@ -245,6 +248,7 @@ Clear, friendly videos on statistics and machine learning methods, from p-values
 ## An Introduction to Statistical Learning
 - id: ml7 · type: read · creator: Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani and Jonathan Taylor · year: 2013 · length: about 40 hours
 - access: free | free online
+- link: https://www.statlearning.com/
 
 ### Introduction
 A classic, readable textbook on regression, classification, resampling, trees, SVMs and unsupervised learning, with labs in R and Python.
@@ -318,6 +322,7 @@ This stage teaches widely used methods and, above all, how to evaluate them hone
 ## Random Forests
 - id: ml9 · type: read · creator: Leo Breiman, *Machine Learning* · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://www.stat.berkeley.edu/%7Ebreiman/randomforest2001.pdf
 
 ### Introduction
 Breiman combined many decision trees trained on random samples and random features into a forest that is accurate and hard to overfit.
@@ -346,6 +351,7 @@ Breiman combined many decision trees trained on random samples and random featur
 ## Support vector machines and kernels
 - id: ml10 · type: read · creator: Stanford CS229 lecture notes · year: 1995 · length: about 5 hours
 - access: free | free online
+- link: https://cs229.stanford.edu/notes2020spring/cs229-notes3.pdf
 
 ### Introduction
 An SVM finds the boundary with the widest margin between classes; kernels let it draw curved boundaries.
@@ -374,6 +380,7 @@ An SVM finds the boundary with the widest margin between classes; kernels let it
 ## Clustering and dimensionality reduction
 - id: ml11 · type: read · creator: scikit-learn User Guide · length: about 6 hours
 - access: free | free online
+- link: https://scikit-learn.org/stable/user_guide.html
 
 ### Introduction
 Unsupervised methods find structure without labels: k-means groups similar points, and PCA reduces many features to a few.
@@ -446,6 +453,7 @@ This stage teaches deep learning: a free interactive textbook, the paper that st
 ## Dive into Deep Learning
 - id: ml13 · type: read · creator: Aston Zhang, Zachary Lipton, Mu Li and Alexander Smola · year: 2023 · length: about 50 hours
 - access: free | free online
+- link: https://d2l.ai/
 
 ### Introduction
 An interactive textbook where every concept comes with runnable code, from multilayer perceptrons to attention and transformers.
@@ -474,6 +482,7 @@ An interactive textbook where every concept comes with runnable code, from multi
 ## ImageNet Classification with Deep Convolutional Neural Networks
 - id: ml14 · type: read · creator: Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html
 
 ### Introduction
 The AlexNet paper, which won the ImageNet challenge by a wide margin using GPUs and started the deep learning boom.
@@ -502,6 +511,7 @@ The AlexNet paper, which won the ImageNet challenge by a wide margin using GPUs 
 ## CS231n: Deep Learning for Computer Vision
 - id: ml15 · type: read · creator: Stanford University course notes and lectures · length: about 25 hours
 - access: free | free online
+- link: https://cs231n.stanford.edu/
 
 ### Introduction
 Convolutional networks learn filters that detect edges, textures and objects; the notes explain backpropagation and training tricks.
@@ -530,6 +540,7 @@ Convolutional networks learn filters that detect edges, textures and objects; th
 ## The Illustrated Transformer
 - id: ml16 · type: read · creator: Jay Alammar · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://jalammar.github.io/illustrated-transformer/
 
 ### Introduction
 A visual walk through the transformer: embeddings, self-attention, multi-head attention and positional encoding.
@@ -632,6 +643,7 @@ Practise on real datasets, compare with others and read winners' write-ups; bewa
 ## Rules of Machine Learning
 - id: ml19 · type: read · creator: Martin Zinkevich, Google · length: about 2 hours
 - access: free | free online
+- link: https://developers.google.com/machine-learning/guides/rules-of-ml/
 
 ### Introduction
 Practical advice from Google: start simple, get the pipeline right first, monitor everything, and don't be afraid to launch a product without ML.
@@ -660,6 +672,7 @@ Practical advice from Google: start simple, get the pipeline right first, monito
 ## Hidden Technical Debt in Machine Learning Systems
 - id: ml20 · type: read · creator: D. Sculley and colleagues, NeurIPS · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf
 
 ### Introduction
 In real ML systems the model is a small part; data dependencies, feedback loops and configuration create long-term maintenance costs.
@@ -704,6 +717,7 @@ The final stage covers fairness, model documentation, interpretability and readi
 ## Fairness and Machine Learning
 - id: ml21 · type: read · creator: Solon Barocas, Moritz Hardt and Arvind Narayanan · year: 2023 · length: about 20 hours
 - access: free | free online
+- link: https://fairmlbook.org/
 
 ### Introduction
 A free book showing that fairness has several mathematical definitions that can conflict, and that data reflect past inequalities.
@@ -732,6 +746,7 @@ A free book showing that fairness has several mathematical definitions that can 
 ## Model Cards for Model Reporting
 - id: ml22 · type: read · creator: Margaret Mitchell and colleagues · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1810.03993
 
 ### Introduction
 Proposes short documents for each model stating its intended use, performance across groups and limitations.
@@ -760,6 +775,7 @@ Proposes short documents for each model stating its intended use, performance ac
 ## Interpretable Machine Learning
 - id: ml23 · type: read · creator: Christoph Molnar · year: 2019 · length: about 20 hours
 - access: free | free online
+- link: https://christophm.github.io/interpretable-ml-book/
 
 ### Introduction
 A free book on making models understandable, from simple interpretable models to tools such as permutation importance and SHAP.

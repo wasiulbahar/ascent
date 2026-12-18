@@ -150,6 +150,7 @@ A podcast in which a Yale psychologist explains research on happiness and why ou
 ## Greater Good Magazine
 - id: bs4 · type: read · creator: Greater Good Science Center, University of California, Berkeley · year: 2001 · length: about 3 hours to explore
 - access: free | free online
+- link: https://greatergood.berkeley.edu/
 
 ### Introduction
 A free magazine and website explaining research on well-being, gratitude, compassion and connection, with practices to try.
@@ -316,6 +317,7 @@ This stage covers the broaden-and-build theory, a classification of character st
 ## The role of positive emotions in positive psychology: the broaden-and-build theory
 - id: bs9 · type: read · creator: Barbara L. Fredrickson, *American Psychologist* · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3122271/
 
 ### Introduction
 Fredrickson argues that positive emotions broaden attention and thinking, and over time build lasting personal resources.
@@ -372,6 +374,7 @@ A handbook classifying 24 character strengths under six virtues found across man
 ## VIA Survey of Character Strengths
 - id: bs11 · type: read · creator: VIA Institute on Character · length: about 1 hour
 - access: free | free online
+- link: https://viacharacter.org/survey
 
 ### Introduction
 A free online questionnaire based on the 24 strengths, ranking a person's strengths from most to least characteristic.
@@ -529,6 +532,7 @@ Haidt tests ideas about happiness from the Buddha, the Stoics, Confucius and oth
 ## Positive psychology interventions: a meta-analysis of randomized controlled studies
 - id: bs16 · type: read · creator: Linda Bolier and colleagues, *BMC Public Health* · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://bmcpublichealth.biomedcentral.com/articles/10.1186/1471-2458-13-119
 
 ### Introduction
 A review of 39 trials finding small but real benefits of positive psychology exercises for well-being and depression, with weaker effects in better-quality studies.
@@ -573,6 +577,7 @@ This stage covers world rankings of happiness, the link between income and well-
 ## World Happiness Report
 - id: bs17 · type: read · creator: John F. Helliwell, Richard Layard and Jeffrey D. Sachs (editors) · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://worldhappiness.report/ed/2012
 
 ### Introduction
 An annual report ranking countries by how people rate their lives on a 0 to 10 ladder, and explaining the role of income, health, trust and freedom.
@@ -601,6 +606,7 @@ An annual report ranking countries by how people rate their lives on a 0 to 10 l
 ## High income improves evaluation of life but not emotional well-being
 - id: bs18 · type: read · creator: Daniel Kahneman and Angus Deaton, *PNAS* · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2944762/
 
 ### Introduction
 Using about 450,000 survey responses, the authors found that life ratings kept rising with income, while daily feelings levelled off; later work revised this.

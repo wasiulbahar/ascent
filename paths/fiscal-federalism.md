@@ -314,6 +314,7 @@ This stage covers a World Bank guide to transfers, the flypaper effect, India's 
 ## Intergovernmental Fiscal Transfers: Principles and Practice
 - id: qle9 · type: read · creator: Robin Boadway and Anwar Shah (editors), World Bank · year: 2007 · length: about 20 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/7171
 
 ### Introduction
 A World Bank book on designing grants from central to regional and local governments, from equalisation to grants tied to results.
@@ -370,6 +371,7 @@ Grants to local governments raise their spending far more than equal rises in lo
 ## Report of the Fifteenth Finance Commission
 - id: qle11 · type: read · creator: Fifteenth Finance Commission of India, chaired by N. K. Singh · year: 2020 · length: about 5 hours
 - access: free | free online
+- link: https://fincomindia.nic.in/commission-reports-fifteenth
 
 ### Introduction
 Recommended that 41 percent of shareable central taxes go to India's states, shared by formulas using population, area, forest cover and income.
@@ -526,6 +528,7 @@ When towns tax mobile capital, each fears driving it away, so taxes are set too 
 ## The Theory of International Tax Competition and Coordination
 - id: qle16 · type: read · creator: Michael Keen and Kai Konrad, *Handbook of Public Economics* · year: 2013 · length: about 5 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://eml.berkeley.edu/~burch/Keen-Konrad-handbook-11.pdf
 
 ### Introduction
 A survey of how countries and regions compete over taxes on mobile firms and capital, and when coordination between them helps.
@@ -626,6 +629,7 @@ Case studies from Argentina, India, China, South Africa and elsewhere on why som
 ## Laws for Fiscal Responsibility for Subnational Discipline: International Experience
 - id: qle19 · type: read · creator: Lili Liu and Steven Webb, World Bank · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/69751428-d107-5536-9a87-24caf0bc54e4
 
 ### Introduction
 Reviews laws in Brazil, India, Peru, Colombia and elsewhere that limit regional deficits and debts, and what makes them work.

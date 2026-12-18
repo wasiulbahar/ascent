@@ -64,6 +64,7 @@ Begin with the standard introduction to agroforestry, a pioneer's book on forest
 ## An Introduction to Agroforestry
 - id: zq1 · type: read · creator: P. K. Ramachandran Nair · year: 1993 · length: about 25 hours
 - access: free-and-paid | a free PDF is available from World Agroforestry
+- link: https://tree.worldagroforestry.org/article?id=16
 
 ### Introduction
 The standard introduction, classifying systems by their parts: trees with crops, trees with animals, or all three together.
@@ -148,6 +149,7 @@ A free overview of agroforestry practices and why trees on farms matter for food
 ## Working Trees
 - id: zq4 · type: read · creator: USDA National Agroforestry Center · length: about 3 hours
 - access: free | free online
+- link: https://digitalcommons.unl.edu/workingtrees/
 
 ### Introduction
 Free booklets on five temperate practices: windbreaks, riparian buffers, alley cropping, silvopasture and forest farming.
@@ -214,6 +216,7 @@ A study of home gardens in Tanzania where trees, bananas, coffee and vegetables 
 ## Agroforestry Parklands in Sub-Saharan Africa
 - id: zq6 · type: read · creator: Jean-Marc Boffa, FAO · year: 1999 · length: about 10 hours
 - access: free | free online
+- link: https://www.fao.org/3/x3940e/x3940e00.htm
 
 ### Introduction
 A free guide to farmed landscapes in Africa's drylands where crops grow under scattered trees such as shea and néré.
@@ -371,6 +374,7 @@ A book on how trees and crops share light, water and nutrients above and below g
 ## Evergreen Agriculture: a robust approach to sustainable food security in Africa
 - id: zq11 · type: read · creator: Dennis Garrity and colleagues, *Food Security* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://vtechworks.lib.vt.edu/items/48da151d-4a6e-4b40-8541-360f16c34e92
 
 ### Introduction
 Fertiliser trees such as *Faidherbia albida*, which shed leaves in the rainy season, can raise maize yields in fields across Africa.
@@ -527,6 +531,7 @@ Intensive tree and shrub pastures in Colombia produced more milk and meat while 
 ## Agroenvironmental transformation in the Sahel: another kind of “Green Revolution”
 - id: zq16 · type: read · creator: Chris Reij, Gray Tappan and Melinda Smale, IFPRI · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://cgspace.cgiar.org/handle/10568/161818
 
 ### Introduction
 Farmers in Niger and Burkina Faso regreened millions of hectares by protecting tree regrowth and using planting pits and stone lines.
@@ -571,6 +576,7 @@ This stage covers a global map of trees on farmland, FAO's guide for policymaker
 ## Global tree cover and biomass carbon on agricultural land
 - id: zq17 · type: read · creator: Robert Zomer and colleagues, *Scientific Reports* · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://www.nature.com/articles/srep29987
 
 ### Introduction
 Satellite data show that much of the world's farmland has significant tree cover and that these trees hold a large share of its carbon.
@@ -599,6 +605,7 @@ Satellite data show that much of the world's farmland has significant tree cover
 ## Advancing agroforestry on the policy agenda: a guide for decision-makers
 - id: zq18 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/docrep/017/i3182e/i3182e00.pdf
 
 ### Introduction
 A free guide showing how land rights, tree tenure, advice services and markets can help or block agroforestry.
@@ -627,6 +634,7 @@ A free guide showing how land rights, tree tenure, advice services and markets c
 ## National Agroforestry Policy
 - id: zq19 · type: read · creator: Government of India · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://faolex.fao.org/docs/pdf/ind203552.pdf
 
 ### Introduction
 The first national agroforestry policy in the world, aiming to ease rules on growing and selling farm trees.
@@ -755,6 +763,7 @@ A review of studies across Europe finding that agroforestry generally supports m
 ## Agroforestree Database
 - id: zq23 · type: read · creator: Caleb Orwa and colleagues, World Agroforestry · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://apps.worldagroforestry.org/treedb2/
 
 ### Introduction
 A free database of hundreds of tree species, with their uses, ecology and how to grow them, for choosing trees for farms.

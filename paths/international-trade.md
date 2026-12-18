@@ -92,6 +92,7 @@ Rivoli follows a T-shirt from Texas cotton to a Chinese factory to a second-hand
 ## Ricardo's Difficult Idea
 - id: ix2 · type: read · creator: Paul Krugman · year: 1996 · length: about 1 hour
 - access: free | free online
+- link: https://web.mit.edu/krugman/www/ricardo.htm
 
 ### Introduction
 Krugman explains comparative advantage and why so many intelligent people still fail to grasp it.
@@ -372,6 +373,7 @@ Irwin tells how a US tariff bill grew to cover thousands of goods, provoked reta
 ## General Agreement on Tariffs and Trade
 - id: ix11 · type: read · creator: GATT text, with free summaries · year: 1947 · length: about 3 hours
 - access: free | free online
+- link: https://www.wto.org/english/docs_e/legal_e/gatt47_e.htm
 
 ### Introduction
 The 1947 agreement that cut tariffs through rounds of talks and required equal treatment of trading partners.
@@ -444,6 +446,7 @@ This stage covers the China shock, the limits of globalisation, a defence of fre
 ## The China Syndrome
 - id: ix13 · type: read · creator: David Autor, David Dorn and Gordon Hanson · year: 2013 · length: about 4 hours
 - access: free | free online
+- link: https://dspace.mit.edu/handle/1721.1/95952
 
 ### Introduction
 Rising imports from China cost many US manufacturing jobs, and affected towns recovered slowly.
@@ -572,6 +575,7 @@ This stage covers the East Asian miracle, economic complexity, a study of fair t
 ## The East Asian Miracle
 - id: ix17 · type: read · creator: World Bank · year: 1993 · length: about 6 hours
 - access: free | free online
+- link: https://documents.worldbank.org/en/publication/documents-reports/documentdetail/975081468244550798
 
 ### Introduction
 A report on how export-oriented economies in East Asia grew fast, and the debate over how much state policy helped.
@@ -600,6 +604,7 @@ A report on how export-oriented economies in East Asia grew fast, and the debate
 ## The Atlas of Economic Complexity
 - id: ix18 · type: read · creator: Ricardo Hausmann, César Hidalgo and colleagues · year: 2011 · length: about 6 hours
 - access: free | free online
+- link: https://oec.world/pdf/AtlasOfEconomicComplexity.pdf
 
 ### Introduction
 Countries that make many complex products grow richer; the atlas maps what each country could make next.
@@ -656,6 +661,7 @@ A study finding that wage workers in areas growing Fairtrade-certified crops wer
 ## The African Growth and Opportunity Act
 - id: ix20 · type: read · creator: US Trade Representative and free evaluations · year: 2000 · length: about 3 hours
 - access: free | free online
+- link: https://ustr.gov/sites/default/files/2024%20AGOA%20Biennial%20Report%206-27-2024%20PDF.pdf
 
 ### Introduction
 A US law giving many African exports duty-free access, which boosted clothing exports from some countries.
@@ -728,6 +734,7 @@ The study found the costs of the new US tariffs were passed almost fully to Amer
 ## The EU–UK Trade and Cooperation Agreement
 - id: ix22 · type: read · creator: European Commission and UK Government, with free explainers · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/ukeu-and-eaec-trade-and-cooperation-agreement-ts-no82021
 
 ### Introduction
 The deal after Brexit kept tariffs at zero on most goods but added customs checks and paperwork.
@@ -756,6 +763,7 @@ The deal after Brexit kept tariffs at zero on most goods but added customs check
 ## World Trade Report 2023: Re-globalization
 - id: ix23 · type: read · creator: World Trade Organization · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://www.wto.org/english/res_e/booksp_e/wtr23_e/wtr23_e.pdf
 
 ### Introduction
 The WTO argues that splitting the world into rival trade blocs would be costly and calls for broader, more inclusive trade.

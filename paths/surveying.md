@@ -399,6 +399,7 @@ A standard university textbook on reference systems, the gravity field, geodetic
 ## A Global Geodetic Reference Frame for Sustainable Development
 - id: gv12 · type: read · creator: United Nations General Assembly (Resolution 69/266) · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://ggim.un.org/documents/a_res_69_266_e.pdf
 
 ### Introduction
 The first UN resolution about geodesy, asking countries to share data and keep up the global reference frame that every positioning system relies on.
@@ -527,6 +528,7 @@ A clear technical textbook on GPS signals, pseudoranges, carrier phase, error so
 ## Continuously Operating Reference Stations (CORS)
 - id: gv16 · type: read · creator: US National Geodetic Survey · length: about 3 hours
 - access: free | free online
+- link: https://www.ngs.noaa.gov/CORS/
 
 ### Introduction
 A network of permanent GNSS stations whose free data let surveyors correct their measurements to centimetre accuracy.
@@ -657,6 +659,7 @@ Free software that turns overlapping drone photos into maps, 3D point clouds and
 ## The Nature of Geographic Information
 - id: gv20 · type: read · creator: David DiBiase, Penn State University · length: about 10 hours
 - access: free | free online
+- link: https://courses.ems.psu.edu/natureofgeoinfo/web/
 
 ### Introduction
 A free open textbook on how geographic data are collected, represented and stored: vector and raster data, scale, accuracy and metadata.
@@ -701,6 +704,7 @@ Surveyors define where one property ends and another begins. The final stage cov
 ## Fit-For-Purpose Land Administration
 - id: gv21 · type: read · creator: International Federation of Surveyors (FIG) and the World Bank · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://vbn.aau.dk/ws/portalfiles/portal/196369601/Figpub60_screen.pdf
 
 ### Introduction
 A guide arguing that most of the world's land rights are unrecorded, and that simpler, cheaper surveys, often from aerial images, can secure them faster.
@@ -729,6 +733,7 @@ A guide arguing that most of the world's land rights are unrecorded, and that si
 ## Cadastre 2014: A Vision for a Future Cadastral System
 - id: gv22 · type: read · creator: Jürg Kaufmann and Daniel Steudler, International Federation of Surveyors · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://www.fig.net/resources/publications/figpub/cadastre2014/translation/c2014-english.pdf
 
 ### Introduction
 A short, influential FIG statement on what land registers should become: complete, digital, linked to maps and covering all rights and restrictions on land.

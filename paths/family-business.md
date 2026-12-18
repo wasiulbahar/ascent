@@ -121,6 +121,7 @@ A drama about an ageing media owner and his children fighting over who will take
 ## Global Family Business Index
 - id: zz3 · type: read · creator: EY and the University of St. Gallen · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://ey.com/en_ch/insights/family-enterprise/family-business-index
 
 ### Introduction
 A ranking of the world's 500 largest family businesses, showing their revenue, jobs and spread across regions.
@@ -149,6 +150,7 @@ A ranking of the world's 500 largest family businesses, showing their revenue, j
 ## Family Business Governance Handbook
 - id: zz4 · type: read · creator: International Finance Corporation · year: 2008 · length: about 5 hours
 - access: free | free online
+- link: https://www.ifc.org/en/insights-reports/2011/ifc-family-business-governance-handbook
 
 ### Introduction
 A free handbook on family constitutions, family councils, boards and rules for family members who work in the firm.
@@ -343,6 +345,7 @@ Shows that outside the United States and United Kingdom, most large firms are co
 ## How do family ownership, control and management affect firm value?
 - id: zz10 · type: read · creator: Belén Villalonga and Raphael Amit, *Journal of Financial Economics* · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://repository.upenn.edu/items/24865903-abe5-4b48-8860-b166376f80f1
 
 ### Introduction
 Finds that firms run by their founders tend to gain value, while firms run by founders' descendants tend to lose it.
@@ -699,6 +702,7 @@ The final stage covers how wealthy families invest, what the next generation wan
 ## Global Family Office Report 2023
 - id: zz21 · type: read · creator: UBS · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://advisors.ubs.com/mediahandler/media/563297/ubs-gfo-report-2023.pdf
 
 ### Introduction
 Surveys family offices, the firms that manage wealthy families' money, on how they invest, plan succession and set goals.

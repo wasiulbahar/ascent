@@ -64,6 +64,7 @@ Begin with the identification of a lost king, a history of city life written in 
 ## Identification of the remains of King Richard III
 - id: jm1 · type: read · creator: Turi E. King and colleagues, *Nature Communications* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.nature.com/articles/ncomms6631
 
 ### Introduction
 Genetic, skeletal and historical evidence together showed that a skeleton found under a Leicester car park was Richard III.
@@ -120,6 +121,7 @@ A bioarchaeologist shows, through skeletons, how settling in towns and cities br
 ## Wellcome Osteological Research Database (WORD)
 - id: jm3 · type: read · creator: Museum of London Centre for Human Bioarchaeology · length: about 3 hours
 - access: free | free online
+- link: https://www.londonmuseum.org.uk/collections/research/osteological-database/
 
 ### Introduction
 A free online database with records of thousands of skeletons from London sites, from Roman times to the 1800s.
@@ -148,6 +150,7 @@ A free online database with records of thousands of skeletons from London sites,
 ## Ötzi the Iceman
 - id: jm4 · type: read · creator: South Tyrol Museum of Archaeology · length: about 2 hours
 - access: free | free online
+- link: https://www.iceman.it/en/oetzi/the-iceman
 
 ### Introduction
 The museum in Bolzano that holds Ötzi explains what his body, clothes, tools, last meals and wounds reveal about life 5,300 years ago.
@@ -498,6 +501,7 @@ Skeletons at Nataruk, about 10,000 years old, show a group of people killed by b
 ## The New York African Burial Ground: Skeletal Biology
 - id: jm15 · type: read · creator: Michael L. Blakey and Lesley M. Rankin-Hill (editors) · year: 2009 · length: about 10 hours
 - access: free | free online
+- link: https://origin-www.gsa.gov/system/files/Vol1-Part1-TheSkeletalBiologyOfTheNYAGB_Chapters1-6.pdf
 
 ### Introduction
 A free report on the remains of Africans buried in 18th-century New York, showing the toll of enslaved labour, led by Black scholars with community oversight.
@@ -726,6 +730,7 @@ A short global accord calling for respect for the dead, for the wishes of the de
 ## Ethics of DNA research on human remains: five globally applicable guidelines
 - id: jm22 · type: read · creator: Ebru Alpaslan-Roodenberg and many colleagues, *Nature* · year: 2021 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-021-04008-x
 
 ### Introduction
 Scientists from 31 countries proposed five guidelines, including following local rules, planning to minimise damage and making data available.

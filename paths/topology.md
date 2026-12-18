@@ -216,6 +216,7 @@ The standard undergraduate textbook, building topological spaces carefully and t
 ## Introduction to Topology
 - id: tp6 · type: read · creator: MIT OpenCourseWare 18.901 notes · length: about 15 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/lecture-notes/
 
 ### Introduction
 A topology is a choice of open sets; continuous functions are those that pull open sets back to open sets.
@@ -444,6 +445,7 @@ This stage covers the free classic textbook, the fundamental group, homology, an
 ## Algebraic Topology
 - id: tp13 · type: read · creator: Allen Hatcher · year: 2002 · length: about 80 hours
 - access: free | free online
+- link: https://pi.math.cornell.edu/~hatcher/AT/AT..pdf
 
 ### Introduction
 The standard graduate textbook, freely available, covering the fundamental group, homology, cohomology and homotopy theory.
@@ -501,6 +503,7 @@ Loops in a space, up to deformation, form a group that detects holes: a circle h
 ## Homology
 - id: tp15 · type: read · creator: Hatcher, chapter 2, and free lecture notes · length: about 15 hours
 - access: free | free online
+- link: https://pi.math.cornell.edu/~hatcher/AT/ATch2.pdf
 
 ### Introduction
 Homology counts holes in each dimension using algebra, and is easier to compute than many other invariants.
@@ -729,6 +732,7 @@ Topological data analysis finds the shape of data, such as loops and clusters, t
 ## Topological phases of matter
 - id: tp22 · type: read · creator: Nobel Prize 2016 popular information · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2016/popular-information/
 
 ### Introduction
 Thouless, Haldane and Kosterlitz used topology to explain unusual states of matter, such as topological insulators.

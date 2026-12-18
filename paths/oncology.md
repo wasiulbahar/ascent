@@ -120,6 +120,7 @@ A neurosurgeon in training writes about being diagnosed with lung cancer and wha
 ## PDQ cancer information summaries
 - id: on3 · type: read · creator: US National Cancer Institute · length: about 5 hours
 - access: free | free online
+- link: https://www.cancer.gov/publications/pdq/information-summaries
 
 ### Introduction
 Expert-reviewed summaries of each cancer type, with one version for patients and one for health professionals.
@@ -148,6 +149,7 @@ Expert-reviewed summaries of each cancer type, with one version for patients and
 ## World Cancer Report
 - id: on4 · type: read · creator: International Agency for Research on Cancer (IARC) · year: 2020 · length: about 8 hours
 - access: free | free online
+- link: https://publications.iarc.who.int/586
 
 ### Introduction
 A global review of cancer causes, prevention and research, showing how cancer patterns differ between countries.
@@ -215,6 +217,7 @@ A London surgeon noticed scrotal cancer in men who had swept chimneys as boys, l
 ## Mutation and cancer: statistical study of retinoblastoma
 - id: on6 · type: read · creator: Alfred Knudson, *PNAS* · year: 1971 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC389051/
 
 ### Introduction
 Studying a childhood eye cancer, Knudson proposed that two “hits” to a gene are needed, explaining inherited and sporadic cases.
@@ -371,6 +374,7 @@ A critical review that weighs lives saved by mammography against overdiagnosis a
 ## Global strategy to accelerate the elimination of cervical cancer
 - id: on11 · type: read · creator: World Health Organization · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240014107
 
 ### Introduction
 A plan for every country to vaccinate girls against HPV, screen women and treat early disease so cervical cancer becomes rare.
@@ -600,6 +604,7 @@ A New York surgeon injected bacteria into tumours after noticing that some cance
 ## Improved survival with ipilimumab in metastatic melanoma
 - id: on18 · type: read · creator: Stephen Hodi and colleagues, *New England Journal of Medicine* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3549297/
 
 ### Introduction
 The first trial to show that releasing a brake on immune cells helped people with advanced melanoma live longer.
@@ -628,6 +633,7 @@ The first trial to show that releasing a brake on immune cells helped people wit
 ## Chimeric antigen receptor T cells for leukemia
 - id: on19 · type: read · creator: Shannon Maude and colleagues, *New England Journal of Medicine* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4267531/
 
 ### Introduction
 Patients' own T cells were engineered to attack leukaemia, bringing most children and adults in the trial into remission.
@@ -700,6 +706,7 @@ The final stage covers childhood cancer worldwide, a blood test for many cancers
 ## Global Initiative for Childhood Cancer
 - id: on21 · type: read · creator: World Health Organization · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/initiatives/the-global-initiative-for-childhood-cancer
 
 ### Introduction
 A plan to raise survival for children with cancer to at least 60% worldwide, where it is often below 30% in poorer countries.
@@ -728,6 +735,7 @@ A plan to raise survival for children with cancer to at least 60% worldwide, whe
 ## Detection and localization of surgically resectable cancers with a multi-analyte blood test
 - id: on22 · type: read · creator: Joshua Cohen and colleagues, *Science* · year: 2018 · length: about 2 hours
 - access: free-and-paid | free summaries are available
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6080308/
 
 ### Introduction
 The CancerSEEK test looked for DNA and proteins in blood to find eight common cancers, raising hopes and questions.
@@ -756,6 +764,7 @@ The CancerSEEK test looked for DNA and proteins in blood to find eight common ca
 ## The Lancet Oncology Commission on cancer in sub-Saharan Africa
 - id: on23 · type: read · creator: Wilfred Ngwa and colleagues, *The Lancet Oncology* · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9393090/
 
 ### Introduction
 African and international experts set out how to improve cancer prevention, diagnosis and treatment across the region.

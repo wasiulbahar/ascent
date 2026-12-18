@@ -188,6 +188,7 @@ This stage covers four experiments that showed what genes are made of, how DNA c
 ## The transforming principle
 - id: mo5 · type: read · creator: Oswald Avery, Colin MacLeod and Maclyn McCarty, with free explainers · year: 1944 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2135445/
 
 ### Introduction
 Purified DNA alone turned harmless bacteria into deadly ones, showing that DNA carries heredity.
@@ -272,6 +273,7 @@ Heavy and light nitrogen showed that each new DNA molecule keeps one old strand 
 ## Cracking the genetic code
 - id: mo8 · type: read · creator: Marshall Nirenberg and Heinrich Matthaei, Nobel Prize materials · year: 1961 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1968/nirenberg/lecture/
 
 ### Introduction
 An artificial RNA made only of U produced a protein made only of phenylalanine, the first word of the code.
@@ -444,6 +446,7 @@ This stage covers DNA sequencing, blotting and gels, the classic lab manual and 
 ## Sanger sequencing
 - id: mo13 · type: read · creator: Frederick Sanger, Nobel Prize materials · year: 1977 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1980/sanger/lecture/
 
 ### Introduction
 A method that reads DNA letters by stopping copying at each base, used to sequence the first genomes.
@@ -528,6 +531,7 @@ The classic lab manual for cutting, joining, copying and checking DNA, used in l
 ## protocols.io
 - id: mo16 · type: read · creator: protocols.io community · length: about 3 hours
 - access: free-and-paid | reading protocols is free
+- link: https://www.protocols.io/
 
 ### Introduction
 An open platform where scientists share detailed, versioned lab methods so others can repeat experiments.
@@ -572,6 +576,7 @@ This stage covers the map of active genome elements, portable DNA sequencers, RN
 ## The ENCODE project
 - id: mo17 · type: read · creator: ENCODE Consortium and free summaries · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3439153/
 
 ### Introduction
 A huge effort to map which parts of the human genome are active, and a lively debate about what “functional” means.
@@ -628,6 +633,7 @@ DNA threads through a tiny pore and changes an electric current, so a pocket-siz
 ## Catalytic RNA and the RNA world
 - id: mo19 · type: read · creator: Thomas Cech and Sidney Altman, Nobel Prize materials · year: 1989 · length: about 2 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/1989/cech/lecture
 
 ### Introduction
 Some RNA molecules act as enzymes, supporting the idea that early life used RNA for both genes and catalysis.
@@ -700,6 +706,7 @@ The final stage covers the first complete human genome, precise new editing tool
 ## The complete human genome
 - id: mo21 · type: read · creator: Telomere-to-Telomere Consortium and free summaries · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9186530/
 
 ### Introduction
 Long-read sequencing filled the last gaps left by earlier projects, giving the first truly complete human genome.
@@ -728,6 +735,7 @@ Long-read sequencing filled the last gaps left by earlier projects, giving the f
 ## Base editing and prime editing
 - id: mo22 · type: read · creator: David Liu and colleagues, with free summaries · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4873371/
 
 ### Introduction
 Newer editing tools change single DNA letters or write short edits without cutting both strands of DNA.

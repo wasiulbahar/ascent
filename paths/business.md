@@ -176,6 +176,7 @@ This stage covers the working parts of any business: what a business is and how 
 ## Introduction to Business
 - id: bu5 · type: read · creator: OpenStax · year: 2018 · length: about 25 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/introduction-business/pages/preface
 
 ### Introduction
 A complete free textbook. Read the chapters on business and the economy, forms of ownership, management, marketing and finance. It gives every later work in this path a place to fit.
@@ -204,6 +205,7 @@ A complete free textbook. Read the chapters on business and the economy, forms o
 ## Principles of Accounting, Volume 1: Financial Accounting
 - id: bu6 · type: read · creator: OpenStax · year: 2019 · length: about 25 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/principles-financial-accounting/pages/preface
 
 ### Introduction
 A free textbook on financial accounting. Learn the accounting equation and the three main financial statements, and practise reading a real company's annual report.
@@ -321,6 +323,7 @@ The book that helped make management a discipline. Drucker argues that the purpo
 ## Organizational Behavior
 - id: bu10 · type: read · creator: OpenStax · year: 2019 · length: about 20 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/organizational-behavior/pages/preface
 
 ### Introduction
 A free textbook on how people think and act at work: motivation, groups and teams, leadership, decision-making and culture.
@@ -440,6 +443,7 @@ The classic on how industries work and how firms win. Porter's five forces expla
 ## Principles of Finance
 - id: bu14 · type: read · creator: OpenStax · year: 2022 · length: about 20 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/principles-finance/pages/preface
 
 ### Introduction
 A free finance textbook. Learn the time value of money, how to value a project, risk and return, and why spreading investments reduces risk. Knowledge only: not investment advice.
@@ -585,6 +589,7 @@ McGregor described two assumptions managers make. Theory X: people dislike work 
 ## Business Ethics
 - id: bu19 · type: read · creator: OpenStax · year: 2018 · length: about 15 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/business-ethics/pages/preface
 
 ### Introduction
 A free textbook on ethics in business. Compare two views: Milton Friedman's (1970) that the social responsibility of business is to increase its profits within the rules, and R. Edward Freeman's (1984) that firms answer to all their stakeholders.

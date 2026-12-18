@@ -242,6 +242,7 @@ Sets out families of model life tables, grouped by region, that let demographers
 ## Verbal autopsy standards
 - id: xb7 · type: read · creator: World Health Organization · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/m/item/verbal-autopsy-standards-the-2016-who-verbal-autopsy-instrument
 
 ### Introduction
 WHO's standard questionnaire for interviewing families after a death at home, so a likely cause can be assigned where no doctor was present.
@@ -270,6 +271,7 @@ WHO's standard questionnaire for interviewing families after a death at home, so
 ## Reliable direct measurement of causes of death in low- and middle-income countries
 - id: xb8 · type: read · creator: Prabhat Jha, *BMC Medicine* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://bmcmedicine.biomedcentral.com/articles/10.1186/1741-7015-12-19
 
 ### Introduction
 Describes India's Million Death Study and argues that cheap household surveys can count causes of death across poorer countries.
@@ -470,6 +472,7 @@ Drawing on the Whitehall studies of civil servants, argues that people lower in 
 ## The Association Between Income and Life Expectancy in the United States, 2001–2014
 - id: xb14 · type: read · creator: Raj Chetty and colleagues, *JAMA* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4866586/
 
 ### Introduction
 Uses tax records to show a gap of about 15 years in life expectancy between the richest and poorest 1% of American men.
@@ -526,6 +529,7 @@ A famous essay estimating that neglect and discrimination left far fewer women a
 ## Does Health Care Save Lives? Avoidable Mortality Revisited
 - id: xb16 · type: read · creator: Ellen Nolte and Martin McKee, The Nuffield Trust · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://researchonline.lshtm.ac.uk/id/eprint/15535/
 
 ### Introduction
 Uses deaths that timely health care should prevent to compare health systems across rich countries.
@@ -654,6 +658,7 @@ Argues that the age of the oldest people stopped rising in the 1990s, suggesting
 ## Future life expectancy in 35 industrialised countries: projections with a Bayesian model ensemble
 - id: xb20 · type: read · creator: Vasilis Kontis and colleagues, *The Lancet* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5387671/
 
 ### Introduction
 Combines many models to forecast that women in South Korea may be the first to average over 90 years by 2030.
@@ -698,6 +703,7 @@ The final stage covers excess deaths during COVID-19, global estimates of causes
 ## Estimating excess mortality due to the COVID-19 pandemic
 - id: xb21 · type: read · creator: COVID-19 Excess Mortality Collaborators, *The Lancet* · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8912932/
 
 ### Introduction
 Estimates about 18 million excess deaths worldwide in 2020 and 2021, far more than the official count of COVID-19 deaths.
@@ -726,6 +732,7 @@ Estimates about 18 million excess deaths worldwide in 2020 and 2021, far more th
 ## Global burden of 288 causes of death and life expectancy decomposition in 204 countries and territories and 811 subnational locations, 1990–2021
 - id: xb22 · type: read · creator: GBD 2021 Causes of Death Collaborators, *The Lancet* · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC11126520/
 
 ### Introduction
 Estimates deaths from 288 causes in every country and shows which causes drove changes in life expectancy.

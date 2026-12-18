@@ -629,6 +629,7 @@ A yearly survey of cosmetic procedures in many countries, showing which operatio
 ## Breast implant-associated anaplastic large cell lymphoma
 - id: qpi19 · type: read · creator: US Food and Drug Administration and free reviews · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://www.fda.gov/medical-devices/breast-implants/breast-implant-associated-anaplastic-large-cell-lymphoma-bia-alcl
 
 ### Introduction
 Regulators warned that a rare lymphoma can develop around textured breast implants, leading to recalls and new advice.
@@ -657,6 +658,7 @@ Regulators warned that a rare lymphoma can develop around textured breast implan
 ## Burns fact sheet
 - id: qpi20 · type: read · creator: World Health Organization · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/en/news-room/fact-sheets/detail/burns
 
 ### Introduction
 Burns cause many deaths each year, mostly in low- and middle-income countries, often from cooking fires and lamps.
@@ -729,6 +731,7 @@ A Japanese surgeon joined lymph vessels less than a millimetre wide to small vei
 ## Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms
 - id: qpi22 · type: read · creator: Todd Kuiken, Gregory Dumanian and colleagues, *JAMA* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3036162
 
 ### Introduction
 Moving arm nerves to chest muscles let people with amputations control artificial arms by thinking about moving.

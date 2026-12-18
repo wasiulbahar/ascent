@@ -120,6 +120,7 @@ A clear Open University textbook on all renewable sources, with chapters on tida
 ## Ocean Energy Systems annual reports
 - id: kte3 · type: read · creator: Ocean Energy Systems (OES), an International Energy Agency technology programme · length: about 4 hours
 - access: free | free online
+- link: https://www.ocean-energy-systems.org/publications/oes-annual-reports/
 
 ### Introduction
 Yearly free reports on ocean energy projects, policies and research in member countries from Asia, Europe, the Americas and Africa.
@@ -270,6 +271,7 @@ A study estimating the total power in the world's waves and showing it is greate
 ## Copernicus Marine Service
 - id: kte8 · type: read · creator: European Union Copernicus programme · length: about 3 hours
 - access: free | free online
+- link: https://marine.copernicus.eu/about/
 
 ### Introduction
 Free global data and maps of waves, currents, sea temperature and sea level, used to study ocean energy sites.
@@ -570,6 +572,7 @@ This stage covers the state of the science on environmental effects, the cost of
 ## OES-Environmental 2020 State of the Science Report
 - id: kte17 · type: read · creator: Andrea Copping and colleagues (Ocean Energy Systems and Pacific Northwest National Laboratory) · year: 2020 · length: about 8 hours
 - access: free | free online
+- link: https://www.osti.gov/biblio/1632878
 
 ### Introduction
 A review of what is known about the risks of wave and tidal devices to marine animals and habitats, finding many risks smaller than feared.
@@ -598,6 +601,7 @@ A review of what is known about the risks of wave and tidal devices to marine an
 ## Accelerating Marine Energy
 - id: kte18 · type: read · creator: Carbon Trust · year: 2011 · length: about 4 hours
 - access: free | free online
+- link: https://www.carbontrust.com/our-work-and-impact/guides-reports-and-tools/accelerating-marine-energy
 
 ### Introduction
 A report on how far and how fast the cost of wave and tidal energy could fall through better design, operations and scale.
@@ -626,6 +630,7 @@ A report on how far and how fast the cost of wave and tidal energy could fall th
 ## Clean Energy Technology Observatory: Ocean energy
 - id: kte19 · type: read · creator: European Commission Joint Research Centre · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://publications.jrc.ec.europa.eu/repository/handle/JRC130617
 
 ### Introduction
 A review of the technology, costs, patents, companies and markets for ocean energy in Europe and worldwide.
@@ -654,6 +659,7 @@ A review of the technology, costs, patents, companies and markets for ocean ener
 ## Marine Spatial Planning: A Step-by-Step Approach
 - id: kte20 · type: read · creator: Charles Ehler and Fanny Douvere, UNESCO Intergovernmental Oceanographic Commission · year: 2009 · length: about 6 hours
 - access: free | free online
+- link: https://repository.oceanbestpractices.org/handle/11329/459
 
 ### Introduction
 A guide for countries on planning how the sea is shared between fishing, shipping, nature and energy projects.

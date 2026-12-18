@@ -628,6 +628,7 @@ A painter explains how timing and the ratio of water to paint create mood in cit
 ## Gurney Journey
 - id: qyo19 · type: read · creator: James Gurney · year: 2007 · length: about 6 hours for selected posts
 - access: free | free online
+- link: https://gurneyjourney.blogspot.com/
 
 ### Introduction
 An illustrator's daily blog on painting outdoors in watercolour and gouache, with honest notes on materials, light and colour.

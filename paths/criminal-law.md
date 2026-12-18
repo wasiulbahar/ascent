@@ -573,6 +573,7 @@ This stage covers theories of punishment, sentencing guidelines, too much crimin
 ## Legal Punishment
 - id: cm17 · type: read · creator: *Stanford Encyclopedia of Philosophy* · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/legal-punishment/
 
 ### Introduction
 Retribution, deterrence, incapacitation and rehabilitation offer competing reasons why and how much to punish.
@@ -601,6 +602,7 @@ Retribution, deterrence, incapacitation and rehabilitation offer competing reaso
 ## Sentencing guidelines
 - id: cm18 · type: read · creator: Sentencing Council for England and Wales · length: about 3 hours
 - access: free | free online
+- link: https://sentencingcouncil.org.uk/
 
 ### Introduction
 Guidelines set starting points and ranges by harm and culpability, so similar cases get similar sentences.

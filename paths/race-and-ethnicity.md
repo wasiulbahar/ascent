@@ -657,6 +657,7 @@ Glenn traces the global trade in skin-lightening products across Asia, Africa an
 ## International Convention on the Elimination of All Forms of Racial Discrimination
 - id: rh20 · type: read · creator: United Nations General Assembly · year: 1965 · length: about 1 hour
 - access: free | free online
+- link: https://documents.un.org/doc/resolution/gen/nr0/218/69/pdf/nr021869.pdf
 
 ### Introduction
 A treaty that commits states to end racial discrimination in law and practice, monitored by a UN committee that reviews countries' reports.
@@ -757,6 +758,7 @@ Morning surveys census forms from many countries and shows how differently state
 ## Discrimination and Racial Disparities in Health
 - id: rh23 · type: read · creator: David R. Williams and Selina A. Mohammed, *Journal of Behavioral Medicine* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2821669
 
 ### Introduction
 Reviewing many studies, the authors find that experiences of discrimination are linked to poorer health, especially mental health.

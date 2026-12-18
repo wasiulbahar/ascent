@@ -187,6 +187,7 @@ This stage covers the radiative-convective model, an ice-albedo energy balance m
 ## Thermal equilibrium of the atmosphere with a given distribution of relative humidity
 - id: ri5 · type: read · creator: Syukuro Manabe and Richard Wetherald, *Journal of the Atmospheric Sciences* · year: 1967 · length: about 3 hours
 - access: free | free online
+- link: https://www.gfdl.noaa.gov/bibliography/related_files/sm6702.pdf
 
 ### Introduction
 The first model to combine radiation and convection realistically, estimating about 2°C of warming for doubled CO₂.
@@ -215,6 +216,7 @@ The first model to combine radiation and convection realistically, estimating ab
 ## The influence of solar radiation variations on the climate of the Earth
 - id: ri6 · type: read · creator: Mikhail Budyko, *Tellus* · year: 1969 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.3402/tellusa.v21i5.10109
 
 ### Introduction
 A Soviet climatologist's energy balance model, showing how ice reflecting sunlight can amplify change and even freeze the planet.
@@ -243,6 +245,7 @@ A Soviet climatologist's energy balance model, showing how ice reflecting sunlig
 ## Stochastic climate models, Part I: Theory
 - id: ri7 · type: read · creator: Klaus Hasselmann, *Tellus* · year: 1976 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.3402/tellusa.v28i6.11316
 
 ### Introduction
 Shows how fast, random weather can add up to slow climate swings, as the slow ocean integrates the noise.
@@ -443,6 +446,7 @@ This stage covers a famous forecast after a volcanic eruption, the worldwide mod
 ## Potential climate impact of Mount Pinatubo eruption
 - id: ri13 · type: read · creator: James Hansen, Andrew Lacis, Reto Ruedy and Makiko Sato, *Geophysical Research Letters* · year: 1992 · length: about 2 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/citations/19920041613
 
 ### Introduction
 Predicted a temporary global cooling of about half a degree after the 1991 eruption, which observations then confirmed.
@@ -471,6 +475,7 @@ Predicted a temporary global cooling of about half a degree after the 1991 erupt
 ## Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization
 - id: ri14 · type: read · creator: Veronika Eyring and colleagues, *Geoscientific Model Development* · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://gmd.copernicus.org/articles/9/1937/2016/gmd-9-1937-2016.html
 
 ### Introduction
 Explains how dozens of modelling centres run the same experiments so their results can be compared and shared openly.
@@ -499,6 +504,7 @@ Explains how dozens of modelling centres run the same experiments so their resul
 ## Evaluation of Climate Models
 - id: ri15 · type: read · creator: Gregory Flato and colleagues, IPCC Fifth Assessment, Working Group I, Chapter 9 · year: 2013 · length: about 6 hours
 - access: free | free online
+- link: https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter09_FINAL.pdf
 
 ### Introduction
 The IPCC's chapter comparing models with observed temperature, rainfall, ice and past climates, noting strengths and weaknesses.
@@ -699,6 +705,7 @@ The final stage covers the hot model problem, plans for kilometre-scale digital 
 ## Climate simulations: recognize the 'hot model' problem
 - id: ri21 · type: read · creator: Zeke Hausfather, Kate Marvel, Gavin Schmidt, John Nielsen-Gammon and Mark Zelinka, *Nature* · year: 2022 · length: about 1 hour
 - access: free | free online
+- link: https://www.nature.com/articles/d41586-022-01192-2
 
 ### Introduction
 Warns that some new models warm too much and that users should weight models by warming level rather than average them blindly.
@@ -727,6 +734,7 @@ Warns that some new models warm too much and that users should weight models by 
 ## Earth Virtualization Engines (EVE)
 - id: ri22 · type: read · creator: Bjorn Stevens and colleagues, *Earth System Science Data* · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.5194/essd-16-2113-2024
 
 ### Introduction
 Proposes an international effort to build kilometre-scale climate models and share their information as a global public good.

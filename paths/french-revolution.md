@@ -120,6 +120,7 @@ A vivid, long narrative published for the bicentenary, stressing the violence of
 ## Liberty, Equality, Fraternity: Exploring the French Revolution
 - id: fe3 · type: read · creator: Jack Censer and Lynn Hunt · year: 2001 · length: about 8 hours
 - access: free | free online
+- link: https://revolution.chnm.org/
 
 ### Introduction
 A free website with hundreds of documents, images and songs from the Revolution, arranged by theme with short essays.

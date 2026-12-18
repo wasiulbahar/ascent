@@ -315,6 +315,7 @@ This stage covers agile ways of working: the manifesto, Scrum, Kanban, and the c
 ## Manifesto for Agile Software Development
 - id: pm9 · type: read · creator: Kent Beck, Martin Fowler and others · year: 2001 · length: about 1 hour
 - access: free | free online
+- link: https://agilemanifesto.org/
 
 ### Introduction
 Values individuals and interactions, working software, customer collaboration and responding to change, with twelve principles.
@@ -343,6 +344,7 @@ Values individuals and interactions, working software, customer collaboration an
 ## The Scrum Guide
 - id: pm10 · type: read · creator: Ken Schwaber and Jeff Sutherland · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://www.scrumguides.org/scrum-guide.html
 
 ### Introduction
 Scrum organises work into short sprints with a product owner, a Scrum master and developers, and events such as daily scrums and retrospectives.

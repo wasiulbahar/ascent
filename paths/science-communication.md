@@ -121,6 +121,7 @@ An actor explains how improvisation and empathy helped scientists connect with a
 ## Communicating Science: A Global Perspective
 - id: lz3 · type: read · creator: Toss Gascoigne, Bernard Schiele and colleagues (editors), ANU Press · year: 2020 · length: about 20 hours
 - access: free | free online
+- link: https://press.anu.edu.au/publications/communicating-science
 
 ### Introduction
 A free open book tracing how modern science communication developed in 39 countries, from Brazil and China to Ghana and Russia.
@@ -216,6 +217,7 @@ A lecture arguing that scientists and literary intellectuals no longer understan
 ## The Public Understanding of Science (the Bodmer report)
 - id: lz6 · type: read · creator: The Royal Society (chaired by Walter Bodmer) · year: 1985 · length: about 3 hours
 - access: free | free online
+- link: https://royalsociety.org/-/media/policy/publications/1985/10700.pdf
 
 ### Introduction
 A report urging scientists to see explaining their work to the public as a duty, which helped launch a wave of public outreach.
@@ -344,6 +346,7 @@ An introduction to a special journal issue arguing that science communication sh
 ## Communicating Science Effectively: A Research Agenda
 - id: lz10 · type: read · creator: National Academies of Sciences, Engineering, and Medicine · year: 2017 · length: about 6 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK425715
 
 ### Introduction
 A free report summarising what is known about communicating contested science and setting out what still needs research.
@@ -528,6 +531,7 @@ A sociologist shows how news coverage often presents science as heroic breakthro
 ## The Conversation
 - id: lz16 · type: read · creator: The Conversation · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://theconversation.com/global
 
 ### Introduction
 A news site where academics write articles with help from professional editors, free for anyone to read and republish.
@@ -572,6 +576,7 @@ This stage covers how to debunk myths, a global survey of trust in science, type
 ## The Debunking Handbook 2020
 - id: lz17 · type: read · creator: Stephan Lewandowsky, John Cook, Ullrich Ecker and colleagues · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://open.bu.edu/handle/2144/43031
 
 ### Introduction
 A short free guide by misinformation researchers: lead with the fact, warn about the myth, explain the fallacy and repeat the fact.
@@ -600,6 +605,7 @@ A short free guide by misinformation researchers: lead with the fact, warn about
 ## Wellcome Global Monitor 2018
 - id: lz18 · type: read · creator: Wellcome and Gallup · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://wellcome.org/sites/default/files/wellcome-global-monitor-2018.pdf
 
 ### Introduction
 A survey of more than 140,000 people in over 140 countries about how they see science, scientists and vaccines.
@@ -728,6 +734,7 @@ A free open book on science communication in a multilingual, unequal society, fr
 ## Trust in scientists and their role in society across 68 countries
 - id: lz22 · type: read · creator: Viktoria Cologna and colleagues, *Nature Human Behaviour* · year: 2025 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41562-024-02090-5
 
 ### Introduction
 A survey of more than 71,000 people finding fairly high trust in scientists in most countries, and wide support for scientists taking part in policy.

@@ -149,6 +149,7 @@ A television drama about midwives and nuns caring for women in a poor district o
 ## The reproductive system
 - id: og4 · type: read · creator: OpenStax *Anatomy and Physiology 2e*, chapter 27 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction
 
 ### Introduction
 A free textbook chapter on the anatomy and physiology of the male and female reproductive systems, including the ovarian and menstrual cycles.
@@ -400,6 +401,7 @@ A trial of about 10,000 women in 33 countries showed that magnesium sulphate hal
 ## The WOMAN trial
 - id: og12 · type: read · creator: WOMAN Trial Collaborators, *The Lancet* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5446563/
 
 ### Introduction
 A trial of over 20,000 women found that tranexamic acid, given early, reduces deaths from bleeding after birth.
@@ -528,6 +530,7 @@ A short letter announcing the birth of Louise Brown, the first baby conceived by
 ## Endometriosis fact sheet
 - id: og16 · type: read · creator: World Health Organization · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/endometriosis
 
 ### Introduction
 Key facts on a common condition in which tissue like the lining of the womb grows elsewhere, causing pain and sometimes infertility.
@@ -600,6 +603,7 @@ An Australian gynaecologist describes founding a hospital in Ethiopia to repair 
 ## Female genital mutilation fact sheet
 - id: og18 · type: read · creator: World Health Organization · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/female-genital-mutilation
 
 ### Introduction
 Key facts on a harmful practice that has no health benefits and causes lasting problems, including in childbirth.
@@ -628,6 +632,7 @@ Key facts on a harmful practice that has no health benefits and causes lasting p
 ## Abortion care guideline
 - id: og19 · type: read · creator: World Health Organization · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240039483
 
 ### Introduction
 Global clinical and policy guidance on safe abortion care, including medicines, self-management and removing barriers to care.
@@ -656,6 +661,7 @@ Global clinical and policy guidance on safe abortion care, including medicines, 
 ## The mistreatment of women during childbirth in health facilities globally
 - id: og20 · type: read · creator: Meghan Bohren and colleagues, *PLOS Medicine* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001847
 
 ### Introduction
 A review of studies from many countries describing physical, verbal and other abuse of women during childbirth, and calling for respectful care.

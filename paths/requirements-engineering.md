@@ -120,6 +120,7 @@ A four-part blog essay arguing that writing a spec saves time, with advice on sc
 ## Shape Up
 - id: qei3 · type: read · creator: Ryan Singer (Basecamp) · year: 2019 · length: about 5 hours
 - access: free | free online
+- link: https://basecamp.com/shapeup
 
 ### Introduction
 A free book on shaping rough ideas into bounded projects, using an appetite for time instead of detailed estimates.
@@ -214,6 +215,7 @@ A short survey of the field, from eliciting and modelling requirements to agreei
 ## Four dark corners of requirements engineering
 - id: qei6 · type: read · creator: Pamela Zave and Michael Jackson · year: 1997 · length: about 3 hours
 - access: free-and-paid | free preprints online
+- link: https://pamelazave.com/4dc.pdf
 
 ### Introduction
 Requirements describe the world outside the machine; the paper separates requirements, knowledge of the domain and the specification.
@@ -654,6 +656,7 @@ A survey of companies in ten countries finding that incomplete requirements and 
 ## Requirements Engineering for Machine Learning: Perspectives from Data Scientists
 - id: qei20 · type: read · creator: Andreas Vogelsang and Markus Borg · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1908.04674
 
 ### Introduction
 Interviews with data scientists show that machine learning needs requirements for data, performance measures and explainability.
@@ -754,6 +757,7 @@ A study of agile organisations that found face-to-face talk, iteration and const
 ## Sustainability Design and Software: The Karlskrona Manifesto
 - id: qei23 · type: read · creator: Christoph Becker and colleagues · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://eprints.hud.ac.uk/23424/1/sustainability-design-software-4.pdf
 
 ### Introduction
 A short manifesto arguing that every system affects sustainability, across individual, social, economic, technical and environmental dimensions.

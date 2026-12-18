@@ -245,6 +245,7 @@ Events where filmmakers pitch films on social issues to funders, charities and c
 ## Sundance Institute Documentary Fund
 - id: jpo7 · type: read · creator: Sundance Institute · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://www.sundance.org/documentary-fund/
 
 ### Introduction
 A fund, first set up by George Soros and moved to Sundance, that gives grants to independent documentaries about human rights and society, with free guidance on applying.
@@ -273,6 +274,7 @@ A fund, first set up by George Soros and moved to Sundance, that gives grants to
 ## IDFA Bertha Fund
 - id: jpo8 · type: read · creator: International Documentary Film Festival Amsterdam · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://professionals.idfa.nl/training-funding/funding
 
 ### Introduction
 A fund at the Amsterdam documentary festival that supports filmmakers from Africa, Asia, Latin America, the Middle East and Eastern Europe.
@@ -604,6 +606,7 @@ A guide to clearing music, archive footage, artworks and life stories, and to th
 ## Documentary Accountability Framework
 - id: jpo18 · type: read · creator: Documentary Accountability Working Group · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://docaccountability.org/
 
 ### Introduction
 Values and practices for treating participants and communities fairly: informed consent, sharing power and caring for people after release.
@@ -660,6 +663,7 @@ A guide to working with Aboriginal and Torres Strait Islander people, culture an
 ## ACOS Alliance Freelance Journalism Safety Principles
 - id: jpo20 · type: read · creator: ACOS Alliance · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://acosalliance.org/introduction-to-the-principles
 
 ### Introduction
 Principles signed by news groups and filmmakers on risk assessment, training and insurance for freelancers working in dangerous places.

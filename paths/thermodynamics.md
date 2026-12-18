@@ -189,6 +189,7 @@ This stage covers energy conservation and engines: a free textbook, the standard
 ## University Physics Volume 2, chapters 1–4
 - id: th5 · type: read · creator: OpenStax · length: about 20 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-2/pages/1-introduction
 
 ### Introduction
 Free chapters on temperature, the kinetic theory of gases, the first law, and the second law and entropy.
@@ -478,6 +479,7 @@ Lectures deriving temperature, entropy and the Boltzmann distribution from basic
 ## The Maxwell–Boltzmann distribution
 - id: th14 · type: read · creator: OpenStax and PhET · length: about 4 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds
 
 ### Introduction
 Molecules in a gas have a spread of speeds; heating shifts the distribution to faster speeds.
@@ -534,6 +536,7 @@ Melting, boiling and magnetism switch on sharply at transitions; near critical p
 ## Statistical Mechanics: Entropy, Order Parameters, and Complexity
 - id: th16 · type: read · creator: James P. Sethna · year: 2006 · length: about 50 hours
 - access: free | free online
+- link: https://sethna.lassp.cornell.edu/StatMech/EntropyOrderParametersComplexity20.pdf
 
 ### Introduction
 A free advanced textbook linking statistical mechanics to information, computation, chaos and complex systems.
@@ -607,6 +610,7 @@ Free university lectures on properties of steam and gases, Rankine and Brayton c
 ## The Future of Heat Pumps
 - id: th18 · type: read · creator: International Energy Agency · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.iea.org/reports/the-future-of-heat-pumps
 
 ### Introduction
 Heat pumps move heat rather than make it, delivering three or more units of heat per unit of electricity in many conditions.
@@ -635,6 +639,7 @@ Heat pumps move heat rather than make it, delivering three or more units of heat
 ## Sustainable Energy – Without the Hot Air
 - id: th19 · type: read · creator: David J. C. MacKay · year: 2008 · length: about 15 hours
 - access: free | free online
+- link: https://www.withouthotair.com/
 
 ### Introduction
 A physicist's free, number-based look at energy use and supply, using thermodynamics to cut through wishful thinking.

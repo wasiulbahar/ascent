@@ -318,6 +318,7 @@ This stage covers a free gear reference from Japan, a free bearing catalogue fro
 ## Gear Technical Reference
 - id: vl9 · type: read · creator: KHK (Kohara Gear Industry) · length: about 8 hours
 - access: free | free online
+- link: https://khkgears.us/media/izojpong/gear_guide1.pdf
 
 ### Introduction
 A free guide from a Japanese gear maker to involute tooth shapes, module, gear ratios, strength and accuracy.
@@ -658,6 +659,7 @@ Introduces robust design: choosing settings so that a product works well even wh
 ## Global Village Construction Set
 - id: vl20 · type: read · creator: Marcin Jakubowski and Open Source Ecology · length: about 4 hours
 - access: free | free online
+- link: https://wiki.opensourceecology.org/wiki/Global_Village_Construction_Set
 
 ### Introduction
 A project to publish open designs for about 50 machines, such as a tractor and a brick press, that small communities can build themselves.
@@ -702,6 +704,7 @@ The final stage covers a famous short code for topology optimisation, machines t
 ## A 99 line topology optimization code written in Matlab
 - id: vl21 · type: read · creator: Ole Sigmund, *Structural and Multidisciplinary Optimization* · year: 2001 · length: about 4 hours
 - access: free | free online
+- link: https://www.topopt.mek.dtu.dk/apps-and-software/a-99-line-topology-optimization-code-written-in-matlab
 
 ### Introduction
 A short, free program that lets anyone try topology optimisation, letting the computer decide where material should go in a part.

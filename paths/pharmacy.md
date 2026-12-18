@@ -120,6 +120,7 @@ A global report on how many pharmacists and pharmacies countries have, what they
 ## DailyMed
 - id: pd3 · type: read · creator: US National Library of Medicine · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://dailymed.nlm.nih.gov/dailymed/
 
 ### Introduction
 A free database of official medicine labels, showing doses, warnings and ingredients as approved by the regulator.
@@ -273,6 +274,7 @@ A chemist at Bayer made a stable form of acetylsalicylic acid, inspired by willo
 ## The Elixir Sulfanilamide disaster
 - id: pd8 · type: read · creator: US Food and Drug Administration history pages · year: 1937 · length: about 1 hour
 - access: free | free online
+- link: https://www.fda.gov/about-fda/histories-product-regulation/sulfanilamide-disaster
 
 ### Introduction
 A liquid antibiotic made with a toxic solvent killed more than 100 people, and a new law made companies prove safety before sale.
@@ -345,6 +347,7 @@ A landmark paper arguing that pharmacists should take responsibility for the res
 ## Good Pharmacy Practice
 - id: pd10 · type: read · creator: International Pharmaceutical Federation and World Health Organization · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/m/item/annex-8-trs-961
 
 ### Introduction
 Joint global guidelines on the standards that pharmacy services should meet, from supplying medicines to health promotion.
@@ -373,6 +376,7 @@ Joint global guidelines on the standards that pharmacy services should meet, fro
 ## List of error-prone abbreviations, symbols and dose designations
 - id: pd11 · type: read · creator: Institute for Safe Medication Practices (ISMP) · length: about 1 hour
 - access: free | free online
+- link: https://online.ecri.org/hubfs/ISMP/Resources/ISMP_ErrorProneAbbreviation_List.pdf
 
 ### Introduction
 A list of short forms, such as “U” for units, that have caused dangerous mix-ups, with safer ways to write them.
@@ -473,6 +477,7 @@ A standard textbook on turning drugs into tablets, liquids, creams and injection
 ## Good manufacturing practices
 - id: pd14 · type: read · creator: World Health Organization · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/m/item/trs986-annex2
 
 ### Introduction
 International rules for making medicines so that every batch is the same, clean and correctly labelled.
@@ -501,6 +506,7 @@ International rules for making medicines so that every batch is the same, clean 
 ## Global surveillance and monitoring system for substandard and falsified medical products
 - id: pd15 · type: read · creator: World Health Organization · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/9789241513425
 
 ### Introduction
 A WHO study estimating that about one in ten medical products in low- and middle-income countries is substandard or falsified.
@@ -573,6 +579,7 @@ This stage covers a WHO guide to antibiotics, accredited drug shops in Tanzania,
 ## The WHO AWaRe Antibiotic Book
 - id: pd17 · type: read · creator: World Health Organization · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240062382
 
 ### Introduction
 A guide sorting antibiotics into Access, Watch and Reserve groups and giving simple advice on treating common infections.
@@ -701,6 +708,7 @@ The final stage covers prescribing by pharmacists and nurses, stopping medicines
 ## Non-medical prescribing versus medical prescribing
 - id: pd21 · type: read · creator: Gavin Weeks and colleagues, Cochrane · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6464275
 
 ### Introduction
 A review finding that pharmacists and nurses who prescribe achieve results similar to doctors for many conditions.
@@ -757,6 +765,7 @@ A guide to safely stopping medicines that no longer help, especially in older pe
 ## A cluster-randomized trial of blood-pressure reduction in Black barbershops
 - id: pd23 · type: read · creator: Ronald Victor and colleagues, *New England Journal of Medicine* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6018053
 
 ### Introduction
 Pharmacists who met customers in barbershops and prescribed medicines lowered their blood pressure far more than usual care.

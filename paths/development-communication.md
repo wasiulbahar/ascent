@@ -371,6 +371,7 @@ Argues that development professionals must learn from poor people's own knowledg
 ## Participatory Communication: A Practical Guide
 - id: zx11 · type: read · creator: Thomas Tufte and Paolo Mefalopulos, World Bank · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1596/978-0-8213-8008-6
 
 ### Introduction
 A short guide to using dialogue with communities at every stage of a project, from finding problems to judging results.
@@ -399,6 +400,7 @@ A short guide to using dialogue with communities at every stage of a project, fr
 ## Insights into Participatory Video: A Handbook for the Field
 - id: zx12 · type: read · creator: Nick Lunch and Chris Lunch, InsightShare · year: 2006 · length: about 4 hours
 - access: free | free online
+- link: https://insightshare.org/?p=293
 
 ### Introduction
 A handbook for helping communities film their own stories and use the videos to speak to each other and to decision-makers.
@@ -499,6 +501,7 @@ Chapters on radio and television dramas for social change worldwide, including t
 ## The Entertaining Way to Behavioral Change: Fighting HIV with MTV
 - id: zx15 · type: read · creator: Abhijit Banerjee, Eliana La Ferrara and Victor Orozco, National Bureau of Economic Research · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w26096
 
 ### Introduction
 A randomised trial in Nigeria finding that watching the TV drama *MTV Shuga* improved young people's knowledge and reduced risky sexual behaviour.
@@ -527,6 +530,7 @@ A randomised trial in Nigeria finding that watching the TV drama *MTV Shuga* imp
 ## Participatory Radio Campaigns and Food Security
 - id: zx16 · type: read · creator: Farm Radio International · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://commbox.org/document/participatory-radio-campaigns-and-food-security-how-radio-can-help-farmers-make-informed-decisions
 
 ### Introduction
 A study of radio campaigns in five African countries in which farmers helped shape programmes, and many more tried the practices promoted.
@@ -699,6 +703,7 @@ The final stage covers the Rome Consensus, a framework for evaluating communicat
 ## The Rome Consensus: Communication for Development
 - id: zx21 · type: read · creator: World Congress on Communication for Development · year: 2006 · length: about 1 hour
 - access: free | free online
+- link: https://www.fao.org/4/ai143e/ai143e00.htm
 
 ### Introduction
 Calls on governments and donors to treat communication as central to development, with more funding, training and community media.

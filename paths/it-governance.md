@@ -370,6 +370,7 @@ A much-cited survey that found most IT projects ran late, over budget or were ca
 ## Report 1: Building and Implementing the Phoenix Pay System
 - id: vs11 · type: read · creator: Office of the Auditor General of Canada · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.oag-bvg.gc.ca/internet/English/parl_oag_201805_01_e_43033.html
 
 ### Introduction
 The auditors found that executives launched a pay system despite known problems, calling it an “incomprehensible failure” of management.
@@ -398,6 +399,7 @@ The auditors found that executives launched a pay system despite known problems,
 ## *Bates v Post Office Ltd (No 6)*: the Horizon issues judgment
 - id: vs12 · type: read · creator: High Court of England and Wales, with free case summaries · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.judiciary.uk/judgments/bates-others-v-post-office/
 
 ### Introduction
 The court found the Horizon accounting system had bugs that could cause shortfalls blamed on sub-postmasters, exposing a major governance failure.
@@ -498,6 +500,7 @@ The GAO explains how an unpatched web application and weak monitoring let attack
 ## Principles for Operational Resilience
 - id: vs15 · type: read · creator: Basel Committee on Banking Supervision · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.bis.org/bcbs/publ/d516.htm
 
 ### Introduction
 Principles asking banks to identify critical operations, set tolerances for disruption and test that they can keep running.
@@ -526,6 +529,7 @@ Principles asking banks to identify critical operations, set tolerances for disr
 ## Review of the Summer 2023 Microsoft Exchange Online Intrusion
 - id: vs16 · type: read · creator: Cyber Safety Review Board · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://www.cisa.gov/resources-tools/resources/CSRB-Review-Summer-2023-MEO-Intrusion
 
 ### Introduction
 The board found that a cascade of avoidable errors let attackers access email accounts and called for a change in the vendor's security culture.
@@ -598,6 +602,7 @@ A standard textbook on auditing IT: general controls, application controls, chan
 ## Principles for effective risk data aggregation and risk reporting (BCBS 239)
 - id: vs18 · type: read · creator: Basel Committee on Banking Supervision · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://www.bis.org/publ/bcbs239.pdf
 
 ### Introduction
 After the 2008 crisis showed banks could not add up their risks quickly, these principles set rules for data architecture and reporting.
@@ -626,6 +631,7 @@ After the 2008 crisis showed banks could not add up their risks quickly, these p
 ## Master Direction on Information Technology Governance, Risk, Controls and Assurance Practices
 - id: vs19 · type: read · creator: Reserve Bank of India · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx?id=12562
 
 ### Introduction
 India's central bank sets rules for banks' boards, IT strategy committees, risk management, outsourcing and audit.
@@ -698,6 +704,7 @@ The final stage covers the US AI risk framework, the first AI management system 
 ## Artificial Intelligence Risk Management Framework (AI RMF 1.0)
 - id: vs21 · type: read · creator: US National Institute of Standards and Technology · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
 
 ### Introduction
 A voluntary framework organised around four functions, govern, map, measure and manage, for handling AI risks.
@@ -754,6 +761,7 @@ The first international standard for an AI management system, modelled on other 
 ## Model AI Governance Framework
 - id: vs23 · type: read · creator: Personal Data Protection Commission and IMDA, Singapore · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/resource-for-organisation/ai/sgmodelaigovframework2.pdf
 
 ### Introduction
 Practical guidance for firms on internal governance, human involvement in AI decisions, operations and talking to customers.

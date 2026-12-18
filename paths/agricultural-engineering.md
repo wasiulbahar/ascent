@@ -244,6 +244,7 @@ A practical guide to choosing machines, matching tractors to tools and working o
 ## Harnessing and Implements for Animal Traction
 - id: ur7 · type: read · creator: Paul Starkey · year: 1989 · length: about 10 hours
 - access: free | free online
+- link: https://animaltraction.net/harnessingandimplements.htm
 
 ### Introduction
 A guide to yokes, harnesses, ploughs and carts for oxen, donkeys and other work animals, with examples from Africa and Asia.
@@ -272,6 +273,7 @@ A guide to yokes, harnesses, ploughs and carts for oxen, donkeys and other work 
 ## Sustainable Agricultural Mechanization: A Framework for Africa
 - id: ur8 · type: read · creator: Food and Agriculture Organization and the African Union Commission · year: 2018 · length: about 5 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/server/api/core/bitstreams/b8f9eeba-1e5e-40f0-83a5-f269e714ce1e/content
 
 ### Introduction
 A plan for bringing suitable machines to African farms through hire services, local manufacturing and support for young people.
@@ -344,6 +346,7 @@ A textbook on terraces, waterways, drainage, small dams and irrigation design to
 ## Crop yield response to water (FAO Irrigation and Drainage Paper 66)
 - id: ur10 · type: read · creator: Pasquale Steduto and colleagues, FAO · year: 2012 · length: about 15 hours
 - access: free | free online
+- link: https://www.fao.org/4/i2800e/i2800e00.htm
 
 ### Introduction
 A guide to how much yield crops give for the water they use, including advice for when water is short.
@@ -500,6 +503,7 @@ A handbook on cooling, packing, storing and transporting fruits and vegetables s
 ## Missing Food: The Case of Postharvest Grain Losses in Sub-Saharan Africa
 - id: ur15 · type: read · creator: World Bank, Natural Resources Institute and FAO · year: 2011 · length: about 5 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/fb3a8e39-efb4-529c-a09c-835dc0b58dd7
 
 ### Introduction
 A report estimating how much grain is lost after harvest in Africa and which drying and storage steps would save it.
@@ -600,6 +604,7 @@ A translated manual showing how villages in China built fixed-dome digesters tha
 ## Toolbox on Solar Powered Irrigation Systems
 - id: ur18 · type: read · creator: Food and Agriculture Organization and GIZ · year: 2018 · length: about 6 hours
 - access: free | free online
+- link: https://energypedia.info/wiki/Toolbox_on_SPIS
 
 ### Introduction
 Free modules for planning, sizing and managing solar pumps, including the risk of using too much groundwater.
@@ -700,6 +705,7 @@ The final stage covers farm robots, a global review of mechanisation, farming un
 ## Agricultural Robotics: The Future of Robotic Agriculture
 - id: ur21 · type: read · creator: Tom Duckett and colleagues, UK-RAS Network · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1806.06762
 
 ### Introduction
 A white paper on robots for weeding, picking and monitoring crops and the technical problems still to solve.
@@ -728,6 +734,7 @@ A white paper on robots for weeding, picking and monitoring crops and the techni
 ## Mechanization for Rural Development: A Review of Patterns and Progress from around the World
 - id: ur22 · type: read · creator: Josef Kienzle, John Ashburner and Brian Sims (editors), FAO · year: 2013 · length: about 10 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/handle/20.500.14283/I3259E
 
 ### Introduction
 A global review of how mechanisation has spread in Asia, Africa and Latin America and what policies helped.
@@ -756,6 +763,7 @@ A global review of how mechanisation has spread in Asia, Africa and Latin Americ
 ## Agrivoltaics: Opportunities for Agriculture and the Energy Transition
 - id: ur23 · type: read · creator: Fraunhofer Institute for Solar Energy Systems · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://www.ise.fraunhofer.de/en/publications/studies/agrivoltaics-opportunities-for-agriculture-and-the-energy-transition.html
 
 ### Introduction
 A guide to growing crops under raised solar panels, sharing land between food and electricity.

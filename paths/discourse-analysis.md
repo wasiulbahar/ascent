@@ -120,6 +120,7 @@ A popular, much-debated book arguing that women and men often use conversation f
 ## Language Log
 - id: nw3 · type: read · creator: Mark Liberman, Geoffrey Pullum and other linguists · year: 2003 · length: about 5 hours
 - access: free | free online
+- link: https://languagelog.ldc.upenn.edu/nll/
 
 ### Introduction
 A long-running blog where linguists analyse language in the news, from politicians' speeches to headlines and grammar rants.
@@ -148,6 +149,7 @@ A long-running blog where linguists analyse language in the news, from politicia
 ## Is “Huh?” a universal word?
 - id: nw4 · type: read · creator: Mark Dingemanse, Francisco Torreira and Nick Enfield, *PLOS ONE* · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3832628
 
 ### Introduction
 Recordings in ten languages showed a very similar word for asking someone to repeat, shaped by the needs of conversation.
@@ -242,6 +244,7 @@ Transcribed university lectures from 1964 to 1972, published after Sacks's death
 ## Universals and cultural variation in turn-taking in conversation
 - id: nw7 · type: read · creator: Tanya Stivers and colleagues, *PNAS* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608
 
 ### Introduction
 Across ten languages from five continents, speakers avoided overlap and long gaps, though average gaps varied a little by culture.
@@ -654,6 +657,7 @@ Shows how hashtags and replies let people build “ambient affiliation”, bondi
 ## UN General Debate Corpus
 - id: nw20 · type: read · creator: Alexander Baturo, Niheer Dasandi and Slava Mikhaylov · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.7910/DVN/0TJX8Y
 
 ### Introduction
 Thousands of speeches by world leaders at the UN General Debate since 1970, free for studying how countries talk about the world.

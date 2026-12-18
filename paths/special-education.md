@@ -446,6 +446,7 @@ This stage covers universal design for learning, differentiated instruction, a t
 ## Universal Design for Learning Guidelines
 - id: ip13 · type: read · creator: CAST · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://udlguidelines.cast.org/static/udlg2.2-text-a11y.pdf
 
 ### Introduction
 Free guidelines for planning lessons with many ways to engage learners, present information and let them show what they know.
@@ -602,6 +603,7 @@ The Fuchses explain response to intervention, where pupils who struggle get incr
 ## A Summary of the Evidence on Inclusive Education
 - id: ip18 · type: read · creator: Thomas Hehir and colleagues · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://alana.org.br/wp-content/uploads/2016/12/A_Summary_of_the_evidence_on_inclusive_education.pdf
 
 ### Introduction
 A review commissioned by a Brazilian institute finding that inclusive settings can benefit both disabled and non-disabled pupils.

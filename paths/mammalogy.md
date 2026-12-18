@@ -120,6 +120,7 @@ A ten-part series on how mammals feed, move and live in every habitat, ending wi
 ## Mammal Diversity Database
 - id: jyo3 · type: read · creator: American Society of Mammalogists · length: about 3 hours
 - access: free | free online
+- link: https://www.mammaldiversity.org/
 
 ### Introduction
 A free, regularly updated list of every recognised mammal species, with names, ranges and recent changes.
@@ -271,6 +272,7 @@ A two-volume encyclopedia describing every genus of mammal, with photographs and
 ## Inferring the mammal tree: species-level sets of phylogenies for questions in ecology, evolution, and conservation
 - id: jyo8 · type: read · creator: Nathan Upham, Jacob Esselstyn and Walter Jetz, *PLoS Biology* · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pbio.3000494
 
 ### Introduction
 A family tree of nearly 6,000 mammal species, built to help answer questions about evolution and conservation.
@@ -656,6 +658,7 @@ Poaching of male saigas for their horns left so few males in Central Asia that m
 ## Where did all the pangolins go? International CITES trade in pangolin species
 - id: jyo20 · type: read · creator: Sarah Heinrich and colleagues, *Global Ecology and Conservation* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/j.gecco.2016.09.007
 
 ### Introduction
 An analysis of trade records showing how pangolins in Asia and Africa were traded for meat and scales before a global ban.
@@ -728,6 +731,7 @@ Horseshoe bats in China were found to carry coronaviruses closely related to the
 ## PanTHERIA: a species-level database of life history, ecology, and geography of extant and recently extinct mammals
 - id: jyo22 · type: read · creator: Kate Jones and colleagues, *Ecology* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://esapubs.org/archive/ecol/E090/184/
 
 ### Introduction
 A free dataset of body size, litter size, diet, range and other traits for thousands of mammal species.

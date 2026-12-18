@@ -255,6 +255,7 @@ Free videos covering the topics of a widely used entry-level security certificat
 ## OWASP Top Ten
 - id: cy8 · type: read · creator: Open Worldwide Application Security Project (OWASP) · year: updated regularly · length: about 3 hours
 - access: free | free online
+- link: https://top10.owasp.org/2025/
 
 ### Introduction
 A free, widely used list of the most critical security risks to web applications, such as broken access control, injection and security misconfiguration, with prevention advice.
@@ -293,6 +294,7 @@ This stage explains attacks so you can defend against them: the standard securit
 ## Security Engineering
 - id: cy9 · type: read · creator: Ross Anderson · year: 2001 (3rd edition 2020) · length: about 30 hours for selected chapters
 - access: free-and-paid | earlier editions and many chapters are free from the author; the latest is paid
+- link: https://www.cl.cam.ac.uk/~rja14/book.html
 
 ### Introduction
 The standard textbook on building dependable systems: psychology and usability, protocols, access control, cryptography, banking, physical security and economics of security.
@@ -412,6 +414,7 @@ This stage studies defence: the most widely used security framework, cryptograph
 ## NIST Cybersecurity Framework 2.0
 - id: cy13 · type: read · creator: US National Institute of Standards and Technology (NIST) · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
 
 ### Introduction
 A widely used framework for managing cyber risk, organised into six functions: govern, identify, protect, detect, respond and recover.
@@ -490,6 +493,7 @@ Free explainers on how secure web connections work: TLS, certificates, public-ke
 ## Digital Identity Guidelines (SP 800-63B)
 - id: cy16 · type: read · creator: US National Institute of Standards and Technology (NIST) · year: 2017 (updated) · length: about 2 hours
 - access: free | free online
+- link: https://csrc.nist.gov/publications/detail/sp/800-63b/final
 
 ### Introduction
 Modern guidance on passwords and authentication: allow long passphrases, check them against lists of breached passwords, avoid forced periodic changes, and use multi-factor authentication.
@@ -650,6 +654,7 @@ The final stage looks ahead: encryption designed to survive quantum computers, E
 ## Post-quantum cryptography standards
 - id: cy21 · type: read · creator: US National Institute of Standards and Technology (NIST) · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://csrc.nist.gov/Projects/post-quantum-cryptography/pqc-standards
 
 ### Introduction
 In 2024 NIST published its first standards for encryption designed to resist attacks by future quantum computers, which could break much of today's public-key cryptography.

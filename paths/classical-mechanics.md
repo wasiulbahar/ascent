@@ -274,6 +274,7 @@ A full recorded lecture course on Newtonian mechanics, with clear derivations an
 ## HyperPhysics: mechanics
 - id: km8 · type: read · creator: Carl R. (Rod) Nave, Georgia State University · length: about 4 hours
 - access: free | free online
+- link: https://hyperphysics.gsu.edu/hbase/hph.html
 
 ### Introduction
 A free web of linked concept maps for motion, force, energy and rotation, good for quick reference.
@@ -578,6 +579,7 @@ This stage covers the elegant reformulations of mechanics through free lecture n
 ## Classical Dynamics (lecture notes)
 - id: km17 · type: read · creator: David Tong, University of Cambridge · year: 2005 · length: about 25 hours
 - access: free | free online
+- link: https://www.damtp.cam.ac.uk/user/tong/dynamics.htm
 
 ### Introduction
 Clear free notes on the principle of least action, Lagrangians, rigid bodies and Hamiltonian mechanics.
@@ -662,6 +664,7 @@ The standard graduate textbook on variational principles, rigid bodies, canonica
 ## Structure and Interpretation of Classical Mechanics
 - id: km20 · type: read · creator: Gerald Jay Sussman and Jack Wisdom · year: 2001 · length: about 40 hours
 - access: free | free online edition
+- link: https://groups.csail.mit.edu/mac/users/gjs/6946/sicm-html/book-Z-H-1.html
 
 ### Introduction
 Mechanics taught by writing precise computer programs, so every formula can be run and checked.

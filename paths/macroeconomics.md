@@ -121,6 +121,7 @@ Short videos on growth, inflation, money, business cycles and policy, with pract
 ## Our World in Data: economic growth
 - id: mac3 · type: read · creator: Our World in Data · length: about 3 hours
 - access: free | free online
+- link: https://ourworldindata.org/economic-growth
 
 ### Introduction
 Charts of GDP per person, poverty and growth over centuries, showing how unusual modern growth is.
@@ -272,6 +273,7 @@ Argues that inclusive political and economic institutions, not geography or cult
 ## The Maddison Project and Penn World Table
 - id: mac8 · type: read · creator: University of Groningen · length: about 3 hours
 - access: free | free online
+- link: https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2020
 
 ### Introduction
 Free datasets of GDP, population and productivity across countries and centuries, used in growth research.
@@ -316,6 +318,7 @@ This stage explains how money is created, what causes inflation, why central ban
 ## Money creation in the modern economy
 - id: mac9 · type: read · creator: Bank of England *Quarterly Bulletin* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy
 
 ### Introduction
 Most money is created by commercial banks when they lend, not by printing; central banks influence it through interest rates.
@@ -600,6 +603,7 @@ A Pulitzer Prize-winning history of four central bankers whose decisions, tied t
 ## Banks, bank runs and crises
 - id: mac18 · type: read · creator: Nobel Prize 2022 popular information (Bernanke, Diamond and Dybvig) · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2022/popular-information/
 
 ### Introduction
 Banks turn short-term deposits into long-term loans, which makes them vulnerable to runs; bank failures deepened the Great Depression.
@@ -628,6 +632,7 @@ Banks turn short-term deposits into long-term loans, which makes them vulnerable
 ## The Financial Crisis Inquiry Report
 - id: mac19 · type: read · creator: US Financial Crisis Inquiry Commission · year: 2011 · length: about 10 hours
 - access: free | free online
+- link: https://purl.stanford.edu/nv679yr9394
 
 ### Introduction
 The official US investigation concluded the 2008 crisis was avoidable, blaming failures in regulation, risk management and ethics.

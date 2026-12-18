@@ -461,6 +461,7 @@ A documentary on Eileen Gray, the Irish designer of lacquer screens, furniture a
 ## Sweet Home 3D
 - id: kl15 · type: read · creator: Emmanuel Puybaret (eTeks) · length: about 6 hours with practice
 - access: free | free to download and use
+- link: https://www.sweethome3d.com/
 
 ### Introduction
 Free, open-source software for drawing floor plans, placing furniture and seeing rooms in 3D. Use its tutorials to plan a room you know, then try two different layouts.
@@ -489,6 +490,7 @@ Free, open-source software for drawing floor plans, placing furniture and seeing
 ## The WELL Building Standard
 - id: kl16 · type: read · creator: International WELL Building Institute · year: 2014 · length: about 4 hours
 - access: free | free online
+- link: https://standard.wellcertified.com/v1
 
 ### Introduction
 A standard for buildings and interiors that support health, covering air, water, light, movement, thermal comfort, sound, materials and mind. Read the concepts and compare them with a room you use daily.

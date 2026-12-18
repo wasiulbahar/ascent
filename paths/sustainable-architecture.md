@@ -64,6 +64,7 @@ Begin with the case for reusing buildings, a challenge to make all new buildings
 ## The Greenest Building
 - id: qs1 · type: read · creator: Preservation Green Lab, National Trust for Historic Preservation · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.achp.gov/sites/default/files/2024-01/The_Greenest_Building.pdf
 
 ### Introduction
 A study comparing reuse with new construction, finding that reusing an existing building usually beats demolishing it and building a new efficient one.
@@ -370,6 +371,7 @@ King argues that buildings can store more carbon than they emit, using materials
 ## The Case for Tall Wood Buildings
 - id: qs11 · type: read · creator: Michael Green and colleagues · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://cwc.ca/wp-content/uploads/publications-Tall-Wood.pdf
 
 ### Introduction
 A Canadian study arguing that mass timber can be used for buildings up to about 30 storeys, cutting carbon compared with concrete and steel.
@@ -726,6 +728,7 @@ A Dutch approach that retrofits whole streets of homes to net zero with factory-
 ## Buildings (IPCC AR6 Working Group III, Chapter 9)
 - id: qs22 · type: read · creator: Intergovernmental Panel on Climate Change · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter09.pdf
 
 ### Introduction
 The IPCC's assessment of how buildings can reach net zero, organised around sufficiency, efficiency and renewables.

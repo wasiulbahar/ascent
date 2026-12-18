@@ -242,6 +242,7 @@ McCulloch and Pitts modelled neurons as simple on–off units that compute logic
 ## What the Frog's Eye Tells the Frog's Brain
 - id: qse7 · type: read · creator: Jerome Lettvin, Humberto Maturana, Warren McCulloch and Walter Pitts, *Proceedings of the IRE* · year: 1959 · length: about 2 hours
 - access: free-and-paid | free copies are available
+- link: https://papers.baulab.info/papers/Lettvin-1959.pdf
 
 ### Introduction
 The authors found that a frog's eye sends the brain already-processed signals, such as “small moving dark spot”, not a raw picture.
@@ -342,6 +343,7 @@ Walter describes his small robot tortoises, which wandered, avoided obstacles an
 ## The W. Ross Ashby Digital Archive
 - id: qse10 · type: read · creator: W. Ross Ashby, published online by his family · length: about 10 hours
 - access: free | free online
+- link: https://ashby.info/
 
 ### Introduction
 Ashby's private journals of thousands of pages, free online, showing how he built the homeostat and his ideas on adaptation.
@@ -526,6 +528,7 @@ Why the Soviet Union's plans for a national computer network, led by Victor Glus
 ## How the Computer Got Its Revenge on the Soviet Union
 - id: qse16 · type: read · creator: Slava Gerovitch, *Nautilus* · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://nautil.us/how-the-computer-got-its-revenge-on-the-soviet-union-235368
 
 ### Introduction
 A free essay on how Soviet cybernetics went from a banned “bourgeois pseudoscience” to the hope of planners, then failed to reform the economy.
@@ -726,6 +729,7 @@ Wiener warns that machines which learn may pursue goals we set carelessly, faste
 ## The Free-Energy Principle: A Unified Brain Theory?
 - id: qse22 · type: read · creator: Karl Friston, *Nature Reviews Neuroscience* · year: 2010 · length: about 3 hours
 - access: free-and-paid | a free copy is available
+- link: https://www.fil.ion.ucl.ac.uk/~karl/NRN.pdf
 
 ### Introduction
 Friston proposes that brains keep themselves in expected states by minimising surprise, a modern descendant of cybernetic regulation.
@@ -754,6 +758,7 @@ Friston proposes that brains keep themselves in expected states by minimising su
 ## Cybernetics and Second-Order Cybernetics
 - id: qse23 · type: read · creator: Francis Heylighen and Cliff Joslyn, in *Encyclopedia of Physical Science and Technology* · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://cliffjoslyn.github.io/Docs/HeFJoC03.pdf
 
 ### Introduction
 A free, compact overview of cybernetic concepts, from feedback and variety to self-organisation and second-order ideas.

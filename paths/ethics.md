@@ -695,6 +695,7 @@ A psychologist argues that moral judgements come mostly from intuition, with rea
 ## The Moral Machine experiment
 - id: et23 · type: read · creator: Edmond Awad and others · year: 2018 · length: about 2 hours
 - access: free-and-paid | summaries and the website are free; the full article may need a library
+- link: https://dspace.mit.edu/handle/1721.1/125065
 
 ### Introduction
 Millions of people from over 200 countries and territories chose whom a self-driving car should spare in unavoidable accidents. Preferences were broadly shared, but varied between cultures.

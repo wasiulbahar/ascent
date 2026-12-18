@@ -1,8 +1,8 @@
 // Admin dashboard, reviewer portal and "Report a problem". The database's row-level security decides
 // what each person can read or change; these screens only show what it allows.
-import { sb, auth, isStaff, isReviewer } from "./auth.js?v=34";
-import { PATHS } from "./paths.js?v=34";
-import { loadTax, loadPoi, search, nameOf, resetTax } from "./taxonomy.js?v=34";
+import { sb, auth, isStaff, isReviewer } from "./auth.js?v=35";
+import { PATHS } from "./paths.js?v=35";
+import { loadTax, loadPoi, search, nameOf, resetTax } from "./taxonomy.js?v=35";
 
 let H; // helpers handed over by app.js: esc, C, ico, inline, getPath, toast, refresh
 export const useHelpers = h => (H = h);
@@ -225,6 +225,20 @@ const ADMIN = {
   },
 };
 
+// --- link checks: free links the automatic check couldn't confirm (week10.sql) -------------
+let lcP; const loadLC = () => lcP ||= fetch("data/link_candidates.json?v=35").then(r => r.ok ? r.json() : {}).catch(() => ({}));
+let LC = { slug: "", list: [] }; // the candidates on the open review page, for the click handler
+const LR_DEC = { approve: ["ok", "Approved"], reject: ["warn", "Rejected"] };
+function linkBox(c, i, decided, ppl) {
+  const d = decided.find(x => x.kind === c.k && x.ref === String(c.r) && x.url === c.u);
+  const what = c.k === "alt" ? `Free option for this stage: <b>${H.esc(c.t || "untitled")}</b>${[c.ty, c.c, c.l].filter(Boolean).map(x => " · " + H.esc(x)).join("")}` : "Free copy of this work";
+  return `<div class="linkcheck${d ? " " + d.decision : ""}"><small>${what}</small>
+    <a href="${H.esc(c.u)}" target="_blank" rel="noopener noreferrer">${H.esc(c.u)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+    <small class="muted">Needs a person to check: ${H.esc(c.w)}${c.n ? ` (${H.esc(c.n)})` : ""}</small>
+    ${d ? `<small class="note"><span class="chip ${LR_DEC[d.decision][0]}">${LR_DEC[d.decision][1]}</span> ${isStaff() && ppl[d.reviewer_id] ? who(ppl[d.reviewer_id]) + " · " : ""}${day(d.decided_at)}</small>` : ""}
+    <div class="row"><button class="btn small" type="button" data-lr="${i}" data-lrd="approve" ${d?.decision === "approve" ? "disabled" : ""}>Approve link</button><button class="btn small ghost" type="button" data-lr="${i}" data-lrd="reject" ${d?.decision === "reject" ? "disabled" : ""}>Reject link</button></div></div>`;
+}
+
 // --- reviewer portal -----------------------------------------------------------------------
 export async function reviewView(slug) {
   if (!auth.user) return signinFirst("Review");
@@ -235,8 +249,10 @@ export async function reviewView(slug) {
     const nameNote = auth.profile?.display_name ? "" : `<p class="notice">Add your name and affiliation on your <a href="#/account">account page</a>. Learners see them on the paths you endorse.</p>`;
     if (!slug) {
       if (!mine.length) return `<div class="stack"><h1>Review</h1>${nameNote}<p class="soon">No paths are assigned to you yet. The editors will let you know when one is ready.</p></div>`;
+      const lc = await loadLC(), done = await sb.from("link_reviews").select("path").then(r => r.data || []);
       const cards = await Promise.all(mine.map(async s => { const m = PATHS.find(x => x.slug === s); if (!m) return ""; const p = await H.getPath(s);
-        return `<a class="card" href="#/review/${s}" style="${H.C(m.color)}">${H.ico(m.icon)}<div style="display:grid;gap:6px"><h2>${H.esc(m.title)}</h2><small>Version ${p.fm.version || 1} · ${p.works.length} works</small></div></a>`; }));
+        const open = (lc[s]?.length || 0) - done.filter(x => x.path === s).length;
+        return `<a class="card" href="#/review/${s}" style="${H.C(m.color)}">${H.ico(m.icon)}<div style="display:grid;gap:6px"><h2>${H.esc(m.title)}</h2><small>Version ${p.fm.version || 1} · ${p.works.length} works</small>${open > 0 ? `<span class="chip warn">${open} link${open > 1 ? "s" : ""} to check</span>` : ""}</div></a>`; }));
       return `<div class="stack"><h1>Review</h1><p class="muted">Each review takes about 10 minutes a stage. You check a ready draft; you never write a path from scratch.</p>${nameNote}<div class="grid">${cards.join("")}</div>${await essaysPanel().catch(() => "")}</div>`;
     }
     if (!mine.includes(slug)) return `<div class="stack"><h1>Review</h1><p class="notice">This path isn't assigned to you.</p></div>`;
@@ -246,16 +262,23 @@ export async function reviewView(slug) {
     const ppl = isStaff() ? byId(await people()) : {};
     const pathEnd = myNotes.find(e => !e.work_id && e.decision === "endorse");
     const DEC = { endorse: ["ok", "Endorsed"], suggest: ["", "Suggestion"], flag: ["warn", "Flagged"] };
+    LC = { slug, list: (await loadLC())[slug] || [] };
+    const lr = await sb.from("link_reviews").select("*").eq("path", slug);
+    const decided = lr.data || [], lrMissing = lr.error && LC.list.length;
+    const boxes = (k, r) => LC.list.map((c, i) => c.k === k && String(c.r) === String(r) ? linkBox(c, i, decided, ppl) : "").join("");
     return `<div class="stack review">
       <div class="crumbs"><a href="#/review">Review</a>›<span>${H.esc(m.title)}</span></div>
       <div class="hero" style="${H.C(m.color)}"><small style="font-weight:700">Version ${v} · ${p.works.length} works</small><h1>${H.esc(m.title)}</h1>
         <p>Read each work's layers in the lesson, then record your view below. Facts marked for checking are listed so you can confirm or correct them.</p></div>
       ${nameNote}
+      ${lrMissing ? `<div class="status warn"><b>Link checks aren't set up yet.</b> Run <code>supabase/week10.sql</code> in the Supabase SQL editor, then refresh this page.<small>${H.esc(lr.error.message)}</small></div>` : ""}
+      ${LC.list.length && !lrMissing ? `<p class="notice">${LC.list.length} free link${LC.list.length > 1 ? "s" : ""} on this path need${LC.list.length > 1 ? "" : "s"} a person to check. Open each one: approve it if it is the right work, free, and from an official source (not a pirate copy or a paywall). Approved links appear to learners straight away.</p>` : ""}
       ${pathEnd && pathEnd.version !== v ? `<div class="status warn"><b>The path changed since you endorsed it.</b> You endorsed version ${pathEnd.version}; it is now version ${v}. Please look over the changes and endorse again.</div>` : ""}
-      ${p.stages.map(s => `<section class="section"><h2>Stage ${s.num}: ${H.esc(s.name)}</h2>${s.works.map(w => {
+      ${p.stages.map(s => `<section class="section"><h2>Stage ${s.num}: ${H.esc(s.name)}</h2>${lrMissing ? "" : boxes("alt", s.num)}${s.works.map(w => {
         const notes = all.filter(e => e.work_id === w.id), vc = verifyCount(w);
         return `<div class="item"><div class="row" style="justify-content:space-between"><a href="#/path/${slug}/work/${w.id}" style="font-weight:700">${H.esc(w.title)}</a>${vc ? `<span class="chip warn">${vc} fact${vc > 1 ? "s" : ""} to check</span>` : ""}</div>
           ${notes.map(e => `<small class="note"><span class="chip ${DEC[e.decision][0]}">${DEC[e.decision][1]}</span> ${isStaff() ? who(ppl[e.reviewer_id]) + " · " : ""}v${e.version}${e.comment ? `: ${H.esc(e.comment)}` : ""}</small>`).join("")}
+          ${lrMissing ? "" : boxes("book", w.id)}
           <textarea id="c-${w.id}" rows="2" placeholder="Comment (optional for endorse, needed for suggest or flag)" aria-label="Comment on ${H.esc(w.title)}"></textarea>
           <div class="row"><button class="btn small" type="button" data-rv="${w.id}" data-decision="endorse">Endorse</button><button class="btn small ghost" type="button" data-rv="${w.id}" data-decision="suggest">Suggest a change</button><button class="btn small ghost" type="button" data-rv="${w.id}" data-decision="flag">Flag a problem</button></div></div>`; }).join("")}</section>`).join("")}
       <section class="section goals"><h2>Endorse the whole path</h2>
@@ -312,6 +335,12 @@ document.addEventListener("click", e => {
     await q(sb.from("applications").update({ status: d.decide }).eq("id", d.app));
     return log("application_" + d.decide, d.user);
   }, d.decide === "approved" ? "Approved: they're now a reviewer" : "Application declined");
+  if (d.lr && d.lrd) {
+    const c = LC.list[+d.lr]; if (!c) return;
+    const item = c.k === "alt" ? { type: c.ty, title: c.t, creator: c.c, length: c.l } : {};
+    act(async () => { await q(sb.from("link_reviews").upsert({ kind: c.k, path: LC.slug, ref: String(c.r), url: c.u, item, decision: d.lrd, reviewer_id: auth.user.id, decided_at: new Date().toISOString() }));
+      return isStaff() ? log("link_" + d.lrd, `${LC.slug} ${c.k} ${c.r}`, { url: c.u }) : null; }, d.lrd === "approve" ? "Link approved: learners see it now" : "Link rejected");
+  }
   if ("rv" in d && d.decision) {
     const slug = location.hash.split("/")[2], whole = d.whole === "1", work = d.rv || null;
     const comment = document.getElementById(whole ? "c-path" : `c-${work}`)?.value.trim() || null;

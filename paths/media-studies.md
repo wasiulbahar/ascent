@@ -143,6 +143,7 @@ Free short videos on media literacy, history, ownership, advertising, propaganda
 ## Digital News Report
 - id: md4 · type: read · creator: Reuters Institute for the Study of Journalism · year: 2012 onwards · length: about 4 hours
 - access: free | free online
+- link: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025
 
 ### Introduction
 An annual survey of news use in over 40 countries: how people get news, trust, social media and paying for news.
@@ -259,6 +260,7 @@ Williams argues television was shaped by social choices, not technology alone, a
 ## The internet's history
 - id: md8 · type: read · creator: Internet Society's “Brief History of the Internet”; Janet Abbate, *Inventing the Internet* · year: 1997–1999 · length: about 6 hours
 - access: free-and-paid | the ISOC history is free
+- link: https://www.internetsociety.org/resources/doc/2017/brief-history-internet/
 
 ### Introduction
 From the ARPANET in 1969 to the World Wide Web in 1989–91 and the commercial internet, written by people who built it.
@@ -303,6 +305,7 @@ This stage studies major theories: encoding/decoding, the public sphere, agenda-
 ## Encoding/Decoding
 - id: md9 · type: read · creator: Stuart Hall · year: 1973 · length: about 2 hours
 - access: free-and-paid | widely available online
+- link: https://epapers.bham.ac.uk/id/eprint/2962/
 
 ### Introduction
 Hall argues audiences decode media messages in different ways: accepting them, negotiating, or opposing them.
@@ -628,6 +631,7 @@ How media represent gender, race, disability, religion and place, and the eviden
 ## Media systems around the world
 - id: md20 · type: read · creator: Daniel Hallin and Paolo Mancini, *Comparing Media Systems*; RSF World Press Freedom Index · year: 2004 onwards · length: about 8 hours
 - access: free-and-paid | the Press Freedom Index is free
+- link: https://rsf.org/en/world-press-freedom-index
 
 ### Introduction
 Hallin and Mancini compare media systems in Western democracies; the RSF index ranks press freedom in 180 countries, from Norway at the top to North Korea near the bottom.
@@ -700,6 +704,7 @@ A framework distinguishing misinformation (false but not meant to harm), disinfo
 ## Regulating platforms
 - id: md22 · type: read · creator: EU Digital Services Act summaries; UK Online Safety Act; academic commentary · year: 2022–2023 · length: about 4 hours
 - access: free | free online
+- link: https://digital-strategy.ec.europa.eu/en/policies/digital-services-act
 
 ### Introduction
 New laws require large platforms to tackle illegal content and systemic risks; critics worry about free speech and enforcement.

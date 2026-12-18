@@ -121,6 +121,7 @@ A documentary following Leilani Farha, then UN Special Rapporteur on housing, as
 ## The Right to Adequate Housing (Fact Sheet No. 21)
 - id: qw3 · type: read · creator: UN Office of the High Commissioner for Human Rights and UN-Habitat · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://unhabitat.org/knowledge/publications/the-right-to-adequate-housing-fact-sheet-no-21rev1
 
 ### Introduction
 The UN guide to housing as a human right, listing what makes housing adequate, including security of tenure, services, affordability, habitability, location and cultural fit.
@@ -316,6 +317,7 @@ This stage covers the World Bank's turn to markets, how building rules raise pri
 ## Housing: Enabling Markets to Work
 - id: qw9 · type: read · creator: World Bank · year: 1993 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/server/api/core/bitstreams/0ec74d7e-05d9-5d2c-82d3-129919930d95/content
 
 ### Introduction
 A World Bank policy paper urging governments to stop building housing directly and instead fix property rights, mortgage finance and regulation.
@@ -344,6 +346,7 @@ A World Bank policy paper urging governments to stop building housing directly a
 ## The Impact of Building Restrictions on Housing Affordability
 - id: qw10 · type: read · creator: Edward Glaeser and Joseph Gyourko, *Economic Policy Review* · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://www.newyorkfed.org/research/epr/03v09n2/0306glae.pdf
 
 ### Introduction
 Glaeser and Gyourko found that in most of the United States homes cost close to building costs, but in places with strict building rules they cost far more.
@@ -529,6 +532,7 @@ Rothstein shows that US federal, state and local governments deliberately segreg
 ## A Home of Your Own
 - id: qw16 · type: read · creator: Y-Foundation · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://ysaatio.fi/aineisto/home-of-your-own/
 
 ### Introduction
 The story of how Finland adopted Housing First, giving homeless people a permanent home with support from the start, and cut long-term homelessness.
@@ -573,6 +577,7 @@ This stage covers a UN report on the world's slums, Thailand's community-led upg
 ## The Challenge of Slums
 - id: qw17 · type: read · creator: UN-Habitat · year: 2003 · length: about 6 hours
 - access: free | free online
+- link: https://unhabitat.org/knowledge/publications/the-challenge-of-slums-global-report-on-human-settlements-2003
 
 ### Introduction
 UN-Habitat's global report estimating that nearly a billion people lived in slums, and arguing for upgrading rather than eviction.
@@ -601,6 +606,7 @@ UN-Habitat's global report estimating that nearly a billion people lived in slum
 ## Baan Mankong: going to scale with “slum” and squatter upgrading in Thailand
 - id: qw18 · type: read · creator: Somsook Boonyabancha, *Environment and Urbanization* · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://www.iied.org/g00492
 
 ### Introduction
 Boonyabancha explains Thailand's Baan Mankong programme, which channels subsidies and loans directly to community organisations that plan their own upgrading.
@@ -757,6 +763,7 @@ An IMF site tracking house prices, rents and credit in many countries, and the p
 ## #Housing2030
 - id: qw23 · type: read · creator: UNECE, UN-Habitat and Housing Europe · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://www.housing2030.org/media/housing2030-effective-policies-for-affordable-housing-in-the-unece-region/
 
 ### Introduction
 A study of effective policies for affordable housing, covering finance, land, regulation and climate-neutral construction, with cases from many countries.

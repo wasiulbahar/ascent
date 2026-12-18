@@ -93,6 +93,7 @@ A short manifesto telling governments they have no authority in cyberspace, writ
 ## Cyberspace and the Law of the Horse
 - id: jy2 · type: read · creator: Frank H. Easterbrook, *University of Chicago Legal Forum* · year: 1996 · length: about 1 hour
 - access: free | free online
+- link: https://chicagounbound.uchicago.edu/uclf/vol1996/iss1/7/
 
 ### Introduction
 A judge argues there is no more need for a special law of cyberspace than for a “law of the horse”; general rules of property and contract should simply be applied.
@@ -188,6 +189,7 @@ This stage covers the argument for a separate cyberspace law, a US test for webs
 ## Law and Borders: The Rise of Law in Cyberspace
 - id: jy5 · type: read · creator: David R. Johnson and David G. Post, *Stanford Law Review* · year: 1996 · length: about 3 hours
 - access: free | free online
+- link: https://cyber.harvard.edu/is02/readings/johnson-post.html
 
 ### Introduction
 The authors argue that cyberspace undermines territorial borders and should develop its own law, an idea later challenged by courts and scholars.
@@ -244,6 +246,7 @@ The court set a sliding scale: the more a website does business with people in a
 ## *LICRA v Yahoo!*
 - id: jy7 · type: read · creator: Tribunal de grande instance de Paris, with free case summaries · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://cyber.harvard.edu/is02/readings/yahoo-order.html
 
 ### Introduction
 A French court ordered Yahoo to stop French users reaching auctions of Nazi objects, even though its servers were in the United States.
@@ -372,6 +375,7 @@ A graduate student's worm spread across the early internet, and his conviction w
 ## *Van Buren v United States*
 - id: jy11 · type: read · creator: US Supreme Court, with free case summaries · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/19-783
 
 ### Introduction
 A police officer searched a licence plate database for money; the Court held that misusing data you are allowed to access is not a crime under the federal hacking law.
@@ -400,6 +404,7 @@ A police officer searched a licence plate database for money; the Court held tha
 ## United Nations Convention against Cybercrime
 - id: jy12 · type: read · creator: UN General Assembly · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://www.unodc.org/unodc/en/cybercrime/convention/home.html
 
 ### Introduction
 A global treaty on cybercrime and sharing electronic evidence; rights groups warned it could help governments target critics.
@@ -472,6 +477,7 @@ An online service that moderated its boards was treated as a publisher of a user
 ## *Zeran v America Online*
 - id: jy14 · type: read · creator: US Court of Appeals for the Fourth Circuit, with free case summaries · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://law.resource.org/pub/us/case/reporter/F3/129/129.F3d.327.97-1523.html
 
 ### Introduction
 Hoax posts gave out a man's phone number after the Oklahoma City bombing, but Section 230 barred his claim against AOL, starting a broad reading of the law.
@@ -528,6 +534,7 @@ Europe protects intermediaries that merely carry, cache or host content, as long
 ## *Google France v Louis Vuitton*
 - id: jy16 · type: read · creator: Court of Justice of the EU, with free case summaries · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/eu/cases/EUECJ/2010/C23708.html
 
 ### Introduction
 Google did not itself infringe trade marks by selling them as advertising keywords, and could use the hosting safe harbour if its role was neutral.
@@ -572,6 +579,7 @@ This stage covers shrinkwrap licences, terms hidden below a download button, fil
 ## *ProCD v Zeidenberg*
 - id: jy17 · type: read · creator: US Court of Appeals for the Seventh Circuit, with free case summaries · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://law.resource.org/pub/us/case/reporter/F3/086/86.F3d.1447.96-1139.html
 
 ### Introduction
 A buyer resold a phone directory database from a CD; the court held the licence inside the box was binding once he used the software.
@@ -600,6 +608,7 @@ A buyer resold a phone directory database from a CD; the court held the licence 
 ## *Specht v Netscape Communications*
 - id: jy18 · type: read · creator: US Court of Appeals for the Second Circuit, with free case summaries · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://law.resource.org/pub/us/case/reporter/F3/306/306.F3d.17.01-7860.01-7872.01-7870.html
 
 ### Introduction
 Licence terms placed below a download button were not binding, because users had no reasonable notice of them.
@@ -628,6 +637,7 @@ Licence terms placed below a download button were not binding, because users had
 ## Uniform Domain Name Dispute Resolution Policy (UDRP)
 - id: jy19 · type: read · creator: ICANN, with WIPO decisions · year: 1999 · length: about 3 hours
 - access: free | free online
+- link: https://www.icann.org/resources/pages/policy-2024-02-21-en
 
 ### Introduction
 A fast global procedure to transfer domain names registered in bad faith, decided by panels such as WIPO's rather than courts.
@@ -728,6 +738,7 @@ Experts from twenty states agreed that international law applies online and set 
 ## China's Cybersecurity Law
 - id: jy22 · type: read · creator: National People's Congress of China, with free English translations · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://digichina.stanford.edu/work/translation-cybersecurity-law-of-the-peoples-republic-of-china-effective-june-1-2017
 
 ### Introduction
 A law requiring network operators to protect security and verify users' real names, and key operators to store important data in China.

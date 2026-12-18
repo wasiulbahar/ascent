@@ -173,6 +173,7 @@ Every branch of engineering uses the same tools. This stage gives you calculus a
 ## Calculus Volume 1
 - id: eg5 · type: read · creator: OpenStax · year: 2016 · length: about 30 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/calculus-volume-1/pages/index
 
 ### Introduction
 The maths of change. Read the chapters on limits, derivatives and integrals, and work the examples. Engineers use derivatives for rates of change and integrals for totals built up over time or space.
@@ -201,6 +202,7 @@ The maths of change. Read the chapters on limits, derivatives and integrals, and
 ## University Physics Volume 1
 - id: eg6 · type: read · creator: OpenStax · year: 2016 · length: about 25 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/university-physics-volume-1/pages/index
 
 ### Introduction
 The mechanics every engineer needs: forces, Newton's laws, work and energy, momentum, and rotation. Read the chapters on Newton's laws and energy, and solve the worked examples.
@@ -409,6 +411,7 @@ Modern engineering is about systems: parts that interact, controlled by feedback
 ## Feedback Systems
 - id: eg13 · type: read · creator: Karl Johan Åström and Richard M. Murray · year: 2008 (2nd edition 2021) · length: about 15 hours for selected chapters
 - access: free | free online from the authors
+- link: https://fbswiki.org/wiki/index.php/Main_Page
 
 ### Introduction
 A free textbook on feedback and control, the idea behind thermostats, cruise control, autopilots and the body's own balance. Read the opening chapters on what feedback is and why it makes systems robust, and when it makes them unstable.
@@ -490,6 +493,7 @@ After the 1979 Three Mile Island nuclear accident, a sociologist argued that in 
 ## NASA Systems Engineering Handbook
 - id: eg16 · type: read · creator: NASA · year: 2007 (revision 2, 2016) · length: about 8 hours for selected chapters
 - access: free | free on the NASA website
+- link: https://www.nasa.gov/sites/default/files/atoms/files/nasa_systems_engineering_handbook_0.pdf
 
 ### Introduction
 How NASA plans and builds complex missions: defining requirements, making trade-offs, managing interfaces between parts, and checking at each stage that the system will do what it must.
@@ -534,6 +538,7 @@ Engineering shapes how people live. This stage reads the investigation of the Ch
 ## Report of the Presidential Commission on the Space Shuttle Challenger Accident
 - id: eg17 · type: read · creator: Rogers Commission (with Richard Feynman's appendix) · year: 1986 · length: about 4 hours for selected parts
 - access: free | free on the NASA website
+- link: https://www.nasa.gov/history/rogers-commission-report
 
 ### Introduction
 In 1986 the Challenger shuttle broke apart after launch, killing all seven crew. The commission found that rubber O-ring seals failed in the cold, and that engineers' warnings had been overruled. Feynman's appendix ends: reality must take precedence over public relations.

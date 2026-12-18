@@ -629,6 +629,7 @@ A free guide to the Copernicus Sentinel-2 satellites, their 13 spectral bands an
 ## Hitomi Experience Report: Investigation of Anomalies Affecting the X-ray Astronomy Satellite Hitomi (ASTRO-H)
 - id: hq19 · type: read · creator: Japan Aerospace Exploration Agency (JAXA) · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://global.jaxa.jp/projects/sat/astro_h/files/topics_20160524.pdf
 
 ### Introduction
 Japan's new X-ray observatory broke apart weeks after launch when a wrong attitude reading and a bad thruster command set it spinning.
@@ -657,6 +658,7 @@ Japan's new X-ray observatory broke apart weeks after launch when a wrong attitu
 ## Mars Climate Orbiter Mishap Investigation Board Phase I Report
 - id: hq20 · type: read · creator: NASA · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
 
 ### Introduction
 The inquiry into a Mars probe lost because one team's software used imperial units while another expected metric.
@@ -701,6 +703,7 @@ The final stage covers small spacecraft technology, the warning about debris cas
 ## State of the Art of Small Spacecraft Technology
 - id: hq21 · type: read · creator: NASA Ames Research Center · length: about 15 hours
 - access: free | free online (updated regularly)
+- link: https://www.nasa.gov/smallsat-institute/sst-soa
 
 ### Introduction
 A free report updated regularly on CubeSats and other small satellites, covering power, propulsion, communications and launch.
@@ -757,6 +760,7 @@ Warned that collisions between satellites and debris could create a self-sustain
 ## Impact of satellite constellations on astronomical observations with ESO telescopes in the visible and infrared domains
 - id: hq23 · type: read · creator: Olivier Hainaut and Andrew Williams · year: 2020 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://arxiv.org/abs/2003.01992
 
 ### Introduction
 Estimates how many sunlit satellites from large constellations will cross telescope images, and which observations suffer most.

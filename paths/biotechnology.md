@@ -92,6 +92,7 @@ The genome pioneer describes making a bacterial cell controlled by a chemically 
 ## iGEM
 - id: bt2 · type: read · creator: International Genetically Engineered Machine Foundation · year: 2004 onwards · length: about 3 hours
 - access: free | free online
+- link: https://igem.org/
 
 ### Introduction
 Browse past team projects in which students design biological systems to address problems such as disease detection or pollution.
@@ -214,6 +215,7 @@ Stanley Cohen and Herbert Boyer cut DNA with restriction enzymes and joined it i
 ## PCR
 - id: bt6 · type: read · creator: Nobel Prize 1993 materials (Kary Mullis) · year: 1983 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1993/mullis/lecture/
 
 ### Introduction
 The polymerase chain reaction copies a chosen DNA stretch billions of times using repeated heating and cooling and a heat-stable enzyme.
@@ -242,6 +244,7 @@ The polymerase chain reaction copies a chosen DNA stretch billions of times usin
 ## CRISPR–Cas9 genome editing
 - id: bt7 · type: read · creator: Nobel Prize 2020 popular information (Charpentier and Doudna) · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/2020/popular-information
 
 ### Introduction
 A guide RNA leads the Cas9 enzyme to a chosen DNA sequence to cut it, making precise edits far easier than before.
@@ -270,6 +273,7 @@ A guide RNA leads the Cas9 enzyme to a chosen DNA sequence to cut it, making pre
 ## Addgene educational resources
 - id: bt8 · type: read · creator: Addgene · length: about 4 hours
 - access: free | free online
+- link: https://addgene.org/plasmid-reference
 
 ### Introduction
 A non-profit plasmid repository's guides to plasmids, cloning, CRISPR and viral vectors, and why sharing materials speeds science.
@@ -442,6 +446,7 @@ This stage weighs the evidence on engineered crops, studies Golden Rice, reads a
 ## Genetically Engineered Crops: Experiences and Prospects
 - id: bt13 · type: read · creator: US National Academies of Sciences, Engineering, and Medicine · year: 2016 · length: about 8 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK424548/
 
 ### Introduction
 A large review found no substantiated evidence that approved engineered crops were less safe to eat than conventional ones, while noting mixed effects on farms and the need for case-by-case assessment.
@@ -698,6 +703,7 @@ The final stage looks at the Asilomar conference, international biosafety rules,
 ## The Asilomar Conference
 - id: bt21 · type: read · creator: Paul Berg and colleagues' summary statement and later reflections · year: 1975 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC432675/
 
 ### Introduction
 Scientists paused and set safety rules for recombinant DNA research themselves, a model and a debate for later technologies.
@@ -726,6 +732,7 @@ Scientists paused and set safety rules for recombinant DNA research themselves, 
 ## The Cartagena Protocol on Biosafety
 - id: bt22 · type: read · creator: Convention on Biological Diversity · year: 2000 · length: about 3 hours
 - access: free | free online
+- link: https://www.cbd.int/biosafety/protocol.shtml
 
 ### Introduction
 An international agreement on moving living modified organisms across borders safely, adopted in 2000 and in force since 2003.
@@ -754,6 +761,7 @@ An international agreement on moving living modified organisms across borders sa
 ## Biosecurity and the Biological Weapons Convention
 - id: bt23 · type: read · creator: UN Office for Disarmament Affairs · year: 1972 · length: about 3 hours
 - access: free | free online
+- link: https://disarmament.unoda.org/biological-weapons
 
 ### Introduction
 The 1972 treaty bans biological weapons; today biosecurity also means screening DNA orders and managing research that could be misused.

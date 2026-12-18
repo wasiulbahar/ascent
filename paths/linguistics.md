@@ -462,6 +462,7 @@ How one original human language became thousands: sound change, borrowing, creol
 ## Ethnologue and Glottolog
 - id: li15 · type: read · creator: SIL International; Max Planck Institute for Evolutionary Anthropology · length: about 4 hours of exploring
 - access: free-and-paid | Glottolog is free; Ethnologue gives limited free views
+- link: https://glottolog.org/
 
 ### Introduction
 Two catalogues of the world's languages, with their families, locations and numbers of speakers. Explore the languages of your own region and of one region far away.
@@ -675,6 +676,7 @@ A linguist who has worked with Aboriginal Australian and Papuan communities expl
 ## World Atlas of Language Structures (WALS)
 - id: li22 · type: read · creator: Matthew Dryer and Martin Haspelmath (editors) · year: 2013 (online edition) · length: about 5 hours of exploring
 - access: free | free online
+- link: https://wals.info/
 
 ### Introduction
 An online atlas mapping about 190 grammatical features across more than 2,600 languages, such as word order, numbers of vowels and how languages mark plurals. It is a key tool of linguistic typology, the study of how languages differ and what they share.

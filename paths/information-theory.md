@@ -272,6 +272,7 @@ The standard textbook on entropy, mutual information, source coding, channel cap
 ## Information Theory, Inference, and Learning Algorithms
 - id: iy8 · type: read · creator: David MacKay · year: 2003 · length: about 50 hours
 - access: free-and-paid | a free online edition is available
+- link: https://www.inference.org.uk/mackay/itila/
 
 ### Introduction
 A free textbook that teaches information theory alongside Bayesian inference and neural networks, with many exercises.
@@ -528,6 +529,7 @@ Two simple codes decoded together, passing guesses back and forth, came within a
 ## Channel Polarization
 - id: iy16 · type: read · creator: Erdal Arıkan · year: 2009 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/0807.3917
 
 ### Introduction
 Arıkan's polar codes were the first proven to reach channel capacity with practical decoding, and were adopted for 5G.
@@ -701,6 +703,7 @@ The final stage covers large language models as compressors, the information bot
 ## Language Modeling Is Compression
 - id: iy21 · type: read · creator: Grégoire Delétang and colleagues · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2309.10668
 
 ### Introduction
 This paper shows that a good predictor is a good compressor, and that large language models compress images and audio surprisingly well.
@@ -729,6 +732,7 @@ This paper shows that a good predictor is a good compressor, and that large lang
 ## Deep Learning and the Information Bottleneck Principle
 - id: iy22 · type: read · creator: Naftali Tishby and Noga Zaslavsky · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1503.02406
 
 ### Introduction
 A proposal that neural networks learn by keeping information relevant to the answer and squeezing out the rest, still debated.
@@ -757,6 +761,7 @@ A proposal that neural networks learn by keeping information relevant to the ans
 ## The Hutter Prize
 - id: iy23 · type: read · creator: Marcus Hutter and the prize website · year: 2006 · length: about 1 hour
 - access: free | free online
+- link: https://www.hutter1.net/prize/index.htm
 
 ### Introduction
 A cash prize for each new record in compressing a fixed slice of Wikipedia, on the idea that compression measures intelligence.

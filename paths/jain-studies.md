@@ -120,6 +120,7 @@ A classic introduction to Jain history, scripture, sects, ascetic life and lay p
 ## The Jain Declaration on Nature
 - id: yo3 · type: read · creator: L. M. Singhvi · year: 1990 · length: about 1 hour
 - access: free | free online
+- link: https://fore.yale.edu/sites/default/files/Jain-Declaration-on-Nature.pdf
 
 ### Introduction
 A short statement of Jain teaching on the environment, built around the idea that all living beings depend on each other.

@@ -149,6 +149,7 @@ Watch winds, pressure systems, rain and temperature move around the world in rea
 ## International Cloud Atlas
 - id: me4 · type: read · creator: World Meteorological Organization · year: 2017 (digital edition) · length: about 3 hours
 - access: free | free online
+- link: https://cloudatlas.wmo.int/en/home.html
 
 ### Introduction
 The official reference for identifying clouds and other weather phenomena, with photos from around the world.
@@ -215,6 +216,7 @@ A widely used introductory textbook on the atmosphere, clouds, winds, storms, fo
 ## The atmosphere's structure
 - id: me6 · type: read · creator: UCAR Center for Science Education · length: about 3 hours
 - access: free | free online
+- link: https://scied.ucar.edu/learning-zone/atmosphere/layers-earths-atmosphere
 
 ### Introduction
 Layers from the troposphere, where weather happens, to the stratosphere with its ozone layer, and how pressure and temperature change with height.
@@ -503,6 +505,7 @@ Millions of observations feed supercomputer models that solve the physics of the
 ## Ensemble forecasts
 - id: me15 · type: read · creator: ECMWF and national weather services · length: about 2 hours
 - access: free | free online
+- link: https://www.ecmwf.int/en/about/media-centre/focus/2017/fact-sheet-ensemble-weather-forecasting
 
 ### Introduction
 Running a model many times with slightly different starting points shows the range of possible weather and how confident a forecast is.
@@ -575,6 +578,7 @@ This stage covers attributing extremes to climate change, El Niño, early warnin
 ## World Weather Attribution
 - id: me17 · type: read · creator: World Weather Attribution · year: 2014 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.worldweatherattribution.org/
 
 ### Introduction
 Rapid studies estimating how much climate change made a specific heatwave, flood or storm more likely or intense.
@@ -603,6 +607,7 @@ Rapid studies estimating how much climate change made a specific heatwave, flood
 ## ENSO blog: El Niño and La Niña
 - id: me18 · type: read · creator: US NOAA Climate.gov · length: about 3 hours
 - access: free | free online
+- link: https://www.climate.gov/news-features/blogs/enso
 
 ### Introduction
 Changes in Pacific Ocean temperatures shift rainfall and temperatures worldwide, causing droughts in some places and floods in others.

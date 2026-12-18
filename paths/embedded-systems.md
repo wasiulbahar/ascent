@@ -218,6 +218,7 @@ A video course starting from bare metal: how C becomes machine code, registers, 
 ## Introduction to Embedded Systems
 - id: es6 · type: read · creator: Edward A. Lee and Sanjit A. Seshia · year: 2011 · length: about 40 hours
 - access: free | free online
+- link: https://ptolemy.berkeley.edu/books/leeseshia/
 
 ### Introduction
 A free textbook treating embedded systems as cyber-physical systems, covering modelling, design and analysis.
@@ -318,6 +319,7 @@ This stage covers interrupts and timers, the I²C and SPI buses, serial ports an
 ## Interrupts and timers
 - id: es9 · type: read · creator: Lee and Seshia, chapter 10, and free tutorials · length: about 5 hours
 - access: free | free online
+- link: https://ptolemy.berkeley.edu/books/leeseshia/
 
 ### Introduction
 Interrupts let hardware pause the main program to handle events, and timers schedule work precisely.
@@ -402,6 +404,7 @@ SPI is a fast bus with a shared clock; UART sends bytes over a simple serial lin
 ## Debugging embedded systems
 - id: es12 · type: read · creator: Memfault *Interrupt* blog · length: about 4 hours
 - access: free | free online
+- link: https://interrupt.memfault.com/
 
 ### Introduction
 Using debug probes, breakpoints, logic analysers and fault handlers to find bugs on real hardware.
@@ -474,6 +477,7 @@ Giving shorter-period tasks higher priority meets all deadlines if processor use
 ## Mastering the FreeRTOS Real Time Kernel
 - id: es14 · type: read · creator: Richard Barry · length: about 15 hours
 - access: free | free online
+- link: https://www.freertos.org/Documentation/02-Kernel/07-Books-and-manual/01-RTOS_book
 
 ### Introduction
 A free guide to tasks, queues, semaphores and timers in one of the most widely used RTOSes.
@@ -502,6 +506,7 @@ A free guide to tasks, queues, semaphores and timers in one of the most widely u
 ## What really happened on Mars Pathfinder
 - id: es15 · type: read · creator: Glenn Reeves's account and free explainers · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://www.cs.cornell.edu/courses/cs614/1999sp/papers/pathfinder2.html
 
 ### Introduction
 A low-priority task held a lock needed by a high-priority one, causing resets until priority inheritance was turned on.
@@ -530,6 +535,7 @@ A low-priority task held a lock needed by a high-priority one, causing resets un
 ## Zephyr Project
 - id: es16 · type: read · creator: Linux Foundation Zephyr documentation · year: 2016 · length: about 8 hours
 - access: free | free online
+- link: https://docs.zephyrproject.org/latest/
 
 ### Introduction
 An open-source RTOS supporting hundreds of boards, with drivers, networking and security built in.
@@ -658,6 +664,7 @@ Short chapters on requirements, design, testing, safety and security practices f
 ## Watchdog timers and fault handling
 - id: es20 · type: read · creator: Memfault *Interrupt* blog and free guides · length: about 2 hours
 - access: free | free online
+- link: https://interrupt.memfault.com/blog/firmware-watchdog-best-practices
 
 ### Introduction
 A watchdog resets a stuck system; good fault handlers record what went wrong for later analysis.
@@ -758,6 +765,7 @@ Running machine learning on microcontrollers, from wake-word detection to gestur
 ## Securing connected devices
 - id: es23 · type: read · creator: ETSI EN 303 645 and free guides · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.etsi.org/deliver/etsi_en/303600_303699/303645/02.01.01_60/en_303645v020101p.pdf
 
 ### Introduction
 A baseline for consumer device security: no default passwords, secure updates and a way to report flaws.

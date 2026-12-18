@@ -148,6 +148,7 @@ An Oscar-winning animated film about a shepherd who plants acorns for decades an
 ## Sustainable Forest Management Toolbox
 - id: fb4 · type: read · creator: Food and Agriculture Organization (FAO) · length: about 10 hours
 - access: free | free online
+- link: https://www.fao.org/sustainable-forest-management-toolbox/modules/en
 
 ### Introduction
 Free modules on planning, wildlife, fire, plantations, community forestry and more, with case studies from many countries.
@@ -472,6 +473,7 @@ The memoir of the Kenyan biologist who founded the Green Belt Movement, which pl
 ## Trade-offs and synergies between carbon storage and livelihood benefits from forest commons
 - id: fb14 · type: read · creator: Ashwini Chhatre and Arun Agrawal, *PNAS* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2764886
 
 ### Introduction
 A study of 80 forest commons in Asia, Africa and Latin America finding that larger forests with more local control stored more carbon and supported livelihoods.
@@ -500,6 +502,7 @@ A study of 80 forest commons in Asia, Africa and Latin America finding that larg
 ## The State of the World's Forests 2022
 - id: fb15 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.4060/cb9360en
 
 ### Introduction
 FAO's report sets out three pathways: halting deforestation, restoring degraded land and using forests sustainably for green economies.
@@ -528,6 +531,7 @@ FAO's report sets out three pathways: halting deforestation, restoring degraded 
 ## FSC Principles and Criteria for Forest Stewardship
 - id: fb16 · type: read · creator: Forest Stewardship Council · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://fsc.org/sites/default/files/2019-05/FSC-STD-01-001%20V5-2%20EN.pdf
 
 ### Introduction
 The ten principles a forest must meet to carry the FSC label, covering law, workers, Indigenous peoples' rights, the environment and monitoring.
@@ -572,6 +576,7 @@ This stage covers satellite maps of forest loss, FAO's global forest assessment,
 ## High-resolution global maps of 21st-century forest cover change
 - id: fb17 · type: read · creator: Matthew Hansen and colleagues, *Science* · year: 2013 · length: about 2 hours
 - access: free-and-paid | data and maps free on Global Forest Watch
+- link: https://lcluc.umd.edu/metadata/global-forest-change
 
 ### Introduction
 Using Landsat satellite images, Hansen's team mapped forest loss and gain worldwide at 30-metre detail, data now updated every year.
@@ -600,6 +605,7 @@ Using Landsat satellite images, Hansen's team mapped forest loss and gain worldw
 ## Global Forest Resources Assessment 2020
 - id: fb18 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.4060/ca9825en
 
 ### Introduction
 FAO's assessment, based on reports from 236 countries and territories, finds that deforestation has slowed but continues, especially in the tropics.
@@ -728,6 +734,7 @@ A global estimate that forests took up a large share of fossil-fuel emissions ea
 ## The Warsaw Framework for REDD+
 - id: fb22 · type: read · creator: United Nations Framework Convention on Climate Change (UNFCCC) · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://redd.unfccc.int/fact-sheets/warsaw-framework-for-redd.html
 
 ### Introduction
 Seven decisions setting how developing countries can be paid for proven cuts in emissions from deforestation and forest degradation.

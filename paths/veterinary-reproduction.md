@@ -242,6 +242,7 @@ A classic textbook on reproduction in cattle, sheep, goats, pigs, horses and pou
 ## Conceptus signals for establishment and maintenance of pregnancy
 - id: qgu7 · type: read · creator: Thomas Spencer and Fuller Bazer, *Reproductive Biology and Endocrinology* · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://link.springer.com/doi/10.1186/1477-7827-2-49
 
 ### Introduction
 A review explaining how the early embryo signals the mother, for example with interferon tau in ruminants, so the pregnancy is not lost.
@@ -698,6 +699,7 @@ The final stage covers laboratory rhino embryos, a frozen zoo of living cells, l
 ## Embryos and embryonic stem cells from the white rhinoceros
 - id: qgu21 · type: read · creator: Thomas Hildebrandt and colleagues, *Nature Communications* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41467-018-04959-2
 
 ### Introduction
 Scientists made rhino embryos in the laboratory, a step towards saving the northern white rhino, of which only two females remain.
@@ -726,6 +728,7 @@ Scientists made rhino embryos in the laboratory, a step towards saving the north
 ## The Frozen Zoo
 - id: qgu22 · type: read · creator: San Diego Zoo Wildlife Alliance · year: 1975 · length: about 2 hours
 - access: free | free online
+- link: https://sandiegozoowildlifealliance.org/frozen-zoo
 
 ### Introduction
 A collection of frozen living cells, sperm and eggs from more than a thousand species, kept for research and future rescue.

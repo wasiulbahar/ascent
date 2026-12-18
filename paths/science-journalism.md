@@ -372,6 +372,7 @@ Ten criteria used to grade thousands of health news stories, such as whether the
 ## Science Media Centre
 - id: qoi11 · type: read · creator: Science Media Centre · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://www.sciencemediacentre.org/
 
 ### Introduction
 An independent press office that gathers quick expert comments on new studies for journalists; similar centres now exist in several countries.
@@ -500,6 +501,7 @@ A study of university press releases and news stories found that exaggerations i
 ## Misrepresentation of randomized controlled trials in press releases and news coverage
 - id: qoi15 · type: read · creator: Amélie Yavchitz and colleagues, *PLOS Medicine* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pmed.1001308
 
 ### Introduction
 A study finding that “spin” in research abstracts was carried into press releases and then into news stories about trials.
@@ -572,6 +574,7 @@ This stage covers a news site on science in developing countries, a free online 
 ## SciDev.Net
 - id: qoi17 · type: read · creator: SciDev.Net · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://www.scidev.net/global/
 
 ### Introduction
 A news site with regional desks covering science, technology and development in Africa, Asia, Latin America and the Middle East.
@@ -757,6 +760,7 @@ A study of how news sites reported preprints during the pandemic, finding that m
 ## Undark
 - id: qoi23 · type: read · creator: Knight Science Journalism Program at MIT · year: 2016 · length: about 3 hours for selected articles
 - access: free | free online
+- link: https://undark.org/
 
 ### Introduction
 A free magazine that covers science as it meets politics, money and culture, rather than celebrating discoveries.

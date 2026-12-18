@@ -187,6 +187,7 @@ This stage covers the World Bank's five pillars, principles of reform, Chile's p
 ## Old-Age Income Support in the 21st Century
 - id: vh5 · type: read · creator: Robert Holzmann and Richard Hinz, World Bank · year: 2005 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/7336
 
 ### Introduction
 The World Bank's update to its pillars model, adding a zero pillar of basic social pensions and a pillar of family and informal support.

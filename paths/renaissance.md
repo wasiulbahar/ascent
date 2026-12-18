@@ -602,6 +602,7 @@ A satire by the great northern humanist, mocking corrupt clergy, scholars and su
 ## Martin Luther's 95 Theses and Reformation pamphlets
 - id: rn19 · type: read · creator: Martin Luther; Andrew Pettegree, *Brand Luther* · year: 1517 / 2015 · length: about 10 hours
 - access: free-and-paid | the theses are free; Pettegree's book is paid
+- link: https://www.gutenberg.org/cache/epub/274/pg274-images.html
 
 ### Introduction
 Luther's protest against the sale of indulgences in 1517 spread rapidly through printed pamphlets, splitting Western Christianity.

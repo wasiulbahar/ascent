@@ -178,6 +178,7 @@ This stage teaches the physics: a free course on spaceflight, the game that taug
 ## Basics of Space Flight
 - id: sx5 · type: read · creator: NASA Jet Propulsion Laboratory · length: about 10 hours
 - access: free | free online
+- link: https://science.nasa.gov/learn/basics-of-space-flight/
 
 ### Introduction
 JPL's free guide to the Solar System, orbits, gravity assists, spacecraft systems and mission operations, used to train its own staff.
@@ -232,6 +233,7 @@ A game in which you design rockets and fly missions using realistic orbital phys
 ## Beginner's Guide to Rockets
 - id: sx7 · type: read · creator: NASA Glenn Research Center · length: about 4 hours
 - access: free | free online
+- link: https://www.grc.nasa.gov/WWW/K-12/rocket/bgmr.html
 
 ### Introduction
 Free NASA pages explaining how rockets work: Newton's third law, thrust, weight and drag, and the rocket equation that links fuel to speed.
@@ -542,6 +544,7 @@ This stage looks at people in space: the Challenger disaster and what it taught,
 ## Report of the Presidential Commission on the Space Shuttle Challenger Accident
 - id: sx17 · type: read · creator: Rogers Commission, with Richard Feynman's appendix · year: 1986 · length: about 4 hours
 - access: free | free online
+- link: https://www.nasa.gov/history/rogers-commission-report
 
 ### Introduction
 The investigation into the 1986 Challenger explosion, which killed seven crew, caused by O-ring seals failing in the cold. Feynman's appendix warned that management overestimated safety.

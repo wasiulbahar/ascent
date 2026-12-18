@@ -92,6 +92,7 @@ A surgeon argues medicine should help people live well to the end, focusing on w
 ## UN Decade of Healthy Ageing
 - id: ag2 · type: read · creator: World Health Organization · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/initiatives/decade-of-healthy-ageing
 
 ### Introduction
 A global plan for 2021–2030 to improve older people's lives through age-friendly environments, fighting ageism, integrated care and long-term care.
@@ -120,6 +121,7 @@ A global plan for 2021–2030 to improve older people's lives through age-friend
 ## World Population Prospects
 - id: ag3 · type: read · creator: UN Department of Economic and Social Affairs · year: biennial · length: about 2 hours
 - access: free | free online
+- link: https://population.un.org/wpp/
 
 ### Introduction
 Population data showing how quickly countries are ageing, with the fastest change now in low- and middle-income countries.
@@ -186,6 +188,7 @@ This stage covers the hallmarks of ageing, a short overview, telomeres, and evol
 ## The Hallmarks of Aging
 - id: ag5 · type: read · creator: Carlos López-Otín and colleagues, *Cell* · year: 2013 (updated 2023) · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3836174/
 
 ### Introduction
 Ageing involves linked changes such as DNA damage, shortening telomeres, failing cell recycling and chronic inflammation.
@@ -242,6 +245,7 @@ A brief overview of biological, psychological and social ageing, and myths about
 ## Telomeres and telomerase
 - id: ag7 · type: read · creator: Nobel Prize 2009 popular information (Blackburn, Greider and Szostak) · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2009/popular-information/
 
 ### Introduction
 Telomeres cap chromosome ends and shorten as cells divide; the enzyme telomerase can rebuild them.
@@ -314,6 +318,7 @@ This stage covers dementia and its prevention, frailty and falls, exercise, and 
 ## Dementia prevention, intervention, and care
 - id: ag9 · type: read · creator: Lancet Commission · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(24)01296-0
 
 ### Introduction
 Tackling 14 risk factors, such as hearing loss, high blood pressure, inactivity and air pollution, could prevent or delay nearly half of dementia.
@@ -370,6 +375,7 @@ Falls are a leading cause of injury in older people; strength and balance exerci
 ## Guidelines on physical activity for older adults
 - id: ag11 · type: read · creator: World Health Organization · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240015128
 
 ### Introduction
 Older adults benefit from regular aerobic, strength and balance activity; any activity is better than none.
@@ -398,6 +404,7 @@ Older adults benefit from regular aerobic, strength and balance activity; any ac
 ## Medication Without Harm
 - id: ag12 · type: read · creator: World Health Organization · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/initiatives/medication-without-harm
 
 ### Introduction
 Taking many medicines at once (polypharmacy) is common in older people and raises harm; regular reviews help.
@@ -470,6 +477,7 @@ A Stanford psychologist shows older people are often happier and more emotionall
 ## Global report on ageism
 - id: ag14 · type: read · creator: World Health Organization · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240016866
 
 ### Introduction
 One in two people hold ageist attitudes; ageism harms health and is reduced by policy, education and contact between generations.
@@ -498,6 +506,7 @@ One in two people hold ageist attitudes; ageism harms health and is reduced by p
 ## Social connection and loneliness
 - id: ag15 · type: read · creator: WHO Commission on Social Connection · year: 2025 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/978240112360
 
 ### Introduction
 Loneliness and isolation affect people of all ages and harm health; the commission sets out how to build social connection.
@@ -570,6 +579,7 @@ This stage covers long-term care, supporting family carers, pensions, and one co
 ## Long-term care
 - id: ag17 · type: read · creator: World Health Organization · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/initiatives/decade-of-healthy-ageing/action-areas/long-term-care
 
 ### Introduction
 Most long-term care worldwide is given by unpaid family members, mostly women; systems need trained workers, funding and quality standards.
@@ -699,6 +709,7 @@ The final stage covers palliative care, planning ahead, age-friendly cities, and
 ## Palliative care
 - id: ag21 · type: read · creator: World Health Organization · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/palliative-care
 
 ### Introduction
 Palliative care relieves pain and suffering for people with serious illness and their families; most who need it worldwide don't receive it.
@@ -755,6 +766,7 @@ Talking about and recording your wishes for future care helps families and profe
 ## Global Age-friendly Cities: A Guide
 - id: ag23 · type: read · creator: World Health Organization · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241547307
 
 ### Introduction
 Older people in cities worldwide described what helps them: transport, housing, outdoor spaces, respect and participation.

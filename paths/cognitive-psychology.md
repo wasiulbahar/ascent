@@ -149,6 +149,7 @@ A free website for running classic cognitive experiments such as the Stroop task
 ## Cognitive Psychology and Cognitive Neuroscience
 - id: cq4 · type: read · creator: Wikibooks contributors · length: about 15 hours
 - access: free | free online
+- link: https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience
 
 ### Introduction
 A free open textbook covering perception, memory, language, problem solving and their brain basis.
@@ -187,6 +188,7 @@ This stage covers colour words that slow you down, a filter model of attention, 
 ## Studies of Interference in Serial Verbal Reactions
 - id: cq5 · type: read · creator: John Ridley Stroop · year: 1935 · length: about 2 hours
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Stroop/
 
 ### Introduction
 Naming the ink colour of a colour word that names a different colour is slower, showing automatic reading interferes.
@@ -344,6 +346,7 @@ Ebbinghaus learned lists of nonsense syllables himself and measured how fast he 
 ## The Magical Number Seven, Plus or Minus Two
 - id: cq10 · type: read · creator: George Miller · year: 1956 · length: about 2 hours
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Miller/
 
 ### Introduction
 A famous paper on the limited number of items people can hold in mind, and how chunking stretches that limit.

@@ -64,6 +64,7 @@ Begin with two founding vision papers, a textbook on fog and edge computing and 
 ## The Emergence of Edge Computing
 - id: kxi1 · type: read · creator: Mahadev Satyanarayanan · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://www.andrew.cmu.edu/course/15-440/assets/READINGS/satya-edge2016.pdf
 
 ### Introduction
 A short, clear article on why computing is moving towards the edge, from latency and bandwidth to privacy and resilience.
@@ -215,6 +216,7 @@ Akamai's engineers explain how thousands of servers near users deliver web conte
 ## The Case for VM-Based Cloudlets in Mobile Computing
 - id: kxi6 · type: read · creator: Mahadev Satyanarayanan, Paramvir Bahl, Ramón Cáceres and Nigel Davies · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://elijah.cs.cmu.edu/DOCS/satya-ieeepvc-cloudlets-2009.pdf
 
 ### Introduction
 Small nearby data centres, called cloudlets, run virtual machines for phones so heavy tasks avoid the delay of the distant cloud.
@@ -271,6 +273,7 @@ Cisco researchers describe fog computing: a layer of computing between devices a
 ## Mobile Edge Computing: A key technology towards 5G
 - id: kxi8 · type: read · creator: ETSI (Yun Chao Hu and colleagues) · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://www.etsi.org/images/files/ETSIWhitePapers/etsi_wp11_mec_a_key_technology_towards_5g.pdf
 
 ### Introduction
 A white paper proposing computing inside mobile networks at the base station, close to subscribers, as part of 5G.
@@ -343,6 +346,7 @@ MAUI decides at run time which parts of a phone app to run on a server, saving b
 ## Towards wearable cognitive assistance
 - id: kxi10 · type: read · creator: Kiryong Ha and colleagues · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://elijah.cs.cmu.edu/DOCS/ha-mobisys2014.pdf
 
 ### Introduction
 The Gabriel system used smart glasses and a nearby cloudlet to give step-by-step help in real time.
@@ -371,6 +375,7 @@ The Gabriel system used smart glasses and a nearby cloudlet to give step-by-step
 ## A Survey on Mobile Edge Computing: The Communication Perspective
 - id: kxi11 · type: read · creator: Yuyi Mao, Changsheng You, Jun Zhang, Kaibin Huang and Khaled Letaief · year: 2017 · length: about 6 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1701.01090
 
 ### Introduction
 A survey that treats offloading as a joint problem of radio communication and computing resources.
@@ -443,6 +448,7 @@ This stage covers federated learning, small neural networks for phones, a review
 ## Communication-Efficient Learning of Deep Networks from Decentralized Data
 - id: kxi13 · type: read · creator: H. Brendan McMahan and colleagues (Google) · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1602.05629
 
 ### Introduction
 Federated averaging trains a shared model across many phones by sending model updates, not users' raw data.
@@ -471,6 +477,7 @@ Federated averaging trains a shared model across many phones by sending model up
 ## MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
 - id: kxi14 · type: read · creator: Andrew Howard and colleagues (Google) · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1704.04861
 
 ### Introduction
 MobileNets use depthwise separable convolutions to make image models small and fast enough for phones.
@@ -499,6 +506,7 @@ MobileNets use depthwise separable convolutions to make image models small and f
 ## Edge Intelligence: Paving the Last Mile of Artificial Intelligence With Edge Computing
 - id: kxi15 · type: read · creator: Zhi Zhou, Xu Chen, En Li, Liekang Zeng, Ke Luo and Junshan Zhang · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1905.10083
 
 ### Introduction
 A review of how AI models are trained and run at the edge, written by researchers in China and the United States.
@@ -527,6 +535,7 @@ A review of how AI models are trained and run at the edge, written by researcher
 ## Machine Learning Systems
 - id: kxi16 · type: read · creator: Vijay Janapa Reddi and contributors (Harvard) · length: about 40 hours
 - access: free | free online
+- link: https://mlsysbook.ai/index.html
 
 ### Introduction
 A free open textbook on building machine learning systems, with chapters on efficient models and on-device learning.
@@ -600,6 +609,7 @@ A blog post explaining how running code in lightweight isolates, instead of cont
 ## OpenFog Reference Architecture for Fog Computing
 - id: kxi18 · type: read · creator: OpenFog Consortium · year: 2017 · length: about 5 hours
 - access: free | free online
+- link: https://www.digitaltwinconsortium.org/pdf/OpenFog_Reference_Architecture_2_09_17.pdf
 
 ### Introduction
 A reference architecture organised around eight pillars, including security, scalability, autonomy and hierarchy.
@@ -628,6 +638,7 @@ A reference architecture organised around eight pillars, including security, sca
 ## KubeEdge documentation
 - id: kxi19 · type: read · creator: KubeEdge project (Cloud Native Computing Foundation) · length: about 6 hours
 - access: free | free online
+- link: https://kubeedge.io/docs/
 
 ### Introduction
 Guides to KubeEdge, an open-source system that extends Kubernetes to manage applications and devices at the edge.
@@ -700,6 +711,7 @@ The final stage covers a botnet built from edge devices, machine learning on mic
 ## Understanding the Mirai Botnet
 - id: kxi21 · type: read · creator: Manos Antonakakis and colleagues · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/antonakakis
 
 ### Introduction
 Mirai took over hundreds of thousands of cameras and routers with default passwords and used them in huge attacks.
@@ -728,6 +740,7 @@ Mirai took over hundreds of thousands of cameras and routers with default passwo
 ## TensorFlow Lite Micro: Embedded Machine Learning on TinyML Systems
 - id: kxi22 · type: read · creator: Robert David and colleagues · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2010.08678
 
 ### Introduction
 A framework for running neural networks on microcontrollers with only kilobytes of memory and no operating system.

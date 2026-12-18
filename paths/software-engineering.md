@@ -92,6 +92,7 @@ Practical advice on craftsmanship: don't repeat yourself, fix broken windows, au
 ## Software Engineering at Google
 - id: se2 · type: read · creator: Titus Winters, Tom Manshreck and Hyrum Wright · year: 2020 · length: about 25 hours
 - access: free | free online
+- link: https://abseil.io/resources/swe-book
 
 ### Introduction
 Defines software engineering as “programming integrated over time” and shares how Google handles scale, testing and culture.
@@ -120,6 +121,7 @@ Defines software engineering as “programming integrated over time” and share
 ## Pro Git
 - id: se3 · type: read · creator: Scott Chacon and Ben Straub · year: 2009 · length: about 12 hours
 - access: free | free online
+- link: https://git-scm.com/book/en/v2
 
 ### Introduction
 The free book on Git: commits, branches, merging, rebasing and collaborating through remotes.
@@ -343,6 +345,7 @@ Write a failing test, make it pass simply, then refactor: red, green, refactor.
 ## The practical test pyramid
 - id: se10 · type: read · creator: Ham Vocke on martinfowler.com · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://martinfowler.com/articles/practical-test-pyramid.html
 
 ### Introduction
 Many fast unit tests, fewer integration tests, and few slow end-to-end tests give confidence without slowing teams down.
@@ -371,6 +374,7 @@ Many fast unit tests, fewer integration tests, and few slow end-to-end tests giv
 ## Google engineering practices: code review
 - id: se11 · type: read · creator: Google · length: about 2 hours
 - access: free | free online
+- link: https://google.github.io/eng-practices/review/
 
 ### Introduction
 Guides for reviewers and authors: review for design, correctness and readability, respond quickly and kindly, and keep changes small.
@@ -471,6 +475,7 @@ Merge everyone's work at least daily, build and test it automatically, and fix a
 ## Site Reliability Engineering
 - id: se14 · type: read · creator: Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (Google) · year: 2016 · length: about 30 hours
 - access: free | free online
+- link: https://sre.google/sre-book/table-of-contents/
 
 ### Introduction
 How Google runs production systems: service level objectives, error budgets, monitoring, on-call and blameless postmortems.
@@ -527,6 +532,7 @@ Research across thousands of teams finding that deploying often, recovering fast
 ## The Twelve-Factor App
 - id: se16 · type: read · creator: Adam Wiggins (Heroku) · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://12factor.net/
 
 ### Introduction
 Twelve principles for cloud apps, such as storing configuration in the environment and treating logs as event streams.

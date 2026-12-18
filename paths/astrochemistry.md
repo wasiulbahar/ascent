@@ -148,6 +148,7 @@ A long-running website listing every molecule found in space, with the year and 
 ## Symmetry, Space, Stars and C60
 - id: mm4 · type: read · creator: Harold Kroto, Nobel Prize materials · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1996/kroto/lecture/
 
 ### Introduction
 Kroto's Nobel lecture on how a search for the long carbon chains of red giant stars led to the discovery of C60.
@@ -398,6 +399,7 @@ The standard guide to radio telescopes, receivers and interferometers, with chap
 ## 2018 Census of Interstellar, Circumstellar, Extragalactic, Protoplanetary Disk, and Exoplanetary Molecules
 - id: mm12 · type: read · creator: Brett McGuire · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1809.09132
 
 ### Introduction
 A survey of every molecule then detected in space, with when, where and how each was found and trends in the discoveries.
@@ -498,6 +500,7 @@ A classic review of how chemistry changes as a cold cloud collapses, ices form a
 ## The comet-like composition of a protoplanetary disk as revealed by complex cyanides
 - id: mm15 · type: read · creator: Karin Öberg and colleagues · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1505.06347
 
 ### Introduction
 ALMA found methyl cyanide in a planet-forming disc in amounts like those in comets, linking disc chemistry to comets.
@@ -526,6 +529,7 @@ ALMA found methyl cyanide in a planet-forming disc in amounts like those in come
 ## The ALMA Protostellar Interferometric Line Survey (PILS)
 - id: mm16 · type: read · creator: Jes Jørgensen and colleagues · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1607.08733
 
 ### Introduction
 A deep survey of the young binary star IRAS 16293-2422, finding many complex organic molecules, including the sugar-like glycolaldehyde.
@@ -626,6 +630,7 @@ Amino acids found in a meteorite that fell in Australia came in both left- and r
 ## Cometary glycine detected in samples returned by Stardust
 - id: mm19 · type: read · creator: Jamie Elsila, Daniel Glavin and Jason Dworkin · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/citations/20100015446
 
 ### Introduction
 Isotope measurements showed that glycine on dust collectors from NASA's Stardust mission came from comet Wild 2 itself.

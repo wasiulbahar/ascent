@@ -527,6 +527,7 @@ Argues that forcing minority children into schooling only in a dominant language
 ## *Lau v Nichols*
 - id: or16 · type: read · creator: US Supreme Court, with free case summaries · year: 1974 · length: about 1 hour
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-414/pdf/USREPORTS-414-563.pdf
 
 ### Introduction
 Chinese-speaking students in San Francisco won a ruling that equal classrooms are not equal if children cannot understand the teaching.
@@ -755,6 +756,7 @@ Maps and data on which languages people in crisis zones speak, so aid workers ca
 ## Special Eurobarometer 386: Europeans and their languages
 - id: or23 · type: read · creator: European Commission · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://ec.europa.eu/assets/eac/languages/policy/strategic-framework/documents/ebs_386_en.pdf
 
 ### Introduction
 A survey finding that just over half of Europeans can hold a conversation in another language, with English the most common.

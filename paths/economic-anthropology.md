@@ -315,6 +315,7 @@ This stage covers gifts and commodities, the social lives of things, an anthropo
 ## Gifts and Commodities
 - id: jl9 · type: read · creator: C. A. Gregory · year: 1982 · length: about 10 hours
 - access: free | a free edition from HAU Books is online
+- link: https://haubooks.org/gifts-and-commodities/
 
 ### Introduction
 Gregory contrasts gift exchange, which creates relations between people, with commodity exchange, which creates relations between things, using cases from Papua New Guinea.
@@ -499,6 +500,7 @@ Hill showed that Ghana's cocoa boom was built by enterprising migrant farmers wh
 ## Employment, Incomes and Equality: A Strategy for Increasing Productive Employment in Kenya
 - id: jl15 · type: read · creator: International Labour Organization · year: 1972 · length: about 6 hours
 - access: free | free online
+- link: https://webapps.ilo.org/public/libdoc/ilo/1972/72B09_608_engl.pdf
 
 ### Introduction
 The ILO mission report that made the informal sector a key idea, showing the many small, unregistered businesses that kept Kenyans working.
@@ -527,6 +529,7 @@ The ILO mission report that made the informal sector a key idea, showing the man
 ## Beyond the 'proper job': political-economic analysis after the century of labouring man
 - id: jl16 · type: read · creator: James Ferguson and Tania Murray Li, PLAAS Working Paper · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://uwcscholar.uwc.ac.za/items/c2939bac-fe5a-49d5-be10-7d21853ccb9b
 
 ### Introduction
 Ferguson and Li argue that the steady wage job was never the norm for most of the world, and that we must study how people really get by.
@@ -627,6 +630,7 @@ Ferguson studies cash transfers and social grants in South Africa and Namibia, a
 ## Gens: a feminist manifesto for the study of capitalism
 - id: jl19 · type: read · creator: Laura Bear, Karen Ho, Anna Tsing and Sylvia Yanagisako, *Cultural Anthropology* Fieldsights · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://culanth.org/fieldsights/gens-a-feminist-manifesto-for-the-study-of-capitalism
 
 ### Introduction
 Four anthropologists argue that capitalism is made through kinship, gender, race and other differences, not by a single economic logic.

@@ -139,6 +139,7 @@ Prothero argues that the world's religions are not different paths to the same g
 ## The Global Religious Landscape
 - id: re4 · type: read · creator: Pew Research Center · year: 2012 · length: about 2 hours
 - access: free | free on the Pew Research Center website
+- link: https://www.pewresearch.org/religion/2012/12/18/global-religious-landscape-exec/
 
 ### Introduction
 Estimates of the size and spread of the world's religious groups in 2010. About 84% of people identified with a religion: Christians about 31%, Muslims 23%, Hindus 15%, Buddhists 7%; about 16% were unaffiliated.
@@ -711,6 +712,7 @@ Armstrong challenges the idea that religion is the main cause of violence, argui
 ## The Future of World Religions
 - id: re23 · type: read · creator: Pew Research Center · year: 2015 · length: about 3 hours
 - access: free | free on the Pew Research Center website
+- link: https://www.pewresearch.org/religion/2015/04/02/religious-projections-2010-2050/
 
 ### Introduction
 Projections of religious populations to 2050 based on fertility, age and switching. They suggested Muslims would nearly equal Christians in number by 2050, while the unaffiliated would shrink as a share of the world, even as they grow in some countries.

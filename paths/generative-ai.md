@@ -188,6 +188,7 @@ This stage covers recurrent networks that write and draw, the variational autoen
 ## Generating Sequences With Recurrent Neural Networks
 - id: qca5 · type: read · creator: Alex Graves · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1308.0850
 
 ### Introduction
 Graves trains LSTM networks to generate text and realistic handwriting one step at a time.
@@ -216,6 +217,7 @@ Graves trains LSTM networks to generate text and realistic handwriting one step 
 ## Auto-Encoding Variational Bayes
 - id: qca6 · type: read · creator: Diederik Kingma and Max Welling · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1312.6114
 
 ### Introduction
 Introduces the variational autoencoder, which learns a smooth hidden space and uses a reparameterisation trick to train.
@@ -244,6 +246,7 @@ Introduces the variational autoencoder, which learns a smooth hidden space and u
 ## Generative Adversarial Nets
 - id: qca7 · type: read · creator: Ian Goodfellow and colleagues · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1406.2661
 
 ### Introduction
 A generator tries to fool a discriminator that tries to spot fakes, like counterfeiters against the police.
@@ -272,6 +275,7 @@ A generator tries to fool a discriminator that tries to spot fakes, like counter
 ## WaveNet: A Generative Model for Raw Audio
 - id: qca8 · type: read · creator: Aäron van den Oord and colleagues (DeepMind) · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1609.03499
 
 ### Introduction
 WaveNet generates sound one sample at a time, producing far more natural speech and even piano music.
@@ -316,6 +320,7 @@ This stage covers the first GPT paper, scaling laws, chain-of-thought prompting 
 ## Improving Language Understanding by Generative Pre-Training
 - id: qca9 · type: read · creator: Alec Radford and colleagues (OpenAI) · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
 
 ### Introduction
 The first GPT: a transformer pre-trained on lots of books, then fine-tuned for particular language tasks.
@@ -344,6 +349,7 @@ The first GPT: a transformer pre-trained on lots of books, then fine-tuned for p
 ## Scaling Laws for Neural Language Models
 - id: qca10 · type: read · creator: Jared Kaplan and colleagues (OpenAI) · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2001.08361
 
 ### Introduction
 Language model loss falls smoothly as a power law as you add parameters, data and compute.
@@ -372,6 +378,7 @@ Language model loss falls smoothly as a power law as you add parameters, data an
 ## Chain-of-Thought Prompting Elicits Reasoning in Large Language Models
 - id: qca11 · type: read · creator: Jason Wei and colleagues (Google) · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2201.11903
 
 ### Introduction
 Showing a model worked examples with step-by-step reasoning greatly improved its answers to maths and logic problems.
@@ -444,6 +451,7 @@ This stage covers denoising diffusion, latent diffusion behind Stable Diffusion,
 ## Denoising Diffusion Probabilistic Models
 - id: qca13 · type: read · creator: Jonathan Ho, Ajay Jain and Pieter Abbeel · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2006.11239
 
 ### Introduction
 A model learns to remove noise step by step, so it can turn pure noise into a new image.
@@ -472,6 +480,7 @@ A model learns to remove noise step by step, so it can turn pure noise into a ne
 ## High-Resolution Image Synthesis with Latent Diffusion Models
 - id: qca14 · type: read · creator: Robin Rombach and colleagues · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2112.10752
 
 ### Introduction
 Running diffusion in a compressed latent space made high-quality image generation cheap enough for Stable Diffusion.
@@ -500,6 +509,7 @@ Running diffusion in a compressed latent space made high-quality image generatio
 ## A Neural Algorithm of Artistic Style
 - id: qca15 · type: read · creator: Leon Gatys, Alexander Ecker and Matthias Bethge · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1508.06576
 
 ### Introduction
 A network separates the content of a photo from the style of a painting and recombines them, as in Van Gogh's Starry Night.
@@ -572,6 +582,7 @@ This stage covers training models with written principles, simulated agents in a
 ## Constitutional AI: Harmlessness from AI Feedback
 - id: qca17 · type: read · creator: Yuntao Bai and colleagues (Anthropic) · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2212.08073
 
 ### Introduction
 A model critiques and revises its own answers using a written list of principles, reducing the need for human labels of harm.
@@ -600,6 +611,7 @@ A model critiques and revises its own answers using a written list of principles
 ## Generative Agents: Interactive Simulacra of Human Behavior
 - id: qca18 · type: read · creator: Joon Sung Park and colleagues · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2304.03442
 
 ### Introduction
 Twenty-five language-model agents lived in a small simulated town, remembering, planning and even organising a party.
@@ -628,6 +640,7 @@ Twenty-five language-model agents lived in a small simulated town, remembering, 
 ## Llama 2: Open Foundation and Fine-Tuned Chat Models
 - id: qca19 · type: read · creator: Hugo Touvron and colleagues (Meta) · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2307.09288
 
 ### Introduction
 Meta released model weights from 7 to 70 billion parameters with a detailed account of safety tuning.
@@ -728,6 +741,7 @@ A warning about the environmental cost, biased data and false sense of understan
 ## Extracting Training Data from Large Language Models
 - id: qca22 · type: read · creator: Nicholas Carlini and colleagues · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2012.07805
 
 ### Introduction
 Attackers recovered names, phone numbers and other text that GPT-2 had memorised word for word from its training data.
@@ -756,6 +770,7 @@ Attackers recovered names, phone numbers and other text that GPT-2 had memorised
 ## International AI Safety Report
 - id: qca23 · type: read · creator: Yoshua Bengio (chair) and an international expert panel · year: 2025 · length: about 8 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2501.17805
 
 ### Introduction
 Experts nominated by about thirty countries and international bodies review the capabilities and risks of general-purpose AI.

@@ -64,6 +64,7 @@ Begin with WHO's estimate of environmental disease, a global commission on pollu
 ## Preventing disease through healthy environments
 - id: go1 · type: read · creator: Annette Prüss-Ustün and colleagues, World Health Organization · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241565196
 
 ### Introduction
 A WHO assessment estimating that about 23 per cent of global deaths are linked to environmental risks that could be changed.
@@ -92,6 +93,7 @@ A WHO assessment estimating that about 23 per cent of global deaths are linked t
 ## The Lancet Commission on pollution and health
 - id: go2 · type: read · creator: Philip Landrigan and colleagues, *The Lancet* · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6108842/
 
 ### Introduction
 A commission finding that pollution of air, water and soil is the largest environmental cause of disease and early death.
@@ -187,6 +189,7 @@ This stage covers global monitoring of water and sanitation, WHO's guidelines on
 ## Progress on household drinking water, sanitation and hygiene 2000–2022
 - id: go5 · type: read · creator: WHO and UNICEF Joint Monitoring Programme · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://washdata.org/report/jmp-2023-wash-households
 
 ### Introduction
 Global figures showing that billions of people still lack safely managed drinking water and sanitation.
@@ -215,6 +218,7 @@ Global figures showing that billions of people still lack safely managed drinkin
 ## Guidelines on sanitation and health
 - id: go6 · type: read · creator: World Health Organization · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241514705
 
 ### Introduction
 WHO's first guidelines on sanitation, covering the whole chain from toilets to safe treatment and reuse of waste.
@@ -243,6 +247,7 @@ WHO's first guidelines on sanitation, covering the whole chain from toilets to s
 ## WHO Housing and health guidelines
 - id: go7 · type: read · creator: World Health Organization · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241550376
 
 ### Introduction
 Recommendations on crowding, indoor cold and heat, injury hazards and accessibility in homes.
@@ -371,6 +376,7 @@ A study using lead stored in children's baby teeth to show that even low exposur
 ## Inheriting a Sustainable World? Atlas on Children's Health and the Environment
 - id: go11 · type: read · creator: World Health Organization · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/9789241511773
 
 ### Introduction
 An illustrated WHO atlas showing how polluted air, unsafe water and poor sanitation harm young children.
@@ -499,6 +505,7 @@ A standard textbook covering the science, hazards and practice of environmental 
 ## Global burden of 87 risk factors in 204 countries and territories, 1990–2019
 - id: go15 · type: read · creator: GBD 2019 Risk Factors Collaborators, *The Lancet* · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(20)30752-2
 
 ### Introduction
 Estimates of how much disease comes from each risk factor, including air pollution, unsafe water and lead.
@@ -527,6 +534,7 @@ Estimates of how much disease comes from each risk factor, including air polluti
 ## Health impact assessment: main concepts and suggested approach (Gothenburg consensus paper)
 - id: go16 · type: read · creator: WHO Regional Office for Europe, European Centre for Health Policy · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://hiap.goeg.at/sites/hiap.goeg.at/files/2019-10/Gothenburg%20Consensus%20Paper.pdf
 
 ### Introduction
 A short paper defining health impact assessment: judging a policy or project's likely effects on health before it goes ahead.
@@ -571,6 +579,7 @@ This stage covers a UN report on sacrifice zones, a cadmium poisoning disease in
 ## Sacrifice zones: report of the Special Rapporteur on human rights and the environment
 - id: go17 · type: read · creator: David Boyd, UN Human Rights Council · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/3957797/files/A_HRC_49_53-EN.pdf
 
 ### Introduction
 A UN report describing places worldwide where pollution is so severe that residents' health and rights are sacrificed for profit.
@@ -627,6 +636,7 @@ A painful bone disease caused by cadmium from a mine polluting rice fields, one 
 ## Children and digital dumpsites
 - id: go19 · type: read · creator: World Health Organization · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240023901
 
 ### Introduction
 A WHO report on the millions of children and women working in informal electronic waste recycling, exposed to lead and other toxins.
@@ -699,6 +709,7 @@ The final stage covers an update on pollution deaths, drug-resistant microbes in
 ## Pollution and health: a progress update
 - id: go21 · type: read · creator: Richard Fuller and colleagues, *The Lancet Planetary Health* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S2542-5196(22)00090-0
 
 ### Introduction
 An update finding that deaths from traditional pollution fell while deaths from modern pollution, such as outdoor air and chemicals, rose.
@@ -755,6 +766,7 @@ A report on how waste from farms, factories, hospitals and sewage spreads drug-r
 ## Operational framework for building climate resilient health systems
 - id: go23 · type: read · creator: World Health Organization · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241565073
 
 ### Introduction
 WHO's framework for health systems to prepare for heatwaves, floods, new disease patterns and other climate risks.

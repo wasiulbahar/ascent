@@ -63,6 +63,7 @@ Begin with the evidence and the basics. This stage gives you international guide
 ## International First Aid, Resuscitation and Education Guidelines
 - id: fa1 · type: read · creator: International Federation of Red Cross and Red Crescent Societies · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf
 
 ### Introduction
 Evidence-based guidelines for first aid worldwide, written to be adapted by national societies to local needs.
@@ -528,6 +529,7 @@ Cool someone with heatstroke quickly and call for help; warm someone with hypoth
 ## Global report on drowning prevention
 - id: fa16 · type: read · creator: World Health Organization · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240103962
 
 ### Introduction
 Drowning kills hundreds of thousands of people a year, mostly in low- and middle-income countries; barriers, supervision and swimming skills prevent it.
@@ -628,6 +630,7 @@ Call emergency services or a poison centre; for suspected opioid overdose, nalox
 ## Snakebite
 - id: fa19 · type: read · creator: World Health Organization · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming
 
 ### Introduction
 Keep the person still and calm, remove tight items, and get them to a hospital for antivenom; don't cut, suck or apply ice.
@@ -756,6 +759,7 @@ Strong emergency systems link the public, dispatch, ambulances and hospitals; ma
 ## Sendai Framework for Disaster Risk Reduction
 - id: fa23 · type: read · creator: UN Office for Disaster Risk Reduction · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://globalplatform.undrr.org/2022/sites/default/files/2022-04/Sendai%20Framework%20for%20Disaster%20Risk%20Reduction%202015%20-%202030.pdf
 
 ### Introduction
 A global agreement to reduce disaster deaths and losses through understanding risk, preparedness, early warning and building back better.

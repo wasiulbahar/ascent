@@ -64,6 +64,7 @@ Begin with an active-learning textbook, a platform of coding problems, free trai
 ## Bioinformatics Algorithms: An Active Learning Approach
 - id: bo1 · type: read · creator: Phillip Compeau and Pavel Pevzner · year: 2014 · length: about 60 hours
 - access: free-and-paid | free online lectures and chapters
+- link: https://www.bioinformaticsalgorithms.org/
 
 ### Introduction
 A textbook built around real biological questions, such as where replication starts in a bacterium, with videos and coding challenges.
@@ -272,6 +273,7 @@ A two-page paper that adapted alignment to find the best matching region inside 
 ## Basic local alignment search tool
 - id: bo8 · type: read · creator: Stephen Altschul, Warren Gish, Webb Miller, Eugene Myers and David Lipman · year: 1990 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0022-2836(05)80360-2
 
 ### Introduction
 The BLAST paper describes a fast heuristic for searching huge sequence databases, and became one of the most cited papers in science.
@@ -630,6 +632,7 @@ A documentary following Demis Hassabis and the DeepMind team, including their wo
 ## Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2
 - id: bo19 · type: read · creator: Michael Love, Wolfgang Huber and Simon Anders · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1186/s13059-014-0550-8
 
 ### Introduction
 The paper behind DESeq2, a statistical tool that finds genes whose activity changes between conditions in RNA sequencing data.
@@ -658,6 +661,7 @@ The paper behind DESeq2, a statistical tool that finds genes whose activity chan
 ## Modern Statistics for Modern Biology
 - id: bo20 · type: read · creator: Susan Holmes and Wolfgang Huber · year: 2019 · length: about 50 hours
 - access: free-and-paid | a free online edition is available
+- link: https://www.huber.embl.de/msmb/
 
 ### Introduction
 A statistics textbook built around real biological data and R code, covering testing, clustering, networks and images.
@@ -702,6 +706,7 @@ The final stage covers high-depth African genomes, the Asian genome project, the
 ## High-depth African genomes inform human migration and health
 - id: bo21 · type: read · creator: Ananyo Choudhury and colleagues (H3Africa) · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-020-2859-7
 
 ### Introduction
 African researchers sequenced 426 genomes from across the continent and found millions of genetic variants never seen before.
@@ -730,6 +735,7 @@ African researchers sequenced 426 genomes from across the continent and found mi
 ## The GenomeAsia 100K Project enables genetic discoveries across Asia
 - id: bo22 · type: read · creator: GenomeAsia100K Consortium · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-019-1793-z
 
 ### Introduction
 A pilot study of genomes from more than 200 Asian populations, showing how under-studied groups can improve medicine for everyone.
@@ -758,6 +764,7 @@ A pilot study of genomes from more than 200 Asian populations, showing how under
 ## A draft human pangenome reference
 - id: bo23 · type: read · creator: Wen-Wei Liao and colleagues · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-023-05896-x
 
 ### Introduction
 Instead of one reference genome, a pangenome combines 47 diverse people's genomes into a graph that captures variation.

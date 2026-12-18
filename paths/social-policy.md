@@ -92,6 +92,7 @@ Garland argues that the welfare state is not just help for the poor but a set of
 ## World Social Protection Report 2020–22
 - id: sy2 · type: read · creator: International Labour Organization · year: 2021 · length: about 6 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/flagship-reports/world-social-protection-report-2020-22-social-protection-crossroads-%E2%80%93
 
 ### Introduction
 A global report finding that fewer than half the world's people had any social protection benefit when the COVID-19 pandemic struck.
@@ -399,6 +400,7 @@ Argues that welfare comparisons ignored unpaid care and should ask whether polic
 ## Social Protection Floors Recommendation (No. 202)
 - id: sy12 · type: read · creator: International Labour Organization · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://www.ilo.org/resource/record-proceedings/text-recommendation-concerning-national-floors-social-protection
 
 ### Introduction
 An international standard asking every country to guarantee essential health care and basic income security across the life course.
@@ -627,6 +629,7 @@ New evidence from the Moving to Opportunity experiment: children who moved to lo
 ## Housing First, Consumer Choice, and Harm Reduction for Homeless Individuals with a Dual Diagnosis
 - id: sy19 · type: read · creator: Sam Tsemberis, Leyla Gulcur and Maria Nakae, *American Journal of Public Health* · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/1448313/
 
 ### Introduction
 A trial in New York finding that giving homeless people housing first, without requiring treatment, kept far more of them housed.

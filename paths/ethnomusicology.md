@@ -703,6 +703,7 @@ The final stage covers statistical studies of universals in music, a global stud
 ## Statistical universals reveal the structures and functions of human music
 - id: eh21 · type: read · creator: Patrick Savage and colleagues · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4517276
 
 ### Introduction
 Comparing 304 recordings from around the world, this team found features such as simple rhythms and few pitches that appear far more often than chance.
@@ -731,6 +732,7 @@ Comparing 304 recordings from around the world, this team found features such as
 ## Universality and diversity in human song
 - id: eh22 · type: read · creator: Samuel Mehr and colleagues · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7001657
 
 ### Introduction
 Using ethnographies and recordings from many societies, this team found that song is used for dance, healing, love and lullabies everywhere, with links between form and function.

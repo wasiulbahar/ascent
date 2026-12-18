@@ -149,6 +149,7 @@ A friendly book on designing classes that are easy to change, with single respon
 ## Execution in the Kingdom of Nouns
 - id: qku4 · type: read · creator: Steve Yegge · year: 2006 · length: about 1 hour
 - access: free | free online
+- link: https://steve-yegge.blogspot.com/2006/03/execution-in-kingdom-of-nouns.html
 
 ### Introduction
 A comic blog essay imagining a kingdom where nouns rule and verbs must be escorted everywhere, mocking Java's style.
@@ -343,6 +344,7 @@ A large classic that introduces design by contract and the open–closed princip
 ## A behavioral notion of subtyping
 - id: qku10 · type: read · creator: Barbara Liskov and Jeannette Wing · year: 1994 · length: about 3 hours
 - access: free | free online
+- link: https://www.cs.columbia.edu/~wing/publications/LiskovWing94.pdf
 
 ### Introduction
 A subtype must keep the promises of its parent type, so it can be used anywhere the parent is expected.
@@ -399,6 +401,7 @@ A short paper on why designs rot and on principles, later called SOLID, that kee
 ## A Laboratory for Teaching Object-Oriented Thinking
 - id: qku12 · type: read · creator: Kent Beck and Ward Cunningham · year: 1989 · length: about 1 hour
 - access: free | free online
+- link: https://c2.com/doc/oopsla89/paper.html
 
 ### Introduction
 Beck and Cunningham introduce CRC cards: index cards listing a class, its responsibilities and its collaborators.
@@ -728,6 +731,7 @@ A short talk showing how to get polymorphism with value semantics, without makin
 ## The Expression Problem
 - id: qku22 · type: read · creator: Philip Wadler · year: 1998 · length: about 1 hour
 - access: free | free online
+- link: https://homepages.inf.ed.ac.uk/wadler/papers/expression/expression.txt
 
 ### Introduction
 A short email naming a puzzle: how to add both new cases and new operations to a data type without changing old code.

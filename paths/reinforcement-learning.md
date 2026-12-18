@@ -92,6 +92,7 @@ A friendly illustrated book that builds from simple decision problems to deep re
 ## A (Long) Peek into Reinforcement Learning
 - id: jeo2 · type: read · creator: Lilian Weng · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://lilianweng.github.io/posts/2018-02-19-rl-overview/
 
 ### Introduction
 A clear blog overview of the key terms and methods, from Markov decision processes to Q-learning and policy gradients.
@@ -120,6 +121,7 @@ A clear blog overview of the key terms and methods, from Markov decision process
 ## Deep Reinforcement Learning Doesn't Work Yet
 - id: jeo3 · type: read · creator: Alex Irpan · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://www.alexirpan.com/2018/02/14/rl-hard.html
 
 ### Introduction
 An honest essay on why deep reinforcement learning is hard: it needs huge amounts of data and rewards are easy to get wrong.
@@ -215,6 +217,7 @@ A thorough book on choosing between options with unknown payoffs, balancing expl
 ## Reinforcement learning: a survey
 - id: jeo6 · type: read · creator: Leslie Kaelbling, Michael Littman and Andrew Moore · year: 1996 · length: about 5 hours
 - access: free | free online
+- link: https://jair.org/index.php/jair/article/view/10166
 
 ### Introduction
 A classic survey of the field as it stood in the 1990s, from exploration to delayed reward and generalisation.
@@ -472,6 +475,7 @@ Williams introduces REINFORCE, which adjusts a policy directly in the direction 
 ## Proximal Policy Optimization Algorithms
 - id: jeo14 · type: read · creator: John Schulman and colleagues (OpenAI) · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1707.06347
 
 ### Introduction
 PPO limits how far each update can move the policy with a simple clipped objective, and became a default method.
@@ -657,6 +661,7 @@ AlphaStar trained a league of competing agents and reached the top Grandmaster l
 ## Outracing champion Gran Turismo drivers with deep reinforcement learning
 - id: jeo20 · type: read · creator: Peter Wurman and colleagues (Sony AI) · year: 2022 · length: about 2 hours
 - access: free-and-paid | free copies online
+- link: https://www.cs.utexas.edu/~pstone/Papers/bib2html-links/nature22.pdf
 
 ### Introduction
 GT Sophy learned to race fast and fairly in the Gran Turismo driving game and beat top human players.
@@ -701,6 +706,7 @@ The final stage covers learning from human preferences, offline reinforcement le
 ## Deep reinforcement learning from human preferences
 - id: jeo21 · type: read · creator: Paul Christiano and colleagues · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1706.03741
 
 ### Introduction
 People compared pairs of short clips, and a learned reward model let a simulated robot learn a backflip from their choices.
@@ -729,6 +735,7 @@ People compared pairs of short clips, and a learned reward model let a simulated
 ## Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems
 - id: jeo22 · type: read · creator: Sergey Levine, Aviral Kumar, George Tucker and Justin Fu · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2005.01643
 
 ### Introduction
 How to learn good policies from a fixed dataset without new trial and error, and why distribution shift makes it hard.
@@ -757,6 +764,7 @@ How to learn good policies from a fixed dataset without new trial and error, and
 ## Concrete Problems in AI Safety
 - id: jeo23 · type: read · creator: Dario Amodei, Chris Olah and colleagues · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1606.06565
 
 ### Introduction
 Five practical safety problems for learning agents, including reward hacking, side effects and safe exploration.

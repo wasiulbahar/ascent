@@ -273,6 +273,7 @@ A classroom dialogue about Euler's formula for polyhedra that shows proofs growi
 ## Mathematical Reasoning: Writing and Proof
 - id: zj8 · type: read · creator: Ted Sundstrom · length: about 40 hours
 - access: free | free online
+- link: https://scholarworks.gvsu.edu/books/24
 
 ### Introduction
 A free open textbook that teaches logic, sets, induction and functions, with many short activities on writing proofs.
@@ -764,6 +765,7 @@ A large reference written by leading mathematicians, explaining the main branche
 ## The primes contain arbitrarily long arithmetic progressions
 - id: zj23 · type: read · creator: Ben Green and Terence Tao · year: 2004 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/math/0404188
 
 ### Introduction
 Green and Tao proved that the primes contain evenly spaced runs of any length, mixing number theory with combinatorics.

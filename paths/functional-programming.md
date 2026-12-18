@@ -64,6 +64,7 @@ Begin with a playful guide in JavaScript, a practical book on simple code, a fre
 ## Professor Frisby's Mostly Adequate Guide to Functional Programming
 - id: jii1 · type: read · creator: Brian Lonsdorf · length: about 8 hours
 - access: free | free online
+- link: https://github.com/MostlyAdequate/mostly-adequate-guide
 
 ### Introduction
 A playful free book that teaches pure functions, currying, composition and functors using JavaScript.
@@ -120,6 +121,7 @@ A practical book that sorts code into actions, calculations and data, and shows 
 ## How to Design Programs
 - id: jii3 · type: read · creator: Matthias Felleisen, Robert Findler, Matthew Flatt and Shriram Krishnamurthi · year: 2018 · length: about 60 hours
 - access: free | free online
+- link: https://htdp.org/
 
 ### Introduction
 A free textbook that teaches a step-by-step design recipe for programs, using teaching languages in Racket.
@@ -187,6 +189,7 @@ This stage covers a famous MIT memo on lambda, Hughes's case for functional prog
 ## Lambda: The Ultimate Imperative
 - id: jii5 · type: read · creator: Guy Steele and Gerald Sussman · year: 1976 · length: about 2 hours
 - access: free | free online
+- link: https://dspace.mit.edu/handle/1721.1/5790
 
 ### Introduction
 An MIT memo showing that loops, jumps and assignment can all be modelled with lambda expressions in Scheme.
@@ -215,6 +218,7 @@ An MIT memo showing that loops, jumps and assignment can all be modelled with la
 ## Why Functional Programming Matters
 - id: jii6 · type: read · creator: John Hughes · year: 1989 · length: about 2 hours
 - access: free | free online
+- link: https://www.cse.chalmers.se/~rjmh/Papers/whyfp.pdf
 
 ### Introduction
 Hughes argues that higher-order functions and lazy evaluation are the glue that makes programs modular.
@@ -371,6 +375,7 @@ The designers tell how a committee created Haskell, and how type classes and mon
 ## Theorems for free!
 - id: jii11 · type: read · creator: Philip Wadler · year: 1989 · length: about 2 hours
 - access: free | free online
+- link: https://homepages.inf.ed.ac.uk/wadler/papers/free/free.ps
 
 ### Introduction
 From the type of a polymorphic function alone, you can derive a theorem it must satisfy, an idea called parametricity.
@@ -471,6 +476,7 @@ Okasaki shows how to build fast queues, heaps and trees that are never changed i
 ## Monads for functional programming
 - id: jii14 · type: read · creator: Philip Wadler · year: 1995 · length: about 3 hours
 - access: free | free online
+- link: https://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf
 
 ### Introduction
 A tutorial that adds exceptions, state and output to a small evaluator, showing how monads structure each change.
@@ -527,6 +533,7 @@ The “red book” builds libraries for testing, parsing and parallelism from sc
 ## Category Theory for Programmers
 - id: jii16 · type: read · creator: Bartosz Milewski · year: 2019 · length: about 40 hours
 - access: free-and-paid | free online, also in print
+- link: https://github.com/hmemcpy/milewski-ctfp-pdf
 
 ### Introduction
 A free book that explains category theory through code, showing where functors, monads and composition come from.
@@ -571,6 +578,7 @@ This stage covers a free book on OCaml in industry, a paper on financial contrac
 ## Real World OCaml
 - id: jii17 · type: read · creator: Yaron Minsky, Anil Madhavapeddy and Jason Hickey · year: 2013 · length: about 40 hours
 - access: free-and-paid | free online, also in print
+- link: https://realworldocaml.org/
 
 ### Introduction
 A free book on using OCaml for real systems, from a team linked to the trading firm Jane Street.
@@ -655,6 +663,7 @@ A short, famously awkward Ericsson film that shows Erlang handling telephone cal
 ## An Introduction to Elm
 - id: jii20 · type: read · creator: Evan Czaplicki and the Elm community · length: about 8 hours
 - access: free | free online
+- link: https://guide.elm-lang.org/
 
 ### Introduction
 The official guide to Elm, a functional language for web apps built around the model–view–update pattern.
@@ -755,6 +764,7 @@ Thirty short chapters in which efficient programs are calculated step by step fr
 ## An Introduction to Algebraic Effects and Handlers
 - id: jii23 · type: read · creator: Matija Pretnar · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://www.eff-lang.org/handlers-tutorial.pdf
 
 ### Introduction
 A tutorial on effect handlers, a newer way to structure exceptions, state and more that now appears in OCaml 5.

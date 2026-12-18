@@ -730,6 +730,7 @@ A guide to copyright, publishing, recording and performance rights, and the roya
 ## Music and streaming market study
 - id: mp22 · type: read · creator: UK Competition and Markets Authority · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/media/6384f43ee90e077898ccb48e/Music_and_streaming_final_report.pdf
 
 ### Introduction
 An official study of how streaming money flows between platforms, labels, publishers and artists.

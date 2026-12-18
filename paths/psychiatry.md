@@ -372,6 +372,7 @@ Emil Kraepelin grouped illnesses by their course over time, a split that still s
 ## Research Domain Criteria (RDoC)
 - id: py11 · type: read · creator: US National Institute of Mental Health · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://www.nimh.nih.gov/research/research-funded-by-nimh/rdoc/about-rdoc
 
 ### Introduction
 A research framework that studies dimensions of brain and behaviour, such as threat or reward, instead of diagnostic labels.

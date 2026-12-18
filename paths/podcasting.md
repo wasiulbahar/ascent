@@ -708,6 +708,7 @@ The final stage reads the RSS specification that carries podcasts, explores an o
 ## RSS 2.0 Specification
 - id: lv21 · type: read · creator: Dave Winer (published by the Berkman Center, Harvard) · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://cyber.harvard.edu/rss/rss.html
 
 ### Introduction
 The short technical specification for RSS feeds; its enclosure element lets a feed carry an audio file, which is how podcasts reach apps.
@@ -764,6 +765,7 @@ An open, free index of podcasts and a project adding new features to RSS, such a
 ## Making Audio and Video Media Accessible
 - id: lv23 · type: read · creator: W3C Web Accessibility Initiative · length: about 2 hours
 - access: free | free online
+- link: https://www.w3.org/WAI/media/av/
 
 ### Introduction
 Free guidance on making audio accessible, especially by publishing transcripts so that deaf and hard-of-hearing people can follow podcasts.

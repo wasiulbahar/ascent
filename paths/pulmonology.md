@@ -92,6 +92,7 @@ A scientist tells the story of tuberculosis, from ancient bones to drug-resistan
 ## How the lungs work
 - id: kve2 · type: read · creator: US National Heart, Lung, and Blood Institute (NHLBI) · length: about 1 hour
 - access: free | free online
+- link: https://www.nhlbi.nih.gov/health/lungs/respiratory-system
 
 ### Introduction
 A plain guide to the airways, air sacs and muscles of breathing, and how oxygen reaches the blood.
@@ -373,6 +374,7 @@ A short, famous book explaining ventilation, blood flow and gas exchange in the 
 ## Standardization of spirometry 2019 update
 - id: kve11 · type: read · creator: Brian Graham and colleagues, American Thoracic Society and European Respiratory Society · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/
 
 ### Introduction
 The international technical standard for doing and judging spirometry, the basic test of lung function.
@@ -473,6 +475,7 @@ A historian traces how the cigarette spread, how science proved its harm and how
 ## Treatment of highly drug-resistant pulmonary tuberculosis (Nix-TB)
 - id: kve14 · type: read · creator: Francesca Conradie and colleagues, *New England Journal of Medicine* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6955640/
 
 ### Introduction
 A South African trial found that three drugs taken for six months cured most people with highly drug-resistant tuberculosis.
@@ -501,6 +504,7 @@ A South African trial found that three drugs taken for six months cured most peo
 ## Causes of severe pneumonia requiring hospital admission in children without HIV infection (PERCH)
 - id: kve15 · type: read · creator: PERCH Study Group, *The Lancet* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6727070/
 
 ### Introduction
 A study in seven countries in Africa and Asia found that viruses, especially RSV, caused much of severe child pneumonia.
@@ -701,6 +705,7 @@ The final stage covers a triple medicine for cystic fibrosis, a drug that slows 
 ## Elexacaftor–tezacaftor–ivacaftor for cystic fibrosis with a single Phe508del allele
 - id: kve21 · type: read · creator: Peter Middleton and colleagues, *New England Journal of Medicine* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/
 
 ### Introduction
 A trial of a triple medicine that fixes the faulty protein in most people with cystic fibrosis, greatly improving lung function.

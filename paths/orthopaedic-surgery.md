@@ -120,6 +120,7 @@ Patient guides on fractures, joint pain, sports injuries and operations, written
 ## Wheeless' Textbook of Orthopaedics
 - id: qma3 · type: read · creator: Clifford Wheeless and Duke University colleagues · length: about 20 hours
 - access: free | free online
+- link: https://www.wheelessonline.com/
 
 ### Introduction
 A free online orthopaedic textbook, organised by body region, fracture and operation.
@@ -148,6 +149,7 @@ A free online orthopaedic textbook, organised by body region, fracture and opera
 ## Orthobullets
 - id: qma4 · type: read · creator: Orthobullets · length: about 10 hours
 - access: free-and-paid | most topics are free online
+- link: https://www.orthobullets.com/
 
 ### Introduction
 A learning site with short topic pages, cases and practice questions used by orthopaedic trainees worldwide.
@@ -601,6 +603,7 @@ A Spanish-born surgeon in Iowa corrected clubfoot with gentle stretching, a seri
 ## Global, regional, and national burden of bone fractures, 1990–2019
 - id: qma18 · type: read · creator: GBD 2019 Fracture Collaborators, *The Lancet Healthy Longevity* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8547262
 
 ### Introduction
 A study estimating that new fractures number well over a hundred million a year and are rising as populations age.
@@ -629,6 +632,7 @@ A study estimating that new fractures number well over a hundred million a year 
 ## Guidelines for Essential Trauma Care
 - id: qma19 · type: read · creator: World Health Organization and International Society of Surgery · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://iris.who.int/server/api/core/bitstreams/bb6ec0b5-0990-4150-bada-ce187d17a8ad/content
 
 ### Introduction
 Guidance on the basic trauma services, skills and equipment every country should provide, whatever its resources.

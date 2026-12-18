@@ -215,6 +215,7 @@ Skinner argued that classrooms give too little immediate feedback and proposed m
 ## The uses of computers in education
 - id: it6 · type: read · creator: Patrick Suppes · year: 1966 · length: about 1 hour
 - access: free-and-paid | copies are often free online
+- link: https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/the_uses_of_computers_in_education_67.pdf
 
 ### Introduction
 A Stanford pioneer of computer tutoring predicted that machines would give millions of children a personal tutor as responsive as Aristotle.
@@ -315,6 +316,7 @@ This stage covers a free open textbook on teaching in a digital age, a meta-anal
 ## Teaching in a Digital Age
 - id: it9 · type: read · creator: A. W. (Tony) Bates · year: 2015 · length: about 25 hours
 - access: free | free online (open textbook)
+- link: https://opentextbc.ca/teachinginadigitalage/
 
 ### Introduction
 A free open textbook on choosing media, designing online and blended courses and keeping quality high in a digital world.
@@ -472,6 +474,7 @@ A short declaration calling on teachers, learners and governments to create, sha
 ## Recommendation on Open Educational Resources
 - id: it14 · type: read · creator: UNESCO · year: 2019 · length: about 1 hour
 - access: free | free online in many languages
+- link: https://en.unesco.org/themes/building-knowledge-societies/oer/recommendation
 
 ### Introduction
 The first international standard on open educational resources, asking governments to support openly licensed materials for all learners.
@@ -500,6 +503,7 @@ The first international standard on open educational resources, asking governmen
 ## The MOOC pivot
 - id: it15 · type: read · creator: Justin Reich and José A. Ruipérez-Valiente · year: 2019 · length: about 1 hour
 - access: free-and-paid | copies are often free online
+- link: https://hdl.handle.net/1721.1/136215
 
 ### Introduction
 Data from six years of MOOCs show low completion and learners mostly from rich countries, as providers pivoted to paid professional courses.

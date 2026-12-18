@@ -215,6 +215,7 @@ A young man was paralysed after spinal surgery he was not warned about, and the 
 ## *Chester v Afshar*
 - id: wt6 · type: read · creator: UK House of Lords, with free case summaries · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/2004/41.html
 
 ### Introduction
 A surgeon failed to warn of a small risk of nerve damage, and the patient won although she might have had the surgery later anyway.
@@ -343,6 +344,7 @@ A patient was injured during electroconvulsive therapy without relaxant drugs, a
 ## *Bolitho v City and Hackney Health Authority*
 - id: wt10 · type: read · creator: UK House of Lords, with free case summaries · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1997/46.html
 
 ### Introduction
 A child died after a doctor failed to attend, and the court said expert medical opinion must also stand up to logical analysis.
@@ -443,6 +445,7 @@ This stage covers ending treatment in England and the United States, Canada's as
 ## *Airedale NHS Trust v Bland*
 - id: wt13 · type: read · creator: UK House of Lords, with free case summaries · year: 1993 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1993/17.html
 
 ### Introduction
 A young man left in a permanent vegetative state after a stadium disaster could lawfully have tube feeding withdrawn.

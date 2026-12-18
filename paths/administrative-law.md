@@ -120,6 +120,7 @@ A study of teachers, police officers and welfare workers, showing that front-lin
 ## The Judge Over Your Shoulder
 - id: ab3 · type: read · creator: UK Government Legal Department · length: about 5 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/the-judge-over-your-shoulder
 
 ### Introduction
 A free guide written for civil servants on how to make lawful, fair and reasonable decisions that will survive judicial review.
@@ -148,6 +149,7 @@ A free guide written for civil servants on how to make lawful, fair and reasonab
 ## *Associated Provincial Picture Houses v Wednesbury Corporation*
 - id: ab4 · type: read · creator: English Court of Appeal, with free case summaries · year: 1947 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/ew/cases/EWCA/1947/1.html
 
 ### Introduction
 A council let a cinema open on Sundays if no children under 15 attended; the court upheld it, holding decisions unlawful only if no reasonable authority could make them.
@@ -186,6 +188,7 @@ This stage covers a chief constable sacked without a hearing, a clause that trie
 ## *Ridge v Baldwin*
 - id: ab5 · type: read · creator: UK House of Lords, with free case summaries · year: 1963 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1963/2.html
 
 ### Introduction
 Brighton's chief constable was dismissed without being heard, and the Lords held the dismissal void for breach of natural justice.
@@ -214,6 +217,7 @@ Brighton's chief constable was dismissed without being heard, and the Lords held
 ## *Anisminic v Foreign Compensation Commission*
 - id: ab6 · type: read · creator: UK House of Lords, with free case summaries · year: 1968 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1968/6.html
 
 ### Introduction
 A clause saying the commission's decisions 'shall not be called in question' did not stop the courts reviewing a decision based on an error of law.
@@ -242,6 +246,7 @@ A clause saying the commission's decisions 'shall not be called in question' did
 ## *Council of Civil Service Unions v Minister for the Civil Service* (GCHQ)
 - id: ab7 · type: read · creator: UK House of Lords, with free case summaries · year: 1984 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1984/9.html
 
 ### Introduction
 A ban on trade unions at the GCHQ intelligence agency was upheld for national security, but Lord Diplock set out three grounds of review.
@@ -270,6 +275,7 @@ A ban on trade unions at the GCHQ intelligence agency was upheld for national se
 ## *R (Daly) v Secretary of State for the Home Department*
 - id: ab8 · type: read · creator: UK House of Lords, with free case summaries · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/2001/26.html
 
 ### Introduction
 A policy of searching prisoners' legal letters in their absence was unlawful, and the Lords explained proportionality as a more intense test than *Wednesbury*.
@@ -443,6 +449,7 @@ This stage covers the US law that governs agencies, a car safety rule withdrawn 
 ## The US Administrative Procedure Act
 - id: ab13 · type: read · creator: US Congress, with free guides · year: 1946 · length: about 3 hours
 - access: free | free online
+- link: https://www.govinfo.gov/link/statute/60/237
 
 ### Introduction
 The law setting out how federal agencies make rules, usually with notice and public comment, and when courts can set agency action aside.
@@ -471,6 +478,7 @@ The law setting out how federal agencies make rules, usually with notice and pub
 ## *Motor Vehicle Manufacturers Association v State Farm*
 - id: ab14 · type: read · creator: US Supreme Court, with free case summaries · year: 1983 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/463/29
 
 ### Introduction
 An agency's withdrawal of a rule requiring airbags or automatic seatbelts was arbitrary because it did not consider obvious alternatives.
@@ -499,6 +507,7 @@ An agency's withdrawal of a rule requiring airbags or automatic seatbelts was ar
 ## *Chevron USA v Natural Resources Defense Council*
 - id: ab15 · type: read · creator: US Supreme Court, with free case summaries · year: 1984 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/USREPORTS-467/USREPORTS-467-837
 
 ### Introduction
 Courts were told to defer to an agency's reasonable reading of an unclear statute it administers, a rule that shaped US law for forty years.
@@ -527,6 +536,7 @@ Courts were told to defer to an agency's reasonable reading of an unclear statut
 ## *Loper Bright Enterprises v Raimondo*
 - id: ab16 · type: read · creator: US Supreme Court, with free case summaries · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf
 
 ### Introduction
 Fishing companies challenged a rule making them pay for government observers; the court overruled *Chevron* and said judges must decide the best reading of the law.
@@ -571,6 +581,7 @@ This stage covers South Africa's principle of legality, the first ombudsman, Ind
 ## *Pharmaceutical Manufacturers Association of SA: In re Ex parte President of the RSA*
 - id: ab17 · type: read · creator: Constitutional Court of South Africa, with free case summaries · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://collections.concourt.org.za/handle/20.500.12144/2087
 
 ### Introduction
 The President brought a medicines law into force before its rules were ready, and the court held this irrational under the constitutional principle of legality.
@@ -628,6 +639,7 @@ Sweden's ombudsmen investigate complaints that officials acted unlawfully or unf
 ## India's Right to Information Act
 - id: ab19 · type: read · creator: Parliament of India, with free government guides · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://dopt.gov.in/rtigov/webactrti.htm
 
 ### Introduction
 Citizens can request information from public bodies, which must usually reply within 30 days, making officials more open to scrutiny.
@@ -656,6 +668,7 @@ Citizens can request information from public bodies, which must usually reply wi
 ## The Emergence of Global Administrative Law
 - id: ab20 · type: read · creator: Benedict Kingsbury, Nico Krisch and Richard Stewart, *Law and Contemporary Problems* · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://scholarship.law.duke.edu/lcp/vol68/iss3/2/
 
 ### Introduction
 Global bodies from the World Bank to standard-setting networks make administrative decisions, and the authors ask how they can be made accountable.

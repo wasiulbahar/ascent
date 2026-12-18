@@ -217,6 +217,7 @@ Gage's doctor describes how a railway worker survived an iron rod through his fr
 ## Loss of recent memory after bilateral hippocampal lesions
 - id: nd6 · type: read · creator: William Beecher Scoville and Brenda Milner, *Journal of Neurology, Neurosurgery and Psychiatry* · year: 1957 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC497229
 
 ### Introduction
 The first report on patient H.M., who lost the ability to form new memories after surgery for epilepsy removed parts of both temporal lobes.
@@ -473,6 +474,7 @@ Gazzaniga's memoir of fifty years of split-brain research, from the first patien
 ## Some effects of disconnecting the cerebral hemispheres
 - id: nd14 · type: read · creator: Roger W. Sperry, Nobel lecture · year: 1981 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1981/sperry/25059-roger-w-sperry-nobel-lecture-1981/
 
 ### Introduction
 Sperry's Nobel lecture explains what cutting the corpus callosum revealed about the different abilities of each half of the brain.
@@ -630,6 +632,7 @@ A psychiatrist's stories of neuroplasticity, from stroke patients relearning mov
 ## Traumatic brain injury: progress and challenges in prevention, clinical care, and research
 - id: nd19 · type: read · creator: Andrew I. R. Maas and colleagues, *The Lancet Neurology* · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10427240
 
 ### Introduction
 A commission report on brain injury worldwide, from road crashes and falls to long-term effects and gaps in care in poorer countries.
@@ -658,6 +661,7 @@ A commission report on brain injury worldwide, from road crashes and falls to lo
 ## Risk reduction of cognitive decline and dementia: WHO guidelines
 - id: nd20 · type: read · creator: World Health Organization · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK542796/
 
 ### Introduction
 Guidelines that weigh the evidence for physical activity, quitting tobacco, diet, managing blood pressure and other steps against dementia.
@@ -758,6 +762,7 @@ Caramazza argues that only single-patient studies, not group averages, can safel
 ## Network localization of neurological symptoms from focal brain lesions
 - id: nd23 · type: read · creator: Aaron D. Boes and colleagues, *Brain* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4671478
 
 ### Introduction
 Boes and colleagues show that lesions in different places can cause the same symptom when they hit the same brain network.

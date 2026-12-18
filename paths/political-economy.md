@@ -660,6 +660,7 @@ A classic textbook comparing liberal, nationalist and Marxist views of the world
 ## Declaration on the Establishment of a New International Economic Order
 - id: bp20 · type: read · creator: United Nations General Assembly · year: 1974 · length: about 1 hour
 - access: free | free online
+- link: https://documents.un.org/doc/undoc/gen/nl7/407/65/pdf/nl740765.pdf
 
 ### Introduction
 Newly independent countries called for fairer commodity prices, control over their natural resources and a bigger voice in world economic institutions.
@@ -760,6 +761,7 @@ Argues that capitalism now has no rival system, but comes in two forms: liberal 
 ## World Inequality Report 2022
 - id: bp23 · type: read · creator: World Inequality Lab · year: 2021 · length: about 6 hours
 - access: free | free online
+- link: https://wir2022.wid.world/www-site/uploads/2021/12/wir2022-full-report-english.pdf
 
 ### Introduction
 Finds that the richest 10% of the world take about half of all income, while the poorest half receive under a tenth.

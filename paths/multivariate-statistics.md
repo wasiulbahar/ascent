@@ -92,6 +92,7 @@ A widely used applied textbook covering the multivariate normal, principal compo
 ## Principal Component Analysis explained visually
 - id: kma2 · type: read · creator: Victor Powell and Lewis Lehe, Setosa · length: about 1 hour
 - access: free | free online
+- link: https://setosa.io/ev/principal-component-analysis/
 
 ### Introduction
 An interactive web explainer where you rotate clouds of points and watch principal components find the directions of greatest spread.
@@ -244,6 +245,7 @@ Hotelling named principal components and developed them as a way to summarise ma
 ## On the generalised distance in statistics
 - id: kma7 · type: read · creator: Prasanta Chandra Mahalanobis · year: 1936 · length: about 2 hours
 - access: free | free online
+- link: https://dspace.isical.ac.in/items/dabb573e-3ce2-4bef-add0-04efa29d0317/full
 
 ### Introduction
 Mahalanobis defined a distance between groups that accounts for correlated measurements, first used to compare populations in India.
@@ -272,6 +274,7 @@ Mahalanobis defined a distance between groups that accounts for correlated measu
 ## The use of multiple measurements in taxonomic problems
 - id: kma8 · type: read · creator: Ronald Fisher, *Annals of Eugenics* · year: 1936 · length: about 2 hours
 - access: free | free online
+- link: https://repository.rothamsted.ac.uk/id/eprint/33079/
 
 ### Introduction
 Fisher introduced linear discriminant analysis using measurements of 150 iris flowers from three species.
@@ -345,6 +348,7 @@ Wishart found the distribution of the sample covariance matrix, the multivariate
 ## The generalization of Student's ratio
 - id: kma10 · type: read · creator: Harold Hotelling, *Annals of Mathematical Statistics* · year: 1931 · length: about 2 hours
 - access: free | free online
+- link: https://projecteuclid.org/euclid.aoms/1177732979
 
 ### Introduction
 Hotelling extended Student's t-test to compare means of several variables at once, now called Hotelling's T².
@@ -573,6 +577,7 @@ This stage covers k-means, hierarchical clustering, multidimensional scaling and
 ## Some methods for classification and analysis of multivariate observations
 - id: kma17 · type: read · creator: James MacQueen · year: 1967 · length: about 2 hours
 - access: free | free online
+- link: https://projecteuclid.org/euclid.bsmsp/1200512992
 
 ### Introduction
 MacQueen named and analysed k-means, which splits cases into k groups around moving centres.
@@ -701,6 +706,7 @@ The final stage covers t-SNE, shrinkage of covariance matrices, random matrix th
 ## Visualizing data using t-SNE
 - id: kma21 · type: read · creator: Laurens van der Maaten and Geoffrey Hinton, *Journal of Machine Learning Research* · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://jmlr.org/papers/v9/vandermaaten08a.html
 
 ### Introduction
 t-SNE draws high-dimensional data in two dimensions by keeping close neighbours close, widely used for genes and images.
@@ -729,6 +735,7 @@ t-SNE draws high-dimensional data in two dimensions by keeping close neighbours 
 ## A well-conditioned estimator for large-dimensional covariance matrices
 - id: kma22 · type: read · creator: Olivier Ledoit and Michael Wolf, *Journal of Multivariate Analysis* · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://www.econ.uzh.ch/dam/jcr:ffffffff-961c-1dd9-ffff-ffffceb83f14/wellCond.pdf
 
 ### Introduction
 Ledoit and Wolf shrink the sample covariance matrix towards a simple target, giving stable estimates when variables outnumber cases.
@@ -757,6 +764,7 @@ Ledoit and Wolf shrink the sample covariance matrix towards a simple target, giv
 ## On the distribution of the largest eigenvalue in principal components analysis
 - id: kma23 · type: read · creator: Iain Johnstone, *Annals of Statistics* · year: 2001 · length: about 4 hours
 - access: free | free online
+- link: https://projecteuclid.org/euclid.aos/1009210544
 
 ### Introduction
 Johnstone showed that the largest eigenvalue in high-dimensional data follows the Tracy–Widom law from random matrix theory.

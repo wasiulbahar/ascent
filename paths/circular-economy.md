@@ -187,6 +187,7 @@ This stage covers a count of over a hundred definitions, circularity as a sustai
 ## Conceptualizing the circular economy: an analysis of 114 definitions
 - id: bm5 · type: read · creator: Julian Kirchherr, Denise Reike and Marko Hekkert, *Resources, Conservation and Recycling* · year: 2017 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1016/j.resconrec.2017.09.005
 
 ### Introduction
 The authors find that most definitions focus on recycling and rarely mention social equity or future generations.
@@ -215,6 +216,7 @@ The authors find that most definitions focus on recycling and rarely mention soc
 ## The Circular Economy – A new sustainability paradigm?
 - id: bm6 · type: read · creator: Martin Geissdoerfer, Paulo Savaget, Nancy Bocken and Erik Jan Hultink, *Journal of Cleaner Production* · year: 2017 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1016/j.jclepro.2016.12.048
 
 ### Introduction
 A review of how the circular economy relates to the wider idea of sustainability, and where the two differ.
@@ -271,6 +273,7 @@ Two General Motors researchers proposed that factories should work like ecosyste
 ## Kalundborg Symbiosis
 - id: bm8 · type: read · creator: Kalundborg Symbiosis partnership · year: 1972 · length: about 1 hour
 - access: free | free online
+- link: https://www.symbiosis.dk/en/
 
 ### Introduction
 The partnership's site explains how a power station, a refinery, a drug maker and others in a Danish town share steam, water and by-products.
@@ -343,6 +346,7 @@ A first global estimate finding that only about 6 percent of materials processed
 ## The Circularity Gap Report 2024
 - id: bm10 · type: read · creator: Circle Economy · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://circularity-gap.world/2024
 
 ### Introduction
 The annual report finds the world economy only about 7.2 percent circular, down from 9.1 percent in 2018, as material use keeps rising.
@@ -371,6 +375,7 @@ The annual report finds the world economy only about 7.2 percent circular, down 
 ## Global Resources Outlook 2019
 - id: bm11 · type: read · creator: UN Environment Programme International Resource Panel · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://resourcepanel.org/reports/global-resources-outlook-2019
 
 ### Introduction
 The panel finds that material extraction more than tripled since 1970 and drives most biodiversity loss and water stress.
@@ -399,6 +404,7 @@ The panel finds that material extraction more than tripled since 1970 and drives
 ## Recycling Rates of Metals: A Status Report
 - id: bm12 · type: read · creator: Thomas Graedel and colleagues, UN Environment Programme International Resource Panel · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://resourcepanel.org/reports/recycling-rates-metals
 
 ### Introduction
 A study of 60 metals finding that fewer than a third are well recycled and 34 are recycled at under 1 percent.
@@ -499,6 +505,7 @@ Essays on why products wear out early and how design, business and policy could 
 ## Directive on common rules promoting the repair of goods (Right to Repair Directive)
 - id: bm15 · type: read · creator: European Parliament and Council of the European Union · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/eli/dir/2024/1799/oj
 
 ### Introduction
 The EU law requires makers of some goods, such as washing machines and phones, to offer repair after the warranty at a reasonable price.
@@ -527,6 +534,7 @@ The EU law requires makers of some goods, such as washing machines and phones, t
 ## Re-defining Value – The Manufacturing Revolution
 - id: bm16 · type: read · creator: Nabil Nasr and colleagues, UN Environment Programme International Resource Panel · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://resourcepanel.org/reports/re-defining-value-manufacturing-revolution
 
 ### Introduction
 A report showing that remanufacturing, refurbishment and repair can cut new materials and emissions sharply while creating jobs.
@@ -599,6 +607,7 @@ Medina studies waste pickers in Asia, Africa and Latin America and argues they s
 ## Basel Convention plastic waste amendments
 - id: bm18 · type: read · creator: Secretariat of the Basel Convention · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.basel.int/Implementation/Plasticwaste/Amendments/Overview/tabid/8426/Defaultaspx
 
 ### Introduction
 Amendments requiring prior consent before most mixed or contaminated plastic waste can be shipped between countries.
@@ -699,6 +708,7 @@ The final stage covers China's circular economy law, the risk of rebound effects
 ## Circular Economy Promotion Law of the People's Republic of China
 - id: bm21 · type: read · creator: National People's Congress of China, with free translations · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://lpr.adb.org/document/circular-economy-promotion-law-peoples-republic-china
 
 ### Introduction
 One of the first national circular economy laws, setting targets and planning for reducing, reusing and recycling across industry and cities.

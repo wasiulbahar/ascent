@@ -499,6 +499,7 @@ A standard text showing how energy and entropy decide which oxides a metal can b
 ## Production of Aluminum: The Hall–Héroult Process
 - id: mv15 · type: read · creator: American Chemical Society (National Historic Chemical Landmark) · year: 1997 · length: about 1 hour
 - access: free | free online
+- link: https://www.acs.org/education/whatischemistry/landmarks/aluminumprocess.html
 
 ### Introduction
 How two young inventors, in the USA and France, found in the same year that dissolving alumina in molten cryolite made aluminium cheap.
@@ -700,6 +701,7 @@ The final stage covers high-entropy alloys, metal 3D printing, routes to low-car
 ## A critical review of high entropy alloys and related concepts
 - id: mv21 · type: read · creator: Daniel Miracle and Oleg Senkov, *Acta Materialia* · year: 2017 · length: about 6 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1016/j.actamat.2016.08.081
 
 ### Introduction
 A wide review of alloys made from several main elements in near-equal amounts, asking which claims about them hold up.
@@ -728,6 +730,7 @@ A wide review of alloys made from several main elements in near-equal amounts, a
 ## Additive manufacturing of metallic components – Process, structure and properties
 - id: mv22 · type: read · creator: Tarasankar DebRoy and colleagues, *Progress in Materials Science* · year: 2018 · length: about 8 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1016/j.pmatsci.2017.10.001
 
 ### Introduction
 A large review of metal 3D printing, explaining how melting powder layer by layer creates unusual microstructures and defects.
@@ -756,6 +759,7 @@ A large review of metal 3D printing, explaining how melting powder layer by laye
 ## Iron and Steel Technology Roadmap
 - id: mv23 · type: read · creator: International Energy Agency · year: 2020 · length: about 5 hours
 - access: free | free online
+- link: https://www.iea.org/reports/iron-and-steel-technology-roadmap
 
 ### Introduction
 The IEA sets out how steelmaking could cut emissions through recycling scrap, hydrogen-based iron making and carbon capture.

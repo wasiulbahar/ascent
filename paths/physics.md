@@ -232,6 +232,7 @@ Short videos and practice exercises for the maths and physics in this stage. Do 
 ## University Physics, Volume 1
 - id: ph6 · type: read · creator: OpenStax (Rice University) · year: 2016 · length: about 40 hours for chapters 1 to 8
 - access: free | free online and as a PDF from OpenStax
+- link: https://openstax.org/books/university-physics-volume-1/pages/preface
 
 ### Introduction
 A complete university textbook, free and openly licensed. Work through chapters 1 to 8: units, vectors, motion in one and two dimensions, Newton's laws, friction, work and energy. Read each section, then do at least five end-of-chapter problems. This is where physics stops being a story and becomes a skill.
@@ -348,6 +349,7 @@ The classic first-year textbook, used in universities around the world for more 
 ## University Physics, Volume 2
 - id: ph10 · type: read · creator: OpenStax (Rice University) · year: 2016 · length: about 40 hours
 - access: free | free online and as a PDF from OpenStax
+- link: https://openstax.org/books/university-physics-volume-2/pages/preface
 
 ### Introduction
 Heat, temperature and the laws of thermodynamics, then electricity and magnetism: charges, fields, circuits, magnetism and induction, ending with Maxwell's equations. Do the end-of-chapter problems; electricity becomes clear only by working with it.
@@ -372,6 +374,7 @@ Heat, temperature and the laws of thermodynamics, then electricity and magnetism
 ## University Physics, Volume 3
 - id: ph11 · type: read · creator: OpenStax (Rice University) · year: 2016 · length: about 25 hours for the optics chapters
 - access: free | free online and as a PDF from OpenStax
+- link: https://openstax.org/books/university-physics-volume-3/pages/preface
 
 ### Introduction
 Waves and light: reflection, refraction, lenses, interference and diffraction. The same volume continues into relativity and quantum physics, which you will meet in Stage 4. Pay special attention to the double-slit experiment: it shows that light is a wave, and in Stage 4 it will show something stranger.
@@ -470,6 +473,7 @@ Einstein's own explanation of relativity for readers with school mathematics. Tr
 - id: ph14 · type: read · creator: Leonard Susskind and George Hrabovsky · year: 2013 · length: about 15 hours, with the lectures
 - edition: Stanford's free recorded lectures by Susskind go with the book.
 - access: free-and-paid | the lectures are free online; the book is paid
+- link: https://theoreticalminimum.com/
 
 ### Introduction
 A Stanford physicist teaches classical mechanics the way professionals use it: states, laws, energy, and the Lagrangian and Hamiltonian ways of writing physics. It is the bridge from school physics to the language of quantum mechanics. Do the exercises; they are short.

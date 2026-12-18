@@ -92,6 +92,7 @@ A biography of Nicolas Steno, who studied sharks' teeth and rock layers in Italy
 ## Geologic Time: Online Edition
 - id: qzu2 · type: read · creator: William Newman, US Geological Survey · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/gip/geotime/
 
 ### Introduction
 A short free USGS guide to relative and radiometric time, the geologic time scale and the age of the Earth.
@@ -148,6 +149,7 @@ A writer asks what traces of today's cities, plastics and climate will be left i
 ## TimeScale Creator
 - id: qzu4 · type: read · creator: Geologic TimeScale Foundation · length: about 5 hours
 - access: free | free online (software)
+- link: https://engineering.purdue.edu/Stratigraphy/tscreator/index/index.php
 
 ### Introduction
 Free software for drawing time-scale charts that line up rock units, fossil zones, magnetic reversals and events from around the world.
@@ -658,6 +660,7 @@ Shaw introduced graphic correlation, plotting the first and last appearances of 
 ## International Stratigraphic Guide: An Abridged Version
 - id: qzu20 · type: read · creator: Michael Murphy and Amos Salvador, *Episodes* · year: 1999 · length: about 3 hours
 - access: free | free online
+- link: https://www.timescalefoundation.org/strat_guide/abguid.html
 
 ### Introduction
 A free summary of the international rules for naming and defining rock units, fossil zones and time units.

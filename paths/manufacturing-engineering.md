@@ -345,6 +345,7 @@ Deming's argument that quality comes from improving systems, not blaming workers
 ## NIST/SEMATECH e-Handbook of Statistical Methods
 - id: mq10 · type: read · creator: US National Institute of Standards and Technology · length: about 15 hours for selected chapters
 - access: free | free online
+- link: https://itl.nist.gov/div898/handbook/
 
 ### Introduction
 A free handbook of statistics for engineers, covering measurement systems, control charts, process capability and designed experiments.
@@ -529,6 +530,7 @@ John Parsons's idea and MIT's Servomechanisms Laboratory produced the first nume
 ## Recommendations for implementing the strategic initiative INDUSTRIE 4.0
 - id: mq16 · type: read · creator: acatech (German National Academy of Science and Engineering) · year: 2013 · length: about 4 hours
 - access: free | free online
+- link: https://en.acatech.de/publication/recommendations-for-implementing-the-strategic-initiative-industrie-4-0-final-report-of-the-industrie-4-0-working-group/
 
 ### Introduction
 The German report that named the fourth industrial revolution: factories where machines, products and people share data as cyber-physical systems.
@@ -730,6 +732,7 @@ A history of giant factories from English cotton mills to Soviet steel works and
 ## Re-defining Value: The Manufacturing Revolution
 - id: mq22 · type: read · creator: International Resource Panel (UN Environment Programme) · year: 2018 · length: about 6 hours
 - access: free | free online
+- link: https://www.resourcepanel.org/reports/re-defining-value-manufacturing-revolution
 
 ### Introduction
 A report on remanufacturing, refurbishment, repair and direct reuse, showing how they can cut material use and emissions while creating jobs.

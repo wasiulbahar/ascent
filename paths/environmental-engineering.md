@@ -91,6 +91,7 @@ A journalist travels the world's sewers and toilets, showing why sanitation save
 ## WHO/UNICEF Joint Monitoring Programme
 - id: en2 · type: read · creator: World Health Organization and UNICEF · length: about 2 hours
 - access: free | free online
+- link: https://washdata.org/
 
 ### Introduction
 Global data on access to drinking water, sanitation and hygiene, showing who still lacks safe services.
@@ -186,6 +187,7 @@ This stage teaches how drinking water is made safe, how sewage is treated, the s
 ## Guidelines for Drinking-water Quality
 - id: en5 · type: read · creator: World Health Organization · year: 2022 · length: about 8 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240045064
 
 ### Introduction
 The international reference on safe water: microbial and chemical hazards, treatment barriers and water safety plans.
@@ -315,6 +317,7 @@ This stage covers air pollution: health-based guidelines, a deadly smog, control
 ## WHO global air quality guidelines
 - id: en9 · type: read · creator: World Health Organization · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://iris.who.int/handle/10665/345329
 
 ### Introduction
 Health-based limits for fine particles, ozone, nitrogen dioxide and other pollutants, tightened in 2021 as evidence of harm grew.
@@ -343,6 +346,7 @@ Health-based limits for fine particles, ozone, nitrogen dioxide and other pollut
 ## The Great Smog of London
 - id: en10 · type: read · creator: UK Met Office and historical accounts · year: 1952 · length: about 2 hours
 - access: free | free online
+- link: https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog
 
 ### Introduction
 Cold, still weather trapped coal smoke over London for five days, killing thousands and leading to clean air laws.
@@ -399,6 +403,7 @@ Catalytic converters, particle filters and cleaner fuels cut tailpipe pollution,
 ## OpenAQ
 - id: en12 · type: read · creator: OpenAQ · length: about 2 hours
 - access: free | free online
+- link: https://openaq.org/
 
 ### Introduction
 An open platform sharing air quality measurements from thousands of monitors worldwide, used by researchers and communities.
@@ -443,6 +448,7 @@ This stage covers global waste, a buried toxic legacy, the plastics problem, and
 ## What a Waste 2.0
 - id: en13 · type: read · creator: World Bank · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/30317
 
 ### Introduction
 A global snapshot of solid waste: how much is generated, how it is collected and disposed of, and where it is growing fastest.
@@ -755,6 +761,7 @@ Minimum humanitarian standards for water supply, sanitation and hygiene in emerg
 ## Nature-based solutions
 - id: en23 · type: read · creator: IUCN Global Standard and case studies · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://portals.iucn.org/library/sites/library/files/documents/2020-020-En.pdf
 
 ### Introduction
 Constructed wetlands, mangroves and green roofs can treat water, reduce floods and support biodiversity alongside engineered systems.

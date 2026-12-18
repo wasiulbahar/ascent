@@ -142,6 +142,7 @@ Free expert entries. Start with “Scientific Method”, “The Problem of Induc
 ## Cargo Cult Science
 - id: ps4 · type: read · creator: Richard P. Feynman · year: 1974 · length: about 1 hour
 - access: free | free online
+- link: https://calteches.library.caltech.edu/51/2/CargoCult.htm
 
 ### Introduction
 A physicist's graduation speech warning against research that looks scientific but lacks rigorous honesty, especially about fooling oneself.
@@ -228,6 +229,7 @@ Popper argues a theory is scientific only if it is falsifiable, and contrasts Ei
 ## Hempel's raven paradox
 - id: ps7 · type: read · creator: Stanford Encyclopedia entry on confirmation; Carl Hempel · year: 1945 · length: about 2 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/confirmation/
 
 ### Introduction
 If “all ravens are black” is confirmed by black ravens, it seems also confirmed by a white shoe, since that fits “all non-black things are non-ravens”. What counts as evidence?
@@ -413,6 +415,7 @@ This stage asks what science achieves: explanation, Bayesian reasoning about evi
 ## Scientific explanation
 - id: ps13 · type: read · creator: Stanford Encyclopedia entry; Wesley Salmon · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/scientific-explanation/
 
 ### Introduction
 What is it to explain something? The covering-law model (deriving it from laws), causal accounts, and unification. Why a flagpole's height explains its shadow, but not the reverse.
@@ -658,6 +661,7 @@ The final stage looks at science today: the replication crisis, manufactured dou
 ## Why Most Published Research Findings Are False
 - id: ps21 · type: read · creator: John P. A. Ioannidis · year: 2005 · length: about 2 hours
 - access: free | free online (PLOS Medicine)
+- link: https://doi.org/10.1371/journal.pmed.0020124
 
 ### Introduction
 A famous paper arguing that small studies, flexible analyses and bias mean many published findings are false, followed by replication projects that confirmed serious problems in several fields.

@@ -244,6 +244,7 @@ The paper that named a new way to solve hard problems by running many random tri
 ## Numerical integration of the barotropic vorticity equation
 - id: hw7 · type: read · creator: Jule Charney, Ragnar Fjørtoft and John von Neumann · year: 1950 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://tellusjournal.org/articles/10.3402/tellusa.v2i4.8607
 
 ### Introduction
 Reports the first weather forecasts made by computer, run on ENIAC with a simplified model of the atmosphere.
@@ -272,6 +273,7 @@ Reports the first weather forecasts made by computer, run on ENIAC with a simpli
 ## Studies of nonlinear problems
 - id: hw8 · type: read · creator: Enrico Fermi, John Pasta, Stanislaw Ulam and Mary Tsingou · year: 1955 · length: about 2 hours
 - access: free | free online (Los Alamos report)
+- link: https://doi.org/10.2172/4376203
 
 ### Introduction
 A computer experiment on vibrating chains that did not share energy as expected, an early sign of how simulation can surprise theory.
@@ -316,6 +318,7 @@ This stage covers iterative solvers, floating-point arithmetic, multigrid and th
 ## Templates for the Solution of Linear Systems: Building Blocks for Iterative Methods
 - id: hw9 · type: read · creator: Richard Barrett and colleagues · year: 1994 · length: about 15 hours
 - access: free | free online (Netlib)
+- link: https://netlib.org/templates/templates.pdf
 
 ### Introduction
 A free guide to iterative solvers such as conjugate gradients and GMRES, with advice on preconditioning and when each method works.
@@ -500,6 +503,7 @@ Argues that people use more processors to solve bigger problems, so parallel spe
 ## MPI: A Message-Passing Interface Standard
 - id: hw15 · type: read · creator: Message Passing Interface Forum · year: 1994 · length: about 10 hours
 - access: free | free online
+- link: https://library.eecs.utk.edu/files/ut-cs-94-230.pdf
 
 ### Introduction
 The standard library interface that lets programs on many processors exchange messages, used by almost every large simulation.
@@ -572,6 +576,7 @@ This stage covers best practices for scientific programming, NumPy, the Julia la
 ## Best practices for scientific computing
 - id: hw17 · type: read · creator: Greg Wilson and colleagues · year: 2014 · length: about 1 hour
 - access: free | free online (open access)
+- link: https://doi.org/10.1371/journal.pbio.1001745
 
 ### Introduction
 Practical advice for researchers who write code: write for people, automate, use version control, test and collaborate.
@@ -600,6 +605,7 @@ Practical advice for researchers who write code: write for people, automate, use
 ## Array programming with NumPy
 - id: hw18 · type: read · creator: Charles Harris and colleagues · year: 2020 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1038/s41586-020-2649-2
 
 ### Introduction
 Explains the array model behind NumPy, the library at the base of scientific Python, used from black hole imaging to gravitational waves.
@@ -628,6 +634,7 @@ Explains the array model behind NumPy, the library at the base of scientific Pyt
 ## Julia: a fresh approach to numerical computing
 - id: hw19 · type: read · creator: Jeff Bezanson, Alan Edelman, Stefan Karpinski and Viral Shah · year: 2017 · length: about 3 hours
 - access: free | free online (arXiv)
+- link: https://arxiv.org/abs/1411.1607
 
 ### Introduction
 Describes a language designed to be as easy as Python and as fast as C, solving the “two-language problem” in scientific code.
@@ -656,6 +663,7 @@ Describes a language designed to be as easy as Python and as fast as C, solving 
 ## WaveLab and reproducible research
 - id: hw20 · type: read · creator: Jonathan Buckheit and David Donoho · year: 1995 · length: about 2 hours
 - access: free | free online
+- link: https://web.stanford.edu/dept/statistics/cgi-bin/donoho/wp-content/uploads/2018/08/wavelab.pdf
 
 ### Introduction
 Argues, after Jon Claerbout, that computational results should come with the code and data needed to reproduce every figure.
@@ -728,6 +736,7 @@ Trains neural networks to fit data while obeying the differential equations of p
 ## Machine learning–accelerated computational fluid dynamics
 - id: hw22 · type: read · creator: Dmitrii Kochkov and colleagues · year: 2021 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8166023/
 
 ### Introduction
 Shows that learned corrections inside a coarse fluid simulation can match a much finer one at a fraction of the cost.

@@ -150,6 +150,7 @@ Halley built a life table from records of the city of Breslau and used it to pri
 ## Loss Data Analytics
 - id: hz4 · type: read · creator: Edward W. Frees and an international team of actuaries · length: about 40 hours
 - access: free | free online (open textbook)
+- link: https://openacttexts.github.io/Loss-Data-Analytics/
 
 ### Introduction
 A free open textbook on insurance data: frequency and severity models, aggregate losses, simulation, premiums and credibility, with R code.
@@ -273,6 +274,7 @@ Price, a minister and mathematician, warned that many friendly societies would f
 ## Fibonacci and the Financial Revolution
 - id: hz8 · type: read · creator: William N. Goetzmann · year: 2004 · length: about 2 hours
 - access: free | free online (NBER working paper)
+- link: https://www.nber.org/papers/w10352
 
 ### Introduction
 Goetzmann shows that Liber Abaci of 1202 taught merchants present values and interest, linking Indian and Arabic arithmetic to European finance.
@@ -402,6 +404,7 @@ A simple statistical model that summarises falling death rates with one time tre
 ## Report of the Equitable Life Inquiry
 - id: hz12 · type: read · creator: Lord Penrose · year: 2004 · length: about 6 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/report-of-the-equitable-life-inquiry
 
 ### Introduction
 An official inquiry into how a historic life office nearly collapsed after selling guaranteed annuity rates it could not afford when interest rates fell.
@@ -474,6 +477,7 @@ The standard textbook on claim frequency and severity, aggregate losses, deducti
 ## Experience rating and credibility
 - id: hz14 · type: read · creator: Hans Bühlmann · year: 1967 · length: about 2 hours
 - access: free | free online (*ASTIN Bulletin* archive)
+- link: https://www.cambridge.org/core/journals/astin-bulletin-journal-of-the-iaa/article/experience-rating-and-credibility/B9A879CE4A73397C653963B474A7F954
 
 ### Introduction
 Bühlmann showed how to blend a policyholder's own claims with the group average, weighting each by how much data it carries.
@@ -530,6 +534,7 @@ A thorough book on the chance an insurer's surplus ever falls below zero, from t
 ## Natural catastrophes (sigma reports)
 - id: hz16 · type: read · creator: Swiss Re Institute · length: about 2 hours a year
 - access: free | free online
+- link: https://www.swissre.com/dam/jcr%3A4b5669a3-b7e2-4682-bf96-a597085958a6/sigma-1-2026-natural-catastrophes-report.pdf
 
 ### Introduction
 Annual free reports on insured and uninsured losses from storms, floods and earthquakes, including the protection gap around the world.
@@ -659,6 +664,7 @@ Free MIT lectures on probability, time series, stochastic calculus and portfolio
 ## Recipe for Disaster: The Formula That Killed Wall Street
 - id: hz20 · type: read · creator: Felix Salmon, *Wired* · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://www.wired.com/2009/02/wp-quant/
 
 ### Introduction
 A magazine story on how a simple copula formula for default correlation was trusted too much before the 2008 financial crisis.
@@ -703,6 +709,7 @@ The final stage covers machine learning for actuaries, a climate index built by 
 ## Statistical Foundations of Actuarial Learning and its Applications
 - id: hz21 · type: read · creator: Mario V. Wüthrich and Michael Merz · year: 2023 · length: about 50 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1007/978-3-031-12409-9
 
 ### Introduction
 An open-access book that moves from generalised linear models to neural networks for insurance pricing and claims reserving.
@@ -759,6 +766,7 @@ An index that tracks extreme heat, cold, rain, drought, wind and sea level, buil
 ## Insurance Core Principles
 - id: hz23 · type: read · creator: International Association of Insurance Supervisors · length: about 8 hours
 - access: free | free online
+- link: https://www.iais.org/activities-topics/standard-setting/icps-and-comframe/
 
 ### Introduction
 Global standards that insurance supervisors use to judge whether insurers are well run and hold enough capital to pay claims.

@@ -121,6 +121,7 @@ In a comic lecture, Vonnegut draws stories on a graph of good and bad fortune, f
 ## The Living Handbook of Narratology
 - id: vu3 · type: read · creator: Peter Hühn and colleagues (University of Hamburg) · length: about 10 hours
 - access: free | free online
+- link: https://www.lhn.uni-hamburg.de/
 
 ### Introduction
 A free, expert-written online encyclopedia of narrative terms such as event, focalisation, narrator and time.
@@ -530,6 +531,7 @@ Herman links narrative theory to cognitive science, asking how stories help mind
 ## The emotional arcs of stories are dominated by six basic shapes
 - id: vu16 · type: read · creator: Andrew J. Reagan and colleagues, *EPJ Data Science* · year: 2016 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1140/epjds/s13688-016-0093-1
 
 ### Introduction
 Using sentiment analysis on over a thousand Project Gutenberg books, the authors find a small set of basic emotional arcs.
@@ -760,6 +762,7 @@ Fludernik bases narrative theory on everyday oral storytelling and the experienc
 ## Database as Symbolic Form
 - id: vu23 · type: read · creator: Lev Manovich · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://manovich.net/content/04-projects/025-database-as-a-symbolic-form/19_article_1998.pdf
 
 ### Introduction
 Manovich argues that in the computer age the database, a list without an order, competes with narrative as a way of making sense of the world.

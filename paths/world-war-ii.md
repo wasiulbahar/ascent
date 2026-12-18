@@ -412,6 +412,7 @@ This stage confronts the war's atrocities: the Holocaust, a survivor's testimony
 ## Holocaust Encyclopedia
 - id: ww13 · type: read · creator: United States Holocaust Memorial Museum · length: about 6 hours
 - access: free | free online
+- link: https://encyclopedia.ushmm.org/
 
 ### Introduction
 A free encyclopedia explaining how Nazi Germany murdered six million Jews, as well as Roma, disabled people and others, through ghettos, mass shootings and death camps.
@@ -657,6 +658,7 @@ The final stage studies the war's aftermath: the Nuremberg trials, the postwar w
 ## The Nuremberg trials
 - id: ww21 · type: read · creator: Avalon Project (Yale Law School) and the Robert H. Jackson Center · year: 1945–46 · length: about 4 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/subject_menus/imt.asp
 
 ### Introduction
 The trials of Nazi leaders for crimes against peace, war crimes and crimes against humanity, which helped create international criminal law. The Tokyo trials tried Japanese leaders.

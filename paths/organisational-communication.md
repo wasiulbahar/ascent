@@ -527,6 +527,7 @@ Divides internal communication into four kinds, from line manager talk to messag
 ## European Communication Monitor
 - id: ux16 · type: read · creator: Ansgar Zerfass and colleagues, EUPRERA and EACD · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://www.communicationmonitor.eu/2025/11/17/ecm-european-communication-monitor-2025/
 
 ### Introduction
 A yearly survey of thousands of communication professionals in about 45 countries on trends, skills and challenges; sister surveys cover Asia-Pacific, Latin America and North America.
@@ -627,6 +628,7 @@ Argues that unclear, ambiguous tasks need rich channels like face-to-face talk, 
 ## Distance matters
 - id: ux19 · type: read · creator: Gary M. Olson and Judith S. Olson, *Human–Computer Interaction* · year: 2000 · length: about 2 hours
 - access: free-and-paid | free author copies are available
+- link: https://public.websites.umich.edu/~igri/publications/OlsonG_OlsonJ_00.pdf
 
 ### Introduction
 Shows why teams spread across places still struggle despite good technology, and which kinds of work survive distance best.
@@ -655,6 +657,7 @@ Shows why teams spread across places still struggle despite good technology, and
 ## The GitLab Handbook: all-remote guide
 - id: ux20 · type: read · creator: GitLab · length: about 6 hours
 - access: free | free online
+- link: https://handbook.gitlab.com/handbook/company/culture/all-remote/guide/
 
 ### Introduction
 The public handbook of a company with no offices, explaining how it writes things down first and works asynchronously across time zones.

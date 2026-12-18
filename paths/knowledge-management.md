@@ -148,6 +148,7 @@ Drucker argues that knowledge workers are becoming the leading group in society,
 ## Knowledge Solutions: Tools, Methods, and Approaches to Drive Organizational Performance
 - id: ka4 · type: read · creator: Olivier Serrat · year: 2017 · length: about 20 hours
 - access: free | free online (open access)
+- link: https://link.springer.com/book/10.1007/978-981-10-0983-9
 
 ### Introduction
 An open-access toolkit from years of work at the Asian Development Bank, with short guides to after-action reviews, storytelling, communities and more.
@@ -626,6 +627,7 @@ McAfee argues that wikis, blogs and tagging let knowledge structure emerge insid
 ## Knowledge Graphs
 - id: ka19 · type: read · creator: Aidan Hogan and colleagues · year: 2021 · length: about 15 hours
 - access: free | free online (arXiv)
+- link: https://arxiv.org/abs/2003.02320
 
 ### Introduction
 A thorough, free survey of knowledge graphs: networks of entities and relations used by search engines, companies and science.

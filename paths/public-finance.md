@@ -316,6 +316,7 @@ This stage covers the Mirrlees Review, the case for progressive taxes, value add
 ## Tax by Design
 - id: bn9 · type: read · creator: Mirrlees Review, Institute for Fiscal Studies · year: 2011 · length: about 20 hours
 - access: free | free online
+- link: https://ifs.org.uk/sites/default/files/output_url_files/taxbydesign.pdf
 
 ### Introduction
 A review led by a Nobel laureate that asks what an ideal tax system would look like, treating the system as a whole.
@@ -344,6 +345,7 @@ A review led by a Nobel laureate that asks what an ideal tax system would look l
 ## The Case for a Progressive Tax
 - id: bn10 · type: read · creator: Peter Diamond and Emmanuel Saez, *Journal of Economic Perspectives* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://eml.berkeley.edu/~saez/diamond-saezJEP11full.pdf
 
 ### Introduction
 Two economists use optimal tax theory to argue for high top tax rates and for taxing capital income.
@@ -444,6 +446,7 @@ This stage covers a famous claim about debt and growth, the error that weakened 
 ## Growth in a Time of Debt
 - id: bn13 · type: read · creator: Carmen Reinhart and Kenneth Rogoff, *American Economic Review* · year: 2010 · length: about 1 hour
 - access: free | a free working paper version is available
+- link: https://www.nber.org/papers/w15639
 
 ### Introduction
 A short paper suggesting growth falls sharply when public debt passes 90% of GDP, widely cited in debates about austerity.
@@ -500,6 +503,7 @@ A replication that found a spreadsheet error and data choices in Reinhart and Ro
 ## Public Debt and Low Interest Rates
 - id: bn15 · type: read · creator: Olivier Blanchard, *American Economic Review* · year: 2019 · length: about 3 hours
 - access: free | a free working paper version is available
+- link: https://www.piie.com/sites/default/files/documents/wp19-4.pdf
 
 ### Introduction
 A former IMF chief economist argues that when interest rates are below growth rates, public debt may have lower costs than often thought.
@@ -572,6 +576,7 @@ This stage covers why poor countries tax so little, a global survey of budget op
 ## Why Do Developing Countries Tax So Little?
 - id: bn17 · type: read · creator: Timothy Besley and Torsten Persson, *Journal of Economic Perspectives* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://researchonline.lse.ac.uk/id/eprint/66002
 
 ### Introduction
 Low-income countries collect far less tax than rich ones; the authors point to informal economies, weak states and politics.

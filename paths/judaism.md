@@ -239,6 +239,7 @@ Alter shows how biblical stories use repetition, dialogue and silence as sophist
 ## The Dead Sea Scrolls
 - id: ju7 · type: read · creator: The Leon Levy Dead Sea Scrolls Digital Library (Israel Antiquities Authority) · year: found 1947 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.deadseascrolls.org.il/
 
 ### Introduction
 Scrolls found near Qumran from 1947, including the oldest known manuscripts of the Hebrew Bible, now digitised in high resolution.
@@ -695,6 +696,7 @@ The final stage studies Jewish life today: Zionism and its critics, Israel and t
 ## Zionism and its critics
 - id: ju21 · type: read · creator: Theodor Herzl, *The Jewish State*; Arthur Hertzberg (ed.), *The Zionist Idea*; Jewish critics of Zionism · year: 1896–1959 · length: about 10 hours
 - access: free-and-paid | Herzl's text is free
+- link: https://www.gutenberg.org/cache/epub/25282/pg25282-images.html
 
 ### Introduction
 Herzl argued Jews needed a state of their own; Zionists disagreed among themselves, and some Jews, religious and secular, opposed Zionism.

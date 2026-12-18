@@ -628,6 +628,7 @@ A measure of the coach–athlete relationship built on closeness, commitment and
 ## Occurrence of mental health symptoms and disorders in current and former elite athletes
 - id: rx19 · type: read · creator: Vincent Gouttebarge and colleagues, *British Journal of Sports Medicine* · year: 2019 · length: about 2 hours
 - access: free | open access
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6579497/
 
 ### Introduction
 A meta-analysis finding that symptoms of anxiety and depression are about as common in elite athletes as in the general population, or more.
@@ -701,6 +702,7 @@ The final stage covers a review of what sports psychology methods achieve, a cal
 ## Sport psychology and performance meta-analyses: a systematic review of the literature
 - id: rx21 · type: read · creator: Marc Lochbaum and colleagues, *PLOS ONE* · year: 2022 · length: about 2 hours
 - access: free | open access
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8849618/
 
 ### Introduction
 A review of many meta-analyses showing which mental factors and methods are linked to better sports performance, and how strongly.
@@ -729,6 +731,7 @@ A review of many meta-analyses showing which mental factors and methods are link
 ## Moving sport and exercise science forward: a call for the adoption of more transparent research practices
 - id: rx22 · type: read · creator: Aaron Caldwell and colleagues, *Sports Medicine* · year: 2020 · length: about 2 hours
 - access: free | open access
+- link: https://link.springer.com/article/10.1007/s40279-019-01227-1
 
 ### Introduction
 An argument for open data, preregistration and larger samples so that findings in sport science and psychology can be trusted.

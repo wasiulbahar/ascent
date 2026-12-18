@@ -121,6 +121,7 @@ A short animated series that shows why imaginary numbers were needed and how the
 ## Complex Analysis: an interactive textbook
 - id: cx3 · type: read · creator: Juan Carlos Ponce Campuzano · year: 2019 · length: about 30 hours
 - access: free | free online
+- link: https://complex-analysis.com/
 
 ### Introduction
 A free online book with interactive pictures you can drag to see how complex functions move and colour the plane.
@@ -662,6 +663,7 @@ A chart that maps complex impedances onto a disc, still used by radio and antenn
 ## Quantum theory based on real numbers can be experimentally falsified
 - id: cx20 · type: read · creator: Marc-Olivier Renou and colleagues · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2101.10873
 
 ### Introduction
 This paper shows that quantum mechanics needs complex numbers: a version using only real numbers makes predictions experiments rule out.
@@ -706,6 +708,7 @@ The final stage covers the Mandelbrot set, random curves that won Fields Medals,
 ## The Mandelbrot set
 - id: cx21 · type: read · creator: Douady and Hubbard, with free explainers · year: 1982 · length: about 3 hours
 - access: free | free online
+- link: https://pi.math.cornell.edu/~hubbard/OrsayEnglish.pdf
 
 ### Introduction
 Repeating z² + c for each complex c gives the Mandelbrot set, which Douady and Hubbard proved is connected.
@@ -734,6 +737,7 @@ Repeating z² + c for each complex c gives the Mandelbrot set, which Douady and 
 ## Schramm–Loewner evolution
 - id: cx22 · type: read · creator: Oded Schramm, with free summaries · year: 2000 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/math/9904022
 
 ### Introduction
 Schramm used a complex equation to describe random curves in physics, work that led to Fields Medals for Werner and Smirnov.

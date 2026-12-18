@@ -192,6 +192,7 @@ This stage builds the basics with a complete free textbook, free practice, a liv
 ## Chemistry 2e
 - id: c5 · type: read · creator: OpenStax (Rice University) · year: 2019 · length: about 40 hours for chapters 1 to 7
 - access: free | free online and as a PDF from OpenStax
+- link: https://openstax.org/books/chemistry-2e/pages/preface
 
 ### Introduction
 A complete introductory university textbook, free. Work through chapters 1 to 7: matter and measurement, atoms and molecules, the mole, chemical reactions and equations, energy, electronic structure and the periodic table, and chemical bonding. Do the end-of-chapter exercises.

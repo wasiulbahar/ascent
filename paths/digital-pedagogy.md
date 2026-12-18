@@ -216,6 +216,7 @@ Proposes the conversational framework: learning as a dialogue between teacher an
 ## Implementing the seven principles: technology as lever
 - id: za6 · type: read · creator: Arthur W. Chickering and Stephen C. Ehrmann · year: 1996 · length: about 1 hour
 - access: free | free online
+- link: https://wabashcenter.wabash.edu/resources/scholarship/implementing-the-seven-principles-technology-as-lever
 
 ### Introduction
 Shows how email, conferencing and other tools can support seven principles of good teaching, such as prompt feedback.
@@ -272,6 +273,7 @@ Argues that good teaching with technology needs knowledge of technology, teachin
 ## European Framework for the Digital Competence of Educators: DigCompEdu
 - id: za8 · type: read · creator: Christine Redecker, European Commission Joint Research Centre · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://publications.jrc.ec.europa.eu/repository/handle/JRC107466
 
 ### Introduction
 Describes 22 digital competences for teachers in six areas, with six progression levels from newcomer to pioneer.
@@ -400,6 +402,7 @@ Two chemistry teachers explain recording lectures for home viewing and using cla
 ## Web Content Accessibility Guidelines (WCAG) 2.1
 - id: za12 · type: read · creator: World Wide Web Consortium (W3C) · year: 2018 · length: about 6 hours
 - access: free | free online
+- link: https://www.w3.org/TR/WCAG21/
 
 ### Introduction
 International rules for making web content usable by disabled people, built on four principles: perceivable, operable, understandable and robust.
@@ -472,6 +475,7 @@ Teachers describe replacing grades with feedback, self-assessment and conversati
 ## Our bodies encoded: algorithmic test proctoring in higher education
 - id: za14 · type: read · creator: Shea Swauger, *Hybrid Pedagogy* · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://hybridpedagogy.org/our-bodies-encoded-algorithmic-test-proctoring-in-higher-education/
 
 ### Introduction
 Argues that exam-proctoring software that watches students' faces and rooms can discriminate against students of colour, disabled students and others.
@@ -572,6 +576,7 @@ This stage covers 25 years of educational technology, UNESCO's mobile learning g
 ## 25 Years of Ed Tech
 - id: za17 · type: read · creator: Martin Weller · year: 2020 · length: about 8 hours
 - access: free | free online
+- link: https://read.aupress.ca/projects/25-years-of-ed-tech
 
 ### Introduction
 One technology per year, from the web to blockchain, with a frank look at which ones changed teaching and which faded.
@@ -656,6 +661,7 @@ A founder of the Center for Digital Storytelling explains how short personal vid
 ## Remote Learning During the Global School Lockdown: Multi-Country Lessons
 - id: za20 · type: read · creator: World Bank · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/36141
 
 ### Introduction
 Compares how 17 countries used television, radio, phones and the internet to teach during school closures, and who was left out.

@@ -372,6 +372,7 @@ A classic paper sorting tourists into four roles, from the organised mass touris
 ## Walk on the wild side: estimating the global magnitude of visits to protected areas
 - id: zp12 · type: read · creator: Andrew Balmford and colleagues · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pbio.1002074
 
 ### Introduction
 An open study estimating that the world's protected areas receive about eight billion visits a year, worth hundreds of billions of dollars in spending.
@@ -463,6 +464,7 @@ A study of New York showing that short-term rentals let landlords earn more from
 ## Inside Airbnb
 - id: zp15 · type: read · creator: Murray Cox and the Inside Airbnb project · length: about 2 hours
 - access: free | free online
+- link: https://insideairbnb.com/
 
 ### Introduction
 A free website that collects and maps short-term rental listings in cities around the world, used by researchers, journalists and city governments.
@@ -701,6 +703,7 @@ An open review of research on ski resorts in a warming climate, finding shorter 
 ## Using social media to quantify nature-based tourism and recreation
 - id: zp23 · type: read · creator: Spencer A. Wood, Anne D. Guerry, Jessica M. Silver and Martin Lacayo · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.nature.com/articles/srep02976
 
 ### Introduction
 An open study showing that geotagged photos posted online track official visitor counts at hundreds of parks and recreation sites around the world.

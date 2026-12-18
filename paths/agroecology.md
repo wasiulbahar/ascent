@@ -401,6 +401,7 @@ A study of 41 crop systems worldwide found that wild insects improved pollinatio
 ## Ecological mechanisms underlying the sustainability of the agricultural heritage rice–fish coculture system
 - id: bd12 · type: read · creator: Jian Xie and colleagues, *PNAS* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3250190
 
 ### Introduction
 A study in China found that rice–fish fields needed less pesticide and fertiliser than rice alone while keeping rice yields stable.
@@ -629,6 +630,7 @@ Farmers, fishers, pastoralists and Indigenous peoples set out agroecology as a p
 ## From Uniformity to Diversity
 - id: bd19 · type: read · creator: International Panel of Experts on Sustainable Food Systems (IPES-Food) · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://www.cbd.int/financial/doc/UniformityToDiversity_FullReport.pdf
 
 ### Introduction
 An expert report arguing for a shift from industrial monocultures to diversified agroecological systems.
@@ -657,6 +659,7 @@ An expert report arguing for a shift from industrial monocultures to diversified
 ## Agroecological and other innovative approaches
 - id: bd20 · type: read · creator: High Level Panel of Experts on Food Security and Nutrition (HLPE), report 14 · year: 2019 · length: about 6 hours
 - access: free | free online
+- link: https://www.fao.org/cfs/cfs-hlpe/publications/hlpe-14
 
 ### Introduction
 A UN expert report comparing agroecology with other approaches and setting out 13 principles for sustainable food systems.
@@ -701,6 +704,7 @@ The final stage covers a global analysis of diversification, the yield gap betwe
 ## Agricultural diversification promotes multiple ecosystem services without compromising yield
 - id: bd21 · type: read · creator: Giovanni Tamburini and colleagues, *Science Advances* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7673676
 
 ### Introduction
 A meta-analysis of thousands of studies found that diversified farming improves pollination, pest control, soil fertility and water regulation while yields hold up.

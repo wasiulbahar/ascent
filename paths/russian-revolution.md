@@ -708,6 +708,7 @@ The final stage covers Trotsky's view of what went wrong, a liberal historian's 
 ## The Revolution Betrayed
 - id: rv21 · type: read · creator: Leon Trotsky · year: 1936 · length: about 10 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/trotsky/1936/revbet/index.htm
 
 ### Introduction
 From exile, Trotsky argues that a privileged bureaucracy under Stalin had betrayed the revolution.

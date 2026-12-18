@@ -120,6 +120,7 @@ A clear textbook on the main theories of art: representation, expression, form, 
 ## The Concept of the Aesthetic
 - id: at3 · type: read · creator: James Shelley (Stanford Encyclopedia of Philosophy) · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/aesthetic-concept/
 
 ### Introduction
 A free encyclopedia article on what makes a judgment, experience or quality aesthetic, from the eighteenth century to today.
@@ -187,6 +188,7 @@ This stage covers Plato on poetic inspiration, the ancient treatise on the subli
 ## Ion
 - id: at5 · type: read · creator: Plato · length: about 1 hour
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1635/pg1635-images.html
 
 ### Introduction
 Socrates questions a famous reciter of Homer and suggests that poets work by divine inspiration, not skill or knowledge.
@@ -215,6 +217,7 @@ Socrates questions a famous reciter of Homer and suggests that poets work by div
 ## On the Sublime
 - id: at6 · type: read · creator: Longinus (author uncertain) · length: about 4 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/17957/pg17957-images.html
 
 ### Introduction
 An ancient Greek treatise on great writing that overwhelms and lifts the reader, calling sublimity the echo of a great soul.

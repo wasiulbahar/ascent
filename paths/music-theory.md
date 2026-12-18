@@ -450,6 +450,7 @@ A guide to 74 Hindustani ragas, each with notation and a recording. It explains 
 ## Maqam World
 - id: mt14 · type: read · creator: Johnny Farraj · length: about 6 hours
 - access: free | free online
+- link: https://maqamworld.com/
 
 ### Introduction
 A free online guide to the maqam system of Arabic music: its jins (small groups of notes), how maqamat are built from them, intervals between the piano's semitones, and how musicians move between maqamat.

@@ -64,6 +64,7 @@ Begin with a free planning guide, a campaign built on real smokers' stories, a r
 ## Making Health Communication Programs Work
 - id: nh1 · type: read · creator: US National Cancer Institute · year: 2004 · length: about 6 hours
 - access: free | free online
+- link: https://www.cancer.gov/publications/health-communication/pink-book.pdf
 
 ### Introduction
 The “Pink Book”, a free step-by-step guide to planning, pretesting, running and evaluating health communication programmes.
@@ -187,6 +188,7 @@ This stage covers a free guide to health behaviour theories, a model of when fea
 ## Theory at a Glance: A Guide for Health Promotion Practice
 - id: nh5 · type: read · creator: US National Cancer Institute (Karen Glanz and Barbara Rimer) · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf
 
 ### Introduction
 A short free guide to the main theories used in health programmes, from the health belief model to diffusion of innovations.
@@ -243,6 +245,7 @@ A model showing that fear messages work only when people also believe they can t
 ## Appealing to fear: a meta-analysis of fear appeal effectiveness and theories
 - id: nh7 · type: read · creator: Melanie B. Tannenbaum and colleagues, *Psychological Bulletin* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5789790
 
 ### Introduction
 A review of over 100 studies finding that fear appeals usually work, especially when they include advice people feel able to follow.
@@ -372,6 +375,7 @@ A South African television and radio drama about health and social issues such a
 ## Evidence of a dose-response relationship between “truth” antismoking ads and youth smoking prevalence
 - id: nh11 · type: read · creator: Matthew Farrelly and colleagues, *American Journal of Public Health* · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1449196
 
 ### Introduction
 A study finding that more exposure to the “truth” campaign was linked to less youth smoking, accounting for about a fifth of a national decline.
@@ -528,6 +532,7 @@ A physician argues that close reading and attention to patients' stories make cl
 ## Helping patients decide: ten steps to better risk communication
 - id: nh16 · type: read · creator: Angela Fagerlin, Brian Zikmund-Fisher and Peter Ubel, *Journal of the National Cancer Institute* · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3218625
 
 ### Introduction
 A practical review: give absolute risks, use pictures such as icon arrays and avoid relative risks on their own.
@@ -572,6 +577,7 @@ This stage covers WHO's principles for communication, a definition of vaccine he
 ## WHO Strategic Communications Framework for effective communications
 - id: nh17 · type: read · creator: World Health Organization · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/about/communicating-for-health
 
 ### Introduction
 Six principles for WHO messages: accessible, actionable, credible and trusted, relevant, timely and understandable.
@@ -600,6 +606,7 @@ Six principles for WHO messages: accessible, actionable, credible and trusted, r
 ## Report of the SAGE Working Group on Vaccine Hesitancy
 - id: nh18 · type: read · creator: WHO Strategic Advisory Group of Experts on Immunization (SAGE) · year: 2014 · length: about 4 hours
 - access: free | free online
+- link: https://cdn.who.int/media/docs/default-source/immunization/sage/2014/october/sage-working-group-revised-report-vaccine-hesitancy.pdf?sfvrsn=240a7c1c_4
 
 ### Introduction
 A report defining vaccine hesitancy as delay or refusal despite available services, shaped by confidence, complacency and convenience.
@@ -756,6 +763,7 @@ A review of 69 studies finding health misinformation common on social media, esp
 ## WHO competency framework: building a response workforce to manage infodemics
 - id: nh23 · type: read · creator: World Health Organization · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240035287
 
 ### Introduction
 A framework describing the skills teams need to listen to public concerns, understand information flows and respond during health emergencies.

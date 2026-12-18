@@ -149,6 +149,7 @@ A film about Thomas More, who refused to approve Henry VIII's break with Rome an
 ## The Nature of Law
 - id: du4 · type: read · creator: Andrei Marmor and Alexander Sarch, *Stanford Encyclopedia of Philosophy* · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/lawphil-nature/
 
 ### Introduction
 A free encyclopedia entry on what makes something law, how law relates to morality and why law claims authority.
@@ -731,6 +732,7 @@ A famous article sorting legal protections into property rules, liability rules 
 ## The Rule of Law
 - id: du22 · type: read · creator: Jeremy Waldron, *Stanford Encyclopedia of Philosophy* · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/rule-of-law/
 
 ### Introduction
 A free entry on what the rule of law means, from formal ideas of clear, public rules to procedural and substantive ideas.

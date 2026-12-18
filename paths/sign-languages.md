@@ -345,6 +345,7 @@ Deaf children in Nicaragua's new schools created a sign language, and each young
 ## The Emergence of Grammar: Systematic Structure in a New Language
 - id: sn10 · type: read · creator: Wendy Sandler, Irit Meir, Carol Padden and Mark Aronoff · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC548320/
 
 ### Introduction
 Al-Sayyid Bedouin Sign Language arose in a village in Israel's Negev in about seventy years and developed a fixed word order within three generations.
@@ -529,6 +530,7 @@ A survey of what sign languages reveal about memory, perception, thinking and th
 ## Language Acquisition for Deaf Children: Reducing the Harms of Zero Tolerance to the Use of Alternative Approaches
 - id: sn16 · type: read · creator: Tom Humphries and colleagues · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3384464/
 
 ### Introduction
 Argues that deaf children denied early access to sign language risk lasting language deprivation, even with cochlear implants.
@@ -758,6 +760,7 @@ A survey by many experts of sign languages around the world, their structure, va
 ## Sign Language Recognition, Generation, and Translation: An Interdisciplinary Perspective
 - id: sn23 · type: read · creator: Danielle Bragg and colleagues · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1908.08597
 
 ### Introduction
 A review of sign language technology arguing that datasets are too small and that Deaf people must help lead the work.

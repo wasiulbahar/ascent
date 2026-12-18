@@ -120,6 +120,7 @@ A free illustrated manual explaining pressurised and boiling water reactors, the
 ## Power Reactor Information System (PRIS)
 - id: na3 · type: read · creator: International Atomic Energy Agency · length: about 3 hours
 - access: free | free online
+- link: https://pris.iaea.org/pris/
 
 ### Introduction
 The IAEA's free database of every power reactor in the world: where they are, what type, how much they generate and how reliably.
@@ -373,6 +374,7 @@ How neutrons knock atoms out of place in metals, causing swelling, hardening and
 ## A Technology Roadmap for Generation IV Nuclear Energy Systems
 - id: na11 · type: read · creator: Generation IV International Forum · year: 2002 · length: about 5 hours
 - access: free | free online
+- link: https://www.gen-4.org/gif/upload/docs/application/pdf/2013-09/genivroadmap2002.pdf
 
 ### Introduction
 Countries chose six advanced reactor systems, including sodium-cooled fast reactors and molten salt reactors, for safety, sustainability and proliferation resistance.
@@ -473,6 +475,7 @@ The commission found that the 1979 partial meltdown came mainly from people, tra
 ## INSAG-7: The Chernobyl Accident
 - id: na14 · type: read · creator: International Nuclear Safety Advisory Group (IAEA) · year: 1992 · length: about 5 hours
 - access: free | free online
+- link: https://pub.iaea.org/MTCD/publications/PDF/Pub913e_web.pdf
 
 ### Introduction
 This updated report gave more weight to flaws in the RBMK reactor's design, such as its positive void coefficient and control rods, and to weak safety culture.
@@ -629,6 +632,7 @@ A history of the search for places to store high-level nuclear waste, including 
 ## Health effects due to radiation from the Chernobyl accident
 - id: na19 · type: read · creator: United Nations Scientific Committee on the Effects of Atomic Radiation (UNSCEAR 2008 Report, Annex D) · year: 2011 · length: about 5 hours
 - access: free | free online
+- link: https://www.unscear.org/unscear/uploads/documents/publications/UNSCEAR_2008_Annex-D-CORR.pdf
 
 ### Introduction
 UNSCEAR's assessment found a large rise in thyroid cancer among people exposed as children, mainly from contaminated milk, alongside deaths among emergency workers.
@@ -657,6 +661,7 @@ UNSCEAR's assessment found a large rise in thyroid cancer among people exposed a
 ## Advances in Small Modular Reactor Technology Developments
 - id: na20 · type: read · creator: International Atomic Energy Agency · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://aris.iaea.org/Publications/SMR_Booklet_2022.pdf
 
 ### Introduction
 An IAEA booklet describing dozens of small modular reactor designs around the world, typically up to 300 megawatts of electricity, built in factories.
@@ -729,6 +734,7 @@ A biography of Admiral Hyman Rickover, who led the US naval reactors programme, 
 ## Treaty on the Non-Proliferation of Nuclear Weapons
 - id: na22 · type: read · creator: United Nations Office for Disarmament Affairs and IAEA safeguards pages · year: 1968 · length: about 3 hours
 - access: free | free online
+- link: https://treaties.un.org/doc/Publication/UNTS/Volume%20729/volume-729-I-10485-English.pdf
 
 ### Introduction
 The NPT rests on three pillars: stopping the spread of weapons, disarmament, and peaceful use of nuclear energy, checked by IAEA safeguards inspections.

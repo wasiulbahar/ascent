@@ -92,6 +92,7 @@ A marketing professor explains why some products and ideas spread by word of mou
 ## The Cluetrain Manifesto
 - id: dh2 · type: read · creator: Rick Levine, Christopher Locke, Doc Searls and David Weinberger · year: 1999 · length: about 4 hours
 - access: free-and-paid | the 95 theses are free online; the book is paid
+- link: https://cluetrain.com/book/95-theses.html
 
 ### Introduction
 Ninety-five short theses, published online in 1999, arguing that the internet turns markets into conversations and that companies must speak in a human voice.
@@ -148,6 +149,7 @@ Godin argues that interrupting people with adverts works less and less, and that
 ## Digital 2024: Global Overview Report
 - id: dh4 · type: read · creator: DataReportal (Kepios, We Are Social and Meltwater) · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://datareportal.com/reports/digital-2024-global-overview-report
 
 ### Introduction
 A yearly report with data on internet, mobile and social media use in more than 200 countries, showing how different the digital landscape is from place to place.
@@ -186,6 +188,7 @@ This stage explains search: the paper that launched Google, the search engines' 
 ## The Anatomy of a Large-Scale Hypertextual Web Search Engine
 - id: dh5 · type: read · creator: Sergey Brin and Lawrence Page · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/
 
 ### Introduction
 The Stanford paper describing the prototype of Google and PageRank, which ranks pages partly by how many important pages link to them.
@@ -214,6 +217,7 @@ The Stanford paper describing the prototype of Google and PageRank, which ranks 
 ## Search Engine Optimization (SEO) Starter Guide
 - id: dh6 · type: read · creator: Google Search Central · length: about 3 hours
 - access: free | free online
+- link: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 
 ### Introduction
 Google's own guide to helping search engines find and understand a site: useful content, clear titles, descriptive links and fast pages, and what to avoid.
@@ -242,6 +246,7 @@ Google's own guide to helping search engines find and understand a site: useful 
 ## The Beginner's Guide to SEO
 - id: dh7 · type: read · creator: Moz · length: about 6 hours
 - access: free | free online
+- link: https://moz.com/beginners-guide-to-seo
 
 ### Introduction
 A long-running guide to how search engines crawl, index and rank pages, keyword research, on-page optimisation, links and measuring results.
@@ -270,6 +275,7 @@ A long-running guide to how search engines crawl, index and rank pages, keyword 
 ## Internet Advertising and the Generalized Second-Price Auction
 - id: dh8 · type: read · creator: Benjamin Edelman, Michael Ostrovsky and Michael Schwarz · year: 2007 · length: about 3 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w11765
 
 ### Introduction
 Economists analyse the auctions Google and Yahoo used to sell search ads, where each advertiser pays roughly the bid of the one ranked below, and show why bidding truthfully is not always best.
@@ -398,6 +404,7 @@ An anthropologist who studied influencers in Singapore and across Asia explains 
 ## The Role of Social Networks in Information Diffusion
 - id: dh12 · type: read · creator: Eytan Bakshy, Itamar Rosenn, Cameron Marlow and Lada Adamic · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1201.4145
 
 ### Introduction
 An experiment with about 250 million Facebook users found that weak ties, people we know less well, spread most of the new information we see.
@@ -499,6 +506,7 @@ A guide to choosing the right numbers for an online business at each stage, cent
 ## Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment
 - id: dh15 · type: read · creator: Thomas Blake, Chris Nosko and Steven Tadelis · year: 2015 · length: about 3 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w20171
 
 ### Introduction
 When eBay switched off search ads for its own brand name, sales barely changed: most people clicking those ads would have come anyway. Ads helped mainly with new and infrequent users.
@@ -655,6 +663,7 @@ Famous annual slide decks, from 1995 to 2019, charting internet users, e-commerc
 ## Digital Economy Report 2019
 - id: dh20 · type: read · creator: UNCTAD · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://unctad.org/publication/digital-economy-report-2019
 
 ### Introduction
 A UN report on who captures value in the digital economy, finding that the United States and China dominate the largest platforms, and what this means for developing countries.
@@ -699,6 +708,7 @@ The final stage weighs the ethics: a crawl of thousands of shopping sites for ma
 ## Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites
 - id: dh21 · type: read · creator: Arunesh Mathur and colleagues · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1907.07032
 
 ### Introduction
 Researchers crawled about 11,000 shopping sites and found more than 1,800 “dark patterns”, design tricks such as fake countdown timers and hidden costs that push people into choices.
@@ -727,6 +737,7 @@ Researchers crawled about 11,000 shopping sites and found more than 1,800 “dar
 ## (Un)informed Consent: Studying GDPR Consent Notices in the Field
 - id: dh22 · type: read · creator: Christine Utz, Martin Degeling, Sascha Fahl, Florian Schaub and Thorsten Holz · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1909.02638
 
 ### Introduction
 Field experiments with real website visitors showed that small changes in the design and position of cookie banners strongly changed whether people consented to tracking.

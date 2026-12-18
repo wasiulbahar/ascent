@@ -528,6 +528,7 @@ Kane's argument-based approach: state clearly how scores will be interpreted and
 ## ITEMS: Instructional Topics in Educational Measurement Series
 - id: qk16 · type: read · creator: National Council on Measurement in Education · year: 1987 · length: about 10 hours
 - access: free | free online
+- link: https://ncme.org/resources/professional-learning/items/
 
 ### Introduction
 Free short training modules on topics such as reliability, standard setting, test equating and classroom assessment.
@@ -600,6 +601,7 @@ Results for 15-year-olds in 81 countries and economies, showing a record fall in
 ## Annual Status of Education Report (ASER)
 - id: qk18 · type: read · creator: Pratham · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://asercentre.org/about-aser-2024/
 
 ### Introduction
 A citizen-led household survey that tests children's basic reading and arithmetic in rural India, often finding that about half of fifth graders cannot read a second-grade text.
@@ -628,6 +630,7 @@ A citizen-led household survey that tests children's basic reading and arithmeti
 ## Assessing the impact of planned social change
 - id: qk19 · type: read · creator: Donald T. Campbell · year: 1976 · length: about 2 hours
 - access: free | free online
+- link: https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/view/297
 
 ### Introduction
 The paper behind Campbell's law: the more a number is used for social decisions, the more it is corrupted and distorts what it measures.

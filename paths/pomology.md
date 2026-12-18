@@ -757,6 +757,7 @@ A university apple, crossed from Honeycrisp and Enterprise in 1997, reached shop
 ## Climate change affects winter chill for temperate fruit and nut trees
 - id: qpu23 · type: read · creator: Eike Luedeling, Evan Girvetz, Mikhail Semenov and Patrick Brown, *PLoS ONE* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pone.0020155
 
 ### Introduction
 A global study warning that warmer winters will leave many fruit-growing regions without the cold their trees need.

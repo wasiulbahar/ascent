@@ -93,6 +93,7 @@ A radio series in which the British Museum's director tells world history throug
 ## Google Arts & Culture
 - id: mh2 · type: read · creator: Google with over 2,000 museums and archives · length: about 5 hours
 - access: free | free online
+- link: https://artsandculture.google.com/
 
 ### Introduction
 Explore collections, virtual tours and online exhibitions from museums and heritage sites worldwide.
@@ -393,6 +394,7 @@ Provenance is an object's history of ownership. Research uncovers objects looted
 ## ICOM Code of Ethics for Museums
 - id: mh12 · type: read · creator: International Council of Museums · year: 1986 / 2004 · length: about 2 hours
 - access: free | free online
+- link: https://icom.museum/wp-content/uploads/2018/07/ICOM-code-En-web.pdf
 
 ### Introduction
 The professional code: museums hold collections in trust for society, must check legal title, and should respect the interests of communities of origin.

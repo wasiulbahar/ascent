@@ -403,6 +403,7 @@ A mixture that changes colour back and forth and forms spirals, showing reaction
 ## Femtochemistry
 - id: pq12 · type: read · creator: Ahmed Zewail, Nobel Prize materials · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/1999/zewail/lecture
 
 ### Introduction
 Ultrafast laser flashes act like a camera that watches atoms move as bonds break and form.
@@ -532,6 +533,7 @@ A clear advanced text on how computers calculate molecular electrons, from Hartr
 ## Density functional theory
 - id: pq16 · type: read · creator: Walter Kohn and John Pople, Nobel Prize materials · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/1998/kohn/lecture
 
 ### Introduction
 A method that calculates molecules from electron density, now one of the most used tools in chemistry and materials science.
@@ -604,6 +606,7 @@ A standard text on rotational, vibrational and electronic spectra and what they 
 ## Herzberg and molecular spectra
 - id: pq18 · type: read · creator: Gerhard Herzberg, Nobel Prize materials · year: 1971 · length: about 2 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/1971/herzberg/lecture
 
 ### Introduction
 Herzberg's measurements of molecular spectra, including free radicals, built much of modern spectroscopy.
@@ -661,6 +664,7 @@ A small part of scattered light shifts in colour by amounts that fingerprint the
 ## NIST Chemistry WebBook
 - id: pq20 · type: read · creator: US National Institute of Standards and Technology · length: about 3 hours
 - access: free | free online
+- link: https://webbook.nist.gov/
 
 ### Introduction
 Free measured data on thousands of compounds: heats of formation, spectra and other properties.
@@ -705,6 +709,7 @@ The final stage covers chemistry on surfaces, quantum dots, computer models of l
 ## Chemistry at surfaces
 - id: pq21 · type: read · creator: Gerhard Ertl, Nobel Prize materials · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/2007/ertl/lecture
 
 ### Introduction
 How reactions happen on solid surfaces, explaining catalytic converters and the making of ammonia.
@@ -761,6 +766,7 @@ Tiny crystals whose colour depends on their size, now used in screens and medica
 ## Multiscale models of complex chemical systems
 - id: pq23 · type: read · creator: Karplus, Levitt and Warshel, Nobel Prize materials · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/karplus-lecture.pdf
 
 ### Introduction
 Computer models combine quantum and classical physics to simulate large molecules such as enzymes.

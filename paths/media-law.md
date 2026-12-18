@@ -150,6 +150,7 @@ A clear guide to the arguments for free speech and its limits, from Mill's harm 
 ## General Comment No. 34 on freedom of opinion and expression
 - id: mz4 · type: read · creator: UN Human Rights Committee · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://documents.un.org/doc/undoc/gen/g11/453/31/pdf/g1145331.pdf
 
 ### Introduction
 The UN's authoritative reading of Article 19 of the ICCPR, explaining when states may restrict expression and why journalists need protection.
@@ -188,6 +189,7 @@ This stage covers two US cases on stopping publication and two European cases on
 ## *Near v Minnesota*
 - id: mz5 · type: read · creator: US Supreme Court, with free case summaries · year: 1931 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-283/pdf/USREPORTS-283-697.pdf
 
 ### Introduction
 A state law let courts shut down a “malicious” newspaper, and the Court held that such prior restraints are almost always unconstitutional.
@@ -216,6 +218,7 @@ A state law let courts shut down a “malicious” newspaper, and the Court held
 ## *New York Times Co v United States*
 - id: mz6 · type: read · creator: US Supreme Court, with free case summaries · year: 1971 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-403/pdf/USREPORTS-403-713.pdf
 
 ### Introduction
 The government failed to stop newspapers publishing the Pentagon Papers because it could not justify a prior restraint.
@@ -344,6 +347,7 @@ A journalist was convicted for calling a chancellor's conduct immoral, and the C
 ## *Reynolds v Times Newspapers*
 - id: mz10 · type: read · creator: UK House of Lords, with free case summaries · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1999/45.html
 
 ### Introduction
 A former Irish prime minister sued over an article, and the Lords created a defence for responsible journalism on matters of public interest.
@@ -500,6 +504,7 @@ Photos of Princess Caroline of Monaco shopping and on holiday breached her priva
 ## The Leveson Inquiry report
 - id: mz15 · type: read · creator: Lord Justice Leveson (UK public inquiry) · year: 2012 · length: about 15 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/leveson-inquiry-report-into-the-culture-practices-and-ethics-of-the-press
 
 ### Introduction
 An inquiry after newspaper phone hacking that recommended independent press self-regulation backed by law.
@@ -528,6 +533,7 @@ An inquiry after newspaper phone hacking that recommended independent press self
 ## *Hustler Magazine v Falwell*
 - id: mz16 · type: read · creator: US Supreme Court, with free case summaries · year: 1988 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-485/pdf/USREPORTS-485-46.pdf
 
 ### Introduction
 A crude parody of a preacher was protected, because public figures cannot win damages for distress over parody no one would take as fact.
@@ -572,6 +578,7 @@ This stage covers the fairness doctrine for broadcasters, the US platform shield
 ## *Red Lion Broadcasting v FCC*
 - id: mz17 · type: read · creator: US Supreme Court, with free case summaries · year: 1969 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-395/pdf/USREPORTS-395-367.pdf
 
 ### Introduction
 The Court upheld the fairness doctrine, which made broadcasters cover both sides, because radio frequencies are scarce.
@@ -700,6 +707,7 @@ The final stage covers platforms' secret rules, a global history of free speech,
 ## Lawless
 - id: mz21 · type: read · creator: Nicolas Suzor · year: 2019 · length: about 8 hours
 - access: free | a free open-access edition is available
+- link: https://nic.suzor.net/lawless/
 
 ### Introduction
 An argument that platforms govern our speech through secret rules and should be held to human rights standards.
@@ -756,6 +764,7 @@ A global history showing how each new medium, from the printing press to social 
 ## Report on the regulation of user-generated online content
 - id: mz23 · type: read · creator: David Kaye, UN Special Rapporteur on freedom of expression · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/1631686/files/A_HRC_38_35-EN.pdf
 
 ### Introduction
 A UN report urging both states and companies to base content moderation on human rights law, with transparency and appeals.

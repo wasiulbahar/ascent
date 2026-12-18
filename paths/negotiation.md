@@ -527,6 +527,7 @@ Nearly 200 countries reached agreement through coalitions, a “high ambition”
 ## UN Guidance for Effective Mediation
 - id: ng16 · type: read · creator: United Nations · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://peacemaker.un.org/sites/default/files/document/files/2022/08/guidanceeffectivemediationundpa2012english0_0.pdf
 
 ### Introduction
 Fundamentals of mediation: preparedness, consent, impartiality, inclusivity, national ownership and quality agreements.
@@ -571,6 +572,7 @@ This stage studies two peace agreements, a guide to difficult opponents, and res
 ## The Good Friday Agreement
 - id: ng17 · type: read · creator: Agreement text and historical accounts · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/the-belfast-agreement
 
 ### Introduction
 Years of talks ended decades of conflict in Northern Ireland with power-sharing, approved by referendums on both sides of the border.
@@ -655,6 +657,7 @@ How to negotiate with difficult people: go to the balcony, step to their side, r
 ## Handbook on Restorative Justice Programmes
 - id: ng20 · type: read · creator: UN Office on Drugs and Crime · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://www.unodc.org/documents/justice-and-prison-reform/20-01146_Handbook_on_Restorative_Justice_Programmes.pdf
 
 ### Introduction
 Restorative processes bring together those harmed and those responsible to repair harm through facilitated dialogue.

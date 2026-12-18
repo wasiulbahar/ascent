@@ -148,6 +148,7 @@ A guide to the landmark studies of media effects, from the Payne Fund Studies to
 ## Early Childhood Education by Television: Lessons from Sesame Street
 - id: nj4 · type: read · creator: Melissa Kearney and Phillip Levine · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w21229
 
 ### Introduction
 Economists used differences in television reception to show that children who could watch *Sesame Street* were more likely to keep up at school.
@@ -242,6 +243,7 @@ Experiments with US army training films finding that they taught facts well but 
 ## Transmission of aggression through imitation of aggressive models
 - id: nj7 · type: read · creator: Albert Bandura, Dorothea Ross and Sheila Ross, *Journal of Abnormal and Social Psychology* · year: 1961 · length: about 1 hour
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Bandura/bobo.htm
 
 ### Introduction
 The Bobo doll study: children who watched an adult attack an inflatable doll were more likely to copy the attack.
@@ -442,6 +444,7 @@ This stage covers a cable news channel and voting, cable television and women's 
 ## The Fox News Effect: Media Bias and Voting
 - id: nj13 · type: read · creator: Stefano DellaVigna and Ethan Kaplan, *Quarterly Journal of Economics* · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://eml.berkeley.edu/~sdellavi/wp/FoxVoteQJEAug07.pdf
 
 ### Introduction
 Towns that gained Fox News in the late 1990s showed a small but real rise in the Republican vote compared with similar towns.
@@ -470,6 +473,7 @@ Towns that gained Fox News in the late 1990s showed a small but real rise in the
 ## The Power of TV: Cable Television and Women's Status in India
 - id: nj14 · type: read · creator: Robert Jensen and Emily Oster, *Quarterly Journal of Economics* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w13305
 
 ### Introduction
 When cable television reached Indian villages, women reported more autonomy and less acceptance of domestic violence, and fertility fell.
@@ -570,6 +574,7 @@ This stage covers a large experiment in quitting Facebook, a model of who is mos
 ## The Welfare Effects of Social Media
 - id: nj17 · type: read · creator: Hunt Allcott, Luca Braghieri, Sarah Eichmeyer and Matthew Gentzkow, *American Economic Review* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w25514
 
 ### Introduction
 People paid to deactivate Facebook for four weeks spent more time offline, knew less news, were less polarised and felt slightly better.
@@ -626,6 +631,7 @@ A model arguing that media effects depend on the person, through their traits, s
 ## Growing Up in a Connected World
 - id: nj19 · type: read · creator: UNICEF Office of Research – Innocenti (Global Kids Online) · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.unicef.org/innocenti/reports/global-kids-online-growing-connected-world
 
 ### Introduction
 Surveys of children in countries from Ghana and South Africa to the Philippines and Chile, on how they use the internet and what risks and benefits they meet.

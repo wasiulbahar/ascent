@@ -148,6 +148,7 @@ A scientist-artist's paintings show the inside of cells at true scale, crowded w
 ## What is biophysics?
 - id: bi4 · type: read · creator: Biophysical Society · length: about 2 hours
 - access: free | free online
+- link: https://www.biophysics.org/what-is-biophysics
 
 ### Introduction
 A society's introduction to the field, its main questions, methods and careers, with short profiles of biophysicists.
@@ -214,6 +215,7 @@ A textbook that builds simple physical models of cells, using estimates, statist
 ## John Kendrew and the structure of myoglobin
 - id: bi6 · type: read · creator: Nobel Prize 1962 materials · year: 1958 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1962/kendrew/lecture/
 
 ### Introduction
 Using X-ray crystallography, Kendrew solved the first three-dimensional structure of a protein, the oxygen store of muscle.
@@ -242,6 +244,7 @@ Using X-ray crystallography, Kendrew solved the first three-dimensional structur
 ## Principles that govern the folding of protein chains
 - id: bi7 · type: read · creator: Christian Anfinsen, Nobel lecture · year: 1972 · length: about 2 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/1972/anfinsen/lecture
 
 ### Introduction
 Anfinsen showed that an unfolded enzyme refolds by itself, so a protein's sequence holds the information for its shape.
@@ -314,6 +317,7 @@ This stage covers the model of the nerve impulse, a method for recording single 
 ## A quantitative description of membrane current
 - id: bi9 · type: read · creator: Alan Hodgkin and Andrew Huxley · year: 1952 · length: about 4 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1392413
 
 ### Introduction
 Experiments on squid giant axons led to equations for how sodium and potassium currents create the nerve impulse.
@@ -342,6 +346,7 @@ Experiments on squid giant axons led to equations for how sodium and potassium c
 ## Erwin Neher, Bert Sakmann and the patch clamp
 - id: bi10 · type: read · creator: Nobel Prize 1991 materials · year: 1976 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1991/summary/
 
 ### Introduction
 A glass pipette sealed onto a cell let scientists record the tiny current through a single ion channel opening and closing.
@@ -398,6 +403,7 @@ The cell membrane was pictured as a fluid sheet of lipids with proteins floating
 ## The structure of the potassium channel
 - id: bi12 · type: read · creator: Roderick MacKinnon and colleagues; Nobel Prize 2003 materials · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2003/mackinnon/lecture/
 
 ### Introduction
 An atomic picture showed how a channel lets potassium ions through quickly while blocking smaller sodium ions.
@@ -570,6 +576,7 @@ This stage covers protein crystallography's great pioneer, a molecular ruler mad
 ## Dorothy Hodgkin and the structure of insulin
 - id: bi17 · type: read · creator: Nobel Prize 1964 materials and free histories · year: 1969 · length: about 2 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/1964/perspectives
 
 ### Introduction
 After 35 years of work, Dorothy Hodgkin solved insulin's structure, having earlier solved penicillin and vitamin B12.
@@ -598,6 +605,7 @@ After 35 years of work, Dorothy Hodgkin solved insulin's structure, having earli
 ## Energy transfer: a spectroscopic ruler
 - id: bi18 · type: read · creator: Lubert Stryer and Richard Haugland, *PNAS* · year: 1967 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC335693
 
 ### Introduction
 Energy passed between two dyes depends on their distance, so FRET can measure distances of a few nanometres inside molecules.
@@ -626,6 +634,7 @@ Energy passed between two dyes depends on their distance, so FRET can measure di
 ## Green fluorescent protein
 - id: bi19 · type: read · creator: Nobel Prize 2008 materials (Shimomura, Chalfie and Tsien) · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2008/popular-information/
 
 ### Introduction
 A glowing protein from a jellyfish, first purified by Osamu Shimomura, became a way to tag and watch proteins in living cells.
@@ -654,6 +663,7 @@ A glowing protein from a jellyfish, first purified by Osamu Shimomura, became a 
 ## Kurt Wüthrich and protein NMR
 - id: bi20 · type: read · creator: Nobel Prize 2002 materials · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2002/wuthrich/lecture/
 
 ### Introduction
 A Swiss chemist showed how nuclear magnetic resonance can solve protein structures in solution, close to how they exist in cells.
@@ -698,6 +708,7 @@ The final stage covers how cells copy information with few errors, a search for 
 ## Kinetic proofreading
 - id: bi21 · type: read · creator: John Hopfield, *PNAS* · year: 1974 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC434344
 
 ### Introduction
 Hopfield showed that by spending energy in an extra step, cells can copy and read molecules with far fewer errors than equilibrium allows.

@@ -120,6 +120,7 @@ A classic textbook describing diseases caused by work, from metal poisoning to i
 ## ILO Encyclopaedia of Occupational Health and Safety
 - id: oj3 · type: read · creator: International Labour Organization · year: 1930 · length: about 10 hours (selections)
 - access: free | free online
+- link: https://www.ilo.org/publications/encyclopaedia-occupational-health-and-safety
 
 ### Introduction
 A huge reference, now free online, covering hazards, industries, health services and prevention in every kind of work.
@@ -148,6 +149,7 @@ A huge reference, now free online, covering hazards, industries, health services
 ## WHO/ILO joint estimates of the work-related burden of disease and injury, 2000–2016
 - id: oj4 · type: read · creator: World Health Organization and International Labour Organization · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240034945
 
 ### Introduction
 The first joint global estimate of deaths and illness caused by work, led by long working hours, air pollution at work and injuries.
@@ -443,6 +445,7 @@ This stage covers a WHO guide on work organisation, the effort–reward model of
 ## Work organization and stress
 - id: oj13 · type: read · creator: Stavroula Leka, Amanda Griffiths and Tom Cox, World Health Organization · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://iris.who.int/items/8e081409-b217-447f-a977-e6d627342e20
 
 ### Introduction
 A short WHO guide for employers and managers on how poor work organisation causes stress and how to prevent it.
@@ -499,6 +502,7 @@ A model in which stress comes from an imbalance between the effort people put in
 ## Healthy workplaces: a model for action
 - id: oj15 · type: read · creator: World Health Organization · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241599313
 
 ### Introduction
 WHO's model linking the physical work environment, the psychosocial environment, personal health resources and the community.
@@ -599,6 +603,7 @@ An international treaty requiring countries to have a national policy on safety 
 ## Working on a warmer planet: the impact of heat stress on labour productivity and decent work
 - id: oj18 · type: read · creator: International Labour Organization · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/major-publications/working-warmer-planet-effect-heat-stress-productivity-and-decent-work
 
 ### Introduction
 A report projecting that heat stress will cut working hours worldwide, hitting farm and building workers hardest.
@@ -627,6 +632,7 @@ A report projecting that heat stress will cut working hours worldwide, hitting f
 ## Child Labour: Global estimates 2020, trends and the road forward
 - id: oj19 · type: read · creator: International Labour Organization and UNICEF · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/major-publications/child-labour-global-estimates-2020-trends-and-road-forward
 
 ### Introduction
 Estimates that about 160 million children were in child labour, the first rise in two decades, with many in hazardous work.
@@ -727,6 +733,7 @@ An approach that joins protection from work hazards with wider efforts to improv
 ## Current global perspectives on silicosis: convergence of old and newly emergent hazards
 - id: oj22 · type: read · creator: Ryan Hoy and colleagues, *Respirology* · year: 2022 · length: about 2 hours
 - access: free-and-paid | free summaries are online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9310854/
 
 ### Introduction
 A review of new outbreaks of silicosis among young workers cutting engineered stone kitchen benchtops, alongside old hazards in mining.
@@ -755,6 +762,7 @@ A review of new outbreaks of silicosis among young workers cutting engineered st
 ## Caring for those who care: guide for the development and implementation of occupational health and safety programmes for health workers
 - id: oj23 · type: read · creator: World Health Organization and International Labour Organization · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240040779
 
 ### Introduction
 A guide to protecting health workers from infections, violence, injuries and burnout.

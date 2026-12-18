@@ -607,6 +607,7 @@ Two shapes that tile the plane only without repeating, with fivefold symmetry la
 ## An aperiodic monotile
 - id: gm18 · type: read · creator: David Smith, Joseph Myers, Craig Kaplan and Chaim Goodman-Strauss · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2303.10798
 
 ### Introduction
 A single shape, nicknamed “the hat”, that covers the plane but never in a repeating pattern, found by an amateur.
@@ -635,6 +636,7 @@ A single shape, nicknamed “the hat”, that covers the plane but never in a re
 ## A formal proof of the Kepler conjecture
 - id: gm19 · type: read · creator: Thomas Hales and colleagues · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1017/fmp.2017.1
 
 ### Introduction
 Kepler guessed the grocer's stack of oranges is densest; Hales proved it with computers and later checked the proof formally.
@@ -707,6 +709,7 @@ The final stage covers sphere packing in eight dimensions, computational geometr
 ## The sphere packing problem in dimension 8
 - id: gm21 · type: read · creator: Maryna Viazovska · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1603.04246
 
 ### Introduction
 Viazovska proved the E8 lattice is the densest sphere packing in eight dimensions, part of the work that won her a Fields Medal.

@@ -92,6 +92,7 @@ Evidence-based guidance on teaching age-appropriate lessons about bodies, relati
 ## Accelerate progress: sexual and reproductive health and rights for all
 - id: gn2 · type: read · creator: Guttmacher–Lancet Commission (Ann Starrs and colleagues) · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(18)30293-9
 
 ### Introduction
 A global commission that set out a broad definition of the field and an essential package of services for everyone.
@@ -148,6 +149,7 @@ A book that began as a booklet written by women for women, giving plain informat
 ## Defining sexual health: report of a technical consultation
 - id: gn4 · type: read · creator: World Health Organization · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/m/item/defining-sexual-health
 
 ### Introduction
 WHO's working definitions of sex, sexuality, sexual health and sexual rights, stressing wellbeing, not just the absence of disease.
@@ -399,6 +401,7 @@ A long-running standard reference on every contraceptive method, its effectivene
 ## Infertility prevalence estimates, 1990–2021
 - id: gn12 · type: read · creator: World Health Organization · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/978920068315
 
 ### Introduction
 A WHO report estimating that about one in six people worldwide experience infertility, in rich and poor countries alike.
@@ -443,6 +446,7 @@ This stage covers WHO's global strategy, a standard textbook on sexually transmi
 ## Global health sector strategies on HIV, viral hepatitis and sexually transmitted infections, 2022–2030
 - id: gn13 · type: read · creator: World Health Organization · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240053779
 
 ### Introduction
 WHO's plan to end these epidemics as public-health threats through prevention, testing, treatment and fair access.
@@ -471,6 +475,7 @@ WHO's plan to end these epidemics as public-health threats through prevention, t
 ## Preexposure chemoprophylaxis for HIV prevention (iPrEx)
 - id: gn14 · type: read · creator: Robert Grant and colleagues, *New England Journal of Medicine* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3079639/
 
 ### Introduction
 A trial in six countries showing that a daily pill taken before exposure reduced new HIV infections, especially when taken regularly.
@@ -571,6 +576,7 @@ This stage covers adolescent health, care after violence, global estimates of un
 ## Global Accelerated Action for the Health of Adolescents (AA-HA!)
 - id: gn17 · type: read · creator: World Health Organization and partners · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241512343
 
 ### Introduction
 Guidance for countries on adolescent health, including friendly services, education and protection from harm.
@@ -599,6 +605,7 @@ Guidance for countries on adolescent health, including friendly services, educat
 ## Responding to intimate partner violence and sexual violence against women: WHO clinical and policy guidelines
 - id: gn18 · type: read · creator: World Health Organization · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241548595
 
 ### Introduction
 Guidelines for health workers on supporting survivors, from first-line listening and safety to medical care.
@@ -627,6 +634,7 @@ Guidelines for health workers on supporting survivors, from first-line listening
 ## Unintended pregnancy and abortion by income, region, and the legal status of abortion
 - id: gn19 · type: read · creator: Jonathan Bearak and colleagues, *The Lancet Global Health* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S2214-109X(20)30315-6
 
 ### Introduction
 Global estimates showing that about 121 million unintended pregnancies happen each year and that abortion rates are similar where it is legally restricted.
@@ -655,6 +663,7 @@ Global estimates showing that about 121 million unintended pregnancies happen ea
 ## Menstrual health: a definition for policy, practice, and research
 - id: gn20 · type: read · creator: Julie Hennegan and colleagues, *Sexual and Reproductive Health Matters* · year: 2021 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8098749/
 
 ### Introduction
 A definition of menstrual health that includes accurate information, products, facilities, care and freedom from stigma.
@@ -755,6 +764,7 @@ A trial in South Africa and Uganda in which no women who received a twice-yearly
 ## Postexposure doxycycline to prevent bacterial sexually transmitted infections (DoxyPEP)
 - id: gn23 · type: read · creator: Anne Luetkemeyer and colleagues, *New England Journal of Medicine* · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10140182/
 
 ### Introduction
 A trial showing that a single dose of an antibiotic after sex cut bacterial infections, with concerns about antibiotic resistance.

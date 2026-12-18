@@ -120,6 +120,7 @@ A journalistic history of Zadeh's idea, its cool reception in the West and its s
 ## Fuzzy Logic (Stanford Encyclopedia of Philosophy)
 - id: kla3 · type: read · creator: Petr Cintula, Christian Fermüller and Carles Noguera · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/logic-fuzzy/
 
 ### Introduction
 A free encyclopedia entry on fuzzy logic as a family of logics, its connectives, proof systems and philosophical uses.
@@ -215,6 +216,7 @@ Black analysed vague words with “consistency profiles”, an idea close to the
 ## Fuzzy Sets
 - id: kla6 · type: read · creator: Lotfi Zadeh, *Information and Control* · year: 1965 · length: about 2 hours
 - access: free | free online (open archive)
+- link: https://doi.org/10.1016/S0019-9958(65)90241-X
 
 ### Introduction
 Zadeh's founding paper defines sets whose members belong to a degree between 0 and 1, with union, intersection and complement.
@@ -243,6 +245,7 @@ Zadeh's founding paper defines sets whose members belong to a degree between 0 a
 ## L-Fuzzy Sets
 - id: kla7 · type: read · creator: Joseph Goguen, *Journal of Mathematical Analysis and Applications* · year: 1967 · length: about 3 hours
 - access: free | free online (open archive)
+- link: https://doi.org/10.1016/0022-247X(67)90189-8
 
 ### Introduction
 Goguen let membership values come from an ordered structure called a lattice, not just numbers between 0 and 1.
@@ -571,6 +574,7 @@ This stage covers many-valued logic, the metamathematics of fuzzy logic, neuro-f
 ## Many-Valued Logic (Stanford Encyclopedia of Philosophy)
 - id: kla17 · type: read · creator: Siegfried Gottwald · year: 2000 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/archives/sum2000/entries/logic-manyvalued/
 
 ### Introduction
 A free entry on logics with more than two truth values, from Łukasiewicz's three-valued logic to infinitely many values.
@@ -655,6 +659,7 @@ Jang trained the parameters of a fuzzy system as if it were a neural network, le
 ## The Paradoxical Success of Fuzzy Logic
 - id: kla20 · type: read · creator: Charles Elkan, *IEEE Expert* · year: 1994 · length: about 2 hours
 - access: free-and-paid | a free copy is available
+- link: https://www.cs.cmu.edu/Groups/AI/areas/fuzzy/doc/elkan/0.html
 
 ### Introduction
 Elkan argued that a natural set of fuzzy rules collapses to two-valued logic, and that fuzzy controllers succeed for other reasons; many replies followed.
@@ -755,6 +760,7 @@ The paper describing fuzzy c-means, where each data point belongs to every clust
 ## scikit-fuzzy
 - id: kla23 · type: read · creator: The scikit-fuzzy developers · length: about 8 hours
 - access: free | free online (open-source software)
+- link: https://scikit-fuzzy.github.io/scikit-fuzzy/
 
 ### Introduction
 A free Python toolkit with tutorials on membership functions, fuzzy control systems and fuzzy c-means clustering.

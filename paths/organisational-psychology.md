@@ -93,6 +93,7 @@ The founding book of industrial psychology, on finding the best person for a job
 ## Industrial/Organizational (I/O) psychology
 - id: ok2 · type: read · creator: Berrin Erdogan and Talya N. Bauer (Noba Project) · length: about 2 hours
 - access: free | free online
+- link: https://www.noba.to/modules/industrial-organizational-i-o-psychology
 
 ### Introduction
 A free chapter on the history of the field and its main topics: selection, training, performance, motivation and wellbeing.
@@ -273,6 +274,7 @@ Highhouse asks why managers keep trusting unstructured interviews and gut feelin
 ## O*NET OnLine
 - id: ok8 · type: read · creator: US Department of Labor · length: about 3 hours
 - access: free | free online
+- link: https://www.onetonline.org/
 
 ### Introduction
 A free database describing the tasks, skills, knowledge and work styles of about a thousand occupations, widely used for job analysis.
@@ -401,6 +403,7 @@ Wrzesniewski and Dutton show how workers reshape their tasks, relationships and 
 ## Workplace stress: a collective challenge
 - id: ok12 · type: read · creator: International Labour Organization · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/workplace-stress-collective-challenge
 
 ### Introduction
 A free ILO report on the causes and costs of work stress around the world and on how employers, workers and governments can prevent it.
@@ -501,6 +504,7 @@ Demerouti and colleagues show that heavy demands lead to exhaustion, while a lac
 ## Burdens of heart disease and stroke attributable to long working hours
 - id: ok15 · type: read · creator: Frank Pega and colleagues (WHO and ILO), *Environment International* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/j.envint.2021.106595
 
 ### Introduction
 A joint WHO and ILO study estimating deaths from heart disease and stroke linked to working 55 hours or more a week in 194 countries.
@@ -730,6 +734,7 @@ Parker and Grote argue that technology does not decide what jobs become; choices
 ## The effects of remote work on collaboration among information workers
 - id: ok22 · type: read · creator: Longqi Yang and colleagues, *Nature Human Behaviour* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41562-021-01196-4
 
 ### Introduction
 A study of more than 60,000 Microsoft employees found that firm-wide remote work made collaboration more siloed and less dynamic.

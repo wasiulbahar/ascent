@@ -500,6 +500,7 @@ The authors describe classrooms as communities that build knowledge together, su
 ## The Jigsaw Classroom
 - id: ql15 · type: read · creator: Elliot Aronson and colleagues · year: 1978 · length: about 4 hours
 - access: free-and-paid | a free website by Aronson explains the method
+- link: https://jigsaw.org/
 
 ### Introduction
 A method in which each student learns one piece of a topic and teaches it to a group, first used to ease tensions in desegregated schools.
@@ -528,6 +529,7 @@ A method in which each student learns one piece of a topic and teaches it to a g
 ## Computer-supported collaborative learning: an historical perspective
 - id: ql16 · type: read · creator: Gerry Stahl, Timothy Koschmann and Dan Suthers · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://www.gerrystahl.net/cscl/CSCL_English.pdf
 
 ### Introduction
 A free chapter tracing the field of computer-supported collaborative learning (CSCL) and how it studies meaning-making in groups.

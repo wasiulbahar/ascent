@@ -148,6 +148,7 @@ A guide to hundreds of methods for social innovation, new ideas that meet social
 ## Global Innovation Index
 - id: id4 · type: read · creator: World Intellectual Property Organization (WIPO) · length: about 3 hours
 - access: free | free online
+- link: https://www.wipo.int/web-publications/global-innovation-index-2025/en/index.html
 
 ### Introduction
 A yearly ranking of more than 130 economies on innovation inputs, such as research and education, and outputs, such as patents and creative goods.
@@ -526,6 +527,7 @@ Frugal, flexible innovation from India and other emerging markets, such as a cla
 ## Democratizing Innovation
 - id: id16 · type: read · creator: Eric von Hippel · year: 2005 · length: about 7 hours
 - access: free | free online from the author
+- link: https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf
 
 ### Introduction
 Users, not only manufacturers, invent many products, from sports equipment to scientific tools. “Lead users” who need something before others are a rich source of ideas.
@@ -726,6 +728,7 @@ The source of the “Collingridge dilemma”: early on, a technology's effects a
 ## The Wealth of Networks
 - id: id22 · type: read · creator: Yochai Benkler · year: 2006 · length: about 15 hours
 - access: free | free online under an open licence
+- link: https://cyber.harvard.edu/wealth_of_networks/Download_PDFs_of_the_book
 
 ### Introduction
 A legal scholar argues that “commons-based peer production”, as in Wikipedia and free software, is a powerful new way to create information and innovation outside markets and firms.

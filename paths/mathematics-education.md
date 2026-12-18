@@ -343,6 +343,7 @@ Drawing on TIMSS videos of lessons in Germany, Japan and the United States, the 
 ## A lesson is like a swiftly flowing river
 - id: qe10 · type: read · creator: Catherine Lewis and Ineko Tsuchida, *American Educator* · year: 1998 · length: about 1 hour
 - access: free | free online
+- link: https://lessonresearch.net/wp-content/uploads/2018/02/lesson.pdf
 
 ### Introduction
 An introduction to Japanese lesson study, where teachers jointly plan a research lesson, watch it taught and discuss it.
@@ -371,6 +372,7 @@ An introduction to Japanese lesson study, where teachers jointly plan a research
 ## TIMSS 2019 International Results in Mathematics and Science
 - id: qe11 · type: read · creator: Ina V. S. Mullis and colleagues, IEA · year: 2020 · length: about 5 hours
 - access: free | free online
+- link: https://timssandpirls.bc.edu/timss2019/international-results/
 
 ### Introduction
 The results of a study testing fourth and eighth graders in dozens of countries, with background data on schools and homes.

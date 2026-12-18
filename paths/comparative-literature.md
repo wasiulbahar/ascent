@@ -189,6 +189,7 @@ This stage follows Indian fables across the world, the Buddha's life turned into
 ## The Panchatantra
 - id: fg5 · type: read · creator: translated by Arthur W. Ryder · year: c. 200 BCE–300 CE · length: about 8 hours
 - access: free | free online
+- link: https://franpritchett.com/00litlinks/panchatantra_ryder/index.html
 
 ### Introduction
 Indian animal fables framed as lessons for princes, which travelled through Persian and Arabic as *Kalila and Dimna* into dozens of languages.
@@ -759,6 +760,7 @@ Mufti argues that world literature grew out of British and European Orientalism 
 ## My father's suitcase
 - id: fg23 · type: read · creator: Orhan Pamuk · year: 2006 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/literature/2006/pamuk/lecture/
 
 ### Introduction
 Pamuk's Nobel lecture on opening his father's suitcase of writings, on becoming a writer in Istanbul and on feeling far from the literary centre.

@@ -188,6 +188,7 @@ This stage covers a smelter that damaged farms in another country, the first glo
 ## *Trail Smelter* arbitration
 - id: ew5 · type: read · creator: US–Canada arbitral tribunal, with free case summaries · year: 1941 · length: about 2 hours
 - access: free | free online
+- link: https://legal.un.org/riaa/vol_3.shtml
 
 ### Introduction
 Fumes from a smelter in British Columbia damaged farms in Washington state, and the tribunal held that no state may let its territory cause serious harm to another.
@@ -272,6 +273,7 @@ Argentina challenged a pulp mill built by Uruguay on a shared river; the Court h
 ## The polluter-pays principle
 - id: ew8 · type: read · creator: OECD Recommendation on environmental policies, with free explainers · year: 1972 · length: about 2 hours
 - access: free | free online
+- link: https://legalinstruments.oecd.org/public/doc/4/4.en.pdf
 
 ### Introduction
 The OECD recommended that polluters bear the costs of preventing and controlling pollution, rather than taxpayers.
@@ -372,6 +374,7 @@ Tanneries in Tamil Nadu polluted rivers and farmland, and the court made the pre
 ## The US Clean Air Act
 - id: ew11 · type: read · creator: US Congress, with free EPA guides · year: 1970 · length: about 3 hours
 - access: free | free online
+- link: https://www.epa.gov/clean-air-act-overview/clean-air-act-text
 
 ### Introduction
 The main US law on air pollution, under which the Environmental Protection Agency sets national air quality standards and limits emissions.
@@ -400,6 +403,7 @@ The main US law on air pollution, under which the Environmental Protection Agenc
 ## *SERAC v Nigeria* (the Ogoni case)
 - id: ew12 · type: read · creator: African Commission on Human and Peoples' Rights, with free case summaries · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://hrlibrary.umn.edu/africa/comcases/155-96.html
 
 ### Introduction
 Oil pollution in Ogoniland was held to violate the rights to health and to a satisfactory environment under the African Charter.
@@ -444,6 +448,7 @@ This stage covers the law that invented impact assessment, two treaties giving t
 ## The US National Environmental Policy Act (NEPA)
 - id: ew13 · type: read · creator: US Congress, with free guides from the Council on Environmental Quality · year: 1969 · length: about 3 hours
 - access: free | free online
+- link: https://www.energy.gov/nepa/articles/national-environmental-policy-act-1969
 
 ### Introduction
 The first law requiring governments to study the environmental effects of major projects before deciding, copied by many countries.
@@ -472,6 +477,7 @@ The first law requiring governments to study the environmental effects of major 
 ## The Aarhus Convention
 - id: ew14 · type: read · creator: UN Economic Commission for Europe · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://www.informea.org/en/treaties/aarhus-convention/text
 
 ### Introduction
 A treaty giving the public three rights: access to environmental information, participation in decisions and access to justice.
@@ -528,6 +534,7 @@ Latin America's treaty on environmental information, participation and justice, 
 ## *Tennessee Valley Authority v Hill*
 - id: ew16 · type: read · creator: US Supreme Court, with free case summaries · year: 1978 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-437/pdf/USREPORTS-437-153.pdf
 
 ### Introduction
 The Endangered Species Act stopped a nearly finished dam because it threatened the snail darter, a small fish.
@@ -572,6 +579,7 @@ This stage covers four landmark climate cases from the United States, the Nether
 ## *Massachusetts v EPA*
 - id: ew17 · type: read · creator: US Supreme Court, with free case summaries · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-549/pdf/USREPORTS-549-497.pdf
 
 ### Introduction
 States sued the Environmental Protection Agency, and the court held that greenhouse gases are air pollutants that the agency may regulate.
@@ -600,6 +608,7 @@ States sued the Environmental Protection Agency, and the court held that greenho
 ## *Urgenda Foundation v State of the Netherlands*
 - id: ew18 · type: read · creator: Supreme Court of the Netherlands, with free English translation · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.urgenda.nl/wp-content/uploads/ENG-Dutch-Supreme-Court-Urgenda-v-Netherlands-20-12-2019.pdf
 
 ### Introduction
 A citizens' group won an order that the Dutch state cut emissions by at least 25% below 1990 levels by the end of 2020.
@@ -656,6 +665,7 @@ A farmer argued that the government's failure to act on climate change violated 
 ## *Verein KlimaSeniorinnen Schweiz v Switzerland*
 - id: ew20 · type: read · creator: European Court of Human Rights, with free case summaries · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://www.echr.coe.int/w/grand-chamber-rulings-in-the-climate-change-cases
 
 ### Introduction
 An association of older Swiss women won a ruling that weak climate policy breached the right to respect for private and family life.
@@ -700,6 +710,7 @@ The final stage covers rights of nature in Ecuador and New Zealand, a South Afri
 ## Rights of nature in Ecuador
 - id: ew21 · type: read · creator: Constitution of Ecuador and the *Los Cedros* ruling, with free commentaries · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://pdba.georgetown.edu/Constitutions/Ecuador/english08.html
 
 ### Introduction
 Ecuador's constitution gives nature the right to exist and regenerate, and in 2021 its Constitutional Court used it to protect the Los Cedros cloud forest.

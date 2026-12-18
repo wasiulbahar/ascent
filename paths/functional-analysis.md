@@ -121,6 +121,7 @@ Recorded lectures and notes covering normed spaces, Lebesgue integration, Hilber
 ## Topics in Real and Functional Analysis
 - id: kni3 · type: read · creator: Gerald Teschl · length: about 50 hours
 - access: free | free online
+- link: https://www.mat.univie.ac.at/~gerald/ftp/book-fa/
 
 ### Introduction
 A free online textbook from the University of Vienna covering Hilbert and Banach spaces, spectral theory and applications to equations.

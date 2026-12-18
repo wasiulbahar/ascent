@@ -714,6 +714,7 @@ Read entries from medieval chronicles and ask who wrote them, for whom, and what
 ## Medievalism and its misuse
 - id: md23 · type: read · creator: Public Medievalist and Medievalists of Color · year: 2016 onwards · length: about 4 hours
 - access: free | free online
+- link: https://publicmedievalist.com
 
 ### Introduction
 Scholars examine how the Middle Ages are imagined today, in films, games and politics, and how myths of an all-white, purely Christian medieval Europe have been used by extremists.

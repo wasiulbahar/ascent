@@ -121,6 +121,7 @@ Recorded Stanford lectures and free notes on Fourier series, the Fourier transfo
 ## An Interactive Introduction to Fourier Transforms
 - id: jwu3 · type: read · creator: Jez Swanson · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://jezzamon.com/fourier/
 
 ### Introduction
 A playful web essay where you draw waves and shapes and watch them split into circles and sine waves.
@@ -402,6 +403,7 @@ At 19, Kolmogorov built an integrable function whose Fourier series fails to con
 ## On convergence and growth of partial sums of Fourier series
 - id: jwu12 · type: read · creator: Lennart Carleson, *Acta Mathematica* · year: 1966 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.1007/BF02392815
 
 ### Introduction
 Carleson proved that Fourier series of square-integrable functions converge almost everywhere, a famously hard result.
@@ -446,6 +448,7 @@ This stage covers Calderón and Zygmund's founding paper, Stein's classic book, 
 ## On the existence of certain singular integrals
 - id: jwu13 · type: read · creator: Alberto Calderón and Antoni Zygmund, *Acta Mathematica* · year: 1952 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.1007/BF02392130
 
 ### Introduction
 Calderón and Zygmund built the theory of singular integral operators that generalise the Hilbert transform to many dimensions.
@@ -502,6 +505,7 @@ A classic monograph that made Calderón–Zygmund theory accessible, with maxima
 ## Hp spaces of several variables
 - id: jwu15 · type: read · creator: Charles Fefferman and Elias Stein, *Acta Mathematica* · year: 1972 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.1007/BF02392215
 
 ### Introduction
 Fefferman and Stein gave real-variable methods for Hardy spaces and showed that BMO is the dual of H1.
@@ -731,6 +735,7 @@ A clear article on how wavelets grew from pure mathematics and geophysics into t
 ## Robust uncertainty principles: exact signal reconstruction from highly incomplete frequency information
 - id: jwu22 · type: read · creator: Emmanuel Candès, Justin Romberg and Terence Tao · year: 2006 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/math/0409186
 
 ### Introduction
 A founding paper of compressed sensing, showing sparse signals can be recovered exactly from far fewer samples than expected.
@@ -759,6 +764,7 @@ A founding paper of compressed sensing, showing sparse signals can be recovered 
 ## Proof of the main conjecture in Vinogradov's mean value theorem for degrees higher than three
 - id: jwu23 · type: read · creator: Jean Bourgain, Ciprian Demeter and Larry Guth · year: 2016 · length: about 5 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1512.01565
 
 ### Introduction
 Using a harmonic analysis tool called decoupling, the authors settled a century-old problem in number theory.

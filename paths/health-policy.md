@@ -92,6 +92,7 @@ A journalist visits doctors in several rich countries to compare how they provid
 ## The World Health Report 2000: Health Systems: Improving Performance
 - id: hj2 · type: read · creator: World Health Organization · year: 2000 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/924156198X
 
 ### Introduction
 A report that defined the goals of health systems and ranked 191 countries, sparking a long debate about how to measure performance.
@@ -148,6 +149,7 @@ A short textbook on the actors, interests and power that shape health policy, wi
 ## Health Policy and Systems Research: A Methodology Reader
 - id: hj4 · type: read · creator: Lucy Gilson (editor), Alliance for Health Policy and Systems Research and WHO · year: 2012 · length: about 10 hours (selections)
 - access: free | free online
+- link: https://ahpsr.who.int/publications/i/item/2015-07-15-health-policy-and-systems-research
 
 ### Introduction
 A free collection of papers showing how researchers study health systems, from case studies to policy analysis.
@@ -343,6 +345,7 @@ A paper introducing the health policy triangle: content, context, process and th
 ## SUPPORT Tools for evidence-informed health Policymaking
 - id: hj10 · type: read · creator: Andrew Oxman, John Lavis, Simon Lewin and Atle Fretheim, *Health Research Policy and Systems* · year: 2009 · length: about 6 hours
 - access: free | free online
+- link: https://link.springer.com/journal/12961/volumes-and-issues/7-1/supplement
 
 ### Introduction
 A free series of short guides on how policymakers can find, judge and use research evidence.
@@ -399,6 +402,7 @@ A guide to reform built around five “control knobs”: financing, payment, org
 ## The Helsinki Statement on Health in All Policies
 - id: hj12 · type: read · creator: World Health Organization, 8th Global Conference on Health Promotion · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241506908
 
 ### Introduction
 A statement urging governments to consider health in every sector, from transport and housing to trade.
@@ -443,6 +447,7 @@ This stage covers global monitoring of universal health coverage, detailed revie
 ## Tracking Universal Health Coverage: 2023 Global Monitoring Report
 - id: hj13 · type: read · creator: World Health Organization and World Bank · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240080379
 
 ### Introduction
 A report finding that progress on service coverage stalled while about two billion people faced financial hardship from health costs.
@@ -571,6 +576,7 @@ This stage covers the main international health treaty, a commission on health l
 ## International Health Regulations (2005)
 - id: hj17 · type: read · creator: World Health Organization · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241580496
 
 ### Introduction
 A legally binding agreement requiring countries to detect, report and respond to public-health emergencies of international concern.
@@ -699,6 +705,7 @@ The final stage covers the quality of care, lessons from COVID-19, health in cli
 ## High-quality health systems in the Sustainable Development Goals era: time for a revolution
 - id: hj21 · type: read · creator: Margaret Kruk and colleagues, *The Lancet Global Health* Commission · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7734391/
 
 ### Introduction
 A commission finding that millions of deaths each year come from poor-quality care, not lack of access, and calling for quality to be at the heart of systems.
@@ -755,6 +762,7 @@ A commission describing failures of prevention, cooperation and fairness during 
 ## COP28 UAE Declaration on Climate and Health
 - id: hj23 · type: read · creator: COP28 Presidency and World Health Organization · year: 2023 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/m/item/cop28-uae-declaration-on-climate-and-health
 
 ### Introduction
 The first declaration on health at a UN climate summit, signed by more than 120 countries.

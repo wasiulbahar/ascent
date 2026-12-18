@@ -327,6 +327,7 @@ A history of how Britain and France carved up the Ottoman Middle East during and
 ## The Sykes–Picot Agreement and the Balfour Declaration
 - id: me10 · type: read · creator: Texts from the Avalon Project and the Wilson Center · year: 1916–1917 · length: about 2 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/20th_century/sykes.asp
 
 ### Introduction
 Read the 1916 secret agreement dividing Arab lands into British and French zones, and the 1917 British promise of a “national home for the Jewish people” in Palestine.
@@ -575,6 +576,7 @@ How a broad movement against the Shah in 1979 became an Islamic Republic under A
 ## The Iraq wars
 - id: me18 · type: read · creator: Charles Tripp, *A History of Iraq*; the UK Iraq Inquiry (Chilcot) report summary · year: 2016 · length: about 12 hours
 - access: free-and-paid | the Chilcot summary is free; Tripp's book is paid
+- link: https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf
 
 ### Introduction
 The Iran–Iraq war, the 1991 Gulf War and the 2003 US-led invasion. The UK's official inquiry found the case for war was presented with unjustified certainty.

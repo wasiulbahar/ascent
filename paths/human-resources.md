@@ -212,6 +212,7 @@ Decades of research compare work samples, cognitive tests and interviews; a 2022
 ## Structured interviewing guide
 - id: hr6 · type: read · creator: Google re:Work · length: about 2 hours
 - access: free | free online
+- link: https://rework.withgoogle.com/en/guides/hiring-use-structured-interviewing
 
 ### Introduction
 Ask every candidate the same job-related questions and score answers against agreed rubrics to make interviews fairer and more predictive.
@@ -240,6 +241,7 @@ Ask every candidate the same job-related questions and score answers against agr
 ## Are Emily and Greg More Employable than Lakisha and Jamal?
 - id: hr7 · type: read · creator: Marianne Bertrand and Sendhil Mullainathan · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w9873
 
 ### Introduction
 A field experiment sending identical CVs with different names found large racial gaps in callbacks.
@@ -396,6 +398,7 @@ Describes replacing annual ratings with frequent check-ins and questions about f
 ## Global Wage Report
 - id: hr12 · type: read · creator: International Labour Organization · year: biennial · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/sites/default/files/2025-01/GWR-2024-25.pdf
 
 ### Introduction
 The ILO's analysis of wage trends, inequality and gender pay gaps around the world, and policies to close them.
@@ -624,6 +627,7 @@ Unions and employers negotiate pay and conditions together; bargaining coverage 
 ## Violence and Harassment Convention (C190)
 - id: hr19 · type: read · creator: International Labour Organization · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.ilo.org/resource/ilc/108/violence-and-harassment-convention-2019-no-190
 
 ### Introduction
 The first international treaty recognising everyone's right to a world of work free from violence and harassment.
@@ -652,6 +656,7 @@ The first international treaty recognising everyone's right to a world of work f
 ## WHO guidelines on mental health at work
 - id: hr20 · type: read · creator: World Health Organization · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK586372
 
 ### Introduction
 Recommendations for organisations: manage psychosocial risks, train managers, support workers with mental health conditions, and help them return to work.
@@ -753,6 +758,7 @@ Using data on hiring, performance, collaboration and turnover to improve decisio
 ## Hybrid working from home improves retention without damaging performance
 - id: hr23 · type: read · creator: Nicholas Bloom and colleagues, *Nature* · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-024-07500-2
 
 ### Introduction
 A randomised trial at a large company found two days a week at home cut resignations by a third with no loss of performance.

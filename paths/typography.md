@@ -612,6 +612,7 @@ A free typeface designed for readers with low vision. It makes easily confused c
 ## Fundamental text and font styling
 - id: te20 · type: read · creator: MDN Web Docs (Mozilla) · length: about 3 hours
 - access: free | free online
+- link: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals
 
 ### Introduction
 Free web documentation on styling text in CSS: font families and fallbacks, size, weight, line height, letter spacing and alignment, with live examples you can edit.

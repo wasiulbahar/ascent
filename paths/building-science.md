@@ -120,6 +120,7 @@ Banham argues that heating, lighting and ventilation matter as much to architect
 ## Building Science Corporation articles
 - id: qu3 · type: read · creator: Joseph Lstiburek and colleagues · length: about 6 hours
 - access: free | free online
+- link: https://buildingscience.com/bsc-document-type/published-articles
 
 ### Introduction
 Free, lively articles on how walls and roofs fail and succeed, built on four control layers that keep out water, air, vapour and heat.
@@ -528,6 +529,7 @@ A study of concert halls and theatres that links measured reverberation, clarity
 ## Environmental Noise Guidelines for the European Region
 - id: qu16 · type: read · creator: World Health Organization · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789289053563
 
 ### Introduction
 WHO guidelines that set recommended limits for noise from road traffic, railways, aircraft and wind turbines, based on evidence about sleep, heart disease and learning.
@@ -572,6 +574,7 @@ This stage covers free energy simulation, free design tools, a textbook on simul
 ## EnergyPlus
 - id: qu17 · type: read · creator: US Department of Energy · year: 2001 · length: about 10 hours
 - access: free | free online
+- link: https://www.energy.gov/eere/buildings/articles/energyplus
 
 ### Introduction
 Free, open-source whole-building energy simulation software that models heating, cooling, lighting, ventilation and water use hour by hour.
@@ -600,6 +603,7 @@ Free, open-source whole-building energy simulation software that models heating,
 ## Ladybug Tools
 - id: qu18 · type: read · creator: Mostapha Sadeghipour Roudsari, Chris Mackey and contributors · year: 2013 · length: about 8 hours
 - access: free | free online
+- link: https://www.ladybug.tools/
 
 ### Introduction
 Free plug-ins that bring weather data, sun paths, daylight and energy simulation into the design software architects already use.
@@ -728,6 +732,7 @@ The standard text on how fires start, grow and spread in rooms, including flasho
 ## Investigation of the Kansas City Hyatt Regency Walkways Collapse
 - id: qu22 · type: read · creator: US National Bureau of Standards · year: 1982 · length: about 4 hours
 - access: free | free online
+- link: https://www.nist.gov/publications/investigation-kansas-city-hyatt-regency-walkways-collapse-nbs-bss-143
 
 ### Introduction
 The official investigation of the 1981 collapse that killed 114 people, which found that a change from single to double hanger rods doubled the load on a connection.
@@ -756,6 +761,7 @@ The official investigation of the 1981 collapse that killed 114 people, which fo
 ## WHO Guidelines for Indoor Air Quality: Dampness and Mould
 - id: qu23 · type: read · creator: World Health Organization · year: 2009 · length: about 4 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK143943/
 
 ### Introduction
 WHO guidelines finding that damp and mould in buildings raise the risk of asthma and breathing problems, and that preventing damp is the key action.

@@ -92,6 +92,7 @@ Tells how Howard Florey's team in Oxford turned Fleming's mould into a medicine,
 ## The Drug Development Process
 - id: yv2 · type: read · creator: US Food and Drug Administration · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://www.fda.gov/ForPatients/Approvals/Drugs/
 
 ### Introduction
 A free guide to the five steps a medicine passes through: discovery, laboratory and animal research, clinical trials, review and safety monitoring after approval.
@@ -215,6 +216,7 @@ Called for factories to use science and risk management and to adopt new technol
 ## ICH Q8(R2): Pharmaceutical Development
 - id: yv6 · type: read · creator: International Council for Harmonisation · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://www.fda.gov/media/71535/download
 
 ### Introduction
 Introduces the quality target product profile, critical quality attributes and the design space within which a process may vary.
@@ -243,6 +245,7 @@ Introduces the quality target product profile, critical quality attributes and t
 ## Understanding Pharmaceutical Quality by Design
 - id: yv7 · type: read · creator: Lawrence X. Yu and colleagues, *The AAPS Journal* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4070262
 
 ### Introduction
 FDA scientists explain quality by design step by step, from defining the target product to setting a control strategy.
@@ -271,6 +274,7 @@ FDA scientists explain quality by design step by step, from defining the target 
 ## ICH Q9: Quality Risk Management
 - id: yv8 · type: read · creator: International Council for Harmonisation · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://www.ema.europa.eu/en/documents/scientific-guideline/international-conference-harmonisation-technical-requirements-registration-pharmaceuticals-human-use_en-3.pdf
 
 ### Introduction
 Sets out how to identify, assess and control risks to medicine quality, with tools such as failure mode and effects analysis.
@@ -399,6 +403,7 @@ Describes cases where a crystal form that was easy to make could no longer be ma
 ## Process Validation: General Principles and Practices
 - id: yv12 · type: read · creator: US Food and Drug Administration · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.fda.gov/ucm/groups/fdagov-public/@fdagov-drugs-gen/documents/document/ucm070336.pdf
 
 ### Introduction
 Defines validation as a life cycle of process design, process qualification and continued process verification.
@@ -655,6 +660,7 @@ An international guideline on how to design, control and register continuous pro
 ## Contaminated heparin associated with adverse clinical events and activation of the contact system
 - id: yv20 · type: read · creator: Takashi Kishimoto and colleagues, *New England Journal of Medicine* · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3778681
 
 ### Introduction
 Identified a cheap, chemically altered substance in heparin from the supply chain that caused severe reactions and deaths around 2008.
@@ -699,6 +705,7 @@ The final stage covers why medicines run short, a plan for continuous bioprocess
 ## Drug Shortages: Root Causes and Potential Solutions
 - id: yv21 · type: read · creator: US Food and Drug Administration · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.fda.gov/drugs/drug-shortages/report-drug-shortages-root-causes-and-potential-solutions
 
 ### Introduction
 Finds that shortages often come from low prices for old generic medicines, which give makers little reason to invest in quality and spare capacity.

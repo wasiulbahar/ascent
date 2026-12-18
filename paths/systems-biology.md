@@ -502,6 +502,7 @@ Two genes that repress each other made a switch that bacteria could flip and rem
 ## Nature, nurture, or chance: stochastic gene expression and its consequences
 - id: si15 · type: read · creator: Arjun Raj and Alexander van Oudenaarden · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3118044
 
 ### Introduction
 A review of where gene expression noise comes from and how cells use or suppress it, from bacteria to development.
@@ -574,6 +575,7 @@ This stage covers flux balance analysis, a model of a whole bacterial cell, a fr
 ## What is flux balance analysis?
 - id: si17 · type: read · creator: Jeffrey Orth, Ines Thiele and Bernhard Palsson · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3108565
 
 ### Introduction
 A short primer on predicting the flow of metabolism through a genome-scale network using only stoichiometry and constraints.
@@ -602,6 +604,7 @@ A short primer on predicting the flow of metabolism through a genome-scale netwo
 ## A whole-cell computational model predicts phenotype from genotype
 - id: si18 · type: read · creator: Jonathan Karr, Markus Covert and colleagues · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3413483
 
 ### Introduction
 A model including every known gene of *Mycoplasma genitalium* simulated its whole life cycle and predicted the effects of gene loss.

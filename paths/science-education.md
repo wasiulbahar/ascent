@@ -120,6 +120,7 @@ A statement of the science, mathematics and technology all adults should know, w
 ## Principles and Big Ideas of Science Education
 - id: qf3 · type: read · creator: Wynne Harlen (editor), Association for Science Education · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.interacademies.org/publication/principles-and-big-ideas-science-education
 
 ### Introduction
 An international group of scientists and educators proposes a small set of big ideas that school science should build towards.
@@ -370,6 +371,7 @@ A Harvard physicist explains how short conceptual questions, voting and discussi
 ## Active learning increases student performance in science, engineering, and mathematics
 - id: qf11 · type: read · creator: Scott Freeman and colleagues, *PNAS* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/
 
 ### Introduction
 A meta-analysis of 225 studies finding that students in traditional lectures were about 1.5 times more likely to fail than those in active classes.
@@ -470,6 +472,7 @@ A framework built on three dimensions, scientific practices, crosscutting concep
 ## Beyond 2000: Science Education for the Future
 - id: qf14 · type: read · creator: Robin Millar and Jonathan Osborne (editors), King's College London · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://www.nuffieldfoundation.org/wp-content/uploads/2015/11/Beyond-2000.pdf
 
 ### Introduction
 A report arguing that school science should aim first at scientific literacy for all citizens, not only at training future scientists.

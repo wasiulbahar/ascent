@@ -274,6 +274,7 @@ The physician famous for cholera also studied anaesthetic doses scientifically a
 ## Curare in anaesthesia
 - id: ax8 · type: read · creator: Harold Griffith and Enid Johnson, with free histories · year: 1942 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1097/00000542-194207000-00006
 
 ### Introduction
 Doctors in Montreal used curare, a South American arrow poison, to relax muscles during surgery, allowing lighter anaesthesia.
@@ -346,6 +347,7 @@ The leading reference textbook of anaesthesia, from physiology and pharmacology 
 ## Anaesthesia Tutorial of the Week
 - id: ax10 · type: read · creator: World Federation of Societies of Anaesthesiologists · length: about 20 hours
 - access: free | free online
+- link: https://resources.wfsahq.org/anaesthesia-tutorial-of-the-week/
 
 ### Introduction
 Free short tutorials written by anaesthetists for colleagues worldwide, from basic science to clinical cases.
@@ -502,6 +504,7 @@ Interviews about critical incidents showed most anaesthesia mishaps came from hu
 ## Difficult Airway Society guidelines for unanticipated difficult intubation
 - id: ax15 · type: read · creator: Christopher Frerk and colleagues, *British Journal of Anaesthesia* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4650961
 
 ### Introduction
 A step-by-step plan for when a breathing tube cannot be placed, ending with an emergency front-of-neck airway.
@@ -574,6 +577,7 @@ This stage covers a global workforce survey, a charity for oximeters, a drug tha
 ## The WFSA Global Anesthesiology Workforce Survey
 - id: ax17 · type: read · creator: Paul Kempthorne and colleagues, *Anesthesia & Analgesia* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pubmed.ncbi.nlm.nih.gov/28753173/
 
 ### Introduction
 A survey of 153 countries found huge gaps, with many countries having fewer than five physician anaesthesia providers per 100,000 people.
@@ -730,6 +734,7 @@ A review arguing that general anaesthesia is a reversible drug-induced coma rath
 ## The GAS trial: anaesthesia in infancy and later development
 - id: ax22 · type: read · creator: Mary Ellen McCann, Andrew Davidson and colleagues, *The Lancet* · year: 2019 · length: about 2 hours
 - access: free-and-paid | free summaries are available
+- link: https://repub.eur.nl/pub/121388
 
 ### Introduction
 A trial in several countries found that about an hour of general anaesthesia in infancy did not harm intelligence at age five.

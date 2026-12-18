@@ -347,6 +347,7 @@ Measurements of the solar surface showed patches moving up and down every five m
 ## Helioseismology
 - id: fq10 · type: read · creator: Jørgen Christensen-Dalsgaard, *Reviews of Modern Physics* · year: 2002 · length: about 8 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/astro-ph/0207403
 
 ### Introduction
 A review of how millions of sound waves trapped inside the Sun reveal its temperature, rotation and composition.
@@ -375,6 +376,7 @@ A review of how millions of sound waves trapped inside the Sun reveal its temper
 ## Solar models: current epoch and time dependences, neutrinos, and helioseismological properties
 - id: fq11 · type: read · creator: John Bahcall, Marc Pinsonneault and Sarbani Basu, *The Astrophysical Journal* · year: 2001 · length: about 5 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/astro-ph/0010346
 
 ### Introduction
 The standard solar model, tested against both helioseismology and neutrino counts, showing the Sun's interior is well understood.

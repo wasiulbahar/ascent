@@ -372,6 +372,7 @@ A study asking leading experts to agree on a definition of intercultural compete
 ## Intercultural Competences: Conceptual and Operational Framework
 - id: nf11 · type: read · creator: UNESCO · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20151215174123/http://unesdoc.unesco.org/images/0021/002197/219768e.pdf
 
 ### Introduction
 A free framework explaining intercultural competences as a “tree”, with roots in culture and communication and branches in practice.
@@ -528,6 +529,7 @@ A popular business guide sorting communication styles into linear-active, multi-
 ## Cultural Atlas
 - id: nf16 · type: read · creator: SBS and Mosaica · length: about 3 hours
 - access: free | free online
+- link: https://theculturalatlas.org/
 
 ### Introduction
 A free online guide to communication norms, etiquette and values in many cultures, written with community members.
@@ -628,6 +630,7 @@ An article arguing that communication theory reflects Western assumptions, and t
 ## Investing in Cultural Diversity and Intercultural Dialogue
 - id: nf19 · type: read · creator: UNESCO World Report · year: 2009 · length: about 8 hours
 - access: free | free online
+- link: https://www.uis.unesco.org/sites/default/files/documents/unesco-world-report-inveseting-in-cultural-diversity-and-intercultural-dialogue-2009-en.pdf
 
 ### Introduction
 A global report arguing that cultural diversity is a resource for development and peace, and that dialogue depends on fair conditions.

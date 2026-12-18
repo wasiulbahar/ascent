@@ -64,6 +64,7 @@ Begin with a free book on shaders, a site for sharing them, the first interactiv
 ## The Book of Shaders
 - id: cg1 · type: read · creator: Patricio Gonzalez Vivo and Jen Lowe · year: 2015 · length: about 10 hours
 - access: free | free online
+- link: https://thebookofshaders.com/
 
 ### Introduction
 A gentle, interactive guide to fragment shaders: small programs that colour every pixel at once on the GPU.
@@ -121,6 +122,7 @@ A website where people write and share shaders that run live in the browser, fro
 ## Sketchpad
 - id: cg3 · type: read · creator: Ivan Sutherland · year: 1963 · length: about 3 hours
 - access: free | free online
+- link: https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-574.html
 
 ### Introduction
 A thesis describing the first interactive drawing program, with a light pen, constraints and copies of shapes.
@@ -245,6 +247,7 @@ Write a software renderer in a few hundred lines of code, drawing lines, triangl
 ## Scratchapixel
 - id: cg7 · type: read · creator: Scratchapixel · length: about 15 hours
 - access: free | free online
+- link: https://scratchapixel.com/
 
 ### Introduction
 Free lessons explaining the maths of graphics, from vectors and matrices to perspective projection and ray–triangle tests.
@@ -317,6 +320,7 @@ This stage covers the GPU pipeline, a reference book, programming graphics in th
 ## A trip through the graphics pipeline
 - id: cg9 · type: read · creator: Fabian Giesen · year: 2011 · length: about 5 hours
 - access: free | free online
+- link: https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/
 
 ### Introduction
 A detailed blog series on what really happens inside a GPU, from commands to pixels.
@@ -373,6 +377,7 @@ The reference book on techniques used in games and interactive graphics, from sh
 ## WebGL Fundamentals
 - id: cg11 · type: read · creator: Gregg Tavares · length: about 15 hours
 - access: free | free online
+- link: https://webglfundamentals.org/
 
 ### Introduction
 Lessons on drawing 3D graphics in the browser with buffers, shaders, matrices and textures.
@@ -445,6 +450,7 @@ This stage covers a free ray tracer tutorial, the first recursive ray tracing, t
 ## Ray Tracing in One Weekend
 - id: cg13 · type: read · creator: Peter Shirley · year: 2016 · length: about 10 hours
 - access: free | free online
+- link: https://raytracing.github.io/books/RayTracingInOneWeekend.html
 
 ### Introduction
 Build a ray tracer step by step, with spheres, materials, glass and depth of field.
@@ -529,6 +535,7 @@ One equation describes how light leaving a point depends on light arriving from 
 ## Physically Based Rendering
 - id: cg16 · type: read · creator: Matt Pharr, Wenzel Jakob and Greg Humphreys · year: 2004 · length: about 80 hours
 - access: free | free online
+- link: https://pbr-book.org/
 
 ### Introduction
 A complete renderer explained in full, from cameras and materials to Monte Carlo light transport.
@@ -658,6 +665,7 @@ An algorithm that builds a triangle surface from 3D scan data, first used for me
 ## Distance functions
 - id: cg20 · type: read · creator: Inigo Quilez · length: about 3 hours
 - access: free | free online
+- link: https://iquilezles.org/articles/distfunctions/
 
 ### Introduction
 Shapes defined by their distance from any point can be combined, blended and ray-marched in a single shader.
@@ -702,6 +710,7 @@ The final stage covers learning 3D scenes from photos, fast splatting, the main 
 ## NeRF: Representing scenes as neural radiance fields
 - id: cg21 · type: read · creator: Ben Mildenhall and colleagues · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2003.08934
 
 ### Introduction
 A neural network learns colour and density everywhere in a scene from photos, then renders new views.
@@ -730,6 +739,7 @@ A neural network learns colour and density everywhere in a scene from photos, th
 ## 3D Gaussian splatting
 - id: cg22 · type: read · creator: Bernhard Kerbl and colleagues · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2308.04079
 
 ### Introduction
 Scenes made of millions of soft 3D blobs render captured places in real time with high quality.

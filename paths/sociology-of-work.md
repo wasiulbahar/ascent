@@ -149,6 +149,7 @@ Chaplin's Tramp struggles with a speeding assembly line and a feeding machine in
 ## World Employment and Social Outlook: Trends 2024
 - id: jc4 · type: read · creator: International Labour Organization · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/flagship-reports/world-employment-and-social-outlook-trends-2024
 
 ### Introduction
 The ILO's yearly report on unemployment, informal work, wages and working poverty around the world.
@@ -600,6 +601,7 @@ Hondagneu-Sotelo studies Latina immigrant nannies and housekeepers in Los Angele
 ## Care Work and Care Jobs for the Future of Decent Work
 - id: jc18 · type: read · creator: International Labour Organization · year: 2018 · length: about 5 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/major-publications/care-work-and-care-jobs-future-decent-work
 
 ### Introduction
 The ILO estimates that 16.4 billion hours of unpaid care work are done each day, about three quarters of it by women, and makes the case for investment in care jobs.
@@ -700,6 +702,7 @@ The final stage covers a famous estimate of automation risk, an ILO study of gen
 ## The Future of Employment
 - id: jc21 · type: read · creator: Carl Benedikt Frey and Michael A. Osborne · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.oxfordmartin.ox.ac.uk/downloads/academic/The_Future_of_Employment.pdf
 
 ### Introduction
 Frey and Osborne estimated that 47 per cent of US jobs were at high risk of computerisation; later studies that looked at tasks rather than whole jobs found far lower risks.
@@ -728,6 +731,7 @@ Frey and Osborne estimated that 47 per cent of US jobs were at high risk of comp
 ## Generative AI and Jobs: A Global Analysis of Potential Effects on Job Quantity and Quality
 - id: jc22 · type: read · creator: Paweł Gmyrek, Janine Berg and David Bescond, International Labour Organization · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and
 
 ### Introduction
 The ILO finds clerical work most exposed to generative AI and argues that most jobs are more likely to be changed than replaced.

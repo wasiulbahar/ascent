@@ -372,6 +372,7 @@ An MIT study comparing car makers worldwide that coined “lean production” to
 ## The Toyota Production System
 - id: sc11 · type: read · creator: Toyota's official explanation · length: about 2 hours
 - access: free | free online
+- link: https://global.toyota/en/company/vision-and-philosophy/production-system/
 
 ### Introduction
 Two pillars: just-in-time (making only what is needed, when it is needed) and jidoka (stopping to fix problems at once).
@@ -500,6 +501,7 @@ A giant container ship ran aground in the Suez Canal, holding up hundreds of shi
 ## The future of the last-mile ecosystem
 - id: sc15 · type: read · creator: World Economic Forum · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www3.weforum.org/docs/WEF_Future_of_the_last_mile_ecosystem.pdf
 
 ### Introduction
 The last stretch to customers is the costliest; the report weighs parcel lockers, electric vans and shared delivery.
@@ -700,6 +702,7 @@ The final stage covers supply chain emissions, circular design, digital tracking
 ## Scope 3 emissions
 - id: sc21 · type: read · creator: Greenhouse Gas Protocol · length: about 3 hours
 - access: free | free online
+- link: https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf
 
 ### Introduction
 For most companies, emissions from suppliers and product use (scope 3) far exceed those from their own operations.

@@ -149,6 +149,7 @@ An ancient rule that when goods are thrown overboard to save a ship, everyone wi
 ## Piracy and Armed Robbery Against Ships reports
 - id: dq4 · type: read · creator: ICC International Maritime Bureau, Piracy Reporting Centre · year: 1991 · length: about 3 hours
 - access: free | free online
+- link: https://iccwbo.org/news-publications/report/global-maritime-piracy-and-armed-robbery-increased-in-2025/
 
 ### Introduction
 Free reports from a centre that records attacks on ships worldwide, showing where piracy rises and falls.
@@ -245,6 +246,7 @@ After a French ship collided with a Turkish one, the Court allowed Turkey to try
 ## *The M/V Saiga (No 2)*
 - id: dq7 · type: read · creator: International Tribunal for the Law of the Sea, with free case summaries · year: 1999 · length: about 3 hours
 - access: free | free online
+- link: https://www.itlos.org/fileadmin/itlos/documents/cases/case_no_2/published/C2-J-1_Jul_99.pdf
 
 ### Introduction
 Guinea arrested a tanker supplying fuel to fishing boats, and the Tribunal ruled on flag-state rights and Guinea's excessive use of force.
@@ -346,6 +348,7 @@ Rules setting carriers' minimum duties for cargo, such as a seaworthy ship, with
 ## The Hamburg Rules
 - id: dq10 · type: read · creator: United Nations Convention on the Carriage of Goods by Sea · year: 1978 · length: about 3 hours
 - access: free | free online
+- link: https://uncitral.un.org/sites/uncitral.un.org/files/media-documents/uncitral/en/hamburg_rules_e.pdf
 
 ### Introduction
 A UN convention, backed mostly by cargo-owning developing countries, that removed the carrier's defence for errors in navigation.
@@ -530,6 +533,7 @@ Common rules for general average, deciding which sacrifices and costs to save a 
 ## The Convention on Limitation of Liability for Maritime Claims
 - id: dq16 · type: read · creator: International Maritime Organization · year: 1976 · length: about 3 hours
 - access: free | free online
+- link: https://treaties.un.org/doc/Publication/UNTS/Volume%201456/volume-1456-A-24635-English.pdf
 
 ### Introduction
 Shipowners may limit their total liability according to the ship's tonnage, unless they caused the loss intentionally or recklessly.
@@ -574,6 +578,7 @@ This stage covers pollution from ships, liability for oil spills, a bill of righ
 ## MARPOL
 - id: dq17 · type: read · creator: International Maritime Organization (International Convention for the Prevention of Pollution from Ships) · year: 1973 · length: about 4 hours
 - access: free | free online
+- link: https://imo.org/en/about/Conventions/Pages/International-Convention-for-the-Prevention-of-Pollution-from-Ships-(MARPOL).aspx
 
 ### Introduction
 The main treaty against pollution from ships, with annexes on oil, chemicals, sewage, rubbish and air emissions.
@@ -602,6 +607,7 @@ The main treaty against pollution from ships, with annexes on oil, chemicals, se
 ## The International Convention on Civil Liability for Oil Pollution Damage
 - id: dq18 · type: read · creator: International Maritime Organization · year: 1969 · length: about 3 hours
 - access: free | free online
+- link: https://www.imo.org/en/about/conventions/pages/international-convention-on-civil-liability-for-oil-pollution-damage-(clc).aspx
 
 ### Introduction
 After the *Torrey Canyon* spill, tanker owners were made strictly liable for oil pollution and required to carry insurance.
@@ -630,6 +636,7 @@ After the *Torrey Canyon* spill, tanker owners were made strictly liable for oil
 ## The Maritime Labour Convention
 - id: dq19 · type: read · creator: International Labour Organization · year: 2006 · length: about 4 hours
 - access: free | free online
+- link: https://www.ilo.org/resource/other/maritime-labour-convention-2006-amended-including-2022-amendments
 
 ### Introduction
 A seafarers' bill of rights setting standards for contracts, wages, rest hours, food, medical care and repatriation.
@@ -758,6 +765,7 @@ A giant container ship blocked the Suez Canal for six days, raising claims for s
 ## The IMO Strategy on Reduction of Greenhouse Gas Emissions from Ships
 - id: dq23 · type: read · creator: International Maritime Organization · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.imo.org/en/ourwork/environment/pages/2023-imo-strategy-on-reduction-of-ghg-emissions-from-ships.aspx
 
 ### Introduction
 A revised strategy aiming for international shipping to reach net-zero greenhouse gas emissions by or around 2050.

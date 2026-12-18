@@ -120,6 +120,7 @@ Short videos on early brain development, toxic stress and executive function, su
 ## Child growth standards
 - id: cd3 · type: read · creator: World Health Organization · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/tools/child-growth-standards/standards
 
 ### Introduction
 Growth charts built from healthy children in six countries, showing how well-nourished children grow worldwide.
@@ -148,6 +149,7 @@ Growth charts built from healthy children in six countries, showing how well-nou
 ## Early Moments Matter
 - id: cd4 · type: read · creator: UNICEF · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.unicef.org/reports/early-moments-matter-every-child
 
 ### Introduction
 Why the first 1,000 days and early years shape lifelong health, learning and wellbeing, and what families and governments can do.
@@ -270,6 +272,7 @@ How the brain grows fastest in the first three years, and how loving care, talk 
 ## Advancing Early Childhood Development: from Science to Scale
 - id: cd8 · type: read · creator: *The Lancet* series · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/m/item/advancing-early-childhood-development-from-science-to-scale
 
 ### Introduction
 An estimated 250 million young children in low- and middle-income countries risk not reaching their potential; nurturing care can change this.
@@ -314,6 +317,7 @@ This stage covers Piaget and Vygotsky, how babies learn language, and how childr
 ## Lifespan development
 - id: cd9 · type: read · creator: OpenStax *Psychology 2e*, chapter 9 · length: about 4 hours
 - access: free | free online
+- link: https://openstax.org/books/psychology-2e/pages/9-introduction
 
 ### Introduction
 Piaget's stages, from sensorimotor to formal operations, and what later research changed about them.
@@ -499,6 +503,7 @@ A larger replication found the link between delaying a treat and later success w
 ## Learning through play
 - id: cd15 · type: read · creator: UNICEF and the LEGO Foundation · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.unicef.org/southsudan/reports/learning-through-play
 
 ### Introduction
 Play builds language, thinking, social and physical skills; it is joyful, meaningful, active, iterative and social.
@@ -655,6 +660,7 @@ Resilience usually comes from ordinary protective factors, such as caring relati
 ## Guidelines on physical activity, sedentary behaviour and sleep for children under 5
 - id: cd20 · type: read · creator: World Health Organization · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241550536
 
 ### Introduction
 Young children need active play and good sleep; screen time is not recommended under age two and should be limited after that.
@@ -727,6 +733,7 @@ Adolescence is a second period of high brain plasticity, bringing risk-taking bu
 ## Convention on the Rights of the Child
 - id: cd22 · type: read · creator: United Nations · year: 1989 · length: about 3 hours
 - access: free | free online
+- link: https://www.unicef.org/child-rights-convention/convention-text
 
 ### Introduction
 Sets out children's rights to survival, development, protection and participation, including the right to be heard.
@@ -755,6 +762,7 @@ Sets out children's rights to survival, development, protection and participatio
 ## WHO guidelines on parenting interventions
 - id: cd23 · type: read · creator: World Health Organization · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/9789240065505
 
 ### Introduction
 Recommends parenting programmes that build positive relationships and non-violent discipline to prevent child maltreatment.

@@ -64,6 +64,7 @@ Begin with a free history of the field, the first DSS textbook, a classic survey
 ## A brief history of decision support systems
 - id: vf1 · type: read · creator: Daniel J. Power, DSSResources.com · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://dssresources.com/history/dsshistoryv28.html
 
 ### Introduction
 Power traces decision support from early model-driven systems to data-driven, group and web-based systems.
@@ -371,6 +372,7 @@ A short guide to the PrOACT steps: problem, objectives, alternatives, consequenc
 ## PuLP
 - id: vf11 · type: read · creator: COIN-OR Foundation, open-source software and documentation · length: about 6 hours
 - access: free | free online
+- link: https://coin-or.github.io/pulp/
 
 ### Introduction
 A free Python library for writing linear and integer programmes, such as production plans and staff rosters, and solving them.
@@ -399,6 +401,7 @@ A free Python library for writing linear and integer programmes, such as product
 ## Guesstimate
 - id: vf12 · type: read · creator: Ozzie Gooen, free online tool · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.getguesstimate.com/
 
 ### Introduction
 A free spreadsheet-like tool that lets you enter ranges instead of single numbers and runs Monte Carlo simulation to show the spread of outcomes.
@@ -499,6 +502,7 @@ Malczewski surveys hundreds of studies that combine maps with weighted criteria 
 ## Famine Early Warning Systems Network (FEWS NET)
 - id: vf15 · type: read · creator: FEWS NET · year: 1985 · length: about 3 hours
 - access: free | free online
+- link: https://fews.net/
 
 ### Introduction
 A network that combines weather, crop, market and nutrition data to warn of food crises months ahead.
@@ -527,6 +531,7 @@ A network that combines weather, crop, market and nutrition data to warn of food
 ## DSSAT: Decision Support System for Agrotechnology Transfer
 - id: vf16 · type: read · creator: DSSAT Foundation · length: about 6 hours
 - access: free | free online
+- link: https://dssat.net/frontpage/
 
 ### Introduction
 Free crop-modelling software used in many countries to test planting dates, fertiliser and irrigation choices before farmers try them.
@@ -627,6 +632,7 @@ An early system that diagnosed difficult cases from a large knowledge base, doin
 ## Improving clinical practice using clinical decision support systems: a systematic review of trials to identify features critical to success
 - id: vf19 · type: read · creator: Kensaku Kawamoto and colleagues, *BMJ* · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC555881
 
 ### Introduction
 A review finding that decision support works best when it gives advice automatically, at the right time and place, as part of the workflow.
@@ -699,6 +705,7 @@ The final stage covers algorithm aversion, machine predictions for bail decision
 ## Algorithm aversion: people erroneously avoid algorithms after seeing them err
 - id: vf21 · type: read · creator: Berkeley Dietvorst, Joseph Simmons and Cade Massey, *Journal of Experimental Psychology: General* · year: 2015 · length: about 2 hours
 - access: free-and-paid | a free preprint is available
+- link: https://repository.upenn.edu/items/a9f701d1-9023-403d-a5b9-3658d262704a
 
 ### Introduction
 People stopped trusting a forecasting algorithm after seeing it make mistakes, even when it beat human forecasters.
@@ -727,6 +734,7 @@ People stopped trusting a forecasting algorithm after seeing it make mistakes, e
 ## Human decisions and machine predictions
 - id: vf22 · type: read · creator: Jon Kleinberg, Himabindu Lakkaraju, Jure Leskovec, Jens Ludwig and Sendhil Mullainathan, *Quarterly Journal of Economics* · year: 2018 · length: about 4 hours
 - access: free-and-paid | a free working paper is available
+- link: https://www.nber.org/papers/w23180
 
 ### Introduction
 Using New York City bail cases, the authors show a machine-learning model could reduce crime or jailing compared with judges.

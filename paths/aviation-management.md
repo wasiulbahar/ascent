@@ -149,6 +149,7 @@ A film about the 2009 landing of US Airways Flight 1549 on the Hudson River and 
 ## Convention on International Civil Aviation (Chicago Convention)
 - id: tl4 · type: read · creator: International Civil Aviation Organization · year: 1944 · length: about 3 hours
 - access: free | free online
+- link: https://www.icao.int/publications/doc-series/convention-international-civil-aviation-doc-7300
 
 ### Introduction
 The treaty that set the rules for international flying, recognised each state's control of its airspace and created ICAO.
@@ -243,6 +244,7 @@ The founder of AirAsia tells how he turned a failing airline into a giant low-co
 ## The Yamoussoukro Decision
 - id: tl7 · type: read · creator: African Union and African Civil Aviation Commission · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://www.icao.int/sites/default/files/sp-files/sustainability/Documents/Compendium_FairCompetition/Africa/1999%20Yammoussoukro%20decision.pdf
 
 ### Introduction
 An agreement among African states to open their air transport markets to each other's airlines, still being put into practice.
@@ -271,6 +273,7 @@ An agreement among African states to open their air transport markets to each ot
 ## How airline markets work… or do they? Regulatory reform in the airline industry
 - id: tl8 · type: read · creator: Severin Borenstein and Nancy Rose, National Bureau of Economic Research · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w13452
 
 ### Introduction
 A review of what happened after airlines were deregulated: lower fares, hub networks, bankruptcies and continuing debates.
@@ -371,6 +374,7 @@ A textbook on airport ownership, charges, retail income, performance and competi
 ## Global Air Navigation Plan
 - id: tl11 · type: read · creator: International Civil Aviation Organization · length: about 4 hours
 - access: free | free online
+- link: https://www.icao.int/global-air-navigation-plan-ganp
 
 ### Introduction
 ICAO's long-term plan for modernising air traffic management worldwide, from satellite navigation to shared flight information.
@@ -399,6 +403,7 @@ ICAO's long-term plan for modernising air traffic management worldwide, from sat
 ## Worldwide Airport Slot Guidelines
 - id: tl12 · type: read · creator: Airports Council International, IATA and the Worldwide Airport Coordinators Group · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.iata.org/en/policy/slots/slot-guidelines/
 
 ### Introduction
 Global rules for sharing take-off and landing slots at busy airports, including the “use it or lose it” rule.
@@ -443,6 +448,7 @@ This stage covers the deadliest accident in aviation history, ICAO's safety mana
 ## Final report on the Tenerife runway collision
 - id: tl13 · type: read · creator: Spanish Civil Aviation Accident Investigation Commission (CIAIAC) · year: 1978 · length: about 4 hours
 - access: free | free online
+- link: https://www.faa.gov/sites/faa.gov/files/2022-11/Spanish_Findings_0.pdf
 
 ### Introduction
 The investigation into the 1977 collision of a KLM and a Pan Am 747 in fog, which changed radio language and cockpit teamwork.
@@ -471,6 +477,7 @@ The investigation into the 1977 collision of a KLM and a Pan Am 747 in fog, whic
 ## Safety Management Manual (Doc 9859)
 - id: tl14 · type: read · creator: International Civil Aviation Organization · year: 2006 · length: about 8 hours
 - access: free | free online
+- link: https://www.icao.int/safety-management/SMI/SMM
 
 ### Introduction
 ICAO's guide to safety management systems, built on safety policy, risk management, safety assurance and safety promotion.
@@ -499,6 +506,7 @@ ICAO's guide to safety management systems, built on safety policy, risk manageme
 ## Statistical Summary of Commercial Jet Airplane Accidents
 - id: tl15 · type: read · creator: Boeing · length: about 2 hours
 - access: free | free online
+- link: https://www.boeing.com/content/dam/boeing/v2/safety/statsum.pdf
 
 ### Introduction
 A yearly summary of accidents worldwide since 1959, showing how much safer jet travel has become and in which phases of flight accidents happen.
@@ -571,6 +579,7 @@ This stage covers the treaty on airline liability to passengers, the global sche
 ## Montreal Convention
 - id: tl17 · type: read · creator: International Civil Aviation Organization · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://www.icao.int/sites/default/files/secretariat/legal/Administrative%20Packages/mtl99_en.pdf
 
 ### Introduction
 A treaty setting airlines' liability to passengers for death and injury, delays and lost or damaged baggage on international flights.
@@ -599,6 +608,7 @@ A treaty setting airlines' liability to passengers for death and injury, delays 
 ## Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)
 - id: tl18 · type: read · creator: International Civil Aviation Organization · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.icao.int/CORSIA
 
 ### Introduction
 A global scheme in which airlines offset growth in emissions from international flights above a baseline.
@@ -699,6 +709,7 @@ The final stage covers studies of air taxis and hydrogen aircraft, an industry p
 ## Urban Air Mobility Market Study
 - id: tl21 · type: read · creator: NASA with Booz Allen Hamilton and Crown Consulting · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/citations/20190001472
 
 ### Introduction
 A study of whether small electric air taxis and delivery drones could be viable in cities, and the barriers of noise, safety and public acceptance.
@@ -727,6 +738,7 @@ A study of whether small electric air taxis and delivery drones could be viable 
 ## Hydrogen-powered aviation
 - id: tl22 · type: read · creator: Clean Sky 2 and Fuel Cells and Hydrogen 2 Joint Undertakings · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.clean-hydrogen.europa.eu/media/publications/hydrogen-powered-aviation_en
 
 ### Introduction
 A European study of how hydrogen could power aircraft of different sizes, the technology needed and the likely costs.
@@ -755,6 +767,7 @@ A European study of how hydrogen could power aircraft of different sizes, the te
 ## Waypoint 2050
 - id: tl23 · type: read · creator: Air Transport Action Group · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://atag.org/media/naijmeui/w2050_full.pdf
 
 ### Introduction
 An industry study of how aviation could reach net-zero carbon emissions by 2050 through new technology, better operations and sustainable aviation fuels.

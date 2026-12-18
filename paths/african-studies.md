@@ -576,6 +576,7 @@ A Zambian economist argues that large government-to-government aid has harmed Af
 ## Agenda 2063: The Africa We Want
 - id: af19 · type: read · creator: African Union · year: 2013 onwards · length: about 3 hours
 - access: free | free on the African Union website
+- link: https://au.int/sites/default/files/documents/33126-doc-framework_document_book.pdf
 
 ### Introduction
 The African Union's fifty-year plan for the continent: inclusive growth, integration, good governance, peace, a strong cultural identity, and Africa as an influential global partner.
@@ -604,6 +605,7 @@ The African Union's fifty-year plan for the continent: inclusive growth, integra
 ## Afrobarometer
 - id: af20 · type: read · creator: Afrobarometer · year: 1999 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.afrobarometer.org/
 
 ### Introduction
 A pan-African research network that surveys public opinion in over 35 countries on democracy, governance, the economy and society. Compare what citizens of three countries say about democracy.
@@ -673,6 +675,7 @@ A Nigerian writer takes apart common stereotypes, from charity adverts to coloni
 ## The African Continental Free Trade Area (AfCFTA)
 - id: af22 · type: read · creator: AfCFTA Secretariat and the World Bank · year: 2018 (trading from 2021) · length: about 2 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/34139
 
 ### Introduction
 A free trade area covering most of Africa's 54 countries, one of the largest in the world by number of countries, aiming to boost trade between African countries, which is low compared with other regions.

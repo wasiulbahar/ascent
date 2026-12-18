@@ -149,6 +149,7 @@ A free course on stress, strain, Hooke's law and bars under tension and compress
 ## An Introduction to Solid Mechanics
 - id: qqo4 · type: read · creator: Piaras Kelly, University of Auckland · length: about 25 hours
 - access: free | free online
+- link: https://pkel015.connect.amazon.auckland.ac.nz/SolidMechanicsBooks/Part_I/index.html
 
 ### Introduction
 Free lecture notes from New Zealand on stress, strain, elasticity, beams and energy methods, with many diagrams.
@@ -401,6 +402,7 @@ A modern textbook for mathematics and engineering students, building the theory 
 ## Applied Mechanics of Solids
 - id: qqo12 · type: read · creator: Allan Bower · year: 2009 · length: about 60 hours
 - access: free | free online
+- link: https://solidmechanics.org/
 
 ### Introduction
 A large textbook, free online from Brown University, linking continuum theory to elasticity, plasticity, fracture and finite elements.

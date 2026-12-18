@@ -272,6 +272,7 @@ Two researchers found independently that mammalian sperm must spend time in the 
 ## Juno is the egg Izumo receptor and is essential for mammalian fertilization
 - id: rf8 · type: read · creator: Enrica Bianchi, Gavin Wright and colleagues, *Nature* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3998876
 
 ### Introduction
 The paper identifies Juno on the egg surface as the partner of the sperm protein Izumo1, the first known sperm–egg recognition pair in mammals.
@@ -444,6 +445,7 @@ This stage covers the stages of the human embryo, a standard embryology textbook
 ## The Carnegie stages of human embryonic development
 - id: rf13 · type: read · creator: Carnegie Institution of Washington, with free online atlases · length: about 3 hours
 - access: free | free online
+- link: https://publicationsonline.carnegiescience.edu/publications_online/developmental_stages.pdf
 
 ### Introduction
 A collection of human embryos was used to define 23 stages that cover the first eight weeks of development.
@@ -756,6 +758,7 @@ Parker showed that sperm from different males compete inside the female, foundin
 ## Temporal trends in sperm count: a systematic review and meta-regression analysis
 - id: rf23 · type: read · creator: Hagai Levine and colleagues, *Human Reproduction Update* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6455044
 
 ### Introduction
 A pooled analysis of nearly 200 studies reported that sperm concentration in several Western regions fell by about half between 1973 and 2011.

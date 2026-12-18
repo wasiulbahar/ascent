@@ -150,6 +150,7 @@ A short, careful textbook that goes straight to measures and the Lebesgue integr
 ## An Introduction to Measure Theory
 - id: jse4 · type: read · creator: Terence Tao · year: 2011 · length: about 40 hours
 - access: free-and-paid | a free draft is on the author's blog
+- link: https://terrytao.wordpress.com/books/an-introduction-to-measure-theory/
 
 ### Introduction
 A graduate text by a Fields medallist that starts from Jordan and Lebesgue measure in Euclidean space before going abstract.
@@ -347,6 +348,7 @@ Carathéodory gave a simple test for which sets are measurable, turning any oute
 ## Real Analysis for Graduate Students
 - id: jse10 · type: read · creator: Richard Bass · year: 2011 · length: about 50 hours
 - access: free | free online
+- link: https://r-bass.scholar.uconn.edu/
 
 ### Introduction
 A free graduate textbook covering measures, integration, Fubini's theorem, Lp spaces and a taste of probability.
@@ -475,6 +477,7 @@ Nikodym showed when one measure has a density with respect to another, the idea 
 ## Probability: Theory and Examples
 - id: jse14 · type: read · creator: Rick Durrett · year: 1991 · length: about 60 hours
 - access: free-and-paid | the author offers a free PDF
+- link: https://sites.math.duke.edu/~rtd/PTE/pte.html
 
 ### Introduction
 A widely used graduate probability text built on measure theory, with laws of large numbers, martingales and Brownian motion.

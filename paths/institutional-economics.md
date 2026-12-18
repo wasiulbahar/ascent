@@ -120,6 +120,7 @@ Shows how eighteenth-century pirates used written constitutions, elected captain
 ## Institutions and prosperity
 - id: kga3 · type: read · creator: Nobel Prize 2024 popular information (Acemoglu, Johnson and Robinson) · year: 2024 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2024/popular-information/
 
 ### Introduction
 A short illustrated explainer on how inclusive and extractive institutions set up in colonial times help explain why some countries are rich and others poor.
@@ -343,6 +344,7 @@ Williamson explained why some deals happen in markets and others inside firms, d
 ## Economic governance
 - id: kga10 · type: read · creator: Nobel Prize 2009 popular information (Ostrom and Williamson) · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2009/popular-information/
 
 ### Introduction
 A short illustrated explainer on why some activities are organised inside firms rather than markets, and how user groups can manage shared resources.
@@ -599,6 +601,7 @@ Areas of Peru once forced to send workers to colonial silver mines are poorer to
 ## History, Institutions, and Economic Performance: The Legacy of Colonial Land Tenure Systems in India
 - id: kga18 · type: read · creator: Abhijit Banerjee and Lakshmi Iyer, *American Economic Review* · year: 2005 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://dspace.mit.edu/handle/1721.1/63662
 
 ### Introduction
 Parts of India where British rulers gave landlords the right to collect land revenue later had lower farm investment and fewer schools than other areas.

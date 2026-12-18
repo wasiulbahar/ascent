@@ -181,6 +181,7 @@ This stage builds the core: a free textbook, the double-entry system, the three 
 ## Principles of Accounting, Volume 1: Financial Accounting
 - id: ac5 · type: read · creator: OpenStax · year: 2019 · length: about 30 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/details/books/principles-financial-accounting
 
 ### Introduction
 A free textbook covering transactions, the accounting cycle, adjusting entries, inventory, receivables and long-term assets.
@@ -237,6 +238,7 @@ Accrual accounting records income when earned and expenses when incurred, not wh
 ## The cash flow statement
 - id: ac7 · type: read · creator: IFRS Foundation (IAS 7 summary) and OpenStax · length: about 4 hours
 - access: free | free online
+- link: https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/
 
 ### Introduction
 Profit is not cash. The cash flow statement shows cash from operating, investing and financing activities, and explains why profitable firms can still run out of cash.
@@ -306,6 +308,7 @@ This stage studies accounting for managers: a free textbook, costing, budgeting,
 ## Principles of Accounting, Volume 2: Managerial Accounting
 - id: ac9 · type: read · creator: OpenStax · year: 2019 · length: about 25 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/details/books/principles-managerial-accounting
 
 ### Introduction
 A free textbook covering cost behaviour, job and process costing, break-even analysis, budgeting and performance measurement.
@@ -515,6 +518,7 @@ Wirecard, a German payments company, collapsed in 2020 after €1.9 billion was 
 ## Report to the Nations on occupational fraud
 - id: ac16 · type: read · creator: Association of Certified Fraud Examiners (ACFE) · year: biennial · length: about 3 hours
 - access: free | free online
+- link: https://www.acfe.com/fraud-resources/report-to-the-nations
 
 ### Introduction
 A global study of fraud cases finding that tips from employees are the most common way fraud is detected, and that weak internal controls make fraud easier.
@@ -559,6 +563,7 @@ This stage studies the rules: international standards, US GAAP, corporate tax an
 ## IFRS Standards and the Conceptual Framework
 - id: ac17 · type: read · creator: IFRS Foundation · length: about 6 hours
 - access: free | free online with registration
+- link: https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/
 
 ### Introduction
 The international standards used in over 140 jurisdictions, and the framework behind them: useful information that is relevant and faithfully represented.
@@ -640,6 +645,7 @@ An economist estimates the wealth held in tax havens and explains how multinatio
 ## OECD global minimum tax (Pillar Two)
 - id: ac20 · type: read · creator: OECD · year: 2021 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-minimum-tax/pillar-two-model-rules-in-a-nutshell.pdf
 
 ### Introduction
 In 2021 about 140 countries agreed a global minimum corporate tax of 15% for large multinationals, to reduce profit shifting.
@@ -684,6 +690,7 @@ The final stage looks ahead: sustainability reporting, critiques of ESG, automat
 ## ISSB sustainability disclosure standards (IFRS S1 and S2)
 - id: ac21 · type: read · creator: International Sustainability Standards Board · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/
 
 ### Introduction
 Global standards for companies to disclose sustainability-related risks, including climate risks and emissions.

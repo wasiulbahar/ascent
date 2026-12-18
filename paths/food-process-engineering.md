@@ -92,6 +92,7 @@ The life of Clarence Birdseye, who learned quick freezing in Labrador and built 
 ## Fruit and vegetable processing (FAO Agricultural Services Bulletin 119)
 - id: xh2 · type: read · creator: Mircea Enachescu Dauthy, Food and Agriculture Organization · year: 1995 · length: about 10 hours
 - access: free | free online
+- link: https://www.fao.org/4/v5030e/v5030e00.htm
 
 ### Introduction
 A free FAO manual for small and medium processors on making juices, jams, pickles, dried fruit and canned vegetables safely.
@@ -148,6 +149,7 @@ A free textbook from New Zealand on the basic steps of food processing, from hea
 ## Global food losses and food waste: extent, causes and prevention
 - id: xh4 · type: read · creator: Jenny Gustavsson and colleagues, Food and Agriculture Organization · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/4/mb060e/mb060e.pdf
 
 ### Introduction
 Estimates that roughly a third of food produced for people is lost or wasted, with losses in poorer countries mostly after harvest and in processing.
@@ -370,6 +372,7 @@ Measured how long botulinum spores survive at different temperatures, the basis 
 ## Code of Hygienic Practice for Low and Acidified Low Acid Canned Foods (CXC 23-1979)
 - id: xh11 · type: read · creator: Codex Alimentarius Commission · year: 1979 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/input/download/standards/24/CXP_023e.pdf
 
 ### Introduction
 The international code for making safe canned foods, covering heat processes, seams, cooling water and records.
@@ -499,6 +502,7 @@ Explains how screw extruders cook and shape doughs under heat and pressure to ma
 ## Freezing and refrigerated storage in fisheries (FAO Fisheries Technical Paper 340)
 - id: xh15 · type: read · creator: W. A. Johnston and colleagues, Food and Agriculture Organization · year: 1994 · length: about 6 hours
 - access: free | free online
+- link: https://www.fao.org/4/v3630e/V3630E00.htm
 
 ### Introduction
 A free guide to freezing fish quickly, choosing freezers and keeping fish cold in storage, written for fisheries worldwide.
@@ -527,6 +531,7 @@ A free guide to freezing fish quickly, choosing freezers and keeping fish cold i
 ## High-dose irradiation: wholesomeness of food irradiated with doses above 10 kGy
 - id: xh16 · type: read · creator: Joint FAO/IAEA/WHO Study Group, World Health Organization · year: 1999 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9241208902
 
 ### Introduction
 Concludes that food irradiated even at high doses is safe and nutritious when properly processed.
@@ -627,6 +632,7 @@ Explains how to design buildings, floors, drains, air and equipment so that food
 ## E. coli O157: Control of Cross-Contamination
 - id: xh19 · type: read · creator: UK Food Standards Agency · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/e-coli-cross-contamination-guidance/e-coli-o157-cross-contamination-guidance
 
 ### Introduction
 Guidance for food businesses on keeping raw and ready-to-eat foods apart, written after deadly outbreaks traced to shared equipment.
@@ -699,6 +705,7 @@ The final stage covers the economics of cultured meat, high-pressure processing,
 ## Scale-up economics for cultured meat
 - id: xh21 · type: read · creator: David Humbird, *Biotechnology and Bioengineering* · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8362201
 
 ### Introduction
 A chemical engineer's analysis arguing that the cost and limits of large-scale cell culture make cheap cultured meat very hard to achieve.

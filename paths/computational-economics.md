@@ -207,6 +207,7 @@ A hands-on textbook with a free toolbox of code for solving equations, optimisin
 ## A comparison of programming languages in macroeconomics
 - id: uh6 · type: read · creator: S. Borağan Aruoba and Jesús Fernández-Villaverde · year: 2015 · length: about 1 hour
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w20263.pdf
 
 ### Introduction
 A study solving the same growth model in many languages, finding C++ and Fortran fastest, Julia close behind, and Python and MATLAB much slower without tricks.
@@ -377,6 +378,7 @@ A paper estimating a detailed model of the economy with Bayesian methods, which 
 ## Monetary Policy According to HANK
 - id: uh12 · type: read · creator: Greg Kaplan, Benjamin Moll and Giovanni L. Violante · year: 2018 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w21897.pdf
 
 ### Introduction
 A model with many different households, some with little cash, finding that interest rates work mainly through jobs and incomes rather than through people's choices to save.
@@ -418,6 +420,7 @@ Agent-based models build an economy from many simple agents. This stage reads an
 ## Asset pricing under endogenous expectations in an artificial stock market
 - id: uh13 · type: read · creator: W. Brian Arthur, John Holland, Blake LeBaron, Richard Palmer and Paul Tayler · year: 1997 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://sites.santafe.edu/~wbarthur/Papers/Artif_Mkt.pdf
 
 ### Introduction
 A simulated stock market of learning traders, showing that when traders learn quickly, bubbles, crashes and bursts of trading appear on their own.
@@ -493,6 +496,7 @@ Essays arguing that the economy is always forming and changing, with increasing 
 ## Agent-based computational economics (ACE) website
 - id: uh16 · type: read · creator: Leigh Tesfatsion, Iowa State University · length: about 5 hours
 - access: free | free online
+- link: https://www2.econ.iastate.edu/tesfatsi/ace.htm
 
 ### Introduction
 A free guide to agent-based computational economics, with introductions, reading lists, software and examples from electricity markets to finance.
@@ -587,6 +591,7 @@ A paper showing that the way many cities assigned pupils to schools rewarded fam
 ## Artificial intelligence, algorithmic pricing, and collusion
 - id: uh19 · type: read · creator: Emilio Calvano, Giacomo Calzolari, Vincenzo Denicolò and Sergio Pastorello · year: 2020 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://tobin.yale.edu/research/artificial-intelligence-algorithmic-pricing-and-collusion
 
 ### Introduction
 A simulation in which simple learning algorithms set prices against each other and, without being told to, learn to keep prices high and punish undercutting.
@@ -612,6 +617,7 @@ A simulation in which simple learning algorithms set prices against each other a
 ## The high-frequency trading arms race: frequent batch auctions as a market design response
 - id: uh20 · type: read · creator: Eric Budish, Peter Cramton and John Shim · year: 2015 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://conference.nber.org/conf_papers/f69665.pdf
 
 ### Introduction
 A study showing that continuous stock trading rewards tiny speed advantages, and proposing auctions held many times a second to end the speed race.
@@ -653,6 +659,7 @@ The final stage covers machine learning methods economists should know, new tool
 ## Machine Learning Methods That Economists Should Know About
 - id: uh21 · type: read · creator: Susan Athey and Guido W. Imbens · year: 2019 · length: about 3 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/1903.10075
 
 ### Introduction
 A review of prediction methods such as random forests and regularised regression, and how economists adapt them to estimate causal effects.
@@ -703,6 +710,7 @@ A Google economist's guide to tools for very large data sets, such as decision t
 ## Generative AI for economic research: use cases and implications for economists
 - id: uh23 · type: read · creator: Anton Korinek · year: 2023 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.brookings.edu/articles/generative-ai-for-economic-research-use-cases-and-implications-for-economists
 
 ### Introduction
 A practical guide to using large language models for research tasks, from writing code and summarising papers to deriving equations, with warnings about their mistakes.

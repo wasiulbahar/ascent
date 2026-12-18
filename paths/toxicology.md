@@ -442,6 +442,7 @@ This stage covers lead, arsenic in water, air pollution, and drug and pesticide 
 ## Lead poisoning
 - id: tx13 · type: read · creator: World Health Organization and UNICEF's *The Toxic Truth* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.unicef.org/sites/default/files/2020-07/The-toxic-truth-children%E2%80%99s-exposure-to-lead-pollution-2020.pdf
 
 ### Introduction
 No level of lead is known to be safe for children; around one in three children may have raised blood lead, often from recycling batteries, paint and spices.
@@ -470,6 +471,7 @@ No level of lead is known to be safe for children; around one in three children 
 ## Arsenic in drinking water
 - id: tx14 · type: read · creator: World Health Organization · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/arsenic
 
 ### Introduction
 Naturally occurring arsenic in groundwater exposes millions of people, causing skin lesions and cancers over time.
@@ -498,6 +500,7 @@ Naturally occurring arsenic in groundwater exposes millions of people, causing s
 ## Air pollution and health
 - id: tx15 · type: read · creator: WHO and the State of Global Air report · year: annual · length: about 3 hours
 - access: free | free online
+- link: https://www.healthdata.org/sites/default/files/2024-06/soga-2024-report.pdf
 
 ### Introduction
 Fine particles enter deep into lungs and blood; air pollution is among the largest environmental causes of death worldwide.
@@ -526,6 +529,7 @@ Fine particles enter deep into lungs and blood; air pollution is among the large
 ## Pesticide self-poisoning and its prevention
 - id: tx16 · type: read · creator: WHO and research on banning highly hazardous pesticides · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241516389
 
 ### Introduction
 Banning the most toxic pesticides has been one of the most effective suicide prevention measures in several countries.
@@ -570,6 +574,7 @@ This stage covers Minamata, Silent Spring, chemical treaties, and the EU's chemi
 ## Minamata disease
 - id: tx17 · type: read · creator: Japanese Ministry of the Environment and histories · year: 1956 · length: about 2 hours
 - access: free | free online
+- link: https://www.env.go.jp/content/900414989.pdf
 
 ### Introduction
 A factory's mercury waste poisoned fish and the people who ate them, causing severe neurological disease.

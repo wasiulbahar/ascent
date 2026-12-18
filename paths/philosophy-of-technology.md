@@ -64,6 +64,7 @@ Begin with a free encyclopedia overview, Plato's worry about writing, a story ab
 ## Philosophy of Technology
 - id: ki1 · type: read · creator: Maarten Franssen, Gert-Jan Lokhorst and Ibo van de Poel, *Stanford Encyclopedia of Philosophy* · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/technology/
 
 ### Introduction
 A free overview of the field's history, its debates about what technology is, and the ethics of engineering and design.

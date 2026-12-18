@@ -729,6 +729,7 @@ Behler and Parrinello trained neural networks on quantum data so that large simu
 ## Quantum chemistry structures and properties of 134 kilo molecules
 - id: fu22 · type: read · creator: Raghunathan Ramakrishnan, Pavlo Dral, Matthias Rupp and O. Anatole von Lilienfeld, *Scientific Data* · year: 2014 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4322582
 
 ### Introduction
 The QM9 data set of about 134,000 small organic molecules with computed properties, a standard test for machine learning in chemistry.

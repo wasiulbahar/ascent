@@ -371,6 +371,7 @@ A widely used textbook on reliability: failure rates, the bathtub curve, reliabi
 ## Probabilistic Risk Assessment Procedures Guide for NASA Managers and Practitioners
 - id: gy11 · type: read · creator: Michael Stamatelatos, Homayoon Dezfuli and colleagues, NASA · year: 2011 · length: about 10 hours for selected chapters
 - access: free | free online
+- link: https://ntrs.nasa.gov/api/citations/20120001369/downloads/20120001369.pdf
 
 ### Introduction
 NASA's free guide to probabilistic risk assessment: building scenarios with event trees and fault trees, estimating probabilities and handling uncertainty.
@@ -399,6 +400,7 @@ NASA's free guide to probabilistic risk assessment: building scenarios with even
 ## Guidance on Risk for the Engineering Profession
 - id: gy12 · type: read · creator: Engineering Council (UK) · length: about 2 hours
 - access: free | free online
+- link: https://engc.org.uk/media/ye2lwps1/guidance-on-risk.pdf
 
 ### Introduction
 Six principles for engineers dealing with risk, from applying professional judgement to communicating risk honestly and speaking up about concerns.
@@ -499,6 +501,7 @@ A free practical guide to System-Theoretic Process Analysis, which looks for uns
 ## Reducing Error and Influencing Behaviour (HSG48)
 - id: gy15 · type: read · creator: UK Health and Safety Executive · year: 1999 · length: about 4 hours
 - access: free | free online
+- link: https://books.hse.gov.uk/gempdf/hsg48.pdf
 
 ### Introduction
 A free guide to the types of human failure, slips, lapses, mistakes and violations, and how job design and organisation can reduce them.
@@ -727,6 +730,7 @@ A sociologist shows how NASA gradually came to accept O-ring erosion as normal, 
 ## Safety Culture (INSAG-4)
 - id: gy22 · type: read · creator: International Nuclear Safety Advisory Group, IAEA · year: 1991 · length: about 3 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/Publications/PDF/Pub882_web.pdf
 
 ### Introduction
 After Chernobyl, the nuclear industry defined safety culture: the attitudes in an organisation that make safety an overriding priority at every level.
@@ -755,6 +759,7 @@ After Chernobyl, the nuclear industry defined safety culture: the attitudes in a
 ## A Call for Safer and Healthier Working Environments
 - id: gy23 · type: read · creator: International Labour Organization · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_protect/%40protrav/%40safework/documents/publication/wcms_903140.pdf
 
 ### Introduction
 The ILO's global estimates of deaths from work-related accidents and diseases, showing where workers are most at risk and what prevention can achieve.

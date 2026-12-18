@@ -92,6 +92,7 @@ A vast history of secret writing and codebreaking from ancient times to the 20th
 ## Crypto 101
 - id: cr2 · type: read · creator: Laurens Van Houtven · length: about 10 hours
 - access: free | free online
+- link: https://crypto101.io/
 
 ### Introduction
 A free introductory book that teaches cryptography by showing how to break it, from XOR to TLS.
@@ -317,6 +318,7 @@ This stage covers the AES standard, a practical guide, a free graduate textbook 
 ## AES (FIPS 197)
 - id: cr9 · type: read · creator: US National Institute of Standards and Technology, with free explainers · year: 2001 · length: about 4 hours
 - access: free | free online
+- link: https://csrc.nist.gov/publications/detail/fips/197/final
 
 ### Introduction
 The block cipher used worldwide, designed by Belgian cryptographers Joan Daemen and Vincent Rijmen as Rijndael.
@@ -373,6 +375,7 @@ A practical guide to how modern cryptography works and how it fails, from random
 ## A Graduate Course in Applied Cryptography
 - id: cr11 · type: read · creator: Dan Boneh and Victor Shoup · length: about 60 hours
 - access: free | free online
+- link: https://toc.cryptobook.us/
 
 ### Introduction
 A free textbook covering block cipher modes, message authentication codes, hashing and public-key systems with proofs.
@@ -401,6 +404,7 @@ A free textbook covering block cipher modes, message authentication codes, hashi
 ## SHAttered
 - id: cr12 · type: read · creator: Google and CWI Amsterdam · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://shattered.io/
 
 ### Introduction
 Researchers produced two different PDF files with the same SHA-1 hash, showing the old hash function was broken.
@@ -445,6 +449,7 @@ This stage covers key exchange, elliptic curves, fast signatures and a practical
 ## New directions in cryptography
 - id: cr13 · type: read · creator: Whitfield Diffie and Martin Hellman · year: 1976 · length: about 3 hours
 - access: free | free online
+- link: https://ee.stanford.edu/~hellman/publications/24.pdf
 
 ### Introduction
 Two people can agree on a shared secret over a public channel, opening the era of public-key cryptography.
@@ -473,6 +478,7 @@ Two people can agree on a shared secret over a public channel, opening the era o
 ## A primer on elliptic curve cryptography
 - id: cr14 · type: read · creator: Nick Sullivan, Cloudflare blog · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://blog.cloudflare.com/a-relatively-easy-to-understand-primer-on-elliptic-curve-cryptography/
 
 ### Introduction
 Points on a curve can be added; repeated addition is easy to compute but hard to undo, giving small strong keys.
@@ -501,6 +507,7 @@ Points on a curve can be added; repeated addition is easy to compute but hard to
 ## High-speed high-security signatures
 - id: cr15 · type: read · creator: Daniel J. Bernstein and colleagues · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://ed25519.cr.yp.to/ed25519-20110926.pdf
 
 ### Introduction
 The Ed25519 signature scheme, designed to be fast and to avoid common implementation mistakes.
@@ -573,6 +580,7 @@ This stage covers timing attacks, an implementation bug that leaked secrets, han
 ## Timing attacks on implementations
 - id: cr17 · type: read · creator: Paul Kocher · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://paulkocher.com/doc/TimingAttacks.pdf
 
 ### Introduction
 Measuring how long operations take can reveal secret keys, even when the mathematics is sound.
@@ -658,6 +666,7 @@ Coding exercises that make you break real-world cryptographic mistakes, from pad
 ## The Double Ratchet algorithm
 - id: cr20 · type: read · creator: Trevor Perrin and Moxie Marlinspike · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://signal.org/docs/specifications/doubleratchet/
 
 ### Introduction
 A messaging protocol that keeps changing keys, so stealing one key exposes very few messages.
@@ -730,6 +739,7 @@ You can convince someone a statement is true while revealing nothing else, the i
 ## Proofs, Arguments, and Zero-Knowledge
 - id: cr22 · type: read · creator: Justin Thaler · year: 2022 · length: about 40 hours
 - access: free | free online
+- link: https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.pdf
 
 ### Introduction
 A free book on modern proof systems that let anyone check large computations quickly.

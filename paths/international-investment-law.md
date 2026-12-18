@@ -92,6 +92,7 @@ A clear, widely used textbook covering investment treaties, the main standards o
 ## ICSID Convention
 - id: xd2 · type: read · creator: World Bank member states · year: 1965 · length: about 3 hours
 - access: free | free online
+- link: https://icsid.worldbank.org/sites/default/files/ICSID_Convention_EN.pdf
 
 ### Introduction
 The treaty that created the International Centre for Settlement of Investment Disputes, where most investor–state cases are heard.
@@ -242,6 +243,7 @@ Belgium could not protect Belgian shareholders of a Canadian company harmed by S
 ## Charter of Economic Rights and Duties of States
 - id: xd7 · type: read · creator: UN General Assembly Resolution 3281 · year: 1974 · length: about 2 hours
 - access: free | free online
+- link: https://legal.un.org/avl/pdf/ha/cerds/cerds_ph_e.pdf
 
 ### Introduction
 Backed by developing countries, the charter said states may nationalise foreign property and set compensation under their own laws.
@@ -270,6 +272,7 @@ Backed by developing countries, the charter said states may nationalise foreign 
 ## Germany–Pakistan bilateral investment treaty
 - id: xd8 · type: read · creator: Federal Republic of Germany and Pakistan · year: 1959 · length: about 1 hour
 - access: free | free online
+- link: https://treaties.un.org/doc/Publication/UNTS/Volume%20457/volume-457-I-6575-English.pdf
 
 ### Introduction
 The first bilateral investment treaty, a short text promising protection and compensation for each side's investors.
@@ -498,6 +501,7 @@ After Argentina's 2001 crisis froze gas tariffs, the tribunal rejected its defen
 ## *Urbaser v Argentina*
 - id: xd15 · type: read · creator: ICSID tribunal, with free case summaries · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://icsidfiles.worldbank.org/icsid/icsidblobs/onlineawards/C255/DC9852_en.pdf
 
 ### Introduction
 In a dispute over a water concession, the tribunal accepted that a state could counterclaim against an investor based on the human right to water.
@@ -570,6 +574,7 @@ This stage covers the EU court's ruling against intra-EU arbitration, a transpar
 ## *Slovak Republic v Achmea*
 - id: xd17 · type: read · creator: Court of Justice of the EU, with free case summaries · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.italaw.com/sites/default/files/case-documents/italaw9548_0.pdf
 
 ### Introduction
 The EU court ruled that arbitration clauses in investment treaties between EU states are incompatible with EU law.
@@ -598,6 +603,7 @@ The EU court ruled that arbitration clauses in investment treaties between EU st
 ## Mauritius Convention on Transparency
 - id: xd18 · type: read · creator: United Nations Commission on International Trade Law (UNCITRAL) · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://uncitral.un.org/en/texts/arbitration/conventions/transparency
 
 ### Introduction
 A treaty applying UNCITRAL's transparency rules to older investment treaties, so hearings and documents can be made public.
@@ -626,6 +632,7 @@ A treaty applying UNCITRAL's transparency rules to older investment treaties, so
 ## South Africa's Protection of Investment Act
 - id: xd19 · type: read · creator: Parliament of South Africa · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.gov.za/sites/default/files/gcis_document/201512/39514act22of2015protectionofinvestmentact.pdf
 
 ### Introduction
 After ending several investment treaties, South Africa sent investor disputes to mediation and its own courts.

@@ -372,6 +372,7 @@ A short paper from Lucasfilm that defined how to combine digital images using an
 ## Blue Screen Matting
 - id: vb11 · type: read · creator: Alvy Ray Smith and James F. Blinn · year: 1996 · length: about 2 hours, with free explainers
 - access: free | free online
+- link: https://www.alvyray.com/Papers/CG/blusig96.pdf
 
 ### Introduction
 A paper explaining the mathematics of pulling a subject from a coloured background, and why the problem cannot be solved perfectly in every case.
@@ -574,6 +575,7 @@ This stage reads a free guide to virtual production, watches a series filmed ins
 ## The Virtual Production Field Guide
 - id: vb17 · type: read · creator: Noah Kadner for Epic Games · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://cdn2.unrealengine.com/Unreal+Engine%2Fresources%2FVP-Field-Guide-V12-1230ce21483dcf68504f062126c36f35e1805ba2.pdf
 
 ### Introduction
 A free guide to virtual production, where game-engine images are shown live on set, so filmmakers see and light digital worlds as they shoot.
@@ -731,6 +733,7 @@ A short documentary about Rhythm & Hues, which won the Oscar for *Life of Pi* ju
 ## Face2Face: Real-time Face Capture and Reenactment of RGB Videos
 - id: vb22 · type: read · creator: Justus Thies and colleagues · year: 2016 · length: about 2 hours, with free explainers
 - access: free | free online
+- link: https://openaccess.thecvf.com/content_cvpr_2016/html/Thies_Face2Face_Real-Time_Face_CVPR_2016_paper.html
 
 ### Introduction
 A research paper showing how one person's facial expressions can be transferred live onto a person in a video, an early warning of synthetic “deepfake” video.

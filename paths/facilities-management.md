@@ -120,6 +120,7 @@ A practical guide to planning, running and budgeting for buildings and workplace
 ## Whole Building Design Guide: Facilities Operations and Maintenance
 - id: xu3 · type: read · creator: National Institute of Building Sciences · length: about 8 hours
 - access: free | free online
+- link: https://www.wbdg.org/node/434
 
 ### Introduction
 A free online guide to running buildings, from maintenance planning and computer systems to commissioning and sustainable operations.
@@ -242,6 +243,7 @@ Covers planning, budgeting and organising building maintenance, and how to balan
 ## Asset Management: An Anatomy
 - id: xu7 · type: read · creator: Institute of Asset Management · year: 2014 · length: about 4 hours
 - access: free | free online
+- link: https://theiam.org/knowledge-library/asset-management-an-anatomy
 
 ### Introduction
 A free guide to managing physical assets over their whole life, from strategy and risk to data and the people involved.
@@ -342,6 +344,7 @@ An architect who studied how organisations use space argues that offices should 
 ## Associations of cognitive function scores with carbon dioxide, ventilation, and volatile organic compound exposures in office workers
 - id: xu10 · type: read · creator: Joseph G. Allen and colleagues, *Environmental Health Perspectives* · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4892924
 
 ### Introduction
 Office workers did much better on thinking tests in conditions with more fresh air and fewer chemical pollutants.
@@ -370,6 +373,7 @@ Office workers did much better on thinking tests in conditions with more fresh a
 ## Health, Wellbeing and Productivity in Offices
 - id: xu11 · type: read · creator: World Green Building Council · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://ukgbc.org/resources/health-wellbeing-and-productivity-in-offices-the-next-chapter-for-green-building/
 
 ### Introduction
 Brings together evidence on air quality, temperature, light, noise and layout, and how to measure their effect on staff.
@@ -570,6 +574,7 @@ This stage covers controlling Legionella in water systems, improving ventilation
 ## Legionella and the Prevention of Legionellosis
 - id: xu17 · type: read · creator: World Health Organization · year: 2007 · length: about 8 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9241562978
 
 ### Introduction
 Explains how Legionella bacteria grow in water systems such as cooling towers and showers, and how to control them.
@@ -598,6 +603,7 @@ Explains how Legionella bacteria grow in water systems such as cooling towers an
 ## Roadmap to Improve and Ensure Good Indoor Ventilation in the Context of COVID-19
 - id: xu18 · type: read · creator: World Health Organization · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240021280
 
 ### Introduction
 Step-by-step advice for checking and improving ventilation in homes, health settings and public buildings.
@@ -626,6 +632,7 @@ Step-by-step advice for checking and improving ventilation in homes, health sett
 ## NFPA 101: Life Safety Code
 - id: xu19 · type: read · creator: National Fire Protection Association · year: 1966 · length: about 15 hours
 - access: free | free to view online
+- link: https://www.nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?code=101
 
 ### Introduction
 A code for protecting people from fire in buildings, covering exits, alarms, fire separations and evacuation.
@@ -726,6 +733,7 @@ Treats space as a business resource that should be planned to support an organis
 ## Government Outsourcing: What Has Worked and What Needs Reform?
 - id: xu22 · type: read · creator: Institute for Government · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.instituteforgovernment.org.uk/publication/report/government-outsourcing-reform
 
 ### Introduction
 Reviews contracts for services such as cleaning, maintenance and prisons, finding good results when buyers understand the work and markets are healthy.

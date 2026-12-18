@@ -138,6 +138,7 @@ A neuroscientist known for his work on phantom limbs explains what unusual condi
 ## Brain Facts
 - id: ne4 · type: read · creator: Society for Neuroscience · year: 8th edition 2018 · length: about 8 hours
 - access: free | free online
+- link: https://www.brainfacts.org/book
 
 ### Introduction
 A free, clear primer on the brain and nervous system from the world's largest neuroscience organisation: neurons, senses, movement, learning, sleep, development, disease and new research.
@@ -176,6 +177,7 @@ This stage builds the foundations: a free online neuroscience textbook, short fr
 ## Neuroscience Online
 - id: ne5 · type: read · creator: McGovern Medical School, University of Texas Health Science Center (John Byrne, editor) · year: 1997 onwards · length: about 30 hours for selected chapters
 - access: free | free open-access textbook
+- link: https://nba.uth.tmc.edu/neuroscience/
 
 ### Introduction
 A free online textbook used in medical schools. Read the chapters on the resting potential, action potentials, synaptic transmission and neurotransmitters.
@@ -675,6 +677,7 @@ A zoologist tells how each age has understood the brain through its newest techn
 ## A high-performance speech neuroprosthesis
 - id: ne22 · type: read · creator: Francis Willett and others · year: 2023 · length: about 2 hours with a news summary
 - access: free | free open-access article in *Nature*
+- link: https://doi.org/10.1038/s41586-023-06377-x
 
 ### Introduction
 Researchers implanted electrodes in the brain of a woman unable to speak because of ALS, and decoded her attempted speech into text at about 62 words per minute, far faster than earlier devices.
@@ -700,6 +703,7 @@ Researchers implanted electrodes in the brain of a woman unable to speak because
 ## Recommendation on Responsible Innovation in Neurotechnology
 - id: ne23 · type: read · creator: OECD · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457
 
 ### Introduction
 The first international standard for neurotechnology, covering safety, privacy of brain data, inclusiveness and protection against misuse, as devices that read and stimulate the brain spread.

@@ -215,6 +215,7 @@ Batty argues that cities are best understood as flows and networks of people, go
 ## Growth, innovation, scaling, and the pace of life in cities
 - id: qv6 · type: read · creator: Luís Bettencourt and colleagues, *PNAS* · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1852329/
 
 ### Introduction
 A study finding that total wages, patents and crime rise faster than population as cities grow, while infrastructure such as roads grows more slowly.
@@ -271,6 +272,7 @@ A survey of using data from phones, taxis, sensors and social media to tackle ci
 ## The real-time city? Big data and smart urbanism
 - id: qv8 · type: read · creator: Rob Kitchin, *GeoJournal* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://mural.maynoothuniversity.ie/id/eprint/5625/1/RK-Real-time-City.pdf
 
 ### Introduction
 Kitchin examines city dashboards and real-time data, warning that they can make governance technocratic, narrow and open to corporate and security interests.
@@ -499,6 +501,7 @@ An online process that uses the Pol.is tool to map where people agree on contest
 ## The 8 Principles of Open Government Data
 - id: qv15 · type: read · creator: Open government data advocates meeting in Sebastopol, California · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://opengovdata.org/
 
 ### Introduction
 Eight principles saying government data should be complete, primary, timely, accessible, machine-processable, non-discriminatory, non-proprietary and licence-free.

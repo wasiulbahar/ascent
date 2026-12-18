@@ -760,6 +760,7 @@ A history of the chip industry from Silicon Valley to Taiwan, South Korea and Ch
 ## E-waste
 - id: el23 · type: read · creator: Global E-waste Monitor (UN) · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-waste-Monitor-2024.aspx
 
 ### Introduction
 The world produced about 62 million tonnes of e-waste in 2022, with less than a quarter documented as properly recycled; much is shipped to poorer countries.

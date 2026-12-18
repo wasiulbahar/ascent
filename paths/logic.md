@@ -64,6 +64,7 @@ Logic hooks people when they start to spot nonsense. This stage gives you a book
 ## Calling Bullshit
 - id: lg1 · type: read · creator: Carl T. Bergstrom and Jevin D. West · year: 2020 (with a free course) · length: about 10 hours
 - access: free-and-paid | the University of Washington course materials are free; the book is paid
+- link: https://callingbullshit.org/
 
 ### Introduction
 Two scientists show how to spot misleading claims dressed in data, charts and science: correlation sold as causation, selection bias, misleading graphs and “big data” hype.
@@ -180,6 +181,7 @@ This stage builds everyday reasoning skills: a free logic textbook, a free unive
 ## forall x: Calgary
 - id: lg5 · type: read · creator: P. D. Magnus, Tim Button, Robert Trueman and Richard Zach · year: ongoing open edition · length: about 20 hours for the early chapters
 - access: free | free open textbook
+- link: https://forallx.openlogicproject.org/
 
 ### Introduction
 A free introductory logic textbook used in many universities. Read the chapters on arguments, validity and the language of sentential logic, and do the exercises.
@@ -310,6 +312,7 @@ This stage builds formal logic: the free Open Logic Project, Boole's algebra of 
 ## Truth tables and predicate logic (forall x, later chapters)
 - id: lg9 · type: read · creator: P. D. Magnus and others · year: ongoing open edition · length: about 20 hours
 - access: free | free open textbook
+- link: https://forallx.openlogicproject.org/
 
 ### Introduction
 Continue *forall x* with truth tables, natural deduction proofs, and predicate logic with quantifiers (“for all” and “there exists”).
@@ -635,6 +638,7 @@ A clear study of famous paradoxes: Zeno's paradoxes of motion, the sorites (heap
 ## Indian logic and Chinese logic (Stanford Encyclopedia of Philosophy)
 - id: lg20 · type: read · creator: Stanford Encyclopedia of Philosophy · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/logic-india/
 
 ### Introduction
 Expert articles on the Nyaya school's five-step argument (thesis, reason, example, application, conclusion), Buddhist logicians such as Dignaga, and the Mohists' study of argument in ancient China.

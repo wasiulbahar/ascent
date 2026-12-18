@@ -187,6 +187,7 @@ This stage covers a prehistoric cave, Roman wall painting, the Maya murals of Bo
 ## Lascaux
 - id: qze5 · type: read · creator: French Ministry of Culture · length: about 2 hours
 - access: free | free virtual visit online
+- link: https://archeologie.culture.gouv.fr/lascaux/en
 
 ### Introduction
 A free virtual visit to the cave in south-west France where people painted horses, bulls and deer about 17,000 years ago.
@@ -446,6 +447,7 @@ This stage covers Orozco's mural cycle at a US college, a censored Siqueiros mur
 ## The Epic of American Civilization
 - id: qze13 · type: read · creator: José Clemente Orozco · year: 1934 · length: about 2 hours
 - access: free | free online at the Hood Museum of Art
+- link: https://hoodmuseum.dartmouth.edu/objects/p.934.13
 
 ### Introduction
 A fresco cycle in a college library at Dartmouth that tells the history of the Americas from ancient migrations to a dark view of modern education.
@@ -474,6 +476,7 @@ A fresco cycle in a college library at Dartmouth that tells the history of the A
 ## América Tropical
 - id: qze14 · type: read · creator: David Alfaro Siqueiros, with the Getty Conservation Institute · year: 1932 · length: about 2 hours
 - access: free | free online
+- link: https://www.getty.edu/projects/conservation-america-tropical/
 
 ### Introduction
 A Los Angeles mural showing a crucified Indigenous man under an eagle; it was whitewashed soon after it was painted and conserved and reopened in 2012.
@@ -574,6 +577,7 @@ This stage covers a huge community mural in Los Angeles, house painting by Ndebe
 ## The Great Wall of Los Angeles
 - id: qze17 · type: read · creator: Judith F. Baca and SPARC · year: 1976 · length: about 2 hours
 - access: free | free online
+- link: https://sparcinla.org/programs/the-great-wall-mural-los-angeles/
 
 ### Introduction
 A long mural painted by hundreds of young people with artists, telling the history of California from the viewpoint of Indigenous, immigrant and working people.
@@ -702,6 +706,7 @@ The final stage covers the conservation of wall paintings, street art and the la
 ## The Conservation of Wall Paintings
 - id: qze21 · type: read · creator: Sharon Cather (editor), Getty Conservation Institute · year: 1991 · length: about 6 hours
 - access: free | free to download from the Getty
+- link: https://www.getty.edu/publications/resources/virtuallibrary/089236162X.pdf
 
 ### Introduction
 Papers from a symposium on how wall paintings decay through damp, salts and past restorations, and how conservators treat them.

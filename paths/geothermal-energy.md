@@ -343,6 +343,7 @@ A free guide to exploring for geothermal power using geology, geophysics and the
 ## Handbook of Best Practices for Geothermal Drilling
 - id: jui10 · type: read · creator: John Finger and Doug Blankenship, Sandia National Laboratories · year: 2010 · length: about 10 hours for selected chapters
 - access: free | free online
+- link: https://www1.eere.energy.gov/geothermal/pdfs/drillinghandbook.pdf
 
 ### Introduction
 A free handbook on the special problems of drilling hot, hard, broken rock: lost circulation, high temperatures, casing design and well control.
@@ -755,6 +756,7 @@ An international panel found that fluid injection at a nearby enhanced geotherma
 ## Utah FORGE
 - id: jui23 · type: read · creator: University of Utah and US Department of Energy · length: about 4 hours
 - access: free | free online
+- link: https://utahforge.com/
 
 ### Introduction
 A national field laboratory in hot granite where researchers drill, stimulate and monitor wells to test enhanced geothermal methods safely, sharing all data openly.

@@ -272,6 +272,7 @@ The international society's agreed ways of testing rock, from the uniaxial compr
 ## The Hoek–Brown failure criterion and GSI – 2018 edition
 - id: jke8 · type: read · creator: Evert Hoek and Edwin T. Brown, *Journal of Rock Mechanics and Geotechnical Engineering* · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1016/j.jrmge.2018.08.001
 
 ### Introduction
 An open-access paper by the criterion's authors telling its 40-year history and explaining how to use it with the Geological Strength Index.

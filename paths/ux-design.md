@@ -89,6 +89,7 @@ A short book that breaks UX into five planes, from abstract to concrete: strateg
 ## Laws of UX
 - id: ub2 · type: read · creator: Jon Yablonski · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://lawsofux.com/
 
 ### Introduction
 A free website that explains psychological principles useful to designers, such as Fitts's law, Hick's law, Jakob's law and the limits of working memory, each with examples.
@@ -139,6 +140,7 @@ A designer who led inclusive design work at Microsoft argues that disability is 
 ## The Encyclopedia of Human-Computer Interaction
 - id: ub4 · type: read · creator: Mads Soegaard and Rikke Friis Dam (editors), Interaction Design Foundation · year: 2014 · length: about 10 hours for selected chapters
 - access: free | free online
+- link: https://ixdf.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed
 
 ### Introduction
 Free chapters by leading researchers on topics such as usability evaluation, affordances, card sorting and visual design, with commentaries. Read three chapters that interest you.
@@ -249,6 +251,7 @@ A thorough handbook of research methods: field visits, diary studies, focus grou
 ## Service Manual: user research
 - id: ub8 · type: read · creator: Government Digital Service (GOV.UK) · length: about 3 hours
 - access: free | free online
+- link: https://www.gov.uk/service-manual/user-research
 
 ### Introduction
 The UK government's free guidance for teams building public services: how to plan research, find participants including people with access needs, run sessions and share findings with the team.
@@ -368,6 +371,7 @@ A short book on the small moments of a product, such as a like button, a toggle 
 ## Atomic Design
 - id: ub12 · type: read · creator: Brad Frost · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://atomicdesign.bradfrost.com/
 
 ### Introduction
 A free book on building design systems from small to large parts: atoms, molecules, organisms, templates and pages, so that interfaces stay consistent as products grow.
@@ -580,6 +584,7 @@ A guide to accessible UX built around personas of people with disabilities, show
 ## Inclusive Design Principles
 - id: ub19 · type: read · creator: Henny Swan, Ian Pouncey, Heydon Pickering and Léonie Watson · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://inclusivedesignprinciples.info/
 
 ### Introduction
 Seven short principles for inclusive digital design, such as providing a comparable experience, considering the situation, being consistent, giving control and offering choice.
@@ -605,6 +610,7 @@ Seven short principles for inclusive digital design, such as providing a compara
 ## Measuring the User Experience on a Large Scale
 - id: ub20 · type: read · creator: Kerry Rodden, Hilary Hutchinson and Xin Fu (Google) · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://research.google.com/pubs/archive/36299.pdf
 
 ### Introduction
 A conference paper introducing the HEART framework for measuring user experience: happiness, engagement, adoption, retention and task success, linked to goals and signals.
@@ -671,6 +677,7 @@ A thorough guide to goal-directed design: research, personas based on real data,
 ## People + AI Guidebook
 - id: ub22 · type: read · creator: Google People + AI Research (PAIR) · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://pair.withgoogle.com/guidebook/
 
 ### Introduction
 Free guidance on designing AI products: when AI adds value, how to explain what a system can and cannot do, how to earn the right level of trust, and how to handle errors and feedback.

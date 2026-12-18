@@ -149,6 +149,7 @@ MIT's free course on linear, integer, network and nonlinear optimisation, with l
 ## Applied Mathematical Programming
 - id: oa4 · type: read · creator: Stephen Bradley, Arnoldo Hax and Thomas Magnanti · year: 1977 · length: about 40 hours
 - access: free | free online
+- link: https://web.mit.edu/15.053/www/AMP.htm
 
 ### Introduction
 A classic textbook on linear, integer, network and dynamic programming, with many business cases, now free online from MIT.
@@ -471,6 +472,7 @@ A Danish engineer used probability to describe incoming telephone calls, foundin
 ## Stochastic Processes Occurring in the Theory of Queues
 - id: oa14 · type: read · creator: David Kendall, *Annals of Mathematical Statistics* · year: 1953 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1214/aoms/1177728975
 
 ### Introduction
 Kendall analysed queues with Markov chains and introduced the A/B/c shorthand still used to describe queueing systems.
@@ -627,6 +629,7 @@ A heuristic inspired by slowly cooling metal, which sometimes accepts worse solu
 ## OR-Tools
 - id: oa19 · type: read · creator: Google, open-source software and documentation · length: about 15 hours
 - access: free | free online
+- link: https://developers.google.com/optimization
 
 ### Introduction
 Free open-source solvers for routing, scheduling, assignment and linear and integer programming, with worked examples in Python.
@@ -699,6 +702,7 @@ The final stage covers convex optimisation, decision trees, a founder's critique
 ## Convex Optimization
 - id: oa21 · type: read · creator: Stephen Boyd and Lieven Vandenberghe · year: 2004 · length: about 50 hours
 - access: free | free online
+- link: https://web.stanford.edu/~boyd/cvxbook/
 
 ### Introduction
 A free textbook showing how to recognise and solve convex problems, where any local minimum is also a global one.

@@ -186,6 +186,7 @@ This stage covers the treaty that created the WTO, a classic study of the tradin
 ## Marrakesh Agreement Establishing the World Trade Organization
 - id: ws5 · type: read · creator: WTO members · year: 1994 · length: about 3 hours
 - access: free | free online
+- link: https://www.wto.org/english/docs_e/legal_e/marag_e.htm
 
 ### Introduction
 The founding treaty of the WTO, which bundled the GATT and many new agreements into a single package all members must accept.
@@ -242,6 +243,7 @@ A classic account of the law and policy of trade by the scholar who proposed a w
 ## *Japan — Alcoholic Beverages II*
 - id: ws7 · type: read · creator: WTO Appellate Body, with free case summaries · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds8_e.htm
 
 ### Introduction
 Japan taxed vodka, whisky and other imported spirits more than local shochu, and the WTO found this broke the national treatment rule.
@@ -314,6 +316,7 @@ This stage reads four landmark disputes on clean air, sea turtles, beef hormones
 ## *US — Gasoline*
 - id: ws9 · type: read · creator: WTO Appellate Body, with free case summaries · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://www.wto.org/english/tratop_e/dispu_e/2-9.pdf
 
 ### Introduction
 The first Appellate Body report found US petrol rules discriminated against Venezuelan and Brazilian refiners, and said trade law is part of wider international law.
@@ -342,6 +345,7 @@ The first Appellate Body report found US petrol rules discriminated against Vene
 ## *US — Shrimp*
 - id: ws10 · type: read · creator: WTO Appellate Body, with free case summaries · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://www.wto.org/english/tratop_e/dispu_e/58abr.pdf
 
 ### Introduction
 A US ban on shrimp caught without turtle-saving devices could in principle be justified, but was applied unfairly to four Asian countries.
@@ -370,6 +374,7 @@ A US ban on shrimp caught without turtle-saving devices could in principle be ju
 ## *EC — Hormones*
 - id: ws11 · type: read · creator: WTO Appellate Body, with free case summaries · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://www.wto.org/english/tratop_e/dispu_e/hormab.pdf
 
 ### Introduction
 The EU's ban on beef from cattle treated with growth hormones broke food safety rules because it was not based on a proper risk assessment.
@@ -398,6 +403,7 @@ The EU's ban on beef from cattle treated with growth hormones broke food safety 
 ## *US — Upland Cotton*
 - id: ws12 · type: read · creator: WTO Appellate Body, with free case summaries · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://www.wto.org/english/tratop_e/dispu_e/267abr_e.pdf
 
 ### Introduction
 Brazil won a challenge to US cotton subsidies and was allowed to retaliate, leading to a cash settlement in 2014.
@@ -442,6 +448,7 @@ This stage covers trade in services, farm subsidies, the long banana dispute and
 ## General Agreement on Trade in Services (GATS)
 - id: ws13 · type: read · creator: WTO members · year: 1994 · length: about 3 hours
 - access: free | free online
+- link: https://www.wto.org/english/docs_e/legal_e/26-gats_01_e.htm
 
 ### Introduction
 The WTO agreement on services, which sorts trade into four modes of supply and lets members choose which sectors to open.
@@ -470,6 +477,7 @@ The WTO agreement on services, which sorts trade into four modes of supply and l
 ## Agreement on Agriculture
 - id: ws14 · type: read · creator: WTO members · year: 1994 · length: about 3 hours
 - access: free | free online
+- link: https://www.wto.org/english/docs_e/legal_e/14-ag_01_e.htm
 
 ### Introduction
 The WTO agreement on farm trade, which sorts subsidies into coloured “boxes” by how much they distort trade.
@@ -498,6 +506,7 @@ The WTO agreement on farm trade, which sorts subsidies into coloured “boxes”
 ## *EC — Bananas III*
 - id: ws15 · type: read · creator: WTO Appellate Body, with free case summaries · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://www.wto.org/english/tratop_e/dispu_e/27abr.pdf
 
 ### Introduction
 Latin American producers and the US challenged EU banana import rules favouring former colonies, a dispute not settled until 2009.
@@ -526,6 +535,7 @@ Latin American producers and the US challenged EU banana import rules favouring 
 ## Trade Facilitation Agreement
 - id: ws16 · type: read · creator: WTO members · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.wto.org/english/docs_e/legal_e/tfa-nov14_e.htm
 
 ### Introduction
 An agreement to speed up customs, the first multilateral deal since the WTO began, letting developing countries set their own timetables.
@@ -570,6 +580,7 @@ This stage covers two giant Asia-Pacific agreements and the private rules trader
 ## Regional Comprehensive Economic Partnership (RCEP)
 - id: ws17 · type: read · creator: RCEP members, with free official texts · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/regional-comprehensive-economic-partnership-rcep/rcep-text-and-resources
 
 ### Introduction
 A trade agreement among fifteen Asia-Pacific countries, including China, Japan and the ten ASEAN states, which India left before signing.
@@ -598,6 +609,7 @@ A trade agreement among fifteen Asia-Pacific countries, including China, Japan a
 ## Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP)
 - id: ws18 · type: read · creator: CPTPP members, with free official texts · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/comprehensive-and-progressive-agreement-for-trans-pacific-partnership-text-and-resources
 
 ### Introduction
 The agreement eleven Pacific countries kept alive after the US left the Trans-Pacific Partnership, later joined by the UK.
@@ -698,6 +710,7 @@ The final stage covers the stopgap appeals system, a critique of special treatme
 ## Multi-Party Interim Appeal Arbitration Arrangement (MPIA)
 - id: ws21 · type: read · creator: Participating WTO members, with free official texts · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.wto.org/english/tratop_e/dispu_e/mpia_e.htm
 
 ### Introduction
 A stopgap appeals system built on WTO arbitration rules after the Appellate Body stopped working, joined by the EU, China and others but not the US.

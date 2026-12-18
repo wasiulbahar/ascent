@@ -402,6 +402,7 @@ A documentary about five teenagers who confessed after long interrogations to a 
 ## The Méndez Principles on effective interviewing
 - id: fc12 · type: read · creator: Juan E. Méndez and an international steering committee · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.apt.ch/sites/default/files/publications/apt_PoEI_EN_11.pdf
 
 ### Introduction
 International principles for interviewing without coercion, based on rapport and research, and drawing on approaches such as England's PEACE model.
@@ -530,6 +531,7 @@ A study of more than 1,000 people discharged from psychiatric hospitals, finding
 ## Use of risk assessment instruments to predict violence and antisocial behaviour
 - id: fc16 · type: read · creator: Seena Fazel, Jay P. Singh, Helen Doll and Martin Grann, *BMJ* · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3404183
 
 ### Introduction
 A review of 73 samples finding that risk tools are good at identifying low-risk people but poor at identifying who will actually offend.

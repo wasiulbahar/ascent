@@ -704,6 +704,7 @@ The final stage covers a free guide to digital history, open tutorials in digita
 ## Digital history
 - id: hg21 · type: read · creator: Daniel J. Cohen and Roy Rosenzweig · year: 2005 · length: about 8 hours
 - access: free | free online
+- link: https://chnm.gmu.edu/digitalhistory/
 
 ### Introduction
 A free guide to gathering, preserving and presenting the past on the web, from scanning sources to building online exhibits.

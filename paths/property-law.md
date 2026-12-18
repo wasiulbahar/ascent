@@ -64,6 +64,7 @@ Begin with an essay on how possession creates ownership, a book on property and 
 ## Possession as the Origin of Property
 - id: pv1 · type: read · creator: Carol Rose · year: 1985 · length: about 2 hours
 - access: free | free online
+- link: https://chicagounbound.uchicago.edu/uclrev/vol52/iss1/2
 
 ### Introduction
 Rose argues that ownership often begins by clearly telling the world “this is mine”, using the famous fox case.
@@ -346,6 +347,7 @@ The court gave the fox to the man who killed it rather than the hunter chasing i
 ## *J A Pye (Oxford) Ltd v Graham*
 - id: pv10 · type: read · creator: UK House of Lords and European Court of Human Rights, with free case notes · year: 2002 · length: about 3 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/2002/30.html
 
 ### Introduction
 Farmers who used land for years without permission gained ownership by adverse possession, and the result survived a human rights challenge.
@@ -477,6 +479,7 @@ The court upheld zoning that separates homes from industry, shaping the layout o
 ## *Kelo v City of New London*
 - id: pv14 · type: read · creator: US Supreme Court, with free case notes · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/04-108
 
 ### Introduction
 The court allowed a city to take homes for private economic development, provoking a backlash and new state laws.
@@ -505,6 +508,7 @@ The court allowed a city to take homes for private economic development, provoki
 ## *Shelley v Kraemer*
 - id: pv15 · type: read · creator: US Supreme Court, with free case notes · year: 1948 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/334/1
 
 ### Introduction
 The court ruled that judges could not enforce deeds banning sales to Black families, a step against housing segregation.
@@ -533,6 +537,7 @@ The court ruled that judges could not enforce deeds banning sales to Black famil
 ## *James v United Kingdom*
 - id: pv16 · type: read · creator: European Court of Human Rights, with free case notes · year: 1986 · length: about 3 hours
 - access: free | free online
+- link: https://www.bailii.org/eu/cases/ECHR/1986/2.html
 
 ### Introduction
 The court upheld a law letting long-term tenants buy their freehold, explaining when states may take property in the public interest.
@@ -577,6 +582,7 @@ This stage covers the tragedy of the anticommons, a study of land titles in Peru
 ## The Tragedy of the Anticommons
 - id: pv17 · type: read · creator: Michael Heller · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://academiccommons.columbia.edu/doi/10.7916/D8XD115K
 
 ### Introduction
 When too many people can block a resource, it goes unused, as with empty shops in post-Soviet Moscow.

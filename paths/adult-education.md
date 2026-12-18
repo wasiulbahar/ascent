@@ -92,6 +92,7 @@ A Liverpool hairdresser studies literature with a weary university tutor, and bo
 ## Learning to Be: The World of Education Today and Tomorrow
 - id: qi2 · type: read · creator: Edgar Faure and colleagues, UNESCO · year: 1972 · length: about 8 hours
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20151218201542/http://unesdoc.unesco.org/images/0000/000018/001801e.pdf
 
 ### Introduction
 The Faure Report called for lifelong education and a learning society in which education is not limited to school.
@@ -120,6 +121,7 @@ The Faure Report called for lifelong education and a learning society in which e
 ## Learning: The Treasure Within
 - id: qi3 · type: read · creator: Jacques Delors and colleagues, UNESCO · year: 1996 · length: about 8 hours
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20181128104707/http://www.unesco.org/education/pdf/15_62.pdf
 
 ### Introduction
 The Delors Report set out four pillars of learning: learning to know, to do, to live together and to be.
@@ -243,6 +245,7 @@ Knowles describes andragogy, built on assumptions that adults are self-directed,
 ## The Adult's Learning Projects
 - id: qi7 · type: read · creator: Allen Tough · year: 1971 · length: about 6 hours
 - access: free | free online
+- link: https://allentough.com/books/alp.htm
 
 ### Introduction
 Interviews showing that almost all adults carry out several major learning projects each year, mostly planned by themselves.
@@ -400,6 +403,7 @@ A short documentary in which women who were young volunteer teachers recall Cuba
 ## Reading the Past, Writing the Future: Fifty Years of Promoting Literacy
 - id: qi12 · type: read · creator: UNESCO · year: 2017 · length: about 6 hours
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20170508160842/http://unesdoc.unesco.org/images/0024/002475/247563e.pdf
 
 ### Introduction
 A free review of fifty years of literacy work worldwide, noting that about 750 million adults still lack basic literacy, most of them women.
@@ -472,6 +476,7 @@ Eraut shows that much learning at work is implicit or reactive, producing tacit 
 ## Learning by Expanding: An Activity-Theoretical Approach to Developmental Research
 - id: qi14 · type: read · creator: Yrjö Engeström · year: 1987 · length: about 12 hours
 - access: free | free online
+- link: https://lchc.ucsd.edu/mca/Paper/Engestrom/Learning-by-Expanding.html
 
 ### Introduction
 A Finnish scholar's theory of expansive learning, in which groups at work learn by questioning and redesigning their own activity.

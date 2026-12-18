@@ -92,6 +92,7 @@ A clear, fair guide to the main questions: God's existence, evil, miracles, fait
 ## Philosophy of Religion (encyclopedia article)
 - id: pe2 · type: read · creator: Charles Taliaferro (Stanford Encyclopedia of Philosophy) · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/philosophy-religion/
 
 ### Introduction
 A free survey of the field's history and debates, from the concept of God to religious pluralism.
@@ -149,6 +150,7 @@ Short interviews with philosophers, scientists and theologians on God, conscious
 ## Euthyphro
 - id: pe4 · type: read · creator: Plato · length: about 1 hour
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/1642/pg1642-images.html
 
 ### Introduction
 Socrates asks a man prosecuting his own father whether the gods love what is pious because it is pious, or it is pious because they love it.

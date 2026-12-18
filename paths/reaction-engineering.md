@@ -273,6 +273,7 @@ A short classic on reaction mechanisms, steady-state approximations and catalyti
 ## NIST Chemical Kinetics Database
 - id: wp8 · type: read · creator: US National Institute of Standards and Technology · length: about 2 hours
 - access: free | free online
+- link: https://kinetics.nist.gov/kinetics/
 
 ### Introduction
 A free database of measured rate constants for thousands of gas-phase reactions, with their temperature dependence.
@@ -574,6 +575,7 @@ This stage covers a free guide to thermal runaway, the investigation of a deadly
 ## Chemical reaction hazards and the risk of thermal runaway (INDG254)
 - id: wp17 · type: read · creator: UK Health and Safety Executive · year: 2014 · length: about 1 hour
 - access: free | free online
+- link: https://www.hse.gov.uk/pubns/indg254.htm
 
 ### Introduction
 A short free guide explaining how heat from a reaction can outrun cooling, and how to assess and control the risk.
@@ -602,6 +604,7 @@ A short free guide explaining how heat from a reaction can outrun cooling, and h
 ## T2 Laboratories, Inc. Runaway Reaction
 - id: wp18 · type: read · creator: US Chemical Safety and Hazard Investigation Board · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://www.csb.gov/assets/1/20/T2_Final_Copy_9_17_09.pdf
 
 ### Introduction
 Finds that a cooling failure in a batch reactor making a fuel additive in Florida led to a runaway reaction and explosion that killed four people.

@@ -64,6 +64,7 @@ Social work begins with people. This stage gives you the global definition of th
 ## Global Definition of Social Work
 - id: sw1 · type: read · creator: International Federation of Social Workers (IFSW) and IASSW · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.ifsw.org/what-is-social-work/global-definition-of-social-work/
 
 ### Introduction
 The agreed international definition: social work promotes social change, development, cohesion and the empowerment of people, guided by social justice and human rights.
@@ -188,6 +189,7 @@ This stage teaches the foundations: ethics and values, systems and ecological th
 ## Global Social Work Statement of Ethical Principles
 - id: sw5 · type: read · creator: IFSW · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.ifsw.org/global-social-work-statement-of-ethical-principles/
 
 ### Introduction
 The international statement of ethics: recognising dignity, promoting human rights and social justice, self-determination, participation, confidentiality and professional integrity.
@@ -316,6 +318,7 @@ This stage studies work with children and families: children's rights, adverse c
 ## UN Convention on the Rights of the Child
 - id: sw9 · type: read · creator: United Nations (with UNICEF's child-friendly version) · year: 1989 · length: about 3 hours
 - access: free | free online
+- link: https://www.unicef.org/child-rights-convention/convention-text
 
 ### Introduction
 The most widely ratified human rights treaty, setting out children's rights to protection, provision and participation.
@@ -372,6 +375,7 @@ Abuse, neglect and household dysfunction in childhood are linked to poorer healt
 ## The Munro Review of Child Protection
 - id: sw11 · type: read · creator: Eileen Munro (UK Department for Education) · year: 2011 · length: about 5 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/media/5a7b455ee5274a34770ea939/Munro-Review.pdf
 
 ### Introduction
 After high-profile child deaths, Munro argued child protection had become too focused on procedures and targets, and called for more professional judgement and time with children.
@@ -500,6 +504,7 @@ The social model says people are disabled by barriers in society, not by their i
 ## Dementia and ageing
 - id: sw15 · type: read · creator: WHO Global Action Plan on Dementia; Tom Kitwood's person-centred dementia care · year: 1997–2017 · length: about 4 hours
 - access: free-and-paid | WHO plan is free
+- link: https://www.who.int/publications/i/item/9789241513487
 
 ### Introduction
 Over 55 million people live with dementia. Kitwood argued care should support the person's identity and relationships, not only manage symptoms.

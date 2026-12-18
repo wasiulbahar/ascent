@@ -92,6 +92,7 @@ A short tour of why and how lawyers compare legal systems, and of the traditions
 ## JuriGlobe: World Legal Systems
 - id: ke2 · type: read · creator: University of Ottawa · length: about 2 hours
 - access: free | free online
+- link: https://www.juriglobe.ca/eng/index.php
 
 ### Introduction
 A free website mapping every country's legal system as civil law, common law, customary law, Muslim law or a mix.
@@ -242,6 +243,7 @@ Argues that a legal system is made of several layers, such as statutes, court de
 ## Constitute
 - id: ke7 · type: read · creator: Comparative Constitutions Project (Zachary Elkins, Tom Ginsburg and James Melton) · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.constituteproject.org/
 
 ### Introduction
 A free searchable database of the world's constitutions in English, letting you compare rights and institutions by topic.
@@ -400,6 +402,7 @@ The new republic replaced Ottoman family and property law with a near copy of th
 ## The Civil Code of the People's Republic of China
 - id: ke12 · type: read · creator: National People's Congress, with free English translations · year: 2020 · length: about 6 hours for selected parts
 - access: free | free online
+- link: https://regional.chinadaily.com.cn/pdf/CivilCodeofthePeople'sRepublicofChina.pdf
 
 ### Introduction
 China's first civil code brings together contract, property, family, inheritance and tort law, with a separate book on personality rights.
@@ -756,6 +759,7 @@ Studies the legal systems of Asia and Africa, especially Hindu, Muslim and Afric
 ## The OHADA Treaty and Uniform Acts
 - id: ke23 · type: read · creator: Organization for the Harmonization of Business Law in Africa · year: 1993 · length: about 4 hours
 - access: free | free online
+- link: https://www.ohada.org/wp-content/uploads/2016/11/jo-ohada-se-nov2016-official-translation-2.pdf
 
 ### Introduction
 Seventeen mostly French-speaking African states share uniform business laws, applied by a common court in Abidjan.

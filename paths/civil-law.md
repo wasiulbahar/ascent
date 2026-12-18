@@ -92,6 +92,7 @@ A short, elegant introduction to Roman private law, organised around persons, th
 ## The Roman Law Library
 - id: zw2 · type: read · creator: Yves Lassard and Alexandr Koptev, Université Grenoble Alpes · length: about 3 hours to explore
 - access: free | free online
+- link: https://droitromain.univ-grenoble-alpes.fr/
 
 ### Introduction
 A free online collection of Roman legal sources, from early statutes to Justinian's compilations, in Latin with links to translations.
@@ -149,6 +150,7 @@ Napoleon's code of private law, clear and short, which became the model for code
 ## Judgments of the Cour de cassation in English
 - id: zw4 · type: read · creator: French Cour de cassation · length: about 3 hours
 - access: free | free online
+- link: https://law.utexas.edu/transnational/foreign-law-translations/french/toc.php
 
 ### Introduction
 France's highest court for civil and criminal cases publishes short, formal judgments, with selected ones translated into English.

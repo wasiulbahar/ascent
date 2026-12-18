@@ -149,6 +149,7 @@ A geomorphologist explores flood stories from many cultures and how geology move
 ## The Physical Environment: An Introduction to Physical Geography
 - id: gi4 · type: read · creator: Michael E. Ritter · year: 2006 · length: about 30 hours
 - access: free | free online
+- link: https://geo.libretexts.org/Bookshelves/Geography_(Physical)/The_Physical_Environment_(Ritter)
 
 ### Introduction
 A free online textbook with clear chapters on weathering, rivers, slopes, glaciers, wind and coastal landforms.
@@ -603,6 +604,7 @@ A British army officer's experiments and desert journeys explained how wind lift
 ## Bagnold Dunes on Mars
 - id: gi18 · type: read · creator: NASA Curiosity rover team · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://science.nasa.gov/blog/recap-of-the-bagnold-dune-investigation/
 
 ### Introduction
 The Curiosity rover visited active sand dunes on Mars, named after Bagnold, and studied how thin Martian air moves sand.
@@ -759,6 +761,7 @@ A modern textbook that explains landscapes with physics and chemistry, from weat
 ## OpenTopography
 - id: gi23 · type: read · creator: OpenTopography, supported by the US National Science Foundation · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://opentopography.org/
 
 ### Introduction
 A free portal for high-resolution lidar and other elevation data, with tools to make maps of landforms.

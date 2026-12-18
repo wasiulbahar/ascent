@@ -187,6 +187,7 @@ This stage teaches statics and the strength of materials: forces and moments, eq
 ## Engineering Statics: Open and Interactive
 - id: me5 · type: read · creator: Daniel Baker and William Haynes · year: 2023 · length: about 20 hours for selected chapters
 - access: free | free online
+- link: https://engineeringstatics.org/
 
 ### Introduction
 A free textbook on forces, moments, equilibrium, trusses and free-body diagrams.
@@ -444,6 +445,7 @@ This stage studies energy: the laws of thermodynamics, engines and efficiency, f
 ## Thermodynamics
 - id: me13 · type: read · creator: OpenStax *University Physics Volume 2*, thermodynamics chapters · length: about 10 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-2/pages/1-introduction
 
 ### Introduction
 The first law: energy is conserved. The second law: heat flows from hot to cold, and no engine can be 100% efficient.
@@ -730,6 +732,7 @@ Petroski argues engineering advances through learning from failures, from bridge
 ## Engineering ethics
 - id: me22 · type: read · creator: Royal Academy of Engineering *Statement of Ethical Principles*; NSPE code; Challenger and Boeing 737 MAX cases · length: about 5 hours
 - access: free | free online
+- link: https://www.raeng.org.uk/media/k3hjbd35/statement-of-ethical-principles-raeng.pdf
 
 ### Introduction
 Engineers must hold public safety paramount; the Challenger and 737 MAX disasters show what happens when warnings are overridden.

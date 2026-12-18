@@ -343,6 +343,7 @@ A classic article showing that the public judges risks by dread and unfamiliarit
 ## Responding to Community Outrage: Strategies for Effective Risk Communication
 - id: ni10 · type: read · creator: Peter Sandman · year: 1993 · length: about 6 hours
 - access: free | free online
+- link: https://psandman.com/media/RespondingtoCommunityOutrage.pdf
 
 ### Introduction
 A guide arguing that risk is “hazard plus outrage”, and that reducing outrage through honesty and respect is as important as reducing hazard.
@@ -371,6 +372,7 @@ A guide arguing that risk is “hazard plus outrage”, and that reducing outrag
 ## Seven Cardinal Rules of Risk Communication
 - id: ni11 · type: read · creator: Vincent Covello and Frederick Allen, US Environmental Protection Agency · year: 1988 · length: about 1 hour
 - access: free | free online
+- link: https://www.orau.gov/hsc/ercwbt/content/ERCcdcynergy/Content/activeinformation/resources/EPA_Seven_Cardinal_Rules.pdf
 
 ### Introduction
 Seven rules for officials, starting with accepting the public as a legitimate partner and listening to its concerns.
@@ -571,6 +573,7 @@ This stage covers the SARS outbreak in Hong Kong, WHO's rules for outbreaks, a c
 ## SARS in Hong Kong: From Experience to Action
 - id: ni17 · type: read · creator: SARS Expert Committee, Hong Kong · year: 2003 · length: about 5 hours
 - access: free | free online
+- link: https://www.sars-expertcom.gov.hk/english/reports/reports.html
 
 ### Introduction
 An official review of the 2003 SARS outbreak that included lessons on communication with the public, health workers and the media.
@@ -599,6 +602,7 @@ An official review of the 2003 SARS outbreak that included lessons on communicat
 ## WHO Outbreak Communication Guidelines
 - id: ni18 · type: read · creator: World Health Organization · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/who-outbreak-communication-guidelines
 
 ### Introduction
 Five principles drawn from SARS and other outbreaks: trust, announcing early, transparency, listening to the public and planning.
@@ -755,6 +759,7 @@ A study of tweets after a bombing, showing how false rumours spread fast and how
 ## Risk Communication and Community Engagement (RCCE) Action Plan Guidance: COVID-19
 - id: ni23 · type: read · creator: World Health Organization, UNICEF and IFRC · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/risk-communication-and-community-engagement-(rcce)-action-plan-guidance
 
 ### Introduction
 Guidance on working with communities in a pandemic: listening to concerns, tackling rumours and involving local leaders.

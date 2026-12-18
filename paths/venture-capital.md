@@ -150,6 +150,7 @@ A podcast of interviews with venture investors and founders worldwide about how 
 ## Startup = Growth
 - id: va4 · type: read · creator: Paul Graham · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://paulgraham.com/growth.html
 
 ### Introduction
 An essay by a co-founder of Y Combinator arguing that a start-up is a company designed to grow fast, and that growth rate is the measure that matters most.
@@ -244,6 +245,7 @@ A classic study of how venture funds are set up as limited partnerships with a f
 ## We Have Met the Enemy... and He Is Us
 - id: va7 · type: read · creator: Diane Mulcahy, Bill Weeks and Harold S. Bradley (Kauffman Foundation) · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.kauffman.org/wp-content/uploads/2012/05/we_have_met_the_enemy_venture_capital_report_kauffman_foundation.pdf
 
 ### Introduction
 A large foundation reviewed twenty years of its own venture investments and found that most funds did not beat public share markets after fees, and that incentives favoured fund managers.
@@ -316,6 +318,7 @@ This stage reads the documents and the decisions: what real venture contracts co
 ## Financial Contracting Theory Meets the Real World
 - id: va9 · type: read · creator: Steven N. Kaplan and Per Strömberg · year: 2003 · length: about 3 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w7660
 
 ### Introduction
 An analysis of 213 real venture investments showing how contracts separately allocate cash-flow rights, board rights, voting rights and liquidation rights, often shifting control as results come in.
@@ -372,6 +375,7 @@ Free standard templates for a venture round, including a model term sheet, with 
 ## SAFE (simple agreement for future equity)
 - id: va11 · type: read · creator: Y Combinator · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://www.ycombinator.com/safe/
 
 ### Introduction
 A short standard contract in which an investor gives money now in exchange for shares later, usually at the next priced round, widely used for very early funding.
@@ -400,6 +404,7 @@ A short standard contract in which an investor gives money now in exchange for s
 ## How Do Venture Capitalists Make Decisions?
 - id: va12 · type: read · creator: Paul Gompers, Will Gornall, Steven N. Kaplan and Ilya A. Strebulaev · year: 2020 · length: about 2 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w22587
 
 ### Introduction
 A survey of nearly 900 venture investors found that the founding team was the most important factor in choosing investments, ahead of the product or market.
@@ -444,6 +449,7 @@ This stage studies returns: evidence that top funds keep winning, an insider's a
 ## Private Equity Performance: Returns, Persistence, and Capital Flows
 - id: va13 · type: read · creator: Steven N. Kaplan and Antoinette Schoar · year: 2005 · length: about 3 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w9807
 
 ### Introduction
 Unlike most mutual funds, private equity and venture firms whose earlier funds did well tended to do well again, a pattern called persistence.
@@ -628,6 +634,7 @@ An account of Israel's start-up boom, including the 1993 Yozma programme that us
 ## Africa Tech Venture Capital Report
 - id: va19 · type: read · creator: Partech · length: about 2 hours
 - access: free | free online
+- link: https://partechpartners.com/africa-reports/2024-africa-tech-venture-capital-report
 
 ### Introduction
 A yearly report counting venture deals and money raised by African start-ups, by country and sector, showing the lead of Nigeria, Kenya, Egypt and South Africa.
@@ -656,6 +663,7 @@ A yearly report counting venture deals and money raised by African start-ups, by
 ## India Venture Capital Report
 - id: va20 · type: read · creator: Bain & Company and the Indian Venture and Alternate Capital Association · length: about 2 hours
 - access: free | free online
+- link: https://www.bain.com/insights/india-venture-capital-report-2026/
 
 ### Introduction
 A yearly report on venture investment in India: deal numbers, sectors, exits and how the country's start-up scene compares with others.
@@ -728,6 +736,7 @@ A journalist investigates why women are shut out of much of Silicon Valley, incl
 ## Diversity in Innovation
 - id: va22 · type: read · creator: Paul Gompers and Sophie Q. Wang · year: 2017 · length: about 2 hours
 - access: free | a free NBER working paper
+- link: https://www.nber.org/papers/w23082
 
 ### Introduction
 Evidence that women and some ethnic minorities are badly under-represented among venture investors and funded founders, and that more diverse teams can perform better.

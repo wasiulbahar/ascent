@@ -115,6 +115,7 @@ A Pulitzer-winning critic explains how to experience architecture: as a backdrop
 ## How Buildings Learn
 - id: ac3 · type: read · creator: Stewart Brand · year: 1994 · length: about 9 hours (book), or a free six-part TV series
 - access: free-and-paid | the BBC series is free online from the author; the book is paid
+- link: https://www.youtube.com/watch?v=AvEqfg2sIH0
 
 ### Introduction
 Brand shows that buildings keep changing after they are finished, as people adapt them, and that “low road” buildings that are easy to change often serve people best.
@@ -316,6 +317,7 @@ A history of architecture told across the whole world at once, period by period,
 ## Ten Books on Architecture
 - id: ac10 · type: read · creator: Vitruvius · year: c. 30–15 BCE · length: about 6 hours for selected books
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/20239/pg20239-images.html
 
 ### Introduction
 The only full architectural treatise surviving from the ancient world. Vitruvius says buildings need firmness, usefulness and delight, and writes on materials, temples, town planning and machines.
@@ -651,6 +653,7 @@ The final stage reaches today: the architects the world celebrates, a provocativ
 ## Pritzker Prize laureates
 - id: ac21 · type: read · creator: The Pritzker Architecture Prize · year: 1979 onwards · length: about 4 hours of exploring
 - access: free | free on the prize website
+- link: https://www.pritzkerprize.com/laureates
 
 ### Introduction
 Architecture's best-known prize. Read about five laureates from different continents, such as Diébédo Francis Kéré (Burkina Faso, 2022), Balkrishna Doshi (India, 2018), Wang Shu (China, 2012), Zaha Hadid (2004) and Oscar Niemeyer (Brazil, 1988), and compare their ideas.

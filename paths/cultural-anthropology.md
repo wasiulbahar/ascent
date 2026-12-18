@@ -704,6 +704,7 @@ The final stage covers Amazonian ideas about humans and animals, fieldwork in a 
 ## Cosmological perspectivism in Amazonia and elsewhere
 - id: bv21 · type: read · creator: Eduardo Viveiros de Castro (HAU Masterclass Series) · year: 2012 · length: about 6 hours
 - access: free | free online
+- link: https://haubooks.org/cosmological-perspectivism-in-amazonia/
 
 ### Introduction
 Lectures on Amazonian thought in which animals see themselves as persons; a jaguar, for example, sees blood as manioc beer.

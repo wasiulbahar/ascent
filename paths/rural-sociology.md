@@ -342,6 +342,7 @@ A study of Brazil's Landless Workers' Movement (MST), showing how people in two 
 ## Declaration of Nyéléni
 - id: xf11 · type: read · creator: Forum for Food Sovereignty · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://nyeleni.org/en/declaration-of-nyeleni/
 
 ### Introduction
 A free declaration by farmers, fishers, herders and Indigenous peoples meeting in Mali, defining food sovereignty as people's right to control their own food systems.
@@ -458,6 +459,7 @@ An economist argues that the most important gap between rural women and men in S
 ## The status of women in agrifood systems
 - id: xf15 · type: read · creator: Food and Agriculture Organization of the United Nations (FAO) · year: 2023 · length: about 4 hours (summary and selected chapters)
 - access: free | free online
+- link: https://doi.org/10.4060/cc5343en
 
 ### Introduction
 A free FAO report on women's work in farming, food processing and trade, showing they earn less and own less land, and what closing the gaps would gain.
@@ -665,6 +667,7 @@ A political scientist listens to rural groups meeting in shops and cafés and fi
 ## The Global Land Grab: A Primer
 - id: xf22 · type: read · creator: Transnational Institute · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://tni.org/files/download/landgrabbingprimer_0.pdf
 
 ### Introduction
 A free short guide to the rush by investors and states to buy or lease farmland in poorer countries after 2008, and its effects on rural people.

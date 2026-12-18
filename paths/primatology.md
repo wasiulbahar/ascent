@@ -243,6 +243,7 @@ A textbook linking primate behaviour to ecology, from diet and ranging to mating
 ## A molecular phylogeny of living primates
 - id: jzu7 · type: read · creator: Polina Perelman and colleagues, *PLoS Genetics* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pgen.1001342
 
 ### Introduction
 A family tree of 186 primate species built from DNA, with dates for when the main groups split.
@@ -371,6 +372,7 @@ Galdikas tells of more than two decades studying wild orangutans and rescuing or
 ## Savanna chimpanzees, *Pan troglodytes verus*, hunt with tools
 - id: jzu11 · type: read · creator: Jill Pruetz and Paco Bertolani, *Current Biology* · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1016/j.cub.2006.12.042
 
 ### Introduction
 At Fongoli in Senegal, chimpanzees were seen sharpening sticks and using them to spear bushbabies hiding in tree holes.
@@ -471,6 +473,7 @@ A study of a chimpanzee colony at a Dutch zoo showing alliances, deals and recon
 ## Working memory of numerals in chimpanzees
 - id: jzu14 · type: read · creator: Sana Inoue and Tetsuro Matsuzawa, *Current Biology* · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://doi.org/10.1016/j.cub.2007.10.027
 
 ### Introduction
 A young chimpanzee named Ayumu remembered numbers flashed briefly on a screen better than human adults.
@@ -571,6 +574,7 @@ This stage covers the global primate extinction crisis, the most endangered prim
 ## Impending extinction crisis of the world's primates: why primates matter
 - id: jzu17 · type: read · creator: Alejandro Estrada and colleagues, *Science Advances* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5242557
 
 ### Introduction
 A global review finding about 60% of primate species threatened and three quarters declining, mainly through farming and logging.
@@ -700,6 +704,7 @@ The final stage covers the chimpanzee and bonobo genomes, a worldwide collaborat
 ## Initial sequence of the chimpanzee genome and comparison with the human genome
 - id: jzu21 · type: read · creator: Chimpanzee Sequencing and Analysis Consortium, *Nature* · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7420934
 
 ### Introduction
 The first chimpanzee genome showed that humans and chimpanzees differ at about 1.2% of comparable DNA letters.
@@ -756,6 +761,7 @@ The genome of a bonobo named Ulindi showed that some human DNA is closer to bono
 ## Establishing an infrastructure for collaboration in primate cognition research
 - id: jzu23 · type: read · creator: ManyPrimates and colleagues, *PLoS ONE* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6812783
 
 ### Introduction
 Dozens of labs tested the same memory task on many primate species, showing how shared methods give larger, more reliable studies.

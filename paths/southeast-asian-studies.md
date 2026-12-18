@@ -760,6 +760,7 @@ A country-by-country account of how Southeast Asian states are responding to Chi
 ## The state of Southeast Asia survey
 - id: qc23 · type: read · creator: ISEAS–Yusof Ishak Institute · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.iseas.edu.sg/wp-content/uploads/2019/01/TheStateofSEASurveyReport_2019.pdf
 
 ### Introduction
 An annual survey of opinion leaders across the region about China, the United States, ASEAN and the issues that worry them most.

@@ -64,6 +64,7 @@ Begin with a landmark review on biodiversity, a short book on climate risk, a fr
 ## The Economics of Biodiversity: The Dasgupta Review
 - id: er1 · type: read · creator: Partha Dasgupta, for HM Treasury · year: 2021 · length: about 10 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/final-report-the-economics-of-biodiversity-the-dasgupta-review
 
 ### Introduction
 An independent review arguing that nature is an asset we have run down, and that economies must count it alongside produced and human capital.
@@ -400,6 +401,7 @@ A global study showing how to make the value of nature visible in business and g
 ## The Changing Wealth of Nations 2021
 - id: er12 · type: read · creator: World Bank · year: 2021 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/36400
 
 ### Introduction
 Measures the wealth of 146 countries, including forests, fish, minerals and human capital, and warns that some are running down natural assets.
@@ -528,6 +530,7 @@ One of the oldest and highest carbon taxes, raised step by step while the econom
 ## Payments for Environmental Services in Costa Rica
 - id: er16 · type: read · creator: Stefano Pagiola, *Ecological Economics* · year: 2008 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://openknowledge.worldbank.org/entities/publication/d50b1d76-f69d-56dd-b2e9-0d6ad214da76
 
 ### Introduction
 A review of how Costa Rica pays landowners to protect forests and water, financed by a fuel tax and water charges.
@@ -600,6 +603,7 @@ Nordhaus explains climate risks, costs and policies, arguing for a rising global
 ## Report on the Social Cost of Greenhouse Gases
 - id: er18 · type: read · creator: US Environmental Protection Agency · year: 2023 · length: about 8 hours
 - access: free | free online
+- link: https://www.epa.gov/system/files/documents/2023-12/epa_scghg_2023_report_final.pdf
 
 ### Introduction
 Estimates the damage caused by one extra tonne of carbon dioxide, about 190 US dollars, and explains the role of the discount rate.
@@ -628,6 +632,7 @@ Estimates the damage caused by one extra tonne of carbon dioxide, about 190 US d
 ## The Environment and Directed Technical Change
 - id: er19 · type: read · creator: Daron Acemoglu, Philippe Aghion, Leonardo Bursztyn and David Hemous, *American Economic Review* · year: 2012 · length: about 3 hours
 - access: free | a free working paper version is available
+- link: https://dspace.mit.edu/handle/1721.1/61749
 
 ### Introduction
 A model showing that carbon taxes plus research subsidies can switch innovation from dirty to clean technology.
@@ -656,6 +661,7 @@ A model showing that carbon taxes plus research subsidies can switch innovation 
 ## Envirodevonomics: A Research Agenda for an Emerging Field
 - id: er20 · type: read · creator: Michael Greenstone and B. Kelsey Jack, *Journal of Economic Literature* · year: 2015 · length: about 3 hours
 - access: free | a free working paper version is available
+- link: https://www.nber.org/papers/w19426
 
 ### Introduction
 Why pollution is so high in poor countries, from weak enforcement to low willingness to pay, with evidence from India, China and elsewhere.

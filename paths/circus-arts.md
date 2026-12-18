@@ -121,6 +121,7 @@ A six-part documentary following the Big Apple Circus on the road for a season, 
 ## The history of circus
 - id: lm3 · type: read · creator: Victoria and Albert Museum · length: about 1 hour
 - access: free | free online
+- link: https://www.vam.ac.uk/articles/the-story-of-circus
 
 ### Introduction
 A free illustrated history from a great museum's theatre collection, from Astley's riding ring to modern circus.

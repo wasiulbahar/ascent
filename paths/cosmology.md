@@ -120,6 +120,7 @@ The leader of the COBE satellite team tells how tiny ripples were found in the l
 ## The Hubble Ultra Deep Field
 - id: cf3 · type: read · creator: NASA and the European Space Agency · year: 2004 · length: about 1 hour
 - access: free | free online
+- link: https://esahubble.org/news/heic0406/
 
 ### Introduction
 A long exposure of a tiny, dark patch of sky reveals thousands of galaxies, some seen as they were over 13 billion years ago.
@@ -148,6 +149,7 @@ A long exposure of a tiny, dark patch of sky reveals thousands of galaxies, some
 ## Universe 101
 - id: cf4 · type: read · creator: NASA WMAP science team · length: about 3 hours
 - access: free | free online
+- link: https://map.gsfc.nasa.gov/cosmology/cosmology.html
 
 ### Introduction
 A plain-language primer on the Big Bang, the age and shape of the universe and what the WMAP satellite measured.
@@ -346,6 +348,7 @@ A famous paper argued that light elements were cooked in a hot, dense early univ
 ## Ned Wright's Cosmology Tutorial
 - id: cf10 · type: read · creator: Edward L. Wright, UCLA · year: 1996 · length: about 10 hours
 - access: free | free online
+- link: https://astro.ucla.edu/~wright/cosmolog.htm
 
 ### Introduction
 A long-running free tutorial with clear answers to common questions about the Big Bang, the microwave background and the age of the universe.
@@ -374,6 +377,7 @@ A long-running free tutorial with clear answers to common questions about the Bi
 ## Physical cosmology: Jim Peebles' Nobel Prize
 - id: cf11 · type: read · creator: Nobel Prize 2019 popular information · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2019/popular-information/
 
 ### Introduction
 How Jim Peebles built the theory that turns the microwave background and galaxy patterns into numbers about the universe.
@@ -446,6 +450,7 @@ This stage covers the first hint of dark matter, a colliding cluster that separa
 ## The redshift of extragalactic nebulae
 - id: cf13 · type: read · creator: Fritz Zwicky · year: 1933 · length: about 2 hours
 - access: free | a free English translation is available
+- link: https://arxiv.org/abs/1711.01693
 
 ### Introduction
 Zwicky measured galaxies in the Coma Cluster moving too fast to be held by visible matter, and proposed “dark matter”.
@@ -474,6 +479,7 @@ Zwicky measured galaxies in the Coma Cluster moving too fast to be held by visib
 ## A direct empirical proof of the existence of dark matter
 - id: cf14 · type: read · creator: Douglas Clowe and colleagues · year: 2006 · length: about 2 hours
 - access: free | free on arXiv
+- link: https://arxiv.org/abs/astro-ph/0608407
 
 ### Introduction
 In the Bullet Cluster, two colliding clusters left their hot gas behind while most of their mass, mapped by lensing, moved on.
@@ -530,6 +536,7 @@ A science writer follows the teams who found that most of the universe is dark m
 ## DESI first-year results
 - id: cf16 · type: read · creator: Dark Energy Spectroscopic Instrument collaboration · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2404.03002
 
 ### Introduction
 The largest 3D map of the universe so far measured how expansion changed over time, hinting that dark energy may evolve.
@@ -731,6 +738,7 @@ Measurements of today's expansion rate from nearby stars disagree with predictio
 ## The Euclid mission
 - id: cf22 · type: read · creator: European Space Agency · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://sci.esa.int/web/euclid/-/summary
 
 ### Introduction
 A space telescope surveying billions of galaxies to map dark matter and trace the history of dark energy.

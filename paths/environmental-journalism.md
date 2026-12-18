@@ -64,6 +64,7 @@ Begin with a famous and disputed climate article, a magazine history of a lost d
 ## The Uninhabitable Earth
 - id: khi1 · type: read · creator: David Wallace-Wells, *New York* magazine · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://nymag.com/intelligencer/2017/07/climate-change-earth-too-hot-for-humans.html
 
 ### Introduction
 A vivid article on the worst possible effects of warming; it went viral, and scientists debated whether it was too alarming.
@@ -120,6 +121,7 @@ A long article on the years 1979 to 1989, when scientists and officials nearly a
 ## Grist
 - id: khi3 · type: read · creator: Grist · year: 1999 · length: about 3 hours for selected articles
 - access: free | free online
+- link: https://grist.org/
 
 ### Introduction
 An independent non-profit news site on climate, justice and solutions, known for plain and sometimes funny writing.
@@ -148,6 +150,7 @@ An independent non-profit news site on climate, justice and solutions, known for
 ## Down To Earth
 - id: khi4 · type: read · creator: Centre for Science and Environment · year: 1992 · length: about 3 hours for selected articles
 - access: free-and-paid | many articles are free
+- link: https://www.downtoearth.org.in/
 
 ### Introduction
 An Indian magazine on environment and development, founded by the journalist Anil Agarwal, with reporting on water, air, forests and rural life.
@@ -342,6 +345,7 @@ A textbook on sources, science, data, storytelling and fairness for environmenta
 ## Society of Environmental Journalists
 - id: khi10 · type: read · creator: Society of Environmental Journalists · year: 1990 · length: about 3 hours
 - access: free | free online resources
+- link: https://www.sej.org/
 
 ### Introduction
 A professional group that offers free guides, tip sheets and a toolbox on records, data and safety for environmental reporters.
@@ -470,6 +474,7 @@ An investigation using company documents to show that Exxon's own scientists stu
 ## Green Blood
 - id: khi14 · type: read · creator: Forbidden Stories · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://forbiddenstories.org/case/green-blood/
 
 ### Introduction
 Reporters from many outlets continued the work of journalists threatened or killed while investigating mining in India, Tanzania and Guatemala.
@@ -654,6 +659,7 @@ A comparison of climate coverage in six countries, including India and Australia
 ## Media and Climate Change Observatory
 - id: khi20 · type: read · creator: University of Colorado Boulder · length: about 2 hours
 - access: free | free online
+- link: https://mecco.colorado.edu/
 
 ### Introduction
 A free tracker that counts climate change stories in newspapers and broadcasters around the world each month.
@@ -698,6 +704,7 @@ The final stage covers a news site on Asia's environment, a newspaper's change o
 ## Dialogue Earth
 - id: khi21 · type: read · creator: Dialogue Earth (formerly China Dialogue and The Third Pole) · year: 2006 · length: about 3 hours for selected articles
 - access: free | free online
+- link: https://dialogue.earth/en/
 
 ### Introduction
 A news site with reporters across Asia and beyond covering rivers, energy and climate, in several languages.
@@ -754,6 +761,7 @@ A newspaper explains why it chose “climate crisis” and “global heating” 
 ## Solutions Journalism Network
 - id: khi23 · type: read · creator: Solutions Journalism Network · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.solutionsjournalism.org/
 
 ### Introduction
 A group that trains reporters to cover responses to problems with evidence of what works and what does not, and keeps a free story tracker.

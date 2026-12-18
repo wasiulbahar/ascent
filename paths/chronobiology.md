@@ -120,6 +120,7 @@ A clear tour of biological clocks in bacteria, plants, animals and people, and w
 ## Circadian rhythms
 - id: am3 · type: read · creator: US National Institute of General Medical Sciences · length: about 1 hour
 - access: free | free online
+- link: https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms
 
 ### Introduction
 A short official explainer on what circadian rhythms are, how the master clock in the brain works and how clocks affect health.
@@ -148,6 +149,7 @@ A short official explainer on what circadian rhythms are, how the master clock i
 ## The 2017 Nobel Prize in Physiology or Medicine
 - id: am4 · type: read · creator: The Nobel Prize (popular information) · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2017/summary/
 
 ### Introduction
 How Jeffrey Hall, Michael Rosbash and Michael Young uncovered the genes and proteins that make a fruit fly's daily clock tick.
@@ -315,6 +317,7 @@ This stage covers the first clock mutants, the scientist who found them, the fir
 ## Clock mutants of Drosophila melanogaster
 - id: am9 · type: read · creator: Ronald Konopka and Seymour Benzer, *PNAS* · year: 1971 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC389363
 
 ### Introduction
 Fruit flies with single gene mutations had rhythms of about 19 hours, 28 hours or none, showing that genes control the clock.
@@ -371,6 +374,7 @@ A prize-winning account of Seymour Benzer and the fly geneticists who linked sin
 ## Positional cloning of the mouse circadian Clock gene
 - id: am11 · type: read · creator: David King, Joseph Takahashi and colleagues, *Cell* · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3815553
 
 ### Introduction
 The first clock gene found in a mammal, identified in mice whose rhythms ran long, showing that mammals share the fly's clock logic.
@@ -600,6 +604,7 @@ The paper that named social jetlag: the gap between sleep timing on workdays and
 ## Night shift work and cancer
 - id: am18 · type: read · creator: International Agency for Research on Cancer (IARC) · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://publications.iarc.who.int/116
 
 ### Introduction
 The WHO's cancer agency classed shift work that disrupts the body clock as probably carcinogenic, a judgement it confirmed in 2019.

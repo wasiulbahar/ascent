@@ -120,6 +120,7 @@ A brief introduction to the EU's history, institutions, single market, money and
 ## The ABC of EU law
 - id: eb3 · type: read · creator: Klaus-Dieter Borchardt, Publications Office of the EU · year: 2017 · length: about 6 hours
 - access: free | free online
+- link: https://op.europa.eu/en/publication-detail/-/publication/5d4f8cde-de25-11e7-a506-01aa75ed71a1
 
 ### Introduction
 A free official guide to the EU's legal order, its institutions, its sources of law and how EU law relates to national law.
@@ -148,6 +149,7 @@ A free official guide to the EU's legal order, its institutions, its sources of 
 ## The Schuman Declaration
 - id: eb4 · type: read · creator: Robert Schuman, French Foreign Minister · year: 1950 · length: about 1 hour
 - access: free | free online
+- link: https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en
 
 ### Introduction
 A short statement proposing that French and German coal and steel production be placed under a common authority, so war between them would be impossible.
@@ -186,6 +188,7 @@ This stage covers a Dutch importer's customs duty, an unpaid electricity bill, a
 ## *Van Gend en Loos*
 - id: eb5 · type: read · creator: Court of Justice, with free case summaries · year: 1963 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61962CJ0026
 
 ### Introduction
 A Dutch importer challenged a raised customs duty, and the court held that treaty rules can give individuals rights that national courts must protect.
@@ -214,6 +217,7 @@ A Dutch importer challenged a raised customs duty, and the court held that treat
 ## *Costa v ENEL*
 - id: eb6 · type: read · creator: Court of Justice, with free case summaries · year: 1964 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A61964CJ0006
 
 ### Introduction
 An Italian lawyer refused to pay an electricity bill after the industry was nationalised, and the court held that Community law takes priority over later national law.
@@ -242,6 +246,7 @@ An Italian lawyer refused to pay an electricity bill after the industry was nati
 ## *Simmenthal*
 - id: eb7 · type: read · creator: Court of Justice, with free case summaries · year: 1978 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A61977CJ0106
 
 ### Introduction
 A meat importer challenged inspection fees, and the court held that every national judge must set aside conflicting national law at once.
@@ -314,6 +319,7 @@ This stage covers state liability for failing to implement a directive, Germany'
 ## *Francovich v Italy*
 - id: eb9 · type: read · creator: Court of Justice, with free case summaries · year: 1991 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A61990CJ0006
 
 ### Introduction
 Italy failed to implement a directive protecting workers when employers went bust, and the court held states must pay damages for such breaches.
@@ -342,6 +348,7 @@ Italy failed to implement a directive protecting workers when employers went bus
 ## *Solange I*
 - id: eb10 · type: read · creator: German Federal Constitutional Court, with free case summaries · year: 1974 · length: about 2 hours
 - access: free | free online
+- link: https://bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/1974/ls19740529_2bvl005271en.html
 
 ### Introduction
 Germany's court said that so long as the Community lacked its own catalogue of fundamental rights, it would check Community law against German rights.
@@ -370,6 +377,7 @@ Germany's court said that so long as the Community lacked its own catalogue of f
 ## *Weiss* (the PSPP case)
 - id: eb11 · type: read · creator: German Federal Constitutional Court, with free English press release and summaries · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/2020/05/rs20200505_2bvr085915en.html
 
 ### Introduction
 Germany's court held that a Court of Justice ruling on the European Central Bank's bond-buying programme went beyond EU powers, a rare open clash.
@@ -398,6 +406,7 @@ Germany's court held that a Court of Justice ruling on the European Central Bank
 ## *Commission v Poland* (Supreme Court independence)
 - id: eb12 · type: read · creator: Court of Justice, with free case summaries · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A62018CJ0619
 
 ### Introduction
 Lowering the retirement age of Poland's Supreme Court judges breached the EU duty to ensure judicial independence.
@@ -442,6 +451,7 @@ This stage covers Scotch whisky without a certificate, a weak French liqueur, a 
 ## *Procureur du Roi v Dassonville*
 - id: eb13 · type: read · creator: Court of Justice, with free case summaries · year: 1974 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61974CJ0008
 
 ### Introduction
 Traders imported Scotch whisky into Belgium via France without a British certificate of origin, and the court gave a very wide definition of barriers to trade.
@@ -470,6 +480,7 @@ Traders imported Scotch whisky into Belgium via France without a British certifi
 ## *Cassis de Dijon*
 - id: eb14 · type: read · creator: Court of Justice, with free case summaries · year: 1979 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A61978CJ0120
 
 ### Introduction
 Germany's minimum alcohol rule blocked a French blackcurrant liqueur; the court held that goods lawfully sold in one state should normally be allowed in others.
@@ -498,6 +509,7 @@ Germany's minimum alcohol rule blocked a French blackcurrant liqueur; the court 
 ## *Keck and Mithouard*
 - id: eb15 · type: read · creator: Court of Justice, with free case summaries · year: 1993 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:61991CJ0267
 
 ### Introduction
 French traders were prosecuted for selling at a loss, and the court held that rules on selling arrangements generally fall outside free movement of goods.
@@ -526,6 +538,7 @@ French traders were prosecuted for selling at a loss, and the court held that ru
 ## *Bosman*
 - id: eb16 · type: read · creator: Court of Justice, with free case summaries · year: 1995 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:61993CJ0415
 
 ### Introduction
 A Belgian footballer challenged transfer fees after his contract ended and limits on foreign players, which the court held breached free movement of workers.
@@ -570,6 +583,7 @@ This stage covers an air hostess's fight for equal pay, children's rights as EU 
 ## *Defrenne v Sabena (No 2)*
 - id: eb17 · type: read · creator: Court of Justice, with free case summaries · year: 1976 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A61975CJ0043
 
 ### Introduction
 An air hostess paid less than male cabin stewards won, as the treaty's equal pay rule could be relied on directly, even against private employers.
@@ -598,6 +612,7 @@ An air hostess paid less than male cabin stewards won, as the treaty's equal pay
 ## *Ruiz Zambrano*
 - id: eb18 · type: read · creator: Court of Justice, with free case summaries · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62009CJ0034
 
 ### Introduction
 Colombian parents of Belgian children were allowed to stay and work, so the children were not forced to leave the EU.
@@ -626,6 +641,7 @@ Colombian parents of Belgian children were allowed to stay and work, so the chil
 ## *Kadi and Al Barakaat v Council and Commission*
 - id: eb19 · type: read · creator: Court of Justice, with free case summaries · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A62005CJ0402
 
 ### Introduction
 EU rules freezing assets under a UN Security Council list had to respect fundamental rights, including the right to be heard.
@@ -654,6 +670,7 @@ EU rules freezing assets under a UN Security Council list had to respect fundame
 ## *Microsoft v Commission*
 - id: eb20 · type: read · creator: EU Court of First Instance, with free case summaries · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A62004TJ0201
 
 ### Introduction
 The court upheld the Commission's finding that Microsoft abused its dominance by withholding interoperability information and bundling Windows Media Player.
@@ -754,6 +771,7 @@ The treaty on the UK's exit from the EU, covering citizens' rights, money owed a
 ## *Opinion 2/13* on accession to the ECHR
 - id: eb23 · type: read · creator: Court of Justice, with free case summaries · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://mansfield.bailii.org/eu/cases/EUECJ/2014/Avis213.html
 
 ### Introduction
 The court rejected a draft agreement for the EU to join the European Convention on Human Rights, saying it threatened the autonomy of EU law.

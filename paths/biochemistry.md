@@ -215,6 +215,7 @@ Water's polarity and hydrogen bonds shape all biochemistry; buffers keep blood p
 ## Carbohydrates and lipids
 - id: bc6 · type: read · creator: OpenStax *Biology 2e*, chapter 3 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/biology-2e/pages/3-introduction
 
 ### Introduction
 Sugars provide energy and structure (glucose, starch, cellulose); lipids store energy and form membranes.
@@ -401,6 +402,7 @@ The Michaelis–Menten model describes reaction rates; inhibitors, including man
 ## AlphaFold and protein structure prediction
 - id: bc12 · type: read · creator: Nobel Prize 2024 materials; DeepMind and EMBL-EBI AlphaFold Database · year: 2020 onwards · length: about 3 hours
 - access: free | free online
+- link: https://alphafold.ebi.ac.uk/
 
 ### Introduction
 AlphaFold predicts protein structures from sequences; its creators, Demis Hassabis and John Jumper, shared the 2024 Nobel Prize in Chemistry with David Baker.
@@ -530,6 +532,7 @@ Electrons flow along a chain, pumping protons across a membrane; protons flowing
 ## Photosynthesis and metabolic regulation
 - id: bc16 · type: read · creator: OpenStax *Biology 2e*, chapter 8; Khan Academy · length: about 6 hours
 - access: free | free online
+- link: https://openstax.org/books/biology-2e/pages/8-introduction
 
 ### Introduction
 Photosynthesis captures light to make sugar, using an electron chain like the one in mitochondria; hormones such as insulin regulate metabolism.
@@ -574,6 +577,7 @@ This stage studies genetic information: DNA structure and replication, transcrip
 ## DNA structure and replication
 - id: bc17 · type: read · creator: OpenStax *Biology 2e*, chapter 14 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/biology-2e/pages/14-chapter-summary
 
 ### Introduction
 DNA's two strands pair A with T and G with C; replication copies each strand, proofreading errors as it goes.
@@ -630,6 +634,7 @@ DNA is transcribed into messenger RNA, which ribosomes translate into protein us
 ## Gene regulation
 - id: bc19 · type: read · creator: *Biochemistry Free For All* and OpenStax *Biology 2e*, chapter 16 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/biology-2e/pages/16-introduction
 
 ### Introduction
 Cells switch genes on and off with transcription factors and epigenetic marks; the lac operon in bacteria is the classic example.

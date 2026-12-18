@@ -447,6 +447,7 @@ This stage covers doubts about word senses, a database of English words, norms a
 ## I don't believe in word senses
 - id: nz13 · type: read · creator: Adam Kilgarriff, *Computers and the Humanities* · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/cmp-lg/9712006
 
 ### Introduction
 Argued that word senses are not fixed objects but convenient groupings of a word's uses, which depend on the dictionary's purpose.
@@ -531,6 +532,7 @@ Argues that words have normal patterns of use, which speakers creatively exploit
 ## The Berkeley FrameNet project
 - id: nz16 · type: read · creator: Collin Baker, Charles Fillmore and John Lowe · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://aclanthology.org/C98-1013/
 
 ### Introduction
 A free database describing words by the situations, or frames, they evoke, such as buying, which involves a buyer, seller, goods and money.
@@ -632,6 +634,7 @@ Records the English of more than 20 Caribbean territories, treating Caribbean us
 ## Te Aka Māori Dictionary
 - id: nz19 · type: read · creator: John C. Moorfield · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://maoridictionary.co.nz/
 
 ### Introduction
 A free online Māori–English dictionary with example sentences, audio and words for modern life, supporting language revival.
@@ -732,6 +735,7 @@ Chapters on how online dictionaries differ from print: no space limits, search l
 ## Lexonomy
 - id: nz22 · type: read · creator: Michal Měchura · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://elex.link/elex2017/wp-content/uploads/2017/09/paper41.pdf
 
 ### Introduction
 Free web software for writing and publishing dictionaries, used for small and endangered languages as well as large projects.
@@ -760,6 +764,7 @@ Free web software for writing and publishing dictionaries, used for small and en
 ## Wiktionary
 - id: nz23 · type: read · creator: Wikimedia Foundation and volunteers · year: 2002 · length: about 3 hours
 - access: free | free online
+- link: https://en.wiktionary.org/
 
 ### Introduction
 A free dictionary written by volunteers, describing words from thousands of languages in many language editions.

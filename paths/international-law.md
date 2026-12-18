@@ -121,6 +121,7 @@ Free lectures by leading international lawyers from around the world on every ar
 ## Charter of the United Nations
 - id: il3 · type: read · creator: United Nations · year: 1945 · length: about 3 hours
 - access: free | free online
+- link: https://www.un.org/en/about-us/un-charter/full-text
 
 ### Introduction
 The UN's founding treaty: its purposes, the ban on force, the Security Council's powers and the International Court of Justice.
@@ -149,6 +150,7 @@ The UN's founding treaty: its purposes, the ban on force, the Security Council's
 ## The International Court of Justice
 - id: il4 · type: read · creator: International Court of Justice website · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/
 
 ### Introduction
 The UN's main court settles disputes between states that accept its jurisdiction and gives advisory opinions.
@@ -215,6 +217,7 @@ Lists the sources the Court applies: treaties, international custom, general pri
 ## Vienna Convention on the Law of Treaties
 - id: il6 · type: read · creator: United Nations · year: 1969 · length: about 4 hours
 - access: free | free online
+- link: https://treaties.un.org/doc/publication/unts/volume%201155/volume-1155-i-18232-english.pdf
 
 ### Introduction
 The “treaty on treaties”: how treaties are made, interpreted, reserved against and ended; treaties must be performed in good faith.
@@ -271,6 +274,7 @@ A leading reference textbook covering statehood, jurisdiction, state responsibil
 ## Conclusions on identification of customary international law
 - id: il8 · type: read · creator: UN International Law Commission · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://legal.un.org/ilc/texts/instruments/english/draft_articles/1_13_2018.pdf
 
 ### Introduction
 Custom needs two elements: a general practice of states and the belief that the practice is legally required (opinio juris).
@@ -315,6 +319,7 @@ This stage covers the ban on force and self-defence, a landmark World Court case
 ## The ban on force and self-defence
 - id: il9 · type: read · creator: UN Charter Articles 2(4), 39–51 and UN lectures · year: 1945 · length: about 3 hours
 - access: free | free online
+- link: https://www.un.org/en/about-us/un-charter/full-text
 
 ### Introduction
 States may not use force except in self-defence against an armed attack or with Security Council authorisation.
@@ -371,6 +376,7 @@ The Court found the United States had breached international law by supporting a
 ## The responsibility to protect
 - id: il11 · type: read · creator: 2005 World Summit Outcome and UN Office on Genocide Prevention · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://www.un.org/womenwatch/ods/A-RES-60-1-E.pdf
 
 ### Introduction
 States agreed they must protect their people from genocide, war crimes, ethnic cleansing and crimes against humanity, and that others may act through the UN if they fail.
@@ -443,6 +449,7 @@ This stage covers the Genocide Convention, the law of armed conflict, the Nuremb
 ## The Genocide Convention
 - id: il13 · type: read · creator: United Nations and the UN Office on Genocide Prevention · year: 1948 · length: about 2 hours
 - access: free | free online
+- link: https://legal.un.org/avl/HA/cppcg/cppcg.html
 
 ### Introduction
 Defines genocide as acts intended to destroy a national, ethnic, racial or religious group, and obliges states to prevent and punish it.
@@ -471,6 +478,7 @@ Defines genocide as acts intended to destroy a national, ethnic, racial or relig
 ## International humanitarian law
 - id: il14 · type: read · creator: International Committee of the Red Cross · year: 1949 · length: about 4 hours
 - access: free | free online
+- link: https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949
 
 ### Introduction
 The Geneva Conventions protect the wounded, prisoners and civilians; fighters must distinguish civilians from military targets.
@@ -499,6 +507,7 @@ The Geneva Conventions protect the wounded, prisoners and civilians; fighters mu
 ## The Nuremberg judgment
 - id: il15 · type: read · creator: International Military Tribunal records (Avalon Project) · year: 1946 · length: about 4 hours
 - access: free | free online
+- link: https://avalon.law.yale.edu/imt/judgen.asp
 
 ### Introduction
 The tribunal held Nazi leaders individually responsible for aggression, war crimes and crimes against humanity: “crimes … are committed by men”.
@@ -527,6 +536,7 @@ The tribunal held Nazi leaders individually responsible for aggression, war crim
 ## The International Criminal Court at work
 - id: il16 · type: read · creator: International Criminal Court website and case information · year: 2002 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.icc-cpi.int/
 
 ### Introduction
 The ICC tries individuals for the gravest crimes when national courts are unwilling or unable, and faces debates about reach and fairness.
@@ -571,6 +581,7 @@ This stage covers the law of the sea, climate law and the World Court's climate 
 ## UN Convention on the Law of the Sea
 - id: il17 · type: read · creator: United Nations · year: 1982 · length: about 4 hours
 - access: free | free online
+- link: https://www.un.org/Depts/los/convention_agreements/texts/unclos/UNCLOS-TOC.htm
 
 ### Introduction
 The “constitution for the oceans”: territorial seas, 200-nautical-mile exclusive economic zones, the high seas and the deep seabed.
@@ -599,6 +610,7 @@ The “constitution for the oceans”: territorial seas, 200-nautical-mile exclu
 ## Climate change and international law
 - id: il18 · type: read · creator: Paris Agreement and the ICJ's 2025 advisory opinion · year: 2015–2025 · length: about 4 hours
 - access: free | free online
+- link: https://unfccc.int/files/essential_background/convention/application/pdf/english_paris_agreement.pdf
 
 ### Introduction
 The Paris Agreement sets goals to limit warming; in 2025 the ICJ advised that states have legal obligations to protect the climate system.
@@ -627,6 +639,7 @@ The Paris Agreement sets goals to limit warming; in 2025 the ICJ advised that st
 ## WTO dispute settlement
 - id: il19 · type: read · creator: World Trade Organization · year: 1995 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.wto.org/english/tratop_e/dispu_e/dispu_e.htm
 
 ### Introduction
 States bring trade disputes to panels and an appeals body; since 2019 the Appellate Body has been unable to hear appeals because members blocked appointments.
@@ -655,6 +668,7 @@ States bring trade disputes to panels and an appeals body; since 2019 the Appell
 ## The Outer Space Treaty
 - id: il20 · type: read · creator: UN Office for Outer Space Affairs · year: 1967 · length: about 2 hours
 - access: free | free online
+- link: https://www.unoosa.org/pdf/publications/STSPACE11E.pdf
 
 ### Introduction
 Space is free for all to explore, no nation may claim the Moon or planets, and nuclear weapons may not be placed in orbit.

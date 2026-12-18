@@ -148,6 +148,7 @@ A five-part series on amphibians and reptiles, filmed around the world, showing 
 ## AmphibiaWeb
 - id: jma4 · type: read · creator: University of California, Berkeley · length: about 3 hours
 - access: free | free online
+- link: https://amphibiaweb.org/
 
 ### Introduction
 A free site with species accounts, photos and conservation news for the world's frogs, salamanders and caecilians.
@@ -214,6 +215,7 @@ A standard textbook on the evolution, biology, ecology, behaviour and conservati
 ## Amphibian Species of the World
 - id: jma6 · type: read · creator: Darrel Frost, American Museum of Natural History · length: about 3 hours
 - access: free | free online
+- link: https://amphibiansoftheworld.amnh.org/
 
 ### Introduction
 The free reference list of amphibian names and classification, updated as new species are described.
@@ -242,6 +244,7 @@ The free reference list of amphibian names and classification, updated as new sp
 ## A phylogeny and revised classification of Squamata, including 4161 species of lizards and snakes
 - id: jma7 · type: read · creator: Alexander Pyron, Frank Burbrink and John Wiens, *BMC Evolutionary Biology* · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://bmcecolevol.biomedcentral.com/articles/10.1186/1471-2148-13-93
 
 ### Introduction
 A large DNA-based family tree of lizards and snakes, showing that snakes are one branch within the lizards.
@@ -342,6 +345,7 @@ The first global amphibian assessment found nearly a third of species threatened
 ## Ongoing declines for the world's amphibians in the face of emerging threats
 - id: jma10 · type: read · creator: Jennifer Luedtke and colleagues, *Nature* · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-023-06578-4
 
 ### Introduction
 The second global assessment found about two in five amphibian species threatened, with climate change now a leading cause.
@@ -370,6 +374,7 @@ The second global assessment found about two in five amphibian species threatene
 ## *Batrachochytrium salamandrivorans* sp. nov. causes lethal chytridiomycosis in amphibians
 - id: jma11 · type: read · creator: An Martel and colleagues, *PNAS* · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3780879
 
 ### Introduction
 A newly found chytrid fungus, probably brought from Asia, wiped out fire salamanders in the Netherlands.
@@ -398,6 +403,7 @@ A newly found chytrid fungus, probably brought from Asia, wiped out fire salaman
 ## Are we in the midst of the sixth mass extinction? A view from the world of amphibians
 - id: jma12 · type: read · creator: David Wake and Vance Vredenburg, *PNAS* · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2556420
 
 ### Introduction
 Two herpetologists argue that amphibian losses are an early warning of a mass extinction across life.
@@ -526,6 +532,7 @@ Venom genes found in lizards once thought harmless suggest that venom evolved on
 ## The mechanics of slithering locomotion
 - id: jma16 · type: read · creator: David Hu, Jasmine Nirody, Terri Scott and Michael Shelley, *PNAS* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2700932
 
 ### Introduction
 Snakes slither by using belly scales that grip more in one direction than another and by shifting their weight.
@@ -570,6 +577,7 @@ This stage covers the global burden of snakebite, a full review of snakebite med
 ## The global burden of snakebite: a literature analysis and modelling based on regional estimates of envenoming and deaths
 - id: jma17 · type: read · creator: Anuradhani Kasturiratne and colleagues, *PLoS Medicine* · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2577696
 
 ### Introduction
 The first careful global estimate of snakebite cases and deaths, showing the heaviest burden in South Asia.
@@ -626,6 +634,7 @@ A full review of how venoms harm the body, how antivenoms are made and why poor 
 ## A global reptile assessment highlights shared conservation needs of tetrapods
 - id: jma19 · type: read · creator: Neil Cox and colleagues, *Nature* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.nature.com/articles/s41586-022-04664-7
 
 ### Introduction
 Assessing more than 10,000 reptile species found about one in five threatened, mainly by farming, logging and cities.
@@ -654,6 +663,7 @@ Assessing more than 10,000 reptile species found about one in five threatened, m
 ## Turtles in Trouble: The World's 25+ Most Endangered Tortoises and Freshwater Turtles
 - id: jma20 · type: read · creator: Turtle Conservation Coalition · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://iucn-tftsg.org/wp-content/uploads/file/Top%2025/Turtle_Conservation_Coalition_2018_Top_25_Turtles_in_Trouble_lr.pdf
 
 ### Introduction
 A report on the most endangered turtles and tortoises, many hit hard by collection for food, medicine and the pet trade.
@@ -726,6 +736,7 @@ Local extinctions of Mexican spiny lizards were linked to hotter spring weather 
 ## The potential for behavioral thermoregulation to buffer “cold-blooded” animals against climate warming
 - id: jma22 · type: read · creator: Michael Kearney, Richard Shine and Warren Porter, *PNAS* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2656166
 
 ### Introduction
 Models showing that access to shade can protect reptiles from warming, so removing shade makes climate change worse for them.

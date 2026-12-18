@@ -477,6 +477,7 @@ Lange's photograph of Florence Owens Thompson and her children during the Great 
 ## World Press Photo archive
 - id: ph15 · type: read · creator: World Press Photo Foundation · year: 1955 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.worldpressphoto.org/collection
 
 ### Introduction
 The archive of the yearly World Press Photo contest, with winning images from around the world since 1955. Choose five from different decades and continents and ask what each shows and leaves out.
@@ -690,6 +691,7 @@ A short introduction to photography's big questions: is it art or document, how 
 ## Content Credentials (C2PA)
 - id: ph22 · type: read · creator: Coalition for Content Provenance and Authenticity · year: 2021 onwards · length: about 2 hours
 - access: free | free online
+- link: https://spec.c2pa.org/specifications/specifications/2.3/specs/C2PA_Specification
 
 ### Introduction
 An open standard for attaching tamper-evident records to images, showing where they came from and how they were edited, including whether AI was used. A response to manipulation and AI-generated images.

@@ -64,6 +64,7 @@ Begin with a world survey of religion and age, a podcast about how scholars stud
 ## The age gap in religion around the world
 - id: sz1 · type: read · creator: Pew Research Center · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.pewresearch.org/religion/2018/06/13/the-age-gap-in-religion-around-the-world/
 
 ### Introduction
 A survey analysis of 106 countries finding that, in many of them, younger adults are less religious than older adults.
@@ -658,6 +659,7 @@ A study of the rapid spread of Pentecostal Christianity in Latin America, Africa
 ## How the global religious landscape changed from 2010 to 2020
 - id: sz20 · type: read · creator: Pew Research Center · year: 2025 · length: about 3 hours
 - access: free | free online
+- link: https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/
 
 ### Introduction
 A report using more than 2,700 censuses and surveys, finding that Muslims grew fastest, Christianity's share fell and the religiously unaffiliated grew.
@@ -758,6 +760,7 @@ Bellah argued that a nation can hold shared sacred symbols, rituals and texts th
 ## World Values Survey
 - id: sz23 · type: read · creator: World Values Survey Association · year: 1981 · length: about 3 hours to explore
 - access: free | free online
+- link: https://www.worldvaluessurvey.org/WVSContents.jsp?CMSID=Home
 
 ### Introduction
 A long-running survey in about 100 countries on values and beliefs, including religion, with a famous cultural map of traditional and secular values.

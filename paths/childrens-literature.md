@@ -149,6 +149,7 @@ A short guide to the history and forms of children's literature and the debates 
 ## International Children's Digital Library
 - id: cu4 · type: read · creator: University of Maryland and the Internet Archive · year: 2002 · length: about 5 hours
 - access: free | free online
+- link: https://icdl-lb.cs.umd.edu/
 
 ### Introduction
 A free online library of children's books in dozens of languages, designed with children's help. Read three books from three continents.

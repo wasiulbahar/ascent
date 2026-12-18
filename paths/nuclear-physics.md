@@ -120,6 +120,7 @@ A Pulitzer-winning history of the physics and people from the discovery of the n
 ## Live Chart of Nuclides
 - id: np3 · type: read · creator: International Atomic Energy Agency · length: about 3 hours
 - access: free | free online
+- link: https://nds.iaea.org/relnsd/vcharthtml/VChartHTML.html
 
 ### Introduction
 An interactive map of every known nucleus by protons and neutrons, with half-lives and decay modes.
@@ -630,6 +631,7 @@ The international system of radiation protection: justify exposures, keep them a
 ## The Fukushima Daiichi Accident
 - id: np19 · type: read · creator: International Atomic Energy Agency · year: 2015 · length: about 6 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1710-ReportByTheDG-Web.pdf
 
 ### Introduction
 The IAEA's report on how a tsunami disabled cooling at a nuclear plant in 2011, and the lessons for safety.

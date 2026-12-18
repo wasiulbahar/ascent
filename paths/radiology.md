@@ -149,6 +149,7 @@ Röntgen's short report of mysterious rays that passed through flesh but not bon
 ## RadiologyInfo.org
 - id: rd4 · type: read · creator: Radiological Society of North America and American College of Radiology · length: about 3 hours
 - access: free | free online
+- link: https://www.radiologyinfo.org/
 
 ### Introduction
 Patient guides explaining what happens during each kind of scan or procedure, how to prepare and what the risks are.
@@ -243,6 +244,7 @@ The main international recommendations on radiation protection, built on justifi
 ## Image Gently and Image Wisely
 - id: rd7 · type: read · creator: Alliance for Radiation Safety in Pediatric Imaging; American College of Radiology and RSNA · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://www.imagegently.org/
 
 ### Introduction
 Campaigns that teach staff to use the lowest dose that gives a useful image, first for children and then for adults.
@@ -271,6 +273,7 @@ Campaigns that teach staff to use the lowest dose that gives a useful image, fir
 ## Radiation Protection of Patients
 - id: rd8 · type: read · creator: International Atomic Energy Agency · length: about 4 hours
 - access: free | free online
+- link: https://nucleus.iaea.org/Pages/rpop.aspx
 
 ### Introduction
 Free guidance and training material on keeping patients safe in X-ray, CT, nuclear medicine and radiotherapy.
@@ -343,6 +346,7 @@ A classic book that taught radiologists to read chest X-rays using signs such as
 ## Learning Radiology
 - id: rd10 · type: read · creator: William Herring · year: 2007 · length: about 15 hours
 - access: free-and-paid | the companion website is free
+- link: https://www.learningradiology.com/
 
 ### Introduction
 A friendly guide for beginners on recognising the basics in chest, abdominal and bone images.
@@ -399,6 +403,7 @@ Rules for deciding when a small spot found by chance in the lung needs another s
 ## RadReport structured reporting templates
 - id: rd12 · type: read · creator: Radiological Society of North America · length: about 2 hours
 - access: free | free online
+- link: https://www.rsna.org/practice-tools/data-tools-and-standards/radreport-reporting-templates
 
 ### Introduction
 Free templates that help radiologists write clear, complete and consistent reports for each type of scan.
@@ -471,6 +476,7 @@ In Glasgow, an obstetrician and an engineer adapted a shipyard flaw detector to 
 ## The first FDG PET scans
 - id: rd14 · type: read · creator: Brookhaven National Laboratory and University of Pennsylvania histories · year: 1976 · length: about 2 hours
 - access: free | free online
+- link: https://www.bnl.gov/newsroom/factsheets/files/pdf/18fdg-breakthrough-for-chemistry-medicine.pdf
 
 ### Introduction
 Scientists made a radioactive sugar, FDG, and used it to show which parts of the brain and body were burning glucose.
@@ -571,6 +577,7 @@ This stage covers a global commission on imaging, a charity that builds radiolog
 ## Medical imaging and nuclear medicine: a Lancet Oncology Commission
 - id: rd17 · type: read · creator: Hedvig Hricak and colleagues, *The Lancet Oncology* · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8444235/
 
 ### Introduction
 A commission showing huge gaps in scanners and staff between countries, and how closing them would save millions of lives.
@@ -599,6 +606,7 @@ A commission showing huge gaps in scanners and staff between countries, and how 
 ## RAD-AID International
 - id: rd18 · type: read · creator: RAD-AID International · length: about 2 hours
 - access: free | free online
+- link: https://rad-aid.org/
 
 ### Introduction
 A charity that works with hospitals in low- and middle-income countries to build radiology services, equipment and training.
@@ -627,6 +635,7 @@ A charity that works with hospitals in low- and middle-income countries to build
 ## Computer-aided detection for tuberculosis screening
 - id: rd19 · type: read · creator: World Health Organization consolidated guidelines · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240022676
 
 ### Introduction
 The WHO recommended software that reads chest X-rays for signs of tuberculosis, helping where radiologists are scarce.
@@ -699,6 +708,7 @@ The final stage covers deep learning for chest X-rays and mammograms, a new kind
 ## CheXNet
 - id: rd21 · type: read · creator: Pranav Rajpurkar, Jeremy Irvin, Andrew Ng and colleagues · year: 2017 · length: about 2 hours
 - access: free | free on arXiv
+- link: https://arxiv.org/abs/1711.05225
 
 ### Introduction
 A deep learning model trained on over 100,000 chest X-rays claimed radiologist-level detection of pneumonia, sparking debate.

@@ -342,6 +342,7 @@ Interest earned on interest grows money faster over time; the same force makes u
 ## Inflation
 - id: pf10 · type: read · creator: Central bank explainers (Bank of England, RBI, ECB) on inflation · length: about 3 hours
 - access: free | free online
+- link: https://www.bankofengland.co.uk/explainers/what-is-inflation
 
 ### Introduction
 Inflation means prices rise and money buys less; savings earning less than inflation lose value.
@@ -470,6 +471,7 @@ About 1.4 billion adults have no account; mobile money has expanded access, espe
 ## Mobile and digital money
 - id: pf14 · type: read · creator: GSMA State of the Industry Report on Mobile Money; M-Pesa research · year: 2007 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.gsma.com/sotir/wp-content/plugins/plugin_gsma_sotir/reports/The-State-of-the-Industry-Report-2026_English.pdf
 
 ### Introduction
 Mobile money lets people send, save and pay by phone; M-Pesa in Kenya is credited with lifting households out of poverty in a well-known study.

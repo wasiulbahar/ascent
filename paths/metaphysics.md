@@ -120,6 +120,7 @@ A short, plain guide to objects, properties, change, causes, possibility and not
 ## Metaphysics (Stanford Encyclopedia of Philosophy)
 - id: mf3 · type: read · creator: Peter van Inwagen and Meghan Sullivan · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/metaphysics/
 
 ### Introduction
 An encyclopedia entry on how the meaning of “metaphysics” has changed from Aristotle to today.
@@ -477,6 +478,7 @@ Quine argues we are committed to whatever our best theories must quantify over: 
 ## Empiricism, Semantics, and Ontology
 - id: mf14 · type: read · creator: Rudolf Carnap · year: 1950 · length: about 2 hours
 - access: free | free online
+- link: https://www.phil.cmu.edu/projects/carnap/editorial/latex_pdf/1950-1.pdf
 
 ### Introduction
 Carnap argues that questions about whether numbers exist are either trivial inside a language or practical choices about which language to use.
@@ -733,6 +735,7 @@ The authors argue that metaphysics should follow physics, and that structure, no
 ## Are You Living in a Computer Simulation?
 - id: mf22 · type: read · creator: Nick Bostrom · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://simulation-argument.com/simulation.pdf
 
 ### Introduction
 Bostrom argues that either civilisations rarely reach the power to simulate minds, or rarely choose to, or we are almost certainly simulated.

@@ -500,6 +500,7 @@ Uses satellite images and censuses to map every town in Africa of 10,000 people 
 ## International Guidelines on Urban and Territorial Planning
 - id: yn15 · type: read · creator: UN-Habitat · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://unhabitat.org/sites/default/files/download-manager-files/IG-UTP_English.pdf
 
 ### Introduction
 Principles agreed by UN member states for planning at every scale, from neighbourhoods to whole countries and regions that cross borders.
@@ -528,6 +529,7 @@ Principles agreed by UN member states for planning at every scale, from neighbou
 ## Planning Sustainable Cities: Global Report on Human Settlements 2009
 - id: yn16 · type: read · creator: UN-Habitat · year: 2009 · length: about 12 hours
 - access: free | free online
+- link: https://unhabitat.org/sites/default/files/2010/07/GRHS.2009.0.pdf
 
 ### Introduction
 Argues that much planning inherited from colonial rule fails fast-growing cities, and calls for planning that works with informal settlements.
@@ -572,6 +574,7 @@ This stage covers lagging regions, Europe's territorial agenda, shrinking cities
 ## Rethinking Lagging Regions
 - id: yn17 · type: read · creator: Thomas Farole, Soraya Goga and Marcel Ionescu-Heroiu, World Bank · year: 2018 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/09a698e2-2286-5330-a3d4-cac90bf78e64
 
 ### Introduction
 Studies the poorest regions of the European Union and argues for helping people and firms there to connect with growing places.
@@ -600,6 +603,7 @@ Studies the poorest regions of the European Union and argues for helping people 
 ## Territorial Agenda 2030: A Future for All Places
 - id: yn18 · type: read · creator: EU ministers responsible for spatial planning · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://ec.europa.eu/regional_policy/sources/brochure/territorial_agenda_2030_en.pdf
 
 ### Introduction
 Sets two aims for Europe, a just Europe and a green Europe, with priorities from balanced development to linked city and rural areas.
@@ -728,6 +732,7 @@ Describes the chain of cities from Boston to Washington as a new kind of region 
 ## Urban systems and other settlements (IPCC Sixth Assessment, Working Group III, Chapter 8)
 - id: yn22 · type: read · creator: Intergovernmental Panel on Climate Change · year: 2022 · length: about 8 hours
 - access: free | free online
+- link: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter_08.pdf
 
 ### Introduction
 Assesses how compact, connected and green urban regions can cut emissions, and why the next decades of growth matter most.

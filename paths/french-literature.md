@@ -769,6 +769,7 @@ A 'collective autobiography' that follows one woman's life and French society fr
 ## Patrick Modiano's Nobel lecture
 - id: ov23 · type: read · creator: Patrick Modiano · year: 2014 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/modiano-lecture_en.pdf
 
 ### Introduction
 A lecture on writing, memory and the shadows of Paris under German occupation, the setting of much of Modiano's fiction.

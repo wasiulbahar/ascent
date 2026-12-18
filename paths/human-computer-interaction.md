@@ -443,6 +443,7 @@ This stage covers the first desktop computer, direct manipulation, the history o
 ## The Xerox Alto
 - id: hc13 · type: read · creator: Computer History Museum · year: 1973 · length: about 2 hours
 - access: free | free online
+- link: https://www.computerhistory.org/revolution/story/347
 
 ### Introduction
 A computer with windows, icons, a mouse and networking that inspired the Macintosh and Windows.
@@ -499,6 +500,7 @@ Visible objects, physical actions and instant reversible feedback make interface
 ## Multi-touch systems that I have known and loved
 - id: hc15 · type: read · creator: Bill Buxton · length: about 2 hours
 - access: free | free online
+- link: https://billbuxton.com/multitouchOverview.html
 
 ### Introduction
 A history of touch interfaces stretching back decades before smartphones.
@@ -655,6 +657,7 @@ Older adults use technology more than ever, but face barriers from design, confi
 ## Screen readers and assistive technology
 - id: hc20 · type: read · creator: WebAIM surveys and free explainers · length: about 3 hours
 - access: free | free online
+- link: https://webaim.org/projects/screenreadersurvey/
 
 ### Introduction
 Blind and low-vision people use screen readers, which depend on designers labelling content properly.

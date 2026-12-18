@@ -627,6 +627,7 @@ Showed that a peg can collapse simply because markets expect it to, since defend
 ## The East Asian Financial Crisis: Diagnosis, Remedies, Prospects
 - id: qka19 · type: read · creator: Steven Radelet and Jeffrey Sachs, *Brookings Papers on Economic Activity* · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://www.brookings.edu/wp-content/uploads/1998/01/1998a_bpea_radelet_sachs_cooper_bosworth.pdf
 
 ### Introduction
 Argued that the 1997 crisis in Thailand, Indonesia and Korea was mainly a panic by foreign lenders, made worse by the IMF's early response.
@@ -655,6 +656,7 @@ Argued that the 1997 crisis in Thailand, Indonesia and Korea was mainly a panic 
 ## Living and Dying with Hard Pegs: The Rise and Fall of Argentina's Currency Board
 - id: qka20 · type: read · creator: Augusto de la Torre, Eduardo Levy Yeyati and Sergio Schmukler, *Economía* · year: 2003 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://researchonline.lse.ac.uk/id/eprint/123411/
 
 ### Introduction
 Tells how Argentina tied the peso one-to-one to the dollar in 1991, tamed inflation, and then suffered a deep crisis when the board collapsed in 2002.
@@ -755,6 +757,7 @@ Using data from the gold standard to today, confirmed that a country cannot have
 ## Triennial Central Bank Survey of Foreign Exchange and Over-the-Counter Derivatives Markets
 - id: qka23 · type: read · creator: Bank for International Settlements · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.bis.org/publications/triennial-central-bank-survey-foreign-exchange-and-otc-derivatives-markets-2022
 
 ### Introduction
 A survey every three years of how much currency is traded and where, showing the dollar on one side of almost nine in ten trades.

@@ -316,6 +316,7 @@ This stage covers how the body reacts to a material, what biocompatibility reall
 ## Foreign body reaction to biomaterials
 - id: hm9 · type: read · creator: James Anderson, Analiz Rodriguez and David Chang · year: 2008 · length: about 3 hours
 - access: free | free online (open-access review)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2327202/
 
 ### Introduction
 A review tracing what happens after implantation, from protein adsorption to macrophages fusing into giant cells and a fibrous capsule.
@@ -372,6 +373,7 @@ Williams argues that biocompatibility is not a fixed property of a material but 
 ## Use of International Standard ISO 10993-1, Biological evaluation of medical devices
 - id: hm11 · type: read · creator: US Food and Drug Administration · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.fda.gov/media/142959/download
 
 ### Introduction
 Regulator guidance on how device makers test for toxicity, irritation and other risks, based on how long and where a device touches the body.
@@ -500,6 +502,7 @@ A survey of new ways to deliver medicines, including slow-release implants, patc
 ## Designing hydrogels for controlled drug delivery
 - id: hm15 · type: read · creator: Jianyu Li and David Mooney · year: 2016 · length: about 3 hours
 - access: free | free online (open-access review)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5898614/
 
 ### Introduction
 A review of how the mesh size, swelling and breakdown of water-filled gels control how fast a drug escapes.
@@ -528,6 +531,7 @@ A review of how the mesh size, swelling and breakdown of water-filled gels contr
 ## Engineering precision nanoparticles for drug delivery
 - id: hm16 · type: read · creator: Michael Mitchell, Margaret Billingsley, Rebecca Haley and colleagues · year: 2021 · length: about 3 hours
 - access: free | free online (open-access review)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7717100/
 
 ### Introduction
 A review of lipid, polymer and inorganic nanoparticles and the barriers they must cross to reach the right cells.
@@ -572,6 +576,7 @@ This stage covers how material stiffness guides stem cells, materials that act l
 ## Matrix elasticity directs stem cell lineage specification
 - id: hm17 · type: read · creator: Adam Engler, Shamik Sen, H. Lee Sweeney and Dennis Discher · year: 2006 · length: about 2 hours
 - access: free | free online (open archive)
+- link: https://doi.org/10.1016/j.cell.2006.06.044
 
 ### Introduction
 Stem cells grown on soft, medium and stiff gels became nerve-like, muscle-like or bone-like cells, showing that stiffness alone sends a signal.

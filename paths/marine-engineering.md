@@ -272,6 +272,7 @@ The standard stability textbook for ships' officers: centre of gravity, metacent
 ## ITTC Recommended Procedures and Guidelines
 - id: gx8 · type: read · creator: International Towing Tank Conference · length: about 6 hours
 - access: free | free online
+- link: https://ittc.info/downloads/quality-systems-manual/recommended-procedures-and-guidelines/
 
 ### Introduction
 Free procedures that model basins around the world follow when they test scale models of hulls and propellers, so results can be compared and scaled up.
@@ -344,6 +345,7 @@ The classic reference on marine diesel engines: two-stroke and four-stroke desig
 ## Basic Principles of Ship Propulsion
 - id: gx10 · type: read · creator: MAN Energy Solutions · length: about 4 hours
 - access: free | free online
+- link: https://man-es.com/docs/default-source/document-sync-archive/basic-principles-of-ship-propulsion-eng.pdf
 
 ### Introduction
 A free guide from an engine maker explaining hull resistance, propeller types and efficiency, and how to match engine and propeller.
@@ -472,6 +474,7 @@ A practical guide to ship electrical systems: generators, switchboards, motors, 
 ## GloBallast Partnerships
 - id: gx14 · type: read · creator: International Maritime Organization, UNDP and the Global Environment Facility · length: about 4 hours
 - access: free | free online
+- link: https://www.imo.org/en/ourwork/partnershipsprojects/pages/globallast-programme.aspx
 
 ### Introduction
 A programme and free guides on ballast water: how ships carry living organisms between oceans, and the treatment systems that now stop it.
@@ -500,6 +503,7 @@ A programme and free guides on ballast water: how ships carry living organisms b
 ## Alternative Fuels Insight
 - id: gx15 · type: read · creator: DNV · length: about 3 hours
 - access: free | free online
+- link: https://www.dnv.com/services/alternative-fuels-insight-afi/
 
 ### Introduction
 A free online platform tracking ships that run on LNG, methanol, ammonia, hydrogen and batteries, and the ports that supply them.
@@ -572,6 +576,7 @@ Maritime safety rules were written after disasters. This stage reads the officia
 ## The *Herald of Free Enterprise* formal investigation (the Sheen Report)
 - id: gx17 · type: read · creator: Mr Justice Sheen, UK Department of Transport · year: 1987 · length: about 4 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf
 
 ### Introduction
 The ferry left Zeebrugge with its bow doors open and capsized within minutes, killing 193 people. The inquiry blamed failures from the crew to the board of directors.
@@ -700,6 +705,7 @@ The final stage looks at shipping's climate impact, the fuels and designs that c
 ## Fourth IMO GHG Study 2020
 - id: gx21 · type: read · creator: International Maritime Organization · year: 2020 · length: about 6 hours for the summary
 - access: free | free online
+- link: https://www.imo.org/en/ourwork/environment/pages/fourth-imo-greenhouse-gas-study-2020.aspx
 
 ### Introduction
 The official estimate of greenhouse gas emissions from shipping, finding they were about 2.9% of human emissions in 2018 and would rise without action.

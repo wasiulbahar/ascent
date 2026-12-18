@@ -316,6 +316,7 @@ This stage covers how labs gain power, actor–network theory and scallops, diff
 ## Give me a laboratory and I will raise the world
 - id: sq9 · type: read · creator: Bruno Latour · year: 1983 · length: about 2 hours
 - access: free | free online
+- link: https://www.bruno-latour.fr/node/387.html
 
 ### Introduction
 Using Pasteur's work on anthrax, Latour shows how a lab gains power by moving the world into it and then its results back out.
@@ -528,6 +529,7 @@ Using examples such as solar lighting kits sent to Africa, Akrich shows how desi
 ## Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification
 - id: sq16 · type: read · creator: Joy Buolamwini and Timnit Gebru · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://proceedings.mlr.press/v81/buolamwini18a.html
 
 ### Introduction
 An audit finding that commercial face-analysis systems were far less accurate for darker-skinned women than for lighter-skinned men.
@@ -656,6 +658,7 @@ Collins and Evans argue that STS must say who has real expertise, distinguishing
 ## Developing a framework for responsible innovation
 - id: sq20 · type: read · creator: Jack Stilgoe, Richard Owen and Phil Macnaghten, *Research Policy* · year: 2013 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1016/j.respol.2013.05.008
 
 ### Introduction
 The authors propose four dimensions of responsible innovation: anticipation, reflexivity, inclusion and responsiveness.

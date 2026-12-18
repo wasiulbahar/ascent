@@ -471,6 +471,7 @@ Explains unemployment as the result of workers and firms taking time to find eac
 ## Markets with Search Frictions
 - id: lc14 · type: read · creator: Royal Swedish Academy of Sciences, Nobel Prize materials · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2010.pdf
 
 ### Introduction
 The free popular and scientific background to the 2010 economics Nobel for Peter Diamond, Dale Mortensen and Christopher Pissarides.
@@ -627,6 +628,7 @@ Explains why people keep moving to cities with high unemployment: they compare r
 ## Women and Men in the Informal Economy: A Statistical Picture
 - id: lc19 · type: read · creator: International Labour Organization · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/women-and-men-informal-economy-statistical-picture-third-edition
 
 ### Introduction
 Finds that about 2 billion people, roughly 61% of the world's workers, work informally, without contracts or social protection.
@@ -727,6 +729,7 @@ Argues that computers replace workers in routine tasks and help workers in non-r
 ## Children and Gender Inequality: Evidence from Denmark
 - id: lc22 · type: read · creator: Henrik Kleven, Camille Landais and Jakob Egholt Søgaard · year: 2019 · length: about 2 hours
 - access: free-and-paid | a free working-paper version is available
+- link: https://researchonline.lse.ac.uk/id/eprint/102364/
 
 ### Introduction
 Women's earnings in Denmark fall by about 20% in the long run after their first child, while men's do not, a gap called the child penalty.
@@ -755,6 +758,7 @@ Women's earnings in Denmark fall by about 20% in the long run after their first 
 ## World Employment and Social Outlook 2021: The Role of Digital Labour Platforms
 - id: lc23 · type: read · creator: International Labour Organization · year: 2021 · length: about 6 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/flagship-reports/role-digital-labour-platforms-transforming-world-work
 
 ### Introduction
 Studies online and app-based work around the world, from freelance coding to taxi and delivery apps, and the rights of platform workers.

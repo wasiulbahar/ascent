@@ -64,6 +64,7 @@ Begin with the global picture, international campaigns, clear health information
 ## Global oral health status report
 - id: oh1 · type: read · creator: World Health Organization · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/9789240061484
 
 ### Introduction
 Oral diseases affect around 3.5 billion people, most in low- and middle-income countries where care is hardest to get.
@@ -343,6 +344,7 @@ Reviews show fluoride toothpaste prevents decay, with higher concentrations givi
 ## Guideline: sugars intake for adults and children
 - id: oh10 · type: read · creator: World Health Organization · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241549028
 
 ### Introduction
 Keep free sugars below 10% of energy intake, and ideally below 5%, to protect teeth and prevent weight gain.
@@ -371,6 +373,7 @@ Keep free sugars below 10% of energy intake, and ideally below 5%, to protect te
 ## Brushing and cleaning between teeth
 - id: oh11 · type: read · creator: National health service guidance · length: about 1 hour
 - access: free | free online
+- link: https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/
 
 ### Introduction
 Brush twice a day with fluoride toothpaste, spit rather than rinse, and clean between teeth.
@@ -527,6 +530,7 @@ Tobacco, alcohol, betel quid and HPV raise the risk of mouth and throat cancers;
 ## Noma
 - id: oh16 · type: read · creator: World Health Organization · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/noma
 
 ### Introduction
 A severe gangrene of the mouth and face that mostly affects malnourished young children; it is preventable and treatable if caught early.
@@ -755,6 +759,7 @@ Dentists, dental therapists, hygienists, nurses and community health workers eac
 ## Sustainability in dentistry
 - id: oh23 · type: read · creator: FDI World Dental Federation · length: about 2 hours
 - access: free | free online
+- link: https://www.fdiworlddental.org/sustainability-dentistry-statement
 
 ### Introduction
 Prevention, less waste and fewer patient journeys can cut dentistry's environmental footprint.

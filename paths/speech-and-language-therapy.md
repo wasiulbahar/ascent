@@ -315,6 +315,7 @@ This stage covers an international agreement on naming children's language probl
 ## CATALISE: identifying language impairments in children
 - id: sj9 · type: read · creator: Dorothy Bishop and colleagues · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4938414/
 
 ### Introduction
 An international panel agreed on how to identify children's language problems and proposed the term developmental language disorder.
@@ -443,6 +444,7 @@ This stage covers a stuttering programme for young children, a major review of a
 ## The Lidcombe Program
 - id: sj13 · type: read · creator: Mark Onslow and colleagues, with free summaries · length: about 3 hours
 - access: free | free online
+- link: https://drupal.uts.edu.au/sites/default/files/2025-08/The%20Lidcombe%20Program%20Treatment%20Guide%20V1.7c_2025-08-14.pdf
 
 ### Introduction
 An Australian treatment for early stuttering in which parents, trained by a therapist, give praise and gentle correction during daily talk.
@@ -727,6 +729,7 @@ The study of a London family with a speech disorder found a change in the gene F
 ## Neuroprosthesis for decoding speech in a paralyzed person with anarthria
 - id: sj22 · type: read · creator: David Moses, Edward Chang and colleagues, *New England Journal of Medicine* · year: 2021 · length: about 2 hours
 - access: free-and-paid | free summaries are available online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8972947/
 
 ### Introduction
 Electrodes on the brain of a man who could not speak allowed a computer to decode words he tried to say.

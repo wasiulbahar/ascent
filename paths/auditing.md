@@ -243,6 +243,7 @@ Evidence that companies and guilds used audits centuries before laws required th
 ## Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements
 - id: dn7 · type: read · creator: International Auditing and Assurance Standards Board (IAASB) · length: about 20 hours for selected standards
 - access: free | free online
+- link: https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services
 
 ### Introduction
 The International Standards on Auditing (ISAs) used in more than 100 countries, setting out objectives such as reasonable assurance and duties such as considering fraud.
@@ -443,6 +444,7 @@ This stage looks beyond company accounts: the global standards for internal audi
 ## Global Internal Audit Standards
 - id: dn13 · type: read · creator: The Institute of Internal Auditors (IIA) · year: 2024 · length: about 6 hours
 - access: free | free online
+- link: https://www.theiia.org/en/content/standards/complete-global-internal-audit-standards
 
 ### Introduction
 The worldwide standards for internal auditors, setting out their purpose, ethics, independence from management and how audit work is planned and reported.
@@ -471,6 +473,7 @@ The worldwide standards for internal auditors, setting out their purpose, ethics
 ## The IIA's Three Lines Model
 - id: dn14 · type: read · creator: The Institute of Internal Auditors (IIA) · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://www.theiia.org/en/content/position-papers/2020/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense
 
 ### Introduction
 A short model of who does what in managing risk: managers own risks, specialist functions support and challenge them, and internal audit gives independent assurance to the board.
@@ -499,6 +502,7 @@ A short model of who does what in managing risk: managers own risks, specialist 
 ## The Lima Declaration
 - id: dn15 · type: read · creator: INTOSAI (International Organization of Supreme Audit Institutions) · year: 1977 · length: about 1 hour
 - access: free | free online
+- link: https://www.issai.org/pronouncements/intosai-p-1-the-lima-declaration/
 
 ### Introduction
 The founding statement of public-sector audit, declaring that national audit offices must be independent of the governments they audit.
@@ -527,6 +531,7 @@ The founding statement of public-sector audit, declaring that national audit off
 ## Performance Audit of Issue of Licences and Allocation of 2G Spectrum
 - id: dn16 · type: read · creator: Comptroller and Auditor General of India · year: 2010 · length: about 4 hours
 - access: free | free online
+- link: https://www.cag.gov.in/uploads/download_audit_report/2010/Union_Performance_Civil_Allocation_2G_Spectrum_19_2010.pdf
 
 ### Introduction
 India's national auditor found that mobile licences had been allocated at old prices and estimated a huge loss to the public, prompting court cases and political change.
@@ -571,6 +576,7 @@ This stage examines audit quality: the law passed after Enron and WorldCom, why 
 ## Sarbanes–Oxley Act of 2002
 - id: dn17 · type: read · creator: United States Congress · year: 2002 · length: about 3 hours with summaries
 - access: free | free online
+- link: https://www.gpo.gov/fdsys/pkg/PLAW-107publ204/html/PLAW-107publ204.htm
 
 ### Introduction
 A US law that created an audit regulator, banned many non-audit services to audit clients, and required managers and auditors to report on internal control. Many countries copied parts of it.
@@ -655,6 +661,7 @@ Psychologists argue that auditors paid by the firms they audit are unconsciously
 ## Carillion
 - id: dn20 · type: read · creator: UK House of Commons Business, Energy and Industrial Strategy and Work and Pensions Committees · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://api.parliament.uk/committees/publications/16614
 
 ### Introduction
 A parliamentary report on the sudden collapse of a large construction and services company, criticising its board and its auditors for missing warning signs.
@@ -727,6 +734,7 @@ A sociologist argues that audits have spread into schools, hospitals and governm
 ## International Standard on Sustainability Assurance 5000
 - id: dn22 · type: read · creator: International Auditing and Assurance Standards Board (IAASB) · year: 2024 · length: about 6 hours
 - access: free | free online
+- link: https://www.iaasb.org/publications/international-standard-sustainability-assurance-5000-general-requirements-sustainability-assurance
 
 ### Introduction
 A global standard for giving assurance on sustainability information, such as emissions figures, that companies now report alongside their accounts.
@@ -755,6 +763,7 @@ A global standard for giving assurance on sustainability information, such as em
 ## Assess, Assure and Inform: Improving Audit Quality and Effectiveness
 - id: dn23 · type: read · creator: Sir Donald Brydon · year: 2019 · length: about 5 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/the-quality-and-effectiveness-of-audit-independent-review
 
 ### Introduction
 An independent review asking what audit is for, recommending that auditors do more on fraud, resilience and information beyond the accounts.

@@ -254,6 +254,7 @@ Charts of human body sizes, reach, sight lines and strength for people of differ
 ## The Principles of Universal Design
 - id: kk8 · type: read · creator: The Center for Universal Design, North Carolina State University · year: 1997 · length: about 1 hour
 - access: free | free online
+- link: https://design.ncsu.edu/?p=32673
 
 ### Introduction
 Seven principles for designing products that as many people as possible can use, whatever their age or ability, such as equitable use, flexibility, simple and intuitive use, and low physical effort.
@@ -374,6 +375,7 @@ A reference of design principles, each explained on two pages with examples: aff
 ## The Double Diamond
 - id: kk12 · type: read · creator: Design Council (UK) · year: 2005 · length: about 1 hour
 - access: free | free online
+- link: https://www.designcouncil.org.uk/our-resources/the-double-diamond/
 
 ### Introduction
 A model of the design process in four phases, discover, define, develop and deliver, drawn as two diamonds: first widening to explore a problem, then narrowing to choose, twice over.
@@ -607,6 +609,7 @@ A design critic argues that design is not just about objects and style but a way
 ## Rapid Response Collecting
 - id: kk20 · type: read · creator: Victoria and Albert Museum · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.vam.ac.uk/articles/rapid-response-collecting-an-introduction
 
 ### Introduction
 The V&A collects objects soon after events that reveal how design and manufacturing affect society, such as clothes linked to a factory collapse and a 3D-printed gun. Read the object stories online.
@@ -648,6 +651,7 @@ The final stage looks at where industrial design is going: open, shared design s
 ## OpenStructures
 - id: kk21 · type: read · creator: Thomas Lommée and contributors · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://openstructures.net
 
 ### Introduction
 An open design system in which designers share parts built on a common 4 cm grid, so that pieces from different makers fit together and can be taken apart, reused and repaired.

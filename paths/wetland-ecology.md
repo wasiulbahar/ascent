@@ -370,6 +370,7 @@ A Danish archaeologist describes Iron Age bodies, such as Tollund Man, preserved
 ## Rapid population decline in migratory shorebirds relying on Yellow Sea tidal mudflats as stopover sites
 - id: wb11 · type: read · creator: Colin Studds and colleagues, *Nature Communications* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5399291
 
 ### Introduction
 Long-term counts show that shorebirds which refuel on vanishing tidal flats in East Asia are declining fastest.
@@ -699,6 +700,7 @@ The final stage covers wetland methane, coastal wetlands and sea-level rise, a d
 ## The Global Methane Budget 2000–2017
 - id: wb21 · type: read · creator: Marielle Saunois and colleagues, *Earth System Science Data* · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.5194/essd-12-1561-2020
 
 ### Introduction
 A Global Carbon Project assessment of all methane sources and sinks, finding wetlands to be the largest natural source.

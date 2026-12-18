@@ -121,6 +121,7 @@ Episodes on what makes an animal, the major groups, animal bodies, behaviour and
 ## Animal Diversity Web
 - id: zo3 · type: read · creator: University of Michigan Museum of Zoology · length: about 4 hours
 - access: free | free online
+- link: https://animaldiversity.org/
 
 ### Introduction
 A free encyclopedia of thousands of animal species, with their natural history, distribution and classification.
@@ -188,6 +189,7 @@ This stage maps animal diversity: the tree of life, the strange minds of inverte
 ## Tree of Life Web Project
 - id: zo5 · type: read · creator: Tree of Life Web Project · length: about 3 hours
 - access: free | free online
+- link: https://tolweb.org/tree/phylogeny.html
 
 ### Introduction
 A collaborative map of how animal groups are related, from sponges and jellyfish to vertebrates.
@@ -501,6 +503,7 @@ Decades of measuring Galápagos finches showed beak size evolving within years a
 ## Animal migration and Movebank
 - id: zo15 · type: read · creator: Movebank (Max Planck Institute of Animal Behavior) · length: about 3 hours
 - access: free | free online
+- link: https://www.movebank.org/cms/movebank-main
 
 ### Introduction
 Tracking devices reveal epic journeys, such as Arctic terns flying between poles; Movebank shares the data openly.
@@ -602,6 +605,7 @@ The global standard for how threatened species are, from Least Concern to Critic
 ## Living Planet Report 2024
 - id: zo18 · type: read · creator: WWF and the Zoological Society of London · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://files.worldwildlife.org/wwfcmsprod/files/Publication/file/5gc2qerb1v_2024_living_planet_report_a_system_in_peril.pdf
 
 ### Introduction
 Monitored wildlife populations fell by an average of 73% since 1970, with the steepest falls in Latin America and the Caribbean.

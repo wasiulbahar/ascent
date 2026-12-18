@@ -64,6 +64,7 @@ Begin with the founding charter of the field, a documentary about hidden sugar, 
 ## Ottawa Charter for Health Promotion
 - id: hk1 · type: read · creator: World Health Organization, First International Conference on Health Promotion · year: 1986 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/i/item/WH-1987
 
 ### Introduction
 The founding charter that names five action areas, from healthy public policy to reorienting health services.
@@ -188,6 +189,7 @@ This stage covers a Canadian report on the causes of health, a classic essay on 
 ## A New Perspective on the Health of Canadians (the Lalonde Report)
 - id: hk5 · type: read · creator: Marc Lalonde, Government of Canada · year: 1974 · length: about 2 hours
 - access: free | free online
+- link: https://publications.gc.ca/site/eng/9.692294/publication.html
 
 ### Introduction
 A government report arguing that biology, environment and lifestyle matter as much to health as medical care.
@@ -216,6 +218,7 @@ A government report arguing that biology, environment and lifestyle matter as mu
 ## Sick individuals and sick populations
 - id: hk6 · type: read · creator: Geoffrey Rose, *International Journal of Epidemiology* · year: 1985 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2563964/
 
 ### Introduction
 A classic essay arguing that shifting a whole population's risk can prevent more disease than targeting only the high-risk few.
@@ -272,6 +275,7 @@ A sociologist asks what keeps people healthy, rather than what makes them ill, a
 ## Jakarta Declaration on Leading Health Promotion into the 21st Century
 - id: hk8 · type: read · creator: World Health Organization, Fourth International Conference on Health Promotion · year: 1997 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/teams/health-promotion/enhanced-wellbeing/fourth-conference/jakarta-declaration
 
 ### Introduction
 The first global health promotion declaration agreed in a developing country, stressing partnerships and new players including the private sector.
@@ -372,6 +376,7 @@ The paper that first applied marketing ideas, such as product, price, place and 
 ## Use of mass media campaigns to change health behaviour
 - id: hk11 · type: read · creator: Melanie Wakefield, Barbara Loken and Robert Hornik, *The Lancet* · year: 2010 · length: about 2 hours
 - access: free-and-paid | free summaries are online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4248563/
 
 ### Introduction
 A review finding that media campaigns can change behaviour, especially when backed by services and policies.
@@ -444,6 +449,7 @@ This stage covers global standards for health-promoting schools, the Healthy Cit
 ## Making every school a health-promoting school: global standards and indicators
 - id: hk13 · type: read · creator: World Health Organization and UNESCO · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240025059
 
 ### Introduction
 Eight global standards for schools that support health through policies, teaching, environment and services.
@@ -472,6 +478,7 @@ Eight global standards for schools that support health through policies, teachin
 ## WHO Healthy Cities
 - id: hk14 · type: read · creator: WHO Regional Office for Europe and partner networks · year: 1986 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/europe/groups/who-european-healthy-cities-network
 
 ### Introduction
 A movement in which city governments commit to putting health and equity into all local decisions.
@@ -572,6 +579,7 @@ This stage covers a code on marketing infant formula, a book on harmful industri
 ## International Code of Marketing of Breast-milk Substitutes
 - id: hk17 · type: read · creator: World Health Organization · year: 1981 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9241541601
 
 ### Introduction
 A code adopted by the World Health Assembly to stop the aggressive marketing of infant formula that undermined breastfeeding.
@@ -656,6 +664,7 @@ Australia required all cigarette packs to look the same, with large health warni
 ## Tackling NCDs: “best buys” and other recommended interventions
 - id: hk20 · type: read · creator: World Health Organization · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/WHO-NMH-NVI-17.9
 
 ### Introduction
 WHO's list of affordable, proven measures against chronic diseases, such as tobacco taxes and reducing salt.
@@ -700,6 +709,7 @@ The final stage covers the infodemic, the Geneva Charter for Well-being, a text-
 ## Managing the COVID-19 infodemic: call for action
 - id: hk21 · type: read · creator: World Health Organization · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240010314
 
 ### Introduction
 A WHO call to manage the flood of true and false information that spreads during a health emergency.
@@ -728,6 +738,7 @@ A WHO call to manage the flood of true and false information that spreads during
 ## Geneva Charter for Well-being
 - id: hk22 · type: read · creator: World Health Organization, 10th Global Conference on Health Promotion · year: 2021 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/m/item/the-geneva-charter-for-well-being
 
 ### Introduction
 A charter calling for “well-being societies” that put health and fairness at the centre of economics and policy.
@@ -756,6 +767,7 @@ A charter calling for “well-being societies” that put health and fairness at
 ## Smoking cessation support delivered via mobile phone text messaging (txt2stop)
 - id: hk23 · type: read · creator: Caroline Free and colleagues, *The Lancet* · year: 2011 · length: about 2 hours
 - access: free-and-paid | free summaries are online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3143315/
 
 ### Introduction
 A large trial finding that motivational text messages roughly doubled the number of people who stopped smoking.

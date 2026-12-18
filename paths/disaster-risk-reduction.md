@@ -120,6 +120,7 @@ Solnit shows how ordinary people in disasters from San Francisco to Mexico City 
 ## Natural Hazards, UnNatural Disasters: The Economics of Effective Prevention
 - id: dd3 · type: read · creator: World Bank and United Nations · year: 2010 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/2512
 
 ### Introduction
 An economic study of what makes prevention work, showing that open data, good public services and markets can cut deaths and losses.
@@ -315,6 +316,7 @@ This stage covers Bangladesh's success against cyclones, the official inquiry in
 ## Reduction of death rates from cyclones in Bangladesh
 - id: dd9 · type: read · creator: Ubydul Haque and colleagues, *Bulletin of the World Health Organization* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3302549
 
 ### Introduction
 A study of how warnings, volunteers and cyclone shelters cut deaths from hundreds of thousands in 1970 to a few thousand in 2007.
@@ -343,6 +345,7 @@ A study of how warnings, volunteers and cyclone shelters cut deaths from hundred
 ## A Failure of Initiative
 - id: dd10 · type: read · creator: US House of Representatives Select Bipartisan Committee on Hurricane Katrina · year: 2006 · length: about 10 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/CRPT-109hrpt377
 
 ### Introduction
 The official inquiry into Hurricane Katrina, finding failures at every level of government despite clear warnings.
@@ -527,6 +530,7 @@ A Pulitzer-winning reporter reconstructs life-and-death choices in a flooded New
 ## World Disasters Report 2020: Come Heat or High Water
 - id: dd16 · type: read · creator: International Federation of Red Cross and Red Crescent Societies (IFRC) · year: 2020 · length: about 6 hours
 - access: free | free online
+- link: https://www.ifrc.org/sites/default/files/2021-09/20201113_WorldDisasters_2.pdf
 
 ### Introduction
 The Red Cross and Red Crescent's report on rising climate-related disasters and how to act early and reach the most vulnerable.
@@ -571,6 +575,7 @@ This stage covers the IPCC's report on extreme events, the toll of disasters on 
 ## Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation (SREX)
 - id: dd17 · type: read · creator: Intergovernmental Panel on Climate Change (IPCC) · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://www.ipcc.ch/site/assets/uploads/2023/06/SREX.pdf
 
 ### Introduction
 The IPCC's special report linking climate change, extreme weather and disaster risk, stressing exposure and vulnerability as well as hazards.
@@ -599,6 +604,7 @@ The IPCC's special report linking climate change, extreme weather and disaster r
 ## Unbreakable: Building the Resilience of the Poor in the Face of Natural Disasters
 - id: dd18 · type: read · creator: Stéphane Hallegatte and colleagues, World Bank · year: 2017 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/25335
 
 ### Introduction
 The World Bank estimates that counting lost well-being, not just assets, disasters cost far more and push millions into poverty each year.
@@ -755,6 +761,7 @@ A story about a 1907 tsunami, called smong, taught islanders to flee uphill afte
 ## The gendered nature of natural disasters
 - id: dd23 · type: read · creator: Eric Neumayer and Thomas Plümper, *Annals of the Association of American Geographers* · year: 2007 · length: about 2 hours
 - access: free-and-paid | a free version is available
+- link: https://researchonline.lse.ac.uk/id/eprint/3040
 
 ### Introduction
 Using data from 141 countries, the authors find that disasters lower women's life expectancy more than men's, especially where women's status is low.

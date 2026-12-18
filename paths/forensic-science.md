@@ -92,6 +92,7 @@ A leading forensic anthropologist explains how each bone of the body can reveal 
 ## Forensic science overview
 - id: fs2 · type: read · creator: US National Institute of Standards and Technology forensic science programme · length: about 2 hours
 - access: free | free online
+- link: https://www.nist.gov/forensic-science
 
 ### Introduction
 An overview of forensic disciplines and the work to strengthen their scientific standards.
@@ -214,6 +215,7 @@ Comparing variable regions of DNA can link a person to evidence with high reliab
 ## Fingerprints and the Mayfield case
 - id: fs6 · type: read · creator: US Department of Justice Inspector General report · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://oig.justice.gov/sites/default/files/legacy/special/s0601/final.pdf
 
 ### Introduction
 Fingerprints are valuable but not infallible; examiners wrongly matched Brandon Mayfield to the 2004 Madrid bombing evidence.
@@ -315,6 +317,7 @@ This stage covers crime scene practice, chain of custody, digital forensics, and
 ## Crime scene and physical evidence awareness
 - id: fs9 · type: read · creator: UN Office on Drugs and Crime manual · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/659283/files/Crime_scene.pdf
 
 ### Introduction
 How non-forensic staff should protect a scene, record it and avoid contaminating evidence.
@@ -371,6 +374,7 @@ A documented record of who handled evidence, when and how, so courts can trust i
 ## Digital forensics
 - id: fs11 · type: read · creator: NIST Computer Forensics Tool Testing and guides · length: about 3 hours
 - access: free | free online
+- link: https://www.nist.gov/itl/csd/secure-systems-and-applications/computer-forensics-tool-testing-program-cftt
 
 ### Introduction
 Recovering and analysing data from phones and computers while preserving it unchanged, using tested tools.
@@ -471,6 +475,7 @@ Found that, apart from DNA, many forensic methods lacked solid scientific valida
 ## Forensic Science in Criminal Courts
 - id: fs14 · type: read · creator: US President's Council of Advisors on Science and Technology (PCAST) · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/PCAST/pcast_forensic_science_report_final.pdf
 
 ### Introduction
 Assessed whether methods such as bite marks, firearms and complex DNA mixtures were scientifically valid, finding several were not established.
@@ -727,6 +732,7 @@ Matching crime-scene DNA to relatives in consumer genealogy databases solves col
 ## Communicating forensic evidence with statistics
 - id: fs22 · type: read · creator: Royal Statistical Society practitioner guides · length: about 3 hours
 - access: free | free online
+- link: https://rss.org.uk/news-publication/publications/law-guides/
 
 ### Introduction
 Likelihood ratios express how much more probable evidence is under one hypothesis than another, avoiding the prosecutor's fallacy.

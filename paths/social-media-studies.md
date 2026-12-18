@@ -526,6 +526,7 @@ Published decisions of an independent board that hears appeals on content remove
 ## The Santa Clara Principles on Transparency and Accountability in Content Moderation
 - id: nk16 · type: read · creator: Civil society groups and researchers · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://santaclaraprinciples.org/scp1
 
 ### Introduction
 Principles calling on platforms to publish moderation numbers, explain removals to users and offer a fair appeal.
@@ -598,6 +599,7 @@ A free open-access study of how Black women, trans people and others used Twitte
 ## WhatsApp Vigilantes
 - id: nk18 · type: read · creator: Shakuntala Banaji and Ram Bhat, London School of Economics · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://eprints.lse.ac.uk/104316
 
 ### Introduction
 A study in India of how false messages on WhatsApp were linked to mob violence, and why users trusted and forwarded them.

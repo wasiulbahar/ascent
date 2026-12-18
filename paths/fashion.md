@@ -391,6 +391,7 @@ How Indian cotton textiles dominated world trade until Europe industrialised pro
 ## The Fashion History Timeline
 - id: fs12 · type: read · creator: Fashion Institute of Technology (FIT) · length: about 5 hours
 - access: free | free online
+- link: https://fashionhistory.fitnyc.edu/
 
 ### Introduction
 A free timeline of Western dress from antiquity to the present, with images and commentary, plus entries on global fashion.
@@ -741,6 +742,7 @@ Two journalists investigate fast fashion's low prices, high volumes and hidden c
 ## A New Textiles Economy
 - id: fs23 · type: read · creator: Ellen MacArthur Foundation · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://ellenmacarthurfoundation.org/a-new-textiles-economy
 
 ### Introduction
 A report on textile waste: less than 1% of clothing material is recycled into new clothing, and it sets out a circular model of reuse, repair and recycling.

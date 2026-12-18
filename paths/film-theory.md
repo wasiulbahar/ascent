@@ -600,6 +600,7 @@ A short manifesto by a leader of Brazil's Cinema Novo, arguing that hunger is La
 ## For an Imperfect Cinema
 - id: lr18 · type: read · creator: Julio García Espinosa · year: 1969 · length: about 1 hour
 - access: free | free online
+- link: https://ejumpcut.org/archive/onlinessays/JC20folder/ImperfectCinema.html
 
 ### Introduction
 A Cuban filmmaker argues against technically “perfect” cinema and for an imperfect cinema made by and for ordinary people.
@@ -756,6 +757,7 @@ Brain scans showed that a tightly edited Hitchcock episode made viewers' brains 
 ## The Attentional Theory of Cinematic Continuity
 - id: lr23 · type: read · creator: Tim J. Smith · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://ualresearchonline.arts.ac.uk/id/eprint/21187/
 
 ### Introduction
 Uses eye-tracking to explain why continuity editing works: cuts are placed where they match how viewers' attention naturally moves.

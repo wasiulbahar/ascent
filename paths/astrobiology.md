@@ -121,6 +121,7 @@ A short book on how life arose on Earth, how it changed the planet and where els
 ## NASA Astrobiology Strategy
 - id: ao3 · type: read · creator: NASA · year: 2015 · length: about 8 hours
 - access: free | free online
+- link: https://astrobiology.nasa.gov/nai/media/medialibrary/2016/04/NASA_Astrobiology_Strategy_2015_FINAL_041216.pdf
 
 ### Introduction
 NASA's plan for the field, organised around the origins of life, how life evolves with its planet and how to find signs of life.
@@ -273,6 +274,7 @@ Miller sent sparks through a flask of gases thought to be like the early atmosph
 ## Common origins of RNA, protein and lipid precursors in a cyanosulfidic protometabolism
 - id: ao8 · type: read · creator: Bhavesh Patel, John Sutherland and colleagues, with free explainers · year: 2015 · length: about 3 hours
 - access: free | free explainers online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4568310
 
 ### Introduction
 Using hydrogen cyanide, hydrogen sulfide and ultraviolet light, this team made precursors of RNA, proteins and cell membranes in one chemical network.
@@ -317,6 +319,7 @@ This stage covers a microbe from boiling springs, the discovery of life at deep-
 ## Thermus aquaticus gen. n. and sp. n., a nonsporulating extreme thermophile
 - id: ao9 · type: read · creator: Thomas Brock and Hudson Freeze · year: 1969 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC249935
 
 ### Introduction
 Brock and Freeze described a bacterium from Yellowstone's hot springs; its heat-proof enzyme later made the PCR test possible.
@@ -373,6 +376,7 @@ Scientists in the submersible *Alvin* found clams, tubeworms and microbes living
 ## The physiology and habitat of the last universal common ancestor
 - id: ao11 · type: read · creator: Madeline Weiss, William Martin and colleagues, with free explainers · year: 2016 · length: about 3 hours
 - access: free | free explainers online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5348977
 
 ### Introduction
 By comparing genes across all life, this team suggested the last universal common ancestor lived in hot, hydrogen-rich places like vents.
@@ -601,6 +605,7 @@ Kasting and colleagues calculated the range of distances from a star where a roc
 ## Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1
 - id: ao18 · type: read · creator: Michaël Gillon and colleagues · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1703.01424
 
 ### Introduction
 A Belgian-led team found seven Earth-sized planets around a small cool star, several in its habitable zone.
@@ -729,6 +734,7 @@ A team reported phosphine in Venus's clouds, a possible sign of life; reanalyses
 ## Carbon-bearing molecules in a possible Hycean atmosphere
 - id: ao22 · type: read · creator: Nikku Madhusudhan and colleagues · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2309.05566
 
 ### Introduction
 Using the James Webb Space Telescope, this team found methane and carbon dioxide on planet K2-18 b and a disputed hint of a gas linked to life.

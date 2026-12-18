@@ -343,6 +343,7 @@ A widely used textbook that teaches how to read common nuclear medicine scans wi
 ## EANM procedural guidelines for radionuclide myocardial perfusion imaging
 - id: nc10 · type: read · creator: Hein Verberne and colleagues, EANM · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4589547/
 
 ### Introduction
 How to image blood flow to the heart muscle at rest and under stress to find narrowed arteries.
@@ -371,6 +372,7 @@ How to image blood flow to the heart muscle at rest and under stress to find nar
 ## The EANM practice guidelines for bone scintigraphy
 - id: nc11 · type: read · creator: Tim Van den Wyngaert and colleagues, EANM · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4932135/
 
 ### Introduction
 How bone scans show areas of high bone turnover, used to find cancer spread, hidden fractures and infection.
@@ -443,6 +445,7 @@ This stage covers the standard method for FDG PET, the hybrid PET/CT scanner, re
 ## FDG PET/CT: EANM procedure guidelines for tumour imaging, version 2.0
 - id: nc13 · type: read · creator: Ronald Boellaard and colleagues · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4315529/
 
 ### Introduction
 How to prepare patients, inject the sugar tracer FDG and acquire scans so results can be compared between centres.
@@ -499,6 +502,7 @@ The paper describing a scanner that puts function from PET and anatomy from CT i
 ## The Lugano classification for lymphoma
 - id: nc15 · type: read · creator: Bruce Cheson and colleagues, *Journal of Clinical Oncology* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4979083
 
 ### Introduction
 Rules for staging lymphoma and judging treatment response with PET, using the five-point Deauville scale.
@@ -599,6 +603,7 @@ A Boston doctor used radioactive iodine to treat an overactive thyroid, the firs
 ## 2015 American Thyroid Association management guidelines for thyroid nodules and differentiated thyroid cancer
 - id: nc18 · type: read · creator: Bryan Haugen and colleagues, *Thyroid* · year: 2015 · length: about 5 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/
 
 ### Introduction
 Guidelines on assessing thyroid nodules and when radioiodine after surgery is or is not needed.
@@ -627,6 +632,7 @@ Guidelines on assessing thyroid nodules and when radioiodine after surgery is or
 ## Phase 3 trial of 177Lu-Dotatate for midgut neuroendocrine tumors (NETTER-1)
 - id: nc19 · type: read · creator: Jonathan Strosberg and colleagues, *New England Journal of Medicine* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/5895095/
 
 ### Introduction
 A trial showing that a radioactive medicine aimed at somatostatin receptors slowed the growth of neuroendocrine tumours.
@@ -655,6 +661,7 @@ A trial showing that a radioactive medicine aimed at somatostatin receptors slow
 ## Lutetium-177–PSMA-617 for metastatic castration-resistant prostate cancer (VISION)
 - id: nc20 · type: read · creator: Oliver Sartor and colleagues, *New England Journal of Medicine* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/8446332
 
 ### Introduction
 A trial finding that a radioactive medicine aimed at PSMA helped men with advanced prostate cancer live longer.
@@ -727,6 +734,7 @@ The first PET images in living people of the amyloid plaques linked to Alzheimer
 ## First human imaging studies with the EXPLORER total-body PET scanner
 - id: nc22 · type: read · creator: Ramsey Badawi, Simon Cherry and colleagues, *Journal of Nuclear Medicine* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6424228
 
 ### Introduction
 A scanner long enough to image the whole body at once, allowing much faster scans or much lower doses.
@@ -755,6 +763,7 @@ A scanner long enough to image the whole body at once, allowing much faster scan
 ## Nuclear Medicine Database (NUMDAB)
 - id: nc23 · type: read · creator: International Atomic Energy Agency · length: about 2 hours
 - access: free | free online
+- link: https://nucmedicine.iaea.org
 
 ### Introduction
 A global database of nuclear medicine centres and equipment that shows large gaps between rich and poor countries.

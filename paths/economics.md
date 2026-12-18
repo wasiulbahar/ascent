@@ -372,6 +372,7 @@ No critic of capitalism has been more influential. In the *Manifesto*, Marx and 
 ## The General Theory (chapters 1, 12 and 24)
 - id: e10 · type: read · creator: John Maynard Keynes · year: 1936 · length: about 5 hours for these chapters
 - access: free-and-paid | free online in countries where Keynes's works are now public domain (from 2017 under the life-plus-70-years rule), but not yet in the United States; Robert Skidelsky's *Keynes: A Very Short Introduction* (2010) is a paid guide
+- link: https://gutenberg.net.au/ebooks03/0300071h.html
 
 ### Introduction
 Written in the Great Depression, when millions were out of work and the old theory said markets would fix themselves. Keynes argued they might not: if everyone spends less at once, demand collapses and an economy can stay stuck. Governments, he argued, should spend to fill the gap. His ideas shaped economic policy for decades, and came roaring back in 2008.

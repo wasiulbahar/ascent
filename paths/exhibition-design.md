@@ -92,6 +92,7 @@ A guide to how exhibition teams work, built around advocates for the institution
 ## The Participatory Museum
 - id: vi2 · type: read · creator: Nina Simon · year: 2010 · length: about 10 hours
 - access: free | free online
+- link: https://participatorymuseum.org/read/
 
 ### Introduction
 A practical book on designing exhibitions that invite visitors to contribute, share and talk with one another.
@@ -528,6 +529,7 @@ Falk argues that visitors come with identity-related reasons, such as explorers,
 ## Smithsonian Guidelines for Accessible Exhibition Design
 - id: vi16 · type: read · creator: Smithsonian Accessibility Program · year: 1996 · length: about 4 hours
 - access: free | free online
+- link: https://www.sifacilities.si.edu/sites/default/files/Files/Accessibility/accessible-exhibition-design1.pdf
 
 ### Introduction
 Practical rules for exhibitions that people with disabilities can use: label heights and contrast, reach, seating, routes and media.

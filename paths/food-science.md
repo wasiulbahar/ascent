@@ -182,6 +182,7 @@ This stage studies the molecules in food: proteins and eggs, starches and bread,
 ## Proteins: why eggs set and meat firms
 - id: fd5 · type: read · creator: Science of Cooking (Exploratorium) and McGee · length: about 4 hours
 - access: free-and-paid | Exploratorium pages are free
+- link: https://annex.exploratorium.edu/cooking/eggs
 
 ### Introduction
 Heat makes proteins unfold (denature) and bond together (coagulate), turning liquid egg solid and meat firmer; acid and salt do this too.
@@ -463,6 +464,7 @@ Drying, salting, smoking, canning, pasteurisation, freezing and fermentation all
 ## Foodborne diseases
 - id: fd14 · type: read · creator: World Health Organization · year: 2015 onwards · length: about 3 hours
 - access: free | free on the WHO website
+- link: https://www.who.int/activities/estimating-the-burden-of-foodborne-diseases
 
 ### Introduction
 About 600 million people fall ill and around 420,000 die each year from contaminated food, with young children and poorer regions hit hardest.
@@ -519,6 +521,7 @@ Hazard Analysis and Critical Control Points, developed for NASA astronauts' food
 ## Codex Alimentarius
 - id: fd16 · type: read · creator: FAO and WHO · year: 1963 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/fao-who-codexalimentarius/about-codex/en/
 
 ### Introduction
 The international food standards used in trade and by national regulators, covering additives, contaminants, labelling and hygiene.

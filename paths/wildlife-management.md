@@ -403,6 +403,7 @@ A law let rural communities form conservancies that manage and benefit from wild
 ## Conservation and use of wildlife-based resources: the bushmeat crisis
 - id: wc12 · type: read · creator: Robert Nasi and colleagues, CBD and CIFOR · year: 2008 · length: about 4 hours
 - access: free | free online
+- link: https://cgspace.cgiar.org/items/c294410a-3aad-4d28-92ce-df431ecb08b1
 
 ### Introduction
 A technical report on how hunting for wild meat feeds millions of people yet empties forests, and what policies could help.
@@ -447,6 +448,7 @@ This stage covers guidelines for human–wildlife conflict, elephants and bees, 
 ## IUCN SSC Guidelines on Human-Wildlife Conflict and Coexistence
 - id: wc13 · type: read · creator: IUCN Species Survival Commission · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.2305/YGIK2927
 
 ### Introduction
 International guidelines for understanding and reducing conflict between people and wildlife, from crop raiding to livestock loss.
@@ -475,6 +477,7 @@ International guidelines for understanding and reducing conflict between people 
 ## African elephants run from the sound of disturbed bees
 - id: wc14 · type: read · creator: Lucy King and colleagues, *Current Biology* · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2859947
 
 ### Introduction
 Playback experiments in Kenya showed elephants retreat from the buzz of angry bees, leading to beehive fences that protect farms.
@@ -503,6 +506,7 @@ Playback experiments in Kenya showed elephants retreat from the buzz of angry be
 ## World Wildlife Crime Report
 - id: wc15 · type: read · creator: United Nations Office on Drugs and Crime · year: 2024 · length: about 4 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/4047217/files/1405455-EN.pdf
 
 ### Introduction
 A global analysis of seizures of protected species, showing trafficking routes, the species involved and the role of corruption.
@@ -575,6 +579,7 @@ This stage covers guidelines for moving animals, the return of the Arabian oryx,
 ## Guidelines for Reintroductions and Other Conservation Translocations
 - id: wc17 · type: read · creator: IUCN Species Survival Commission · year: 2013 · length: about 4 hours
 - access: free | free online
+- link: https://portals.iucn.org/library/efiles/documents/2013-009.pdf
 
 ### Introduction
 The international standard for planning, carrying out and monitoring the movement of wild animals and plants for conservation.
@@ -731,6 +736,7 @@ A book on the methods and statistics of camera trapping, with roots in tiger sur
 ## Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning
 - id: wc22 · type: read · creator: Mohammad Sadegh Norouzzadeh and colleagues, *PNAS* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6016780
 
 ### Introduction
 Neural networks trained on volunteer-labelled Serengeti photos identified animals about as accurately as people, saving huge amounts of time.

@@ -758,6 +758,7 @@ Two working comedy writers give funny, frank advice about pitching, notes, rewri
 ## Go into the story
 - id: fl23 · type: read · creator: Scott Myers · length: about 5 hours for selected posts
 - access: free | free online
+- link: https://gointothestory.blcklst.com/
 
 ### Introduction
 A long-running free blog on screenwriting craft, with script readings, interviews and lessons, linked to the Black List.

@@ -92,6 +92,7 @@ The scientist who discovered prostate-specific antigen argues that PSA screening
 ## The urinary tract and how it works
 - id: qra2 · type: read · creator: US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) · length: about 1 hour
 - access: free | free online
+- link: https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works
 
 ### Introduction
 A plain guide to the kidneys, ureters, bladder and urethra, and how urine is made, stored and passed.
@@ -502,6 +503,7 @@ Two Swedish doctors removed a kidney stone through a narrow tunnel made in the b
 ## 10-year outcomes after monitoring, surgery, or radiotherapy for localized prostate cancer (ProtecT)
 - id: qra15 · type: read · creator: Freddie Hamdy and colleagues, *New England Journal of Medicine* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://eprints.whiterose.ac.uk/id/eprint/105470/1/nejmoa1606220.pdf
 
 ### Introduction
 A UK trial found few prostate cancer deaths after ten years with any of the three approaches, but different side effects.
@@ -602,6 +604,7 @@ A parasitic worm caught from fresh water can cause long-term bladder damage and 
 ## Randomized, controlled intervention trial of male circumcision for reduction of HIV infection risk (ANRS 1265)
 - id: qra18 · type: read · creator: Bertran Auvert and colleagues, *PLoS Medicine* · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020298
 
 ### Introduction
 A trial in Orange Farm, South Africa, found male circumcision cut HIV infection in men by about 60 per cent.
@@ -658,6 +661,7 @@ A urologist showed that people who cannot empty their bladder can safely pass a 
 ## Obstetric fistula: guiding principles for clinical management and programme development
 - id: qra20 · type: read · creator: World Health Organization · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9241593679
 
 ### Introduction
 Guidance on preventing and repairing the injury left by prolonged obstructed labour, which leaves women leaking urine.

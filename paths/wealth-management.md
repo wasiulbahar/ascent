@@ -242,6 +242,7 @@ Using past US returns, Bengen found that spending about 4% of savings in the fir
 ## Lifetime Financial Advice: Human Capital, Asset Allocation, and Insurance
 - id: kro7 · type: read · creator: Roger G. Ibbotson, Moshe A. Milevsky, Peng Chen and Kevin X. Zhu, CFA Institute Research Foundation · year: 2007 · length: about 6 hours
 - access: free | free online
+- link: https://rpc.cfainstitute.org/-/media/documents/book/rf-publication/2007/rf-v2007-n1-4580-pdf.pdf
 
 ### Introduction
 A monograph treating a person's future earnings as an asset, and showing how this should shape investments, life insurance and annuities.
@@ -398,6 +399,7 @@ A wealth strategist divides money into three risk buckets, for safety, market gr
 ## The market for financial advice: an audit study
 - id: kro12 · type: read · creator: Sendhil Mullainathan, Markus Noeth and Antoinette Schoar · year: 2012 · length: about 2 hours
 - access: free | a free NBER working paper
+- link: https://www.nber.org/papers/w17929
 
 ### Introduction
 Trained mystery shoppers visited advisers and found many reinforced clients' biases and pushed costly actively managed funds.
@@ -626,6 +628,7 @@ Using data from an Indian brokerage, the authors find a robo-adviser helped poor
 ## The market for financial adviser misconduct
 - id: kro19 · type: read · creator: Mark Egan, Gregor Matvos and Amit Seru · year: 2019 · length: about 3 hours
 - access: free-and-paid | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w22050
 
 ### Introduction
 About 7% of US advisers had misconduct records; many who lost jobs were soon re-employed elsewhere in the industry.
@@ -698,6 +701,7 @@ The final stage covers cross-border giving, the long-run role of inheritance, a 
 ## Global Philanthropy Tracker
 - id: kro21 · type: read · creator: Indiana University Lilly Family School of Philanthropy · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://scholarworks.indianapolis.iu.edu/items/5ffd0d0d-333b-4601-b4c2-6b4009d79f11/full
 
 ### Introduction
 A free report measuring cross-border private giving, from donations to remittances, from dozens of countries.
@@ -726,6 +730,7 @@ A free report measuring cross-border private giving, from donations to remittanc
 ## Wealth and inheritance in the long run
 - id: kro22 · type: read · creator: Thomas Piketty and Gabriel Zucman · year: 2015 · length: about 4 hours
 - access: free | free online
+- link: https://gabriel-zucman.eu/files/PikettyZucman2015.pdf
 
 ### Introduction
 A survey of long-run data showing that inherited wealth, after falling in the twentieth century, has grown in importance again in rich countries.

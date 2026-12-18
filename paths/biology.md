@@ -203,6 +203,7 @@ This stage builds the foundations with a complete free university textbook and f
 ## Biology 2e
 - id: b5 · type: read · creator: OpenStax (Rice University) · year: 2018 · length: about 40 hours for units 1 to 3
 - access: free | free online and as a PDF from OpenStax
+- link: https://openstax.org/details/books/biology-2e
 
 ### Introduction
 A complete introductory university textbook, free. Work through units 1 to 3: the chemistry of life, the cell, and genetics, including DNA, how genes make proteins, and cell division. Answer the review questions at the end of each chapter.

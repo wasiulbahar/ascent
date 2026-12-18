@@ -150,6 +150,7 @@ A palliative care doctor who survived a severe injury as a student talks about d
 ## Global Atlas of Palliative Care
 - id: az4 · type: read · creator: Worldwide Hospice Palliative Care Alliance and World Health Organization · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://www.iccp-portal.org/sites/default/files/resources/WHPCA_Global_Atlas_FINAL_DIGITAL.pdf
 
 ### Introduction
 A global overview of who needs palliative care, where services exist and the barriers to reaching everyone.
@@ -344,6 +345,7 @@ The leading textbook of the specialty, covering symptoms, communication, ethics 
 ## Scottish Palliative Care Guidelines
 - id: az10 · type: read · creator: NHS Scotland · length: about 6 hours
 - access: free | free online
+- link: https://www.palliativecareguidelines.scot.nhs.uk/
 
 ### Introduction
 Free, practical guidance on pain, breathlessness, nausea, agitation and care in the last days of life.
@@ -500,6 +502,7 @@ A huge study of seriously ill hospital patients found many died in pain after un
 ## More Care, Less Pathway
 - id: az15 · type: read · creator: Independent review chaired by Julia Neuberger · year: 2013 · length: about 4 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/media/5a75153340f0b6397f35d87d/Liverpool_Care_Pathway.pdf
 
 ### Introduction
 A review of a care pathway for the dying in England found it was often applied as a tick-box routine, and recommended it be phased out.

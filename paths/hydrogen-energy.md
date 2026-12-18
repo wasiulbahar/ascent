@@ -120,6 +120,7 @@ A former US energy official argues that hydrogen cars would be costly and slow t
 ## Global Hydrogen Review
 - id: rq3 · type: read · creator: International Energy Agency · year: 2021 · length: about 5 hours
 - access: free | free online
+- link: https://www.iea.org/reports/global-hydrogen-review-2021
 
 ### Introduction
 A yearly review of hydrogen production, demand, projects, costs and policies around the world.
@@ -186,6 +187,7 @@ This stage covers a free textbook section on electrolysis, a fuel cell textbook,
 ## Electrolysis (section 17.7)
 - id: rq5 · type: read · creator: OpenStax *Chemistry 2e* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis
 
 ### Introduction
 A free textbook section on using electricity to drive reactions, including splitting water into hydrogen and oxygen.
@@ -242,6 +244,7 @@ A textbook on how fuel cells turn hydrogen and oxygen into electricity, covering
 ## Fuel Cell Handbook (seventh edition)
 - id: rq7 · type: read · creator: EG&G Technical Services for the US National Energy Technology Laboratory · year: 2004 · length: about 20 hours
 - access: free | free online
+- link: https://www.netl.doe.gov/File%20Library/research/coal/energy%20systems/fuel%20cells/FCHandbook7.pdf
 
 ### Introduction
 A free government handbook describing each type of fuel cell, from proton exchange membrane to solid oxide, with worked calculations.
@@ -470,6 +473,7 @@ Compares compressed gas, liquid hydrogen and metal hydrides, showing why storing
 ## Ammonia: zero-carbon fertiliser, fuel and energy store
 - id: rq14 · type: read · creator: The Royal Society · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://royalsociety.org/-/media/policy/projects/green-ammonia/green-ammonia-policy-briefing.pdf
 
 ### Introduction
 Explains how ammonia, made from hydrogen and nitrogen, could carry hydrogen by ship and fuel engines as well as feed crops.
@@ -498,6 +502,7 @@ Explains how ammonia, made from hydrogen and nitrogen, could carry hydrogen by s
 ## European Hydrogen Backbone
 - id: rq15 · type: read · creator: Gas for Climate group of pipeline operators · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.grtgaz.com/sites/default/files/2020-12/20200715-European-Hydrogen-Backbone-Report.pdf
 
 ### Introduction
 Proposes a network of hydrogen pipelines across Europe, much of it made by converting existing gas pipes.
@@ -598,6 +603,7 @@ An industry review of announced hydrogen projects and investment, forecasting fa
 ## A hydrogen strategy for a climate-neutral Europe
 - id: rq18 · type: read · creator: European Commission · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://ec.europa.eu/commission/presscorner/api/files/attachment/865942/EU_Hydrogen_Strategy.pdf
 
 ### Introduction
 Sets a target of at least 40 gigawatts of electrolysers in the EU by 2030, focusing on renewable hydrogen.
@@ -654,6 +660,7 @@ The first national hydrogen strategy, aiming to make hydrogen as cheap as other 
 ## Geopolitics of the Energy Transformation: The Hydrogen Factor
 - id: rq20 · type: read · creator: International Renewable Energy Agency · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2022/Jan/IRENA_Geopolitics_Hydrogen_2022.pdf
 
 ### Introduction
 Asks how hydrogen trade could create new exporters, such as sunny and windy countries, and new dependencies.
@@ -726,6 +733,7 @@ Argues that e-fuels made from hydrogen are costly and inefficient, so they shoul
 ## Climate consequences of hydrogen emissions
 - id: rq22 · type: read · creator: Ilissa Ocko and Steven Hamburg, *Atmospheric Chemistry and Physics* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.5194/acp-22-9349-2022
 
 ### Introduction
 Shows that leaked hydrogen warms the climate indirectly, and much more strongly over the short term than often assumed.
@@ -754,6 +762,7 @@ Shows that leaked hydrogen warms the climate indirectly, and much more strongly 
 ## Green Hydrogen in Developing Countries
 - id: rq23 · type: read · creator: World Bank Energy Sector Management Assistance Program (ESMAP) · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://hdl.handle.net/10986/34398
 
 ### Introduction
 Examines whether countries with strong sun and wind, such as Chile, Morocco and South Africa, could make and use green hydrogen.

@@ -573,6 +573,7 @@ This stage covers an Aztec manuscript, Buddhist cave murals on the Silk Road, th
 ## Codex Mendoza digital edition
 - id: kh17 · type: read · creator: Bodleian Libraries and Mexico's National Institute of Anthropology and History · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://www.codicemendoza.inah.gob.mx/
 
 ### Introduction
 A free online edition of an Aztec manuscript made for Spanish rulers around 1541, showing tribute, daily life and childhood.
@@ -630,6 +631,7 @@ High-resolution images of Buddhist cave murals at Dunhuang, an oasis on the Silk
 ## Digital Benin
 - id: kh19 · type: read · creator: Digital Benin project, with partners in Nigeria · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://digitalbenin.org/
 
 ### Introduction
 Brings together records of more than 5,000 objects taken from the Kingdom of Benin by British troops in 1897 and now held in museums worldwide.

@@ -148,6 +148,7 @@ A documentary on how the hunger for sand to make concrete is stripping beaches a
 ## The Ten Books on Architecture, Book II
 - id: xn4 · type: read · creator: Vitruvius, in a free translation by Morris Hicky Morgan · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/20239/pg20239-images.html
 
 ### Introduction
 The only architecture book surviving from ancient Rome describes brick, sand, lime, volcanic ash, stone and timber.
@@ -526,6 +527,7 @@ Finds that combustible cladding and insulation, dishonest testing and weak regul
 ## Moisture Control Guidance for Building Design, Construction and Maintenance
 - id: xn16 · type: read · creator: US Environmental Protection Agency · year: 2013 · length: about 6 hours
 - access: free | free online
+- link: https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0
 
 ### Introduction
 Explains how water enters and moves through buildings and how material choices and details prevent mould and decay.
@@ -570,6 +572,7 @@ This stage covers a roadmap for cutting cement emissions, low-carbon cements, em
 ## Technology Roadmap: Low-Carbon Transition in the Cement Industry
 - id: xn17 · type: read · creator: International Energy Agency and the Cement Sustainability Initiative · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/technology-roadmap-low-carbon-transition-in-the-cement-industry
 
 ### Introduction
 Sets out four ways for the cement industry to cut emissions while demand grows: saving energy, switching fuels, using less clinker and new technologies such as carbon capture.
@@ -754,6 +757,7 @@ Treats building defects like a doctor treats illness: survey, diagnose the cause
 ## NIST investigation of the Champlain Towers South collapse
 - id: xn23 · type: read · creator: US National Institute of Standards and Technology · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://www.nist.gov/disaster-and-failure-studies/champlain-towers-south-collapse
 
 ### Introduction
 A federal investigation into the 2021 collapse of a 12-storey apartment building near Miami, examining concrete, steel and water damage.

@@ -121,6 +121,7 @@ Torvalds tells how a student hobby project became Linux, and why he shared it as
 ## The Linux Command Line
 - id: os3 · type: read · creator: William Shotts · year: 2009 · length: about 15 hours
 - access: free | free online
+- link: https://www.linuxcommand.org/tlcl.php
 
 ### Introduction
 A free book on using the shell: files, permissions, processes, pipes and scripts.
@@ -188,6 +189,7 @@ This stage teaches the core ideas: a free textbook, Berkeley's lectures, how mem
 ## Operating Systems: Three Easy Pieces
 - id: os5 · type: read · creator: Remzi and Andrea Arpaci-Dusseau · year: 2014 · length: about 60 hours
 - access: free | free online
+- link: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ### Introduction
 A free, much-loved textbook organised around virtualisation, concurrency and persistence.
@@ -244,6 +246,7 @@ Recorded lectures on processes, threads, scheduling, memory, file systems and di
 ## What Every Programmer Should Know About Memory
 - id: os7 · type: read · creator: Ulrich Drepper · year: 2007 · length: about 15 hours
 - access: free | free online
+- link: https://www.akkadia.org/drepper/cpumemory.pdf
 
 ### Introduction
 A deep, free guide to caches, virtual memory and why memory access patterns decide program speed.
@@ -316,6 +319,7 @@ This stage covers concurrency: the invention of semaphores, a free puzzle book, 
 ## Cooperating Sequential Processes
 - id: os9 · type: read · creator: Edsger W. Dijkstra · year: 1965 · length: about 4 hours
 - access: free | free online
+- link: https://www.cs.utexas.edu/users/EWD/transcriptions/EWD01xx/EWD123.html
 
 ### Introduction
 Dijkstra introduced semaphores and mutual exclusion to coordinate processes safely.
@@ -344,6 +348,7 @@ Dijkstra introduced semaphores and mutual exclusion to coordinate processes safe
 ## The Little Book of Semaphores
 - id: os10 · type: read · creator: Allen B. Downey · year: 2005 · length: about 15 hours
 - access: free | free online
+- link: https://greenteapress.com/wp/semaphores/
 
 ### Introduction
 A free book of synchronisation puzzles, from simple rendezvous to the dining philosophers and beyond.
@@ -372,6 +377,7 @@ A free book of synchronisation puzzles, from simple rendezvous to the dining phi
 ## Deadlock
 - id: os11 · type: read · creator: *Operating Systems: Three Easy Pieces*, concurrency chapters · length: about 4 hours
 - access: free | free online
+- link: https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf
 
 ### Introduction
 Deadlock happens when threads wait for each other forever; avoiding circular waits, for example by ordering locks, prevents it.
@@ -444,6 +450,7 @@ This stage covers storage: the Unix paper, file systems and journaling, solid-st
 ## The UNIX Time-Sharing System
 - id: os13 · type: read · creator: Dennis Ritchie and Ken Thompson · year: 1974 · length: about 3 hours
 - access: free | free online
+- link: https://www.nokia.com/bell-labs/about/dennis-m-ritchie/cacm.html
 
 ### Introduction
 The paper describing Unix's simple, powerful design: a hierarchical file system, files as byte streams, and processes connected by pipes.
@@ -472,6 +479,7 @@ The paper describing Unix's simple, powerful design: a hierarchical file system,
 ## File systems and journaling
 - id: os14 · type: read · creator: *Operating Systems: Three Easy Pieces*, persistence chapters · length: about 8 hours
 - access: free | free online
+- link: https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf
 
 ### Introduction
 File systems organise blocks into files and directories; journaling records changes first so a crash can't leave the disk inconsistent.
@@ -500,6 +508,7 @@ File systems organise blocks into files and directories; journaling records chan
 ## Flash-based solid-state drives
 - id: os15 · type: read · creator: *Operating Systems: Three Easy Pieces*, SSD chapter · length: about 3 hours
 - access: free | free online
+- link: https://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf
 
 ### Introduction
 SSDs can't overwrite in place and wear out with use, so a flash translation layer spreads writes and remaps blocks.
@@ -528,6 +537,7 @@ SSDs can't overwrite in place and wear out with use, so a flash translation laye
 ## xv6
 - id: os16 · type: read · creator: MIT · year: 2006 · length: about 20 hours
 - access: free | free online
+- link: https://pdos.csail.mit.edu/6.1810/xv6
 
 ### Introduction
 A small Unix-like teaching operating system with a free book explaining every part of its code.
@@ -600,6 +610,7 @@ Thompson's Turing Award lecture shows a compiler can hide a backdoor that no sou
 ## Meltdown and Spectre
 - id: os18 · type: read · creator: The researchers' papers and explainer site · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://meltdownattack.com/
 
 ### Introduction
 Flaws in how processors speculate ahead let programs read memory they shouldn't; operating systems had to change how they map kernel memory.
@@ -656,6 +667,7 @@ Virtual machines run whole operating systems side by side on one computer; conta
 ## Android security model
 - id: os20 · type: read · creator: Android Open Source Project security documentation · length: about 3 hours
 - access: free | free online
+- link: https://source.android.com/docs/security/overview
 
 ### Introduction
 Each app runs in its own sandbox with a separate user ID, and must ask for permissions to reach sensitive data.
@@ -700,6 +712,7 @@ The final stage looks at an influential early system, how Linux is developed, a 
 ## Multics
 - id: os21 · type: read · creator: multicians.org · year: 1965–2000 · length: about 3 hours
 - access: free | free online
+- link: https://multicians.org/
 
 ### Introduction
 An ambitious time-sharing system whose ideas, such as hierarchical files and security rings, shaped Unix and later systems.
@@ -728,6 +741,7 @@ An ambitious time-sharing system whose ideas, such as hierarchical files and sec
 ## How Linux is developed
 - id: os22 · type: read · creator: Linux kernel documentation and LWN.net · length: about 4 hours
 - access: free-and-paid | kernel docs are free
+- link: https://docs.kernel.org/process/howto.html
 
 ### Introduction
 Thousands of developers send patches through maintainers in a regular release cycle of roughly nine to ten weeks.
@@ -756,6 +770,7 @@ Thousands of developers send patches through maintainers in a regular release cy
 ## The 2024 CrowdStrike outage
 - id: os23 · type: read · creator: CrowdStrike root cause analysis and Microsoft technical posts · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf
 
 ### Introduction
 A faulty update to security software running inside the Windows kernel crashed about 8.5 million computers worldwide.

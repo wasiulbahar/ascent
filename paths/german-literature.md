@@ -768,6 +768,7 @@ A young Turkish woman comes to Berlin as a factory worker in the 1960s, then ret
 ## Herta Müller's Nobel lecture
 - id: ow23 · type: read · creator: Herta Müller · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/literature/2009/muller/lecture/
 
 ### Introduction
 A lecture that begins with her mother's daily question about a handkerchief and tells of life and language under dictatorship in Romania.

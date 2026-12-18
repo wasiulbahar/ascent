@@ -502,6 +502,7 @@ Legalists argued for strict laws, rewards and punishments to strengthen the stat
 ## The School of Names and Chinese logic
 - id: cp15 · type: read · creator: Stanford Encyclopedia entries on Gongsun Long and Mohist logic · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/school-names/
 
 ### Introduction
 Thinkers such as Gongsun Long posed paradoxes like “a white horse is not a horse”; the later Mohists developed logic and theories of language.
@@ -705,6 +706,7 @@ The final stage looks at modern Chinese philosophy: the May Fourth challenge, Ne
 ## The May Fourth Movement and its critics
 - id: cp21 · type: read · creator: Lu Xun's “A Madman's Diary”; histories of 1919 · year: 1918–1919 · length: about 4 hours
 - access: free | free online
+- link: https://www.marxists.org/archive/lu-xun/1918/04/x01.htm
 
 ### Introduction
 In 1919 students and writers rejected Confucian tradition as backward, calling for science and democracy; Lu Xun's story depicts tradition as “eating people”.

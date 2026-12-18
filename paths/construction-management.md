@@ -120,6 +120,7 @@ Sabbagh followed the design and construction of Worldwide Plaza in New York from
 ## Designing Buildings Wiki
 - id: gu3 · type: read · creator: Designing Buildings Ltd and industry contributors · length: about 5 hours
 - access: free | free online
+- link: https://www.designingbuildings.co.uk/wiki/
 
 ### Introduction
 A large free encyclopedia of construction terms, roles, contracts and processes, written and checked by people who work in the industry.
@@ -187,6 +188,7 @@ This stage teaches how construction work is planned: breaking it down, schedulin
 ## Project Management for Construction
 - id: gu5 · type: read · creator: Chris Hendrickson, Carnegie Mellon University · year: 1989 · length: about 25 hours for selected chapters
 - access: free | free online
+- link: https://www.cmu.edu/cee/projects/PMbook/index.html
 
 ### Introduction
 A complete free textbook on organising construction projects: planning, estimating, scheduling with networks, cost control and quality.
@@ -215,6 +217,7 @@ A complete free textbook on organising construction projects: planning, estimati
 ## The Last Planner System of Production Control
 - id: gu6 · type: read · creator: Glenn Ballard, University of Birmingham · year: 2000 · length: about 8 hours
 - access: free | free online
+- link: https://etheses.bham.ac.uk/4789/
 
 ### Introduction
 Ballard's thesis on making plans reliable: crews commit only to work that is truly ready, and teams measure how many promises they keep each week.
@@ -343,6 +346,7 @@ A standard introduction to measuring building work from drawings and turning it 
 ## International Construction Measurement Standards
 - id: gu10 · type: read · creator: ICMS Coalition · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://icms-coalition.org
 
 ### Introduction
 A global standard for reporting construction costs in the same way, so that projects in different countries can be compared fairly.
@@ -399,6 +403,7 @@ A parliamentary report on the 2018 collapse of a giant contractor: low-margin bi
 ## Transit Costs Project
 - id: gu12 · type: read · creator: Eric Goldwyn, Alon Levy, Elif Ensari and Marco Chitti, New York University · year: 2023 · length: about 6 hours
 - access: free | free online
+- link: https://transitcosts.com/about/
 
 ### Introduction
 A study comparing what cities around the world pay to build metro lines, finding huge differences and explaining them through design, procurement and in-house expertise.
@@ -471,6 +476,7 @@ The Latham Report found an industry full of conflict and called for teamwork, fa
 ## Rethinking Construction
 - id: gu14 · type: read · creator: Sir John Egan and the Construction Task Force · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://www.istructe.org/IStructE/media/Public/Resources/rethinking_construction_report-The-Construction-Task-Force.pdf
 
 ### Introduction
 The Egan Report asked construction to learn from car making: set targets for cutting cost, time and defects, and work as long-term partners.
@@ -527,6 +533,7 @@ The most widely used international construction contract, setting out the roles 
 ## Global Construction Disputes Report
 - id: gu16 · type: read · creator: Arcadis · length: about 3 hours
 - access: free | free online
+- link: https://www.arcadis.com/en/insights/perspectives/global/global-construction-disputes-report
 
 ### Introduction
 A yearly survey of construction disputes around the world: how much money is at stake, how long they last and the most common causes.
@@ -571,6 +578,7 @@ Construction is one of the most dangerous industries. This stage covers site saf
 ## Safety and Health in Construction (ILO code of practice)
 - id: gu17 · type: read · creator: International Labour Organization · year: 1992 · length: about 6 hours
 - access: free | free online
+- link: https://www.ilo.org/resource/safety-and-health-construction
 
 ### Introduction
 An international code of practice on keeping construction workers safe: scaffolds, excavations, lifting, falls and the duties of employers and workers.
@@ -655,6 +663,7 @@ Free articles and glossaries on applying lean thinking to construction: reducing
 ## Modernise or Die (the Farmer Review)
 - id: gu20 · type: read · creator: Mark Farmer · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.ciob.org/industry/policy-research/resources/farmer-review-construction-labour-model-modernise
 
 ### Introduction
 A review of the UK construction labour model warning of an ageing workforce and low productivity, and calling for more offsite manufacture.
@@ -755,6 +764,7 @@ A call to cut the carbon released by making materials and constructing buildings
 ## Building Towers, Cheating Workers
 - id: gu23 · type: read · creator: Human Rights Watch · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://www.hrw.org/reports/2006/uae1106/
 
 ### Introduction
 An investigation into the exploitation of migrant construction workers in the United Arab Emirates: recruitment debts, withheld wages, confiscated passports and unsafe sites.

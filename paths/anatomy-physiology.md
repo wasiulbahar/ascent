@@ -189,6 +189,7 @@ This stage builds from cells upwards: cells and tissues, skin, the skeleton and 
 ## Cells and tissues
 - id: ap5 · type: read · creator: OpenStax *Anatomy and Physiology 2e*, chapters 3–4 · length: about 8 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/3-introduction
 
 ### Introduction
 The four tissue types, epithelial, connective, muscle and nervous, and how cells divide, specialise and communicate.
@@ -217,6 +218,7 @@ The four tissue types, epithelial, connective, muscle and nervous, and how cells
 ## The skeleton and joints
 - id: ap6 · type: read · creator: OpenStax *Anatomy and Physiology 2e*, chapters 6–9 · length: about 10 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/6-introduction
 
 ### Introduction
 The 206 bones of the adult skeleton, how bone remodels throughout life, and joints from hinges to ball-and-sockets.
@@ -242,6 +244,7 @@ The 206 bones of the adult skeleton, how bone remodels throughout life, and join
 ## Muscles and movement
 - id: ap7 · type: read · creator: OpenStax chapters 10–11; Khan Academy on muscle contraction · length: about 10 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-introduction
 
 ### Introduction
 Skeletal, cardiac and smooth muscle; how actin and myosin filaments slide to contract muscles; and how muscles work in pairs.
@@ -270,6 +273,7 @@ Skeletal, cardiac and smooth muscle; how actin and myosin filaments slide to con
 ## The skin
 - id: ap8 · type: read · creator: OpenStax chapter 5; British Association of Dermatologists explainers · length: about 4 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/5-introduction
 
 ### Introduction
 The skin, the body's largest organ, protects, regulates temperature and senses; melanin gives skin its colour and protects against UV.
@@ -314,6 +318,7 @@ This stage studies how the body controls itself: neurons and nerve impulses, the
 ## Neurons and nerve impulses
 - id: ap9 · type: read · creator: OpenStax chapter 12; Khan Academy on the action potential · length: about 8 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/12-introduction
 
 ### Introduction
 Neurons send electrical signals called action potentials and communicate at synapses using neurotransmitters.
@@ -342,6 +347,7 @@ Neurons send electrical signals called action potentials and communicate at syna
 ## The brain and spinal cord
 - id: ap10 · type: read · creator: OpenStax chapters 13–14; BrainFacts.org · length: about 8 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/13-introduction
 
 ### Introduction
 The brain's lobes and their roles, the brainstem's control of breathing and heart rate, and reflexes handled by the spinal cord.
@@ -370,6 +376,7 @@ The brain's lobes and their roles, the brainstem's control of breathing and hear
 ## The senses
 - id: ap11 · type: read · creator: OpenStax chapter 14 (special senses) · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/14-introduction
 
 ### Introduction
 How the eye focuses light on the retina, the ear turns vibrations into signals and balance, and taste and smell detect chemicals.
@@ -398,6 +405,7 @@ How the eye focuses light on the retina, the ear turns vibrations into signals a
 ## The endocrine system
 - id: ap12 · type: read · creator: OpenStax chapter 17; Society for Endocrinology (You and Your Hormones) · length: about 6 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction
 
 ### Introduction
 Glands release hormones into the blood: insulin controls blood sugar, thyroid hormones set metabolism, and adrenaline prepares for action.
@@ -442,6 +450,7 @@ This stage studies circulation and breathing: blood, the heart, blood vessels an
 ## Blood
 - id: ap13 · type: read · creator: OpenStax chapter 18 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/18-introduction
 
 ### Introduction
 Red cells carry oxygen with haemoglobin, white cells fight infection, platelets clot, and blood groups matter for transfusions.
@@ -470,6 +479,7 @@ Red cells carry oxygen with haemoglobin, white cells fight infection, platelets 
 ## The heart
 - id: ap14 · type: read · creator: OpenStax chapter 19; British Heart Foundation explainers · length: about 6 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/19-introduction
 
 ### Introduction
 The heart's four chambers pump blood through two circuits: to the lungs and to the body. Its own electrical system sets the beat.
@@ -498,6 +508,7 @@ The heart's four chambers pump blood through two circuits: to the lungs and to t
 ## Blood vessels and blood pressure
 - id: ap15 · type: read · creator: OpenStax chapter 20 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/20-introduction
 
 ### Introduction
 Arteries carry blood away from the heart, veins return it, and capillaries exchange materials with tissues; blood pressure is regulated by the heart, vessels and kidneys.
@@ -526,6 +537,7 @@ Arteries carry blood away from the heart, veins return it, and capillaries excha
 ## The lungs and breathing
 - id: ap16 · type: read · creator: OpenStax chapter 22 · length: about 6 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/22-introduction
 
 ### Introduction
 The diaphragm draws air into the lungs; in millions of tiny alveoli, oxygen enters the blood and carbon dioxide leaves.
@@ -570,6 +582,7 @@ This stage studies processing and protection: digestion, metabolism, the kidneys
 ## The digestive system
 - id: ap17 · type: read · creator: OpenStax chapter 23; Giulia Enders, *Gut* · year: 2015 · length: about 10 hours
 - access: free-and-paid | the OpenStax chapter is free
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/23-introduction
 
 ### Introduction
 Food is broken down mechanically and chemically from mouth to intestine; the small intestine absorbs nutrients; gut microbes help.
@@ -598,6 +611,7 @@ Food is broken down mechanically and chemically from mouth to intestine; the sma
 ## Metabolism and nutrition
 - id: ap18 · type: read · creator: OpenStax chapter 24 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/24-introduction
 
 ### Introduction
 How cells turn food into energy (ATP), store it as glycogen and fat, and how body temperature is maintained.
@@ -626,6 +640,7 @@ How cells turn food into energy (ATP), store it as glycogen and fat, and how bod
 ## The kidneys
 - id: ap19 · type: read · creator: OpenStax chapter 25; Kidney Research UK explainers · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/25-introduction
 
 ### Introduction
 Each kidney has about a million nephrons that filter blood, remove waste as urine, and balance water, salt and acidity.
@@ -698,6 +713,7 @@ The final stage follows the body across a lifetime: reproduction, development be
 ## Reproductive systems
 - id: ap21 · type: read · creator: OpenStax chapters 27–28 · length: about 6 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction
 
 ### Introduction
 Male and female reproductive anatomy and hormones, fertilisation, and variations in sex development.
@@ -726,6 +742,7 @@ Male and female reproductive anatomy and hormones, fertilisation, and variations
 ## Development before birth
 - id: ap22 · type: read · creator: OpenStax chapter 28; Embryo Project Encyclopedia · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/28-introduction
 
 ### Introduction
 From a single cell to a baby in about 40 weeks: how organs form, and why the first trimester is especially sensitive.
@@ -754,6 +771,7 @@ From a single cell to a baby in about 40 weeks: how organs form, and why the fir
 ## Ageing
 - id: ap23 · type: read · creator: WHO Decade of Healthy Ageing; physiology of ageing reviews · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/initiatives/decade-of-healthy-ageing
 
 ### Introduction
 How bones, muscles, the heart and the brain change with age, and how activity and other factors support healthy ageing.

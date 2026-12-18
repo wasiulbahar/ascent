@@ -372,6 +372,7 @@ A simple formula with a few parameters that fits the shape of the yield curve; m
 ## The yield curve as a predictor of US recessions
 - id: kqu11 · type: read · creator: Arturo Estrella and Frederic S. Mishkin, Federal Reserve Bank of New York · year: 1996 · length: about 1 hour
 - access: free | free online
+- link: https://www.newyorkfed.org/research/current_issues/ci2-7.pdf
 
 ### Introduction
 A short central bank paper showing that the gap between long and short rates helps forecast recessions a year or more ahead.
@@ -572,6 +573,7 @@ This stage covers debt of low- and middle-income countries, bonds linked to infl
 ## International Debt Report
 - id: kqu17 · type: read · creator: World Bank · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/38045
 
 ### Introduction
 An annual World Bank report on the external debt of low- and middle-income countries, who they owe and how much it costs them.

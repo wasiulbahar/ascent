@@ -148,6 +148,7 @@ A biologist argues that wood, not stone or metal, was the key material in human 
 ## Global Forest Products Facts and Figures
 - id: xq4 · type: read · creator: Food and Agriculture Organization (FAO) · year: yearly · length: about 1 hour
 - access: free | free online
+- link: https://www.fao.org/forestry/statistics/publications/en
 
 ### Introduction
 A free yearly summary of world production and trade in logs, sawn wood, panels, pulp and paper.
@@ -214,6 +215,7 @@ A clear guide to grain, moisture, shrinkage, strength and identification, writte
 ## InsideWood
 - id: xq6 · type: read · creator: North Carolina State University and wood anatomists worldwide · length: about 3 hours
 - access: free | free online
+- link: https://insidewood.lib.ncsu.edu/welcome
 
 ### Introduction
 A free online database of wood anatomy descriptions and microscope images for identifying modern and fossil woods.
@@ -314,6 +316,7 @@ This stage covers a free handbook on cross-laminated timber, a review of timber 
 ## CLT Handbook: Cross-Laminated Timber
 - id: xq9 · type: read · creator: FPInnovations and the Binational Softwood Lumber Council · year: 2013 · length: about 20 hours
 - access: free | free online
+- link: https://web.fpinnovations.ca/clt/
 
 ### Introduction
 A free design handbook for panels made of timber layers glued at right angles, covering strength, fire, sound and connections.
@@ -342,6 +345,7 @@ A free design handbook for panels made of timber layers glued at right angles, c
 ## The wood from the trees: the use of timber in construction
 - id: xq10 · type: read · creator: Michael Ramage and colleagues, *Renewable and Sustainable Energy Reviews* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://eprints.whiterose.ac.uk/114040
 
 ### Introduction
 A review of timber as a structural material, from its biology and engineering to its fire safety and carbon benefits.

@@ -571,6 +571,7 @@ This stage covers soft matter, liquid crystals in screens, the strange physics o
 ## Soft Matter
 - id: kp17 · type: read · creator: Pierre-Gilles de Gennes, Nobel lecture · year: 1991 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1991/gennes/lecture
 
 ### Introduction
 De Gennes describes polymers, gels, foams and liquid crystals, materials that respond strongly to small forces.
@@ -699,6 +700,7 @@ The final stage covers twisted graphene, a room-temperature superconductor claim
 ## Unconventional superconductivity in magic-angle graphene superlattices
 - id: kp21 · type: read · creator: Yuan Cao, Pablo Jarillo-Herrero and colleagues · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1803.02342
 
 ### Introduction
 Two sheets of graphene twisted by about 1.1 degrees become superconducting, opening the field of twistronics.
@@ -755,6 +757,7 @@ Claims of a room-temperature superconductor went viral, then labs worldwide show
 ## Fault-tolerant quantum computation by anyons
 - id: kp23 · type: read · creator: Alexei Kitaev · year: 2003 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/quant-ph/9707021
 
 ### Introduction
 Kitaev proposed storing quantum information in exotic particles called anyons, protected from errors by topology.

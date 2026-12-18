@@ -64,6 +64,7 @@ Begin with an interactive essay that helps you remember what you read, a witty b
 ## Quantum Country
 - id: qn1 · type: read · creator: Andy Matuschak and Michael Nielsen · year: 2019 · length: about 6 hours
 - access: free | free online
+- link: https://quantum.country/
 
 ### Introduction
 An essay on quantum computing with built-in review questions that return over the following weeks so you remember it.
@@ -214,6 +215,7 @@ Feynman argued that ordinary computers struggle to simulate quantum systems, so 
 ## Quantum theory, the Church–Turing principle and the universal quantum computer
 - id: qn6 · type: read · creator: David Deutsch · year: 1985 · length: about 4 hours
 - access: free | free online
+- link: https://www.daviddeutsch.org.uk/wp-content/deutsch85.pdf
 
 ### Introduction
 Deutsch defined a universal quantum computer and gave the first example of a task it does faster than any classical one.
@@ -342,6 +344,7 @@ Shor showed a quantum computer could factor large numbers quickly by finding per
 ## A fast quantum mechanical algorithm for database search
 - id: qn10 · type: read · creator: Lov Grover · year: 1996 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/quant-ph/9605043
 
 ### Introduction
 Grover's algorithm finds a marked item among N in about √N steps instead of N.
@@ -398,6 +401,7 @@ A short, precise textbook for computer scientists that avoids unnecessary physic
 ## Quantum Algorithm Zoo
 - id: qn12 · type: read · creator: Stephen Jordan · length: about 3 hours
 - access: free | free online
+- link: https://quantumalgorithmzoo.org/
 
 ### Introduction
 A continually updated catalogue of known quantum algorithms and the speed-ups they offer.
@@ -470,6 +474,7 @@ Cirac and Zoller showed how ions held by electric fields and controlled with las
 ## Coherent control of macroscopic quantum states in a single-Cooper-pair box
 - id: qn14 · type: read · creator: Yasunobu Nakamura, Yuri Pashkin and Jaw-Shen Tsai · year: 1999 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/cond-mat/9904003
 
 ### Introduction
 The first control of a superconducting circuit as a qubit, the approach later used by Google and IBM.
@@ -498,6 +503,7 @@ The first control of a superconducting circuit as a qubit, the approach later us
 ## The Physical Implementation of Quantum Computation
 - id: qn15 · type: read · creator: David DiVincenzo · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/quant-ph/0002077
 
 ### Introduction
 A short checklist of what any working quantum computer needs, from scalable qubits to long coherence and reliable measurement.
@@ -570,6 +576,7 @@ This stage covers the first quantum error-correcting codes, the surface code, th
 ## Error Correcting Codes in Quantum Theory
 - id: qn17 · type: read · creator: Andrew Steane · year: 1996 · length: about 3 hours
 - access: free | free online
+- link: https://users.physics.ox.ac.uk/~Steane/qec/Steane_PRL95.pdf
 
 ### Introduction
 Steane showed how to protect quantum information with codes that detect errors without destroying the state.
@@ -598,6 +605,7 @@ Steane showed how to protect quantum information with codes that detect errors w
 ## Surface codes: Towards practical large-scale quantum computation
 - id: qn18 · type: read · creator: Austin Fowler and colleagues · year: 2012 · length: about 5 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1208.0928
 
 ### Introduction
 A guide to the surface code, which spreads one logical qubit over a grid of physical qubits and tolerates fairly high error rates.
@@ -626,6 +634,7 @@ A guide to the surface code, which spreads one logical qubit over a grid of phys
 ## Quantum supremacy using a programmable superconducting processor
 - id: qn19 · type: read · creator: Google AI Quantum and collaborators · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-019-1666-5
 
 ### Introduction
 Google reported its 53-qubit Sycamore chip did a sampling task in minutes that it estimated would take a supercomputer 10,000 years.
@@ -654,6 +663,7 @@ Google reported its 53-qubit Sycamore chip did a sampling task in minutes that i
 ## Quantum error correction below the surface code threshold
 - id: qn20 · type: read · creator: Google Quantum AI and collaborators · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2408.13687
 
 ### Introduction
 Using its Willow chip, Google showed logical errors fall as the surface code grows, a key step toward reliable machines.
@@ -698,6 +708,7 @@ The final stage covers the NISQ era, the resources needed to break RSA, a classi
 ## Quantum Computing in the NISQ era and beyond
 - id: qn21 · type: read · creator: John Preskill · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1801.00862
 
 ### Introduction
 Preskill named the era of noisy intermediate-scale quantum machines and set out what they might and might not do.
@@ -726,6 +737,7 @@ Preskill named the era of noisy intermediate-scale quantum machines and set out 
 ## How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits
 - id: qn22 · type: read · creator: Craig Gidney and Martin Ekerå · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1905.09749
 
 ### Introduction
 A careful estimate of the machine needed to break today's RSA, far larger than any built so far.
@@ -754,6 +766,7 @@ A careful estimate of the machine needed to break today's RSA, far larger than a
 ## Leveraging Secondary Storage to Simulate Deep 54-qubit Sycamore Circuits
 - id: qn23 · type: read · creator: Edwin Pednault and colleagues, IBM · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1910.09534
 
 ### Introduction
 IBM argued that a supercomputer using its disks could do Google's task in days, not millennia, showing how such claims are tested.

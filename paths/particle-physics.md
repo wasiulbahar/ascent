@@ -373,6 +373,7 @@ A short paper uniting the electromagnetic and weak forces, one of the most cited
 ## Review of Particle Physics
 - id: px11 · type: read · creator: Particle Data Group · length: about 5 hours
 - access: free | free online
+- link: https://pdg.lbl.gov/
 
 ### Introduction
 The standard reference listing every known particle's mass, lifetime and decays, updated every two years.
@@ -401,6 +402,7 @@ The standard reference listing every known particle's mass, lifetime and decays,
 ## The Standard Model of Particle Physics: lecture notes
 - id: px12 · type: read · creator: David Tong, University of Cambridge · length: about 30 hours
 - access: free | free online
+- link: https://davidtong.org/teaching/standard-model/
 
 ### Introduction
 Clear, free university lecture notes on gauge theories, the electroweak theory and quantum chromodynamics.
@@ -473,6 +475,7 @@ Two teams on opposite US coasts found the same new particle in the same week, co
 ## Observation of a new particle in the search for the Standard Model Higgs boson
 - id: px14 · type: read · creator: ATLAS Collaboration · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1207.7214
 
 ### Introduction
 The discovery paper, signed by thousands of physicists, reporting a new particle near 125 GeV.
@@ -529,6 +532,7 @@ A physicist on the ATLAS experiment tells the inside story of working on the LHC
 ## How particle detectors work
 - id: px16 · type: read · creator: CERN and free university notes · length: about 3 hours
 - access: free | free online
+- link: https://home.cern/science/experiments/how-detector-works/
 
 ### Introduction
 Trackers, calorimeters and muon chambers arranged in layers let physicists identify each particle from a collision.
@@ -629,6 +633,7 @@ A tiny decay showed that matter and antimatter behave slightly differently, a cl
 ## Evidence for Oscillation of Atmospheric Neutrinos
 - id: px19 · type: read · creator: Super-Kamiokande Collaboration · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/hep-ex/9807003
 
 ### Introduction
 A giant underground water tank in Japan showed neutrinos change type as they travel, so they must have mass.
@@ -701,6 +706,7 @@ The final stage covers the muon's magnetic puzzle, the search for dark matter pa
 ## Muon g−2 measurement
 - id: px21 · type: read · creator: Fermilab Muon g−2 Collaboration · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1103/PhysRevLett.126.141801
 
 ### Introduction
 A precise measurement of how the muon wobbles in a magnetic field, compared with Standard Model predictions that are still debated.

@@ -149,6 +149,7 @@ A shepherd describes a year of farming Herdwick sheep on shared hill grazing in 
 ## Pastoralism in Africa's drylands: reducing risks, addressing vulnerability and enhancing resilience
 - id: xl4 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/bitstreams/e4f7f0d6-87ff-4dc8-8afe-ac4bc2e28180/download
 
 ### Introduction
 A short free report on why mobile herding suits Africa's drylands and how policy can reduce the risks herders face.
@@ -400,6 +401,7 @@ Mongolian herders' detailed knowledge of plants and seasonal moves guided grazin
 ## Valuing variability: new perspectives on climate resilient drylands development
 - id: xl12 · type: read · creator: Saverio Krätli, International Institute for Environment and Development (IIED) · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://www.iied.org/sites/default/files/pdfs/migrate/10128IIED.pdf
 
 ### Introduction
 A free report arguing that pastoralists use the variability of drylands as a resource, and that development should do the same.
@@ -444,6 +446,7 @@ This stage covers the African Union's policy on pastoralism, a book on change at
 ## Policy Framework for Pastoralism in Africa
 - id: xl13 · type: read · creator: African Union · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.au.int/sites/default/files/documents/30259-doc-pastoral_policy_framework_-_low_res.pdf
 
 ### Introduction
 A continental policy that recognises pastoralism as a valid way of life and calls for secure land rights and cross-border mobility.
@@ -756,6 +759,7 @@ Essays arguing that pastoralists' skill in living with uncertainty holds lessons
 ## International Year of Rangelands and Pastoralists
 - id: xl23 · type: read · creator: United Nations General Assembly, with FAO resources · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/3965711/files/A_RES_76_253-EN.pdf
 
 ### Introduction
 A UN resolution, proposed by Mongolia, naming 2026 a year to raise awareness of rangelands and the people who herd on them.

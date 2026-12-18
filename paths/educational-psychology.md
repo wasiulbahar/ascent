@@ -64,6 +64,7 @@ Begin with two free guides to the science of learning, a close study of what stu
 ## The Science of Learning
 - id: ex1 · type: read · creator: Deans for Impact · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://www.deansforimpact.org/tools-and-resources/the-science-of-learning
 
 ### Introduction
 A short free guide that answers six key questions about learning, such as how students understand new ideas and what motivates them.
@@ -400,6 +401,7 @@ Mayer shows that people learn better from words and pictures together than from 
 ## Principles of Instruction
 - id: ex12 · type: read · creator: Barak Rosenshine, *American Educator* · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://files.eric.ed.gov/fulltext/EJ971753.pdf
 
 ### Introduction
 Ten principles drawn from cognitive science and classroom studies, such as daily review, small steps, guided practice and checking understanding.
@@ -472,6 +474,7 @@ A review of motivation theories centred on expectancy-value theory: students try
 ## A national experiment reveals where a growth mindset improves achievement
 - id: ex14 · type: read · creator: David S. Yeager and colleagues, *Nature* · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6786290/
 
 ### Introduction
 A short online mindset lesson for about 12,000 US secondary students modestly raised grades for lower achievers, especially where peers supported challenge.
@@ -600,6 +603,7 @@ A short booklet based on a review of about 250 studies, arguing that formative a
 ## Learning styles: concepts and evidence
 - id: ex18 · type: read · creator: Harold Pashler, Mark McDaniel, Doug Rohrer and Robert Bjork, *Psychological Science in the Public Interest* · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://digitalcommons.usf.edu/psy_facpub/1765/
 
 ### Introduction
 The authors found almost no sound evidence that teaching to a student's preferred learning style improves learning.

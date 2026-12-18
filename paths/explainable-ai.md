@@ -121,6 +121,7 @@ A practical book that applies interpretation methods to real models in Python, f
 ## Explanation in artificial intelligence: Insights from the social sciences
 - id: qki3 · type: read · creator: Tim Miller · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1706.07269
 
 ### Introduction
 Miller draws on psychology and philosophy to show that people want contrastive, selective and social explanations.
@@ -149,6 +150,7 @@ Miller draws on psychology and philosophy to show that people want contrastive, 
 ## Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead
 - id: qki4 · type: read · creator: Cynthia Rudin · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1811.10154
 
 ### Introduction
 Rudin argues that for decisions like bail or medicine, simple interpretable models often work as well as black boxes.
@@ -187,6 +189,7 @@ This stage covers how to evaluate interpretability, a medical model that taught 
 ## Towards A Rigorous Science of Interpretable Machine Learning
 - id: qki5 · type: read · creator: Finale Doshi-Velez and Been Kim · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1702.08608
 
 ### Introduction
 Proposes three levels for evaluating interpretability: with real tasks, with simpler human tasks and with proxies.
@@ -243,6 +246,7 @@ An interpretable model revealed it had learned that asthma lowers pneumonia risk
 ## DARPA's Explainable Artificial Intelligence (XAI) Program
 - id: qki7 · type: read · creator: David Gunning and David Aha · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://ojs.aaai.org/index.php/aimagazine/article/view/2850
 
 ### Introduction
 An account of a research programme that funded teams to build AI systems whose users could understand and trust them.
@@ -271,6 +275,7 @@ An account of a research programme that funded teams to build AI systems whose u
 ## Four Principles of Explainable Artificial Intelligence
 - id: qki8 · type: read · creator: P. Jonathon Phillips and colleagues (NIST) · year: 2021 · length: about 1 hour
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf
 
 ### Introduction
 A short report setting out four principles: give an explanation, make it meaningful, make it accurate and know the system's limits.
@@ -315,6 +320,7 @@ This stage covers LIME, SHAP and two papers on counterfactual explanations, whic
 ## “Why Should I Trust You?”: Explaining the Predictions of Any Classifier
 - id: qki9 · type: read · creator: Marco Tulio Ribeiro, Sameer Singh and Carlos Guestrin · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1602.04938
 
 ### Introduction
 LIME explains one prediction by fitting a simple model around it, and revealed a classifier that spotted wolves by snow.
@@ -343,6 +349,7 @@ LIME explains one prediction by fitting a simple model around it, and revealed a
 ## A Unified Approach to Interpreting Model Predictions
 - id: qki10 · type: read · creator: Scott Lundberg and Su-In Lee · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1705.07874
 
 ### Introduction
 SHAP gives each feature a share of a prediction using Shapley values from game theory, unifying several earlier methods.
@@ -371,6 +378,7 @@ SHAP gives each feature a share of a prediction using Shapley values from game t
 ## Counterfactual Explanations without Opening the Black Box: Automated Decisions and the GDPR
 - id: qki11 · type: read · creator: Sandra Wachter, Brent Mittelstadt and Chris Russell · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1711.00399
 
 ### Introduction
 A counterfactual explanation tells someone the smallest change that would have flipped a decision, such as a loan refusal.
@@ -399,6 +407,7 @@ A counterfactual explanation tells someone the smallest change that would have f
 ## Explaining machine learning classifiers through diverse counterfactual explanations
 - id: qki12 · type: read · creator: Ramaravind Mothilal, Amit Sharma and Chenhao Tan · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1905.07697
 
 ### Introduction
 The DiCE method from Microsoft Research India offers several different counterfactuals, so people see more than one way to change an outcome.
@@ -443,6 +452,7 @@ This stage covers visualising convolutional networks, Grad-CAM heatmaps, integra
 ## Visualizing and Understanding Convolutional Networks
 - id: qki13 · type: read · creator: Matthew Zeiler and Rob Fergus · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1311.2901
 
 ### Introduction
 Zeiler and Fergus projected features back to pixels to see what each layer detects, and used this to improve the network.
@@ -471,6 +481,7 @@ Zeiler and Fergus projected features back to pixels to see what each layer detec
 ## Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization
 - id: qki14 · type: read · creator: Ramprasaath Selvaraju and colleagues · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1610.02391
 
 ### Introduction
 Grad-CAM uses gradients to draw a heatmap of the image regions that mattered most for a decision.
@@ -499,6 +510,7 @@ Grad-CAM uses gradients to draw a heatmap of the image regions that mattered mos
 ## Axiomatic Attribution for Deep Networks
 - id: qki15 · type: read · creator: Mukund Sundararajan, Ankur Taly and Qiqi Yan · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1703.01365
 
 ### Introduction
 Integrated gradients add up gradients along a path from a baseline, such as a black image, and satisfy simple axioms.
@@ -527,6 +539,7 @@ Integrated gradients add up gradients along a path from a baseline, such as a bl
 ## Sanity Checks for Saliency Maps
 - id: qki16 · type: read · creator: Julius Adebayo and colleagues · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1810.03292
 
 ### Introduction
 Some saliency maps barely changed when the model's weights were randomised, so they were not explaining the model at all.
@@ -571,6 +584,7 @@ This stage covers feature visualisation, concept activation vectors, superpositi
 ## Feature Visualization
 - id: qki17 · type: read · creator: Chris Olah, Alexander Mordvintsev and Ludwig Schubert · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://distill.pub/2017/feature-visualization/
 
 ### Introduction
 An interactive article showing how to generate images that excite single neurons, revealing what parts of a network detect.
@@ -599,6 +613,7 @@ An interactive article showing how to generate images that excite single neurons
 ## Interpretability Beyond Feature Attribution: Quantitative Testing with Concept Activation Vectors (TCAV)
 - id: qki18 · type: read · creator: Been Kim and colleagues · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1711.11279
 
 ### Introduction
 TCAV tests how much a human concept, such as stripes, matters to a prediction, such as zebra.
@@ -627,6 +642,7 @@ TCAV tests how much a human concept, such as stripes, matters to a prediction, s
 ## Toy Models of Superposition
 - id: qki19 · type: read · creator: Nelson Elhage and colleagues (Anthropic) · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://transformer-circuits.pub/2022/toy_model/index.html
 
 ### Introduction
 Small networks store more features than they have neurons by overlapping them, which makes single neurons hard to interpret.
@@ -655,6 +671,7 @@ Small networks store more features than they have neurons by overlapping them, w
 ## Locating and Editing Factual Associations in GPT
 - id: qki20 · type: read · creator: Kevin Meng, David Bau, Alex Andonian and Yonatan Belinkov · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2202.05262
 
 ### Introduction
 The authors trace where a model stores a fact and edit it, for example making it believe the Eiffel Tower is in Rome.
@@ -699,6 +716,7 @@ The final stage covers whether attention explains, how “Clever Hans” models 
 ## Attention is not Explanation
 - id: qki21 · type: read · creator: Sarthak Jain and Byron Wallace · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1902.10186
 
 ### Introduction
 Very different attention patterns can give the same prediction, so attention weights should not be read as explanations.
@@ -727,6 +745,7 @@ Very different attention patterns can give the same prediction, so attention wei
 ## Unmasking Clever Hans predictors and assessing what machines really learn
 - id: qki22 · type: read · creator: Sebastian Lapuschkin and colleagues · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6411769
 
 ### Introduction
 Explanation maps exposed models that cheated, such as one that recognised horses by a copyright tag on the photos.

@@ -232,6 +232,7 @@ Glenn compares seven great legal traditions as living conversations rather than 
 ## The Universal Declaration of Human Rights
 - id: la7 · type: read · creator: United Nations General Assembly · year: 1948 · length: about 1 hour
 - access: free | free on the United Nations website, in hundreds of languages
+- link: https://www.un.org/en/about-us/universal-declaration-of-human-rights
 
 ### Introduction
 Thirty articles, adopted on 10 December 1948, setting out rights every person has: life, liberty, equality before the law, freedom of thought and expression, education and more. It is a declaration, not a treaty, but it inspired treaties and constitutions around the world.
@@ -325,6 +326,7 @@ How promises become legally binding: offer and acceptance, consideration, terms,
 ## The Constitute Project
 - id: la10 · type: read · creator: Comparative Constitutions Project · length: about 8 hours of exploration
 - access: free | free online
+- link: https://www.constituteproject.org/
 
 ### Introduction
 A free, searchable database of the world's constitutions in English. Compare three constitutions from different continents: how each limits power, which rights it protects, and how it can be amended.
@@ -495,6 +497,7 @@ A provocative history: Moyn argues that human rights as we know them, an interna
 ## The Rome Statute of the International Criminal Court
 - id: la16 · type: read · creator: United Nations Diplomatic Conference · year: 1998 · length: about 4 hours for selected parts
 - access: free | free on the International Criminal Court website
+- link: https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf
 
 ### Introduction
 The treaty that created the International Criminal Court, which began work in 2002. Read the articles on the crimes it covers (genocide, crimes against humanity, war crimes and aggression) and on when the Court may act. Note which major states have not joined.
@@ -696,6 +699,7 @@ The dissent. Posner, an American judge and scholar, argues that much of the comm
 ## Code: Version 2.0
 - id: la23 · type: read · creator: Lawrence Lessig · year: 2006 (first edition 1999) · length: about 12 hours
 - access: free-and-paid | free online under a Creative Commons licence; the printed book is paid
+- link: https://lessig.org/product/codev2
 
 ### Introduction
 "Code is law": Lessig argues that in cyberspace, software design regulates behaviour as powerfully as law does. He identifies four regulators, law, social norms, markets and architecture, and asks who should control the code that governs our lives.

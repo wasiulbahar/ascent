@@ -149,6 +149,7 @@ Short episodes on what chemical engineers do, unit operations, and the balances 
 ## How refineries work
 - id: ce4 · type: read · creator: US Energy Information Administration explainers · length: about 2 hours
 - access: free | free online
+- link: https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil.php
 
 ### Introduction
 Crude oil is separated by distillation into fractions, then cracked and reformed into fuels and chemical feedstocks.
@@ -272,6 +273,7 @@ Recycling unreacted feed raises overall conversion; a purge stream stops impurit
 ## Chemical engineering thermodynamics
 - id: ce8 · type: read · creator: LearnChemE and Elliott and Lira, *Introductory Chemical Engineering Thermodynamics* · year: 1999 · length: about 30 hours
 - access: free-and-paid | LearnChemE is free
+- link: https://learncheme.com/course-overview/thermodynamics-overview
 
 ### Introduction
 Phase equilibrium, real gases and energy changes determine how separations and reactions behave.
@@ -660,6 +662,7 @@ Kletz collected plant accidents to teach lessons and championed inherently safer
 ## The Flixborough explosion
 - id: ce20 · type: read · creator: UK Health and Safety Executive reports · year: 1974 · length: about 2 hours
 - access: free | free online
+- link: https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm
 
 ### Introduction
 A temporary pipe at a chemical plant failed, releasing cyclohexane that exploded and killed 28 people, transforming safety rules for plant modifications.
@@ -760,6 +763,7 @@ Capturing CO₂ from plants and storing it underground could cut emissions from 
 ## Penicillin by deep-tank fermentation
 - id: ce23 · type: read · creator: American Chemical Society National Historic Chemical Landmark · year: 1940s · length: about 2 hours
 - access: free | free online
+- link: https://www.acs.org/education/whatischemistry/landmarks/penicillin.html
 
 ### Introduction
 Engineers scaled penicillin from flasks to giant aerated tanks, founding modern biochemical engineering.

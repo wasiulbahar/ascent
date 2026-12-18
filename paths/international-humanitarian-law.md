@@ -273,6 +273,7 @@ Two protocols setting out the protection of civilians from attack, including dis
 ## Customary International Humanitarian Law
 - id: ie8 · type: read · creator: Jean-Marie Henckaerts and Louise Doswald-Beck, ICRC · year: 2005 · length: about 20 hours
 - access: free | free online
+- link: https://ihl-databases.icrc.org/en/customary-ihl/v1
 
 ### Introduction
 A study and free online database identifying 161 rules of humanitarian law that bind all parties to conflicts, whether or not they joined treaties.
@@ -317,6 +318,7 @@ This stage covers nuclear weapons at the World Court, targeted killings in Israe
 ## *Legality of the Threat or Use of Nuclear Weapons*
 - id: ie9 · type: read · creator: International Court of Justice (advisory opinion), with free case summaries · year: 1996 · length: about 3 hours
 - access: free | free online
+- link: https://icj-cij.org/node/103787
 
 ### Introduction
 The Court found nuclear weapons generally contrary to humanitarian law, but could not decide the case of a state's very survival.
@@ -345,6 +347,7 @@ The Court found nuclear weapons generally contrary to humanitarian law, but coul
 ## The Targeted Killings case
 - id: ie10 · type: read · creator: Supreme Court of Israel (Public Committee Against Torture in Israel v Government of Israel), with free English translation · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://www.un.org/unispal/document/auto-insert-193738/
 
 ### Introduction
 The court refused to ban targeted killings outright but required each one to meet strict humanitarian law tests.
@@ -373,6 +376,7 @@ The court refused to ban targeted killings outright but required each one to mee
 ## Interpretive Guidance on the Notion of Direct Participation in Hostilities
 - id: ie11 · type: read · creator: Nils Melzer, International Committee of the Red Cross · year: 2009 · length: about 4 hours
 - access: free | free online
+- link: https://www.icrc.org/sites/default/files/external/doc/en/assets/files/other/icrc-002-0990.pdf
 
 ### Introduction
 ICRC guidance on when civilians who take part in fighting lose protection from attack, using three tests.
@@ -401,6 +405,7 @@ ICRC guidance on when civilians who take part in fighting lose protection from a
 ## The Ottawa Convention
 - id: ie12 · type: read · creator: United Nations treaty (Mine Ban Treaty) · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://treaties.un.org/doc/Treaties/1997/09/19970918%2007-53%20AM/Ch_XXVI_05p.pdf
 
 ### Introduction
 A treaty banning anti-personnel landmines, pushed by a campaign of civil society groups that won the Nobel Peace Prize.
@@ -473,6 +478,7 @@ The tribunal defined armed conflict and held that war crimes can be committed in
 ## *Hamdan v Rumsfeld*
 - id: ie14 · type: read · creator: US Supreme Court, with free case summaries · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supct/html/05-184.ZC.html
 
 ### Introduction
 The Court struck down military commissions at Guantánamo and held that Common Article 3 protects detainees in the conflict with al-Qaeda.
@@ -501,6 +507,7 @@ The Court struck down military commissions at Guantánamo and held that Common A
 ## *Legal Consequences of the Construction of a Wall in the Occupied Palestinian Territory*
 - id: ie15 · type: read · creator: International Court of Justice (advisory opinion), with free case summaries · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://icj-cij.org/node/103742
 
 ### Introduction
 The Court held that Israel is an occupying power, that the Fourth Geneva Convention applies and that human rights law applies alongside it.
@@ -529,6 +536,7 @@ The Court held that Israel is an occupying power, that the Fourth Geneva Convent
 ## *Armed Activities on the Territory of the Congo* (DRC v Uganda)
 - id: ie16 · type: read · creator: International Court of Justice, with free case summaries · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://icj-cij.org/node/103161
 
 ### Introduction
 Uganda was held to have been an occupying power in Congo's Ituri region and responsible for violations of humanitarian and human rights law.
@@ -629,6 +637,7 @@ A short, readable account of the law on going to war and fighting it, using rece
 ## *Prosecutor v Thomas Lubanga Dyilo*
 - id: ie19 · type: read · creator: International Criminal Court, with free case summaries · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.icc-cpi.int/court-record/icc-01/04-01/06-2842
 
 ### Introduction
 In the ICC's first verdict, a Congolese militia leader was convicted of enlisting and using child soldiers under 15.
@@ -657,6 +666,7 @@ In the ICC's first verdict, a Congolese militia leader was convicted of enlistin
 ## Geneva Call's Deeds of Commitment
 - id: ie20 · type: read · creator: Geneva Call · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://www.genevacall.org/wp-content/uploads/2023/07/Official-DoC-Banning-anti-personnel-mines.pdf
 
 ### Introduction
 A non-governmental organisation persuades armed groups, which cannot join treaties, to sign pledges banning landmines and protecting children.
@@ -757,6 +767,7 @@ A provocative argument that making war more humane has helped make endless Ameri
 ## Losing Humanity
 - id: ie23 · type: read · creator: Human Rights Watch and the Harvard Law School International Human Rights Clinic · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.hrw.org/report/2012/11/19/losing-humanity/case-against-killer-robots
 
 ### Introduction
 A report arguing that fully autonomous weapons, which select and attack targets without human control, should be banned.

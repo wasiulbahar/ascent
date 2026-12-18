@@ -150,6 +150,7 @@ A darkly comic film in which a fly falling into a typewriter causes the wrong ma
 ## Worldwide Bureaucracy Indicators
 - id: quo4 · type: read · creator: World Bank · length: about 2 hours
 - access: free | free online
+- link: https://www.worldbank.org/en/data/interactive/2019/05/21/worldwide-bureaucracy-indicators-dashboard
 
 ### Introduction
 Free data on public sector jobs and pay in more than 200 countries, showing how many people governments employ and how their wages compare.
@@ -400,6 +401,7 @@ Politicians rarely patrol agencies directly; instead they rely on citizens and i
 ## The Personnel Economics of the Developing State
 - id: quo12 · type: read · creator: Frederico Finan, Benjamin Olken and Rohini Pande, *Handbook of Economic Field Experiments* · year: 2017 · length: about 4 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w21825
 
 ### Introduction
 A survey of field experiments on how governments in poorer countries select, pay, motivate and monitor their officials.
@@ -572,6 +574,7 @@ This stage covers absent teachers and health workers, careers in India's elite c
 ## Missing in Action: Teacher and Health Worker Absence in Developing Countries
 - id: quo17 · type: read · creator: Nazmul Chaudhury, Jeffrey Hammer, Michael Kremer, Karthik Muralidharan and Halsey Rogers, *Journal of Economic Perspectives* · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://econ.ucsd.edu/~kamurali/papers/Published%20Articles/jep_missing_in_action.pdf
 
 ### Introduction
 Surprise visits in six countries found about one in five teachers and more than a third of health workers absent from work.
@@ -600,6 +603,7 @@ Surprise visits in six countries found about one in five teachers and more than 
 ## The Glittering Prizes: Career Incentives and Bureaucrat Performance
 - id: quo18 · type: read · creator: Marianne Bertrand, Robin Burgess, Arunish Chawla and Guo Xu, *Review of Economic Studies* · year: 2020 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://eprints.lse.ac.uk/100808/
 
 ### Introduction
 Officers of the Indian Administrative Service who join at an older age, with less chance of reaching the top, perform worse.
@@ -628,6 +632,7 @@ Officers of the Indian Administrative Service who join at an older age, with les
 ## Management of Bureaucrats and Public Service Delivery: Evidence from the Nigerian Civil Service
 - id: quo19 · type: read · creator: Imran Rasul and Daniel Rogger, *Economic Journal* · year: 2018 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://researchonline.lse.ac.uk/id/eprint/58161
 
 ### Introduction
 Nigerian civil service units that gave staff more autonomy completed more projects, while those relying on targets and monitoring completed fewer.

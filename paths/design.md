@@ -262,6 +262,7 @@ A friendly book that teaches four basic principles anyone can use: contrast, rep
 ## Design Thinking Bootleg
 - id: dg8 · type: read · creator: Stanford d.school · year: 2018 · length: about 3 hours, plus practice
 - access: free | free online
+- link: https://dschool.stanford.edu/resources/design-thinking-bootleg
 
 ### Introduction
 A free set of methods for design thinking: empathise with users, define the problem, ideate, prototype and test, then repeat. Use it on a small problem in your own life.
@@ -300,6 +301,7 @@ This stage looks at designed objects: Dieter Rams's ten principles, an attack on
 ## Ten principles for good design
 - id: dg9 · type: read · creator: Dieter Rams · year: 1970s–80s · length: about 1 hour, plus looking at products
 - access: free | free online
+- link: https://www.vitsoe.com/rw/about/good-design
 
 ### Introduction
 The German industrial designer's ten principles: good design is innovative, useful, aesthetic, understandable, unobtrusive, honest, long-lasting, thorough, environmentally friendly, and as little design as possible.
@@ -444,6 +446,7 @@ A short, funny classic on web and app usability: people scan rather than read, t
 ## 10 Usability Heuristics
 - id: dg14 · type: read · creator: Jakob Nielsen (Nielsen Norman Group) · year: 1994 (updated) · length: about 2 hours
 - access: free | free online
+- link: https://www.nngroup.com/articles/ten-usability-heuristics/
 
 ### Introduction
 Ten rules of thumb for interface design, such as visibility of system status, matching the real world, user control and freedom, consistency, error prevention, and recognition rather than recall.
@@ -472,6 +475,7 @@ Ten rules of thumb for interface design, such as visibility of system status, ma
 ## Web Content Accessibility Guidelines (WCAG) overview
 - id: dg15 · type: read · creator: W3C Web Accessibility Initiative · year: 2.2, 2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.w3.org/WAI/standards-guidelines/wcag/
 
 ### Introduction
 The world standard for making websites usable by people with disabilities, built on four principles: perceivable, operable, understandable and robust. Check one website against a few guidelines.
@@ -660,6 +664,7 @@ The final stage looks ahead: designing out waste, design that imagines possible 
 ## Circular design
 - id: dg21 · type: read · creator: Ellen MacArthur Foundation · year: ongoing · length: about 3 hours
 - access: free | free online
+- link: https://www.ellenmacarthurfoundation.org/topics/circular-design/overview
 
 ### Introduction
 Free guides to designing products and systems for a circular economy: designing out waste, keeping materials in use through repair and reuse, and regenerating nature.
@@ -713,6 +718,7 @@ Two designers propose design not to sell products but to imagine possible future
 ## Deceptive Design
 - id: dg23 · type: read · creator: Harry Brignull · year: 2010 onwards (book 2023) · length: about 3 hours
 - access: free-and-paid | the website is free; the book is paid
+- link: https://www.deceptive.design/about
 
 ### Introduction
 A catalogue of “dark patterns”, designs that trick users: hidden costs, hard-to-cancel subscriptions, sneaking items into baskets, and confirmshaming. Several countries now regulate them.

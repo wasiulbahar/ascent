@@ -526,6 +526,7 @@ Jonassen argues that problems range from well-structured to ill-structured, and 
 ## Cognitive apprenticeship: making thinking visible
 - id: iq16 · type: read · creator: Allan Collins, John Seely Brown and Ann Holum · year: 1991 · length: about 2 hours
 - access: free | free online (*American Educator*)
+- link: https://www.aft.org/ae/winter1991/collins_brown_holum
 
 ### Introduction
 The authors adapt craft apprenticeship to school subjects, using modelling, coaching and scaffolding to make experts' hidden thinking visible.
@@ -570,6 +571,7 @@ This stage covers a modern model for evaluating transfer, a classic on worthy pe
 ## The Learning-Transfer Evaluation Model (LTEM)
 - id: iq17 · type: read · creator: Will Thalheimer · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.worklearning.com/wp-content/uploads/2018/02/Thalheimer-The-Learning-Transfer-Evaluation-Model-Report-for-LTEM-v12.pdf
 
 ### Introduction
 An eight-tier model for evaluating learning, from mere attendance at the bottom to effects of transfer on work at the top.

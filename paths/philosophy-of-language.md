@@ -121,6 +121,7 @@ A clear introduction to reference, meaning, truth and pragmatics, setting out th
 ## Theories of Meaning
 - id: pl3 · type: read · creator: *Stanford Encyclopedia of Philosophy* · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/meaning/
 
 ### Introduction
 An overview of the main questions about meaning and the rival theories that try to answer them.
@@ -273,6 +274,7 @@ Russell ignored how speakers use sentences; a sentence about a non-existent king
 ## Tarski's truth definitions
 - id: pl8 · type: read · creator: *Stanford Encyclopedia of Philosophy* · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/tarski-truth/
 
 ### Introduction
 “Snow is white” is true if and only if snow is white: a precise definition of truth for formal languages.
@@ -758,6 +760,7 @@ Indian schools debated whether words first mean things and then combine, or mean
 ## Meaning without reference in large language models
 - id: pl23 · type: read · creator: Steven Piantadosi and Felix Hill · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2208.02957
 
 ### Introduction
 Language models may capture aspects of meaning through relations between words, even without links to the world.

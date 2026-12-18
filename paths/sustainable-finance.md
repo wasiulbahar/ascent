@@ -64,6 +64,7 @@ Begin with the UN report that coined ESG, a famous central bank speech on climat
 ## Who Cares Wins
 - id: zf1 · type: read · creator: UN Global Compact with financial institutions · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/681662/files/who_cares_wins.pdf
 
 ### Introduction
 A report backed by major banks and the UN that urged investors to include environmental, social and governance issues, giving rise to the term ESG.
@@ -92,6 +93,7 @@ A report backed by major banks and the UN that urged investors to include enviro
 ## Breaking the tragedy of the horizon: climate change and financial stability
 - id: zf2 · type: read · creator: Mark Carney, Bank of England · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://www.bankofengland.co.uk/-/media/boe/files/speech/2015/breaking-the-tragedy-of-the-horizon-climate-change-and-financial-stability.pdf
 
 ### Introduction
 A central bank governor warns that climate risks will hit beyond the usual time horizons of finance, and calls for better disclosure.
@@ -498,6 +500,7 @@ A legal list of which economic activities count as environmentally sustainable, 
 ## Operating Principles for Impact Management
 - id: zf15 · type: read · creator: International Finance Corporation · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.ifc.org/content/dam/ifc/doclink/2019/operating-principles-for-impact-management.pdf
 
 ### Introduction
 Nine principles for investors who claim impact, covering goals, measurement and independent checks.
@@ -626,6 +629,7 @@ Six principles signed by banks to align their business with the Sustainable Deve
 ## Integrity Matters: Net Zero Commitments by Businesses, Financial Institutions, Cities and Regions
 - id: zf19 · type: read · creator: UN High-Level Expert Group on Net Zero, chaired by Catherine McKenna · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.un.org/sites/un2.un.org/files/high-levelexpertgroupupdate7.pdf
 
 ### Introduction
 Ten recommendations to stop greenwashing in net-zero pledges, such as not counting cheap offsets and not lobbying against climate policy.
@@ -698,6 +702,7 @@ The final stage covers how much climate finance developing countries need, a fin
 ## Finance for climate action: Scaling up investment for climate and development
 - id: zf21 · type: read · creator: Independent High-Level Expert Group on Climate Finance (Vera Songwe, Nicholas Stern and Amar Bhattacharya) · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2022/11/IHLEG-Finance-for-Climate-Action-1.pdf
 
 ### Introduction
 Estimates that developing countries other than China need about 1 trillion dollars a year in external climate finance by 2030.

@@ -121,6 +121,7 @@ A short, very funny lightning talk on the surprising results JavaScript and Ruby
 ## Crafting Interpreters
 - id: lx3 · type: read · creator: Robert Nystrom · year: 2021 · length: about 50 hours
 - access: free-and-paid | a free online edition is available
+- link: https://craftinginterpreters.com
 
 ### Introduction
 Builds two complete interpreters for a small language, first a tree-walking one in Java and then a fast bytecode virtual machine in C.
@@ -188,6 +189,7 @@ This stage covers the paper that created Lisp, the letter against go to, the bil
 ## Recursive Functions of Symbolic Expressions and Their Computation by Machine
 - id: lx5 · type: read · creator: John McCarthy · year: 1960 · length: about 3 hours
 - access: free | free online
+- link: https://www-formal.stanford.edu/jmc/recursive/recursive.html
 
 ### Introduction
 The paper that defined Lisp, with code written as lists, a tiny evaluator and automatic memory management.
@@ -216,6 +218,7 @@ The paper that defined Lisp, with code written as lists, a tiny evaluator and au
 ## Go To Statement Considered Harmful
 - id: lx6 · type: read · creator: Edsger Dijkstra · year: 1968 · length: about 1 hour
 - access: free | free online
+- link: https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD215.html
 
 ### Introduction
 A short letter arguing that unrestricted jumps make programs hard to understand, which helped launch structured programming.
@@ -401,6 +404,7 @@ The standard book on automatic memory management: reference counting, mark-sweep
 ## LLVM
 - id: lx12 · type: read · creator: Chris Lattner, in The Architecture of Open Source Applications · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://aosabook.org/en/v1/llvm.html
 
 ### Introduction
 Lattner explains how LLVM's shared intermediate representation lets many languages reuse one optimiser and many back ends.
@@ -702,6 +706,7 @@ The final stage covers the government push for memory-safe languages, WebAssembl
 ## Back to the Building Blocks: A Path Toward Secure and Measurable Software
 - id: lx21 · type: read · creator: US Office of the National Cyber Director · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/02/Final-ONCD-Technical-Report.pdf
 
 ### Introduction
 A report urging a move to memory-safe languages, since memory errors cause a large share of serious security bugs.
@@ -758,6 +763,7 @@ The paper describing WebAssembly, a fast, safe and portable compilation target t
 ## Stack Overflow Developer Survey
 - id: lx23 · type: read · creator: Stack Overflow · length: about 2 hours
 - access: free | free online
+- link: https://survey.stackoverflow.co/
 
 ### Introduction
 A large yearly survey of which languages developers use, like and want to learn, useful for seeing trends.

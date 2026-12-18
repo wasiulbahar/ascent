@@ -150,6 +150,7 @@ The rules on competence, confidentiality, conflicts of interest and candour that
 ## Basic Principles on the Role of Lawyers
 - id: vx4 · type: read · creator: United Nations · year: 1990 · length: about 1 hour
 - access: free | free online
+- link: https://hrlibrary.umn.edu/instree/i3bprl.htm
 
 ### Introduction
 Global principles that protect lawyers' independence and set duties to clients and the courts.
@@ -188,6 +189,7 @@ This stage covers three hard questions for defence lawyers, the lawyer as a spec
 ## Professional Responsibility of the Criminal Defense Lawyer: The Three Hardest Questions
 - id: vx5 · type: read · creator: Monroe Freedman, *Michigan Law Review* · year: 1966 · length: about 2 hours
 - access: free | free online
+- link: https://repository.law.umich.edu/mlr/vol64/iss8/2
 
 ### Introduction
 Freedman asked whether defence lawyers may discredit truthful witnesses or let clients lie, and gave answers that shocked many judges.
@@ -216,6 +218,7 @@ Freedman asked whether defence lawyers may discredit truthful witnesses or let c
 ## The Lawyer as Friend
 - id: vx6 · type: read · creator: Charles Fried, *Yale Law Journal* · year: 1976 · length: about 2 hours
 - access: free | free online
+- link: https://openyls.law.yale.edu/entities/publication/2f442391-e0b4-4c8b-8491-95993d98b56a
 
 ### Introduction
 Fried defends partisan lawyering by comparing the lawyer to a special-purpose friend who takes the client's side.
@@ -444,6 +447,7 @@ This stage covers global principles for judges and lawyers, a comparative study 
 ## The Bangalore Principles of Judicial Conduct
 - id: vx13 · type: read · creator: Judicial Integrity Group, endorsed by the United Nations · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://hrlibrary.umn.edu/instree/bangalore_principles2003.html
 
 ### Introduction
 Six values for judges, including independence, impartiality and integrity, drafted by senior judges from many legal systems.
@@ -728,6 +732,7 @@ Wendel argues that lawyers owe their main loyalty to the law itself, not to thei
 ## *Mata v Avianca*
 - id: vx22 · type: read · creator: US District Court, Southern District of New York, with free case summaries · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://storage.courtlistener.com/recap/gov.uscourts.nysd.575368/gov.uscourts.nysd.575368.54.0_1.pdf
 
 ### Introduction
 Lawyers filed a brief citing court cases that ChatGPT had invented, and the judge fined them for failing to check.

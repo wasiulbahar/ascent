@@ -122,6 +122,7 @@ Snap together code blocks to make animations and games, learning loops, conditio
 ## Automate the Boring Stuff with Python
 - id: pg3 · type: read · creator: Al Sweigart · year: 2015 · length: about 25 hours
 - access: free-and-paid | free to read online; print edition paid
+- link: https://automatetheboringstuff.com/
 
 ### Introduction
 A beginner-friendly book teaching Python through practical tasks: renaming files, working with spreadsheets and sending emails.
@@ -218,6 +219,7 @@ A free course and book teaching Python from zero: variables, conditions, loops, 
 ## The Python Tutorial
 - id: pg6 · type: read · creator: Python Software Foundation (docs.python.org) · length: about 10 hours
 - access: free | free online
+- link: https://docs.python.org/3/tutorial/index.html
 
 ### Introduction
 The official tutorial, and the habit of reading documentation, which every programmer needs.
@@ -246,6 +248,7 @@ The official tutorial, and the habit of reading documentation, which every progr
 ## Think Python
 - id: pg7 · type: read · creator: Allen B. Downey · year: 2012 · length: about 20 hours
 - access: free-and-paid | free online (Green Tea Press)
+- link: https://greenteapress.com/thinkpython/thinkpython.html
 
 ### Introduction
 A book that teaches thinking like a computer scientist: breaking problems into functions, debugging and recursion.

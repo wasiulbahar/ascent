@@ -215,6 +215,7 @@ Lessons on innate and adaptive immunity, inflammation, phagocytes, B cells and T
 ## Innate immune response
 - id: im6 · type: read · creator: OpenStax *Anatomy and Physiology 2e*, chapter 21 · length: about 6 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response
 
 ### Introduction
 Skin and mucus block entry; inflammation brings heat, redness and swelling as cells and proteins rush to the site.
@@ -271,6 +272,7 @@ The standard textbook of immunology, founded by Charles Janeway, covering innate
 ## Pattern recognition and dendritic cells
 - id: im8 · type: read · creator: Nobel Prize 2011 popular information · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2011/press-release/
 
 ### Introduction
 Toll-like receptors recognise common features of microbes, and dendritic cells carry that information to start adaptive responses.
@@ -315,6 +317,7 @@ This stage explains the precise, learning arm of immunity: antibody diversity, T
 ## How antibodies are so diverse
 - id: im9 · type: read · creator: Nobel Prize 1987 materials (Susumu Tonegawa) · year: 1987 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1987/press-release/
 
 ### Introduction
 B cells shuffle gene segments to make billions of different antibodies from a limited number of genes.
@@ -343,6 +346,7 @@ B cells shuffle gene segments to make billions of different antibodies from a li
 ## T cells and MHC
 - id: im10 · type: read · creator: Nobel Prize 1996 materials (Doherty and Zinkernagel) · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1996/press-release/
 
 ### Introduction
 Killer T cells recognise infected cells only when viral fragments are shown on the cell's own MHC molecules.
@@ -371,6 +375,7 @@ Killer T cells recognise infected cells only when viral fragments are shown on t
 ## Clonal selection
 - id: im11 · type: read · creator: Nobel Prize 1960 materials (Burnet and Medawar) · year: 1957 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1960/summary/
 
 ### Introduction
 Each lymphocyte carries one receptor; when it meets its match, it multiplies into a clone, and some become long-lived memory cells.
@@ -472,6 +477,7 @@ Jenner's report of protecting people against smallpox with cowpox, the start of 
 ## How vaccines work
 - id: im14 · type: read · creator: World Health Organization · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work
 
 ### Introduction
 Vaccines show the immune system a harmless version or part of a pathogen so it builds memory without the disease; high coverage also protects others.
@@ -500,6 +506,7 @@ Vaccines show the immune system a harmless version or part of a pathogen so it b
 ## mRNA vaccines
 - id: im15 · type: read · creator: Nobel Prize 2023 popular information (Karikó and Weissman) · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2023/press-release/
 
 ### Introduction
 Modified nucleosides stopped mRNA from triggering harmful inflammation, enabling the fast development of COVID-19 vaccines.
@@ -600,6 +607,7 @@ In allergy, IgE antibodies react to harmless substances such as pollen; severe r
 ## Autoimmunity and regulatory T cells
 - id: im18 · type: read · creator: Nobel Prize 2025 popular information (Brunkow, Ramsdell and Sakaguchi) · year: 2025 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2025/popular-information/
 
 ### Introduction
 Regulatory T cells keep the immune system from attacking the body; when tolerance fails, autoimmune diseases such as type 1 diabetes can follow.
@@ -628,6 +636,7 @@ Regulatory T cells keep the immune system from attacking the body; when toleranc
 ## HIV and immunodeficiency
 - id: im19 · type: read · creator: UNAIDS and WHO fact sheets · year: 1981 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/hiv-aids
 
 ### Introduction
 HIV destroys helper T cells; antiretroviral therapy now lets people with HIV live long lives and prevents transmission when the virus is undetectable.
@@ -656,6 +665,7 @@ HIV destroys helper T cells; antiretroviral therapy now lets people with HIV liv
 ## Sepsis
 - id: im20 · type: read · creator: World Health Organization fact sheet · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/sepsis
 
 ### Introduction
 Sepsis is a life-threatening response to infection that damages the body's own organs; fast recognition and treatment save lives.
@@ -700,6 +710,7 @@ The final stage covers using the immune system against cancer and reading curren
 ## Checkpoint inhibitor therapy
 - id: im21 · type: read · creator: Nobel Prize 2018 popular information (Allison and Honjo) · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2018/press-release/
 
 ### Introduction
 Releasing the brakes on T cells (CTLA-4 and PD-1) lets them attack tumours, transforming treatment for some cancers.
@@ -756,6 +767,7 @@ The story of cancer immunotherapy, from decades of doubt to the first patients w
 ## CAR T-cell therapy
 - id: im23 · type: read · creator: US National Cancer Institute · length: about 2 hours
 - access: free | free online
+- link: https://www.cancer.gov/about-cancer/treatment/research/car-t-cells
 
 ### Introduction
 A patient's T cells are engineered to recognise their cancer, grown in large numbers and returned; powerful for some blood cancers, with serious side effects.

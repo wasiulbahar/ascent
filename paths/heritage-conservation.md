@@ -64,6 +64,7 @@ Begin with the rebuilding of a burned cathedral, a classic book on how we remake
 ## Rebuilding Notre-Dame de Paris
 - id: qt1 · type: read · creator: Rebâtir Notre-Dame de Paris, with free updates · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://rebatirnotredamedeparis.fr/en
 
 ### Introduction
 The public body set up after the 2019 fire reports how craftspeople rebuilt the cathedral's oak roof and spire using traditional methods before it reopened in 2024.
@@ -120,6 +121,7 @@ Lowenthal shows how every age remakes the past to suit its own needs, through me
 ## Preservation Briefs
 - id: qt3 · type: read · creator: US National Park Service · year: 1975 · length: about 6 hours for selected briefs
 - access: free | free online
+- link: https://www.nps.gov/orgs/1739/preservation-briefs.htm
 
 ### Introduction
 A free series of practical guides on caring for old buildings, from cleaning masonry and repointing mortar to repairing windows and roofs.
@@ -344,6 +346,7 @@ An international charter on conserving and restoring monuments, which says resto
 ## The Burra Charter
 - id: qt10 · type: read · creator: Australia ICOMOS · year: 1979 · length: about 2 hours
 - access: free | free online
+- link: https://openarchive.icomos.org/id/eprint/2145
 
 ### Introduction
 A charter built around cultural significance, which advises doing as much as necessary but as little as possible, and including the people who value a place.
@@ -372,6 +375,7 @@ A charter built around cultural significance, which advises doing as much as nec
 ## The Nara Document on Authenticity
 - id: qt11 · type: read · creator: ICOMOS and UNESCO experts meeting in Nara · year: 1994 · length: about 1 hour
 - access: free | free online
+- link: https://landscapes.icomos.org/wp-content/uploads/1994-NARA-document-on-authenticity-International-Council-on-Monuments-and-Sites-1.pdf
 
 ### Introduction
 A short statement that authenticity must be judged within each culture's own context, opening space for traditions that renew their buildings.
@@ -500,6 +504,7 @@ A practical guide to lime mortars, plasters and washes, explaining why soft, bre
 ## First Aid to Cultural Heritage in Times of Crisis
 - id: qt15 · type: read · creator: ICCROM and the Prince Claus Fund · year: 2018 · length: about 5 hours
 - access: free | free online
+- link: https://www.iccrom.org/sites/default/files/2018-10/fac_handbook_print_oct-2018_final.pdf
 
 ### Introduction
 A free handbook and toolkit for protecting heritage during wars and disasters, from quick damage assessment to safe evacuation and temporary shoring.
@@ -628,6 +633,7 @@ The World Heritage listing of Mostar in Bosnia and Herzegovina, whose sixteenth-
 ## Al-Azhar Park and Darb al-Ahmar
 - id: qt19 · type: read · creator: Aga Khan Trust for Culture, with free project reports · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://the.akdn/en/resources-media/resources/publications/azhar-park-project-cairo-and-conservation-and-revitalisation-darb-al-ahmar
 
 ### Introduction
 A park built on centuries of rubbish heaps in Cairo, linked to restoring the historic Ayyubid wall and to housing, jobs and training in a poor neighbourhood next door.
@@ -700,6 +706,7 @@ The final stage covers heritage and sustainable development, managing places thr
 ## Heritage and the Sustainable Development Goals
 - id: qt21 · type: read · creator: ICOMOS · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://openarchive.icomos.org/id/eprint/2453
 
 ### Introduction
 Policy guidance showing how heritage can support each of the UN's Sustainable Development Goals, from jobs and housing to climate action.

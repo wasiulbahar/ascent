@@ -399,6 +399,7 @@ A review of how the colour of a package shapes what shoppers notice, expect and 
 ## Guiding principles and framework manual for front-of-pack labelling for promoting healthy diets
 - id: ue12 · type: read · creator: World Health Organization · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/m/item/guidingprinciples-labelling-promoting-healthydiet
 
 ### Introduction
 The WHO's guide for governments on simple nutrition labels on the front of packs, from traffic lights to warning signs.
@@ -471,6 +472,7 @@ The UN system, known as the Purple Book, that gives chemical packages the same h
 ## An evaluation of Chile's Law of Food Labeling and Advertising on sugar-sweetened beverage purchases
 - id: ue14 · type: read · creator: Lindsey Smith Taillie and colleagues, *PLOS Medicine* · year: 2020 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1371/journal.pmed.1003015
 
 ### Introduction
 A study finding that purchases of drinks carrying Chile's black “high in” warnings fell by nearly a quarter after the law began.
@@ -571,6 +573,7 @@ This stage covers the global report on plastic packaging, a designer's guide to 
 ## The New Plastics Economy: Rethinking the future of plastics
 - id: ue17 · type: read · creator: World Economic Forum, Ellen MacArthur Foundation and McKinsey & Company · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.ellenmacarthurfoundation.org/the-new-plastics-economy-rethinking-the-future-of-plastics
 
 ### Introduction
 A report finding that only a small share of plastic packaging is recycled and warning there could be more plastic than fish in the ocean by 2050.
@@ -655,6 +658,7 @@ A UN review of bans and charges on plastic bags and foam containers in about 60 
 ## Breaking the Plastic Wave
 - id: ue20 · type: read · creator: The Pew Charitable Trusts and SYSTEMIQ · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.pew.org/-/media/assets/2020/07/breakingtheplasticwave_report.pdf
 
 ### Introduction
 A model of global plastic flows showing that ocean plastic could nearly triple by 2040 without action, and which changes would cut it most.

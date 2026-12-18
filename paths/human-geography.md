@@ -471,6 +471,7 @@ Krugman showed how falling transport costs and scale economies can make industry
 ## World Development Report 2009: Reshaping Economic Geography
 - id: he14 · type: read · creator: World Bank · year: 2009 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/58557d74-baf0-5f97-a255-00482909810a
 
 ### Introduction
 The report frames development through density, distance and division, and argues that growth is naturally unbalanced but can be inclusive.
@@ -527,6 +528,7 @@ A standard text, revised over many editions, on how production networks and tran
 ## Geography and Economic Development
 - id: he16 · type: read · creator: John Luke Gallup, Jeffrey Sachs and Andrew Mellinger · year: 1999 · length: about 3 hours
 - access: free | free online (working paper)
+- link: https://www.nber.org/papers/w6849
 
 ### Introduction
 The authors argue that tropical climate, disease and distance from the coast help explain why some countries stay poor.

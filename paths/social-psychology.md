@@ -92,6 +92,7 @@ A readable classic on conformity, persuasion, prejudice and attraction, built ar
 ## Social psychology chapter
 - id: sp2 · type: read · creator: OpenStax *Psychology 2e* · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/psychology-2e/pages/12-introduction
 
 ### Introduction
 A free textbook chapter on attribution, attitudes, conformity, prejudice, aggression and helping.
@@ -215,6 +216,7 @@ Readers judged essay writers' true views from essays they were told were assigne
 ## Cognitive consequences of forced compliance
 - id: sp6 · type: read · creator: Leon Festinger and James M. Carlsmith · year: 1959 · length: about 2 hours
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Festinger/
 
 ### Introduction
 People paid little to lie about a dull task later rated it more enjoyable, reducing the discomfort of acting against belief.
@@ -343,6 +345,7 @@ People judging line lengths often matched a group's obviously wrong answer, but 
 ## The Robbers Cave study
 - id: sp10 · type: read · creator: Muzafer Sherif and colleagues, with free summaries · year: 1954 · length: about 2 hours
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Sherif/
 
 ### Introduction
 Two groups of boys at a summer camp grew hostile through competition, then cooperated on shared goals.

@@ -216,6 +216,7 @@ A soil scientist organised the first meetings on managing fields by their differ
 ## The end of GPS Selective Availability
 - id: zt6 · type: read · creator: US government (GPS.gov) · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://archive.gps.gov/systems/gps/modernization/sa/
 
 ### Introduction
 The US stopped deliberately degrading civilian GPS signals, making accurate farm guidance and mapping far easier.
@@ -373,6 +374,7 @@ A paper describing a cloud platform that lets anyone analyse decades of satellit
 ## E-agriculture in action: drones for agriculture
 - id: zt11 · type: read · creator: FAO and the International Telecommunication Union · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/items/9771e773-0850-4ca5-af74-6271473d470a
 
 ### Introduction
 Case studies from Asia, Africa and the Pacific on drones for mapping, spraying and insurance, with advice on rules.
@@ -601,6 +603,7 @@ A sprayer with cameras and machine vision that sprays only the weeds it sees, cu
 ## Yamaha's unmanned crop-spraying helicopters
 - id: zt18 · type: read · creator: Yamaha Motor, with free histories · year: 1987 · length: about 2 hours
 - access: free | free online
+- link: https://global.yamaha-motor.com/about/history/stories/0028.html
 
 ### Introduction
 Remote-controlled helicopters that spray rice fields in Japan, one of the earliest uses of drones in farming.
@@ -729,6 +732,7 @@ A survey of how deep learning is used to recognise weeds, diseases, fruit and la
 ## What's Cooking: Digital Transformation of the Agrifood System
 - id: zt22 · type: read · creator: Kateryna Schroeder, Julian Lampietti and Ghada Elabed, World Bank · year: 2021 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/35216
 
 ### Introduction
 A report on how digital tools could make food systems more efficient and fair, and the risks of leaving small farmers behind.

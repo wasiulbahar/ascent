@@ -92,6 +92,7 @@ A short illustrated survey of art made with digital technologies, from early com
 ## Ars Electronica Archive
 - id: vy2 · type: read · creator: Ars Electronica (Linz) · length: about 4 hours
 - access: free | free online
+- link: https://ars.electronica.art/archive/de/
 
 ### Introduction
 The archive of a major festival and prize for art, technology and society, with decades of winning projects online.
@@ -148,6 +149,7 @@ A short book introducing artists who work with computers, networks and games, ea
 ## Vectorial Elevation
 - id: vy4 · type: read · creator: Rafael Lozano-Hemmer (artist's website) · year: 1999 · length: about 1 hour
 - access: free | free online
+- link: https://www.lozano-hemmer.com/vectorial_elevation.php
 
 ### Introduction
 People around the world used a website to design patterns for giant searchlights over Mexico City's main square at the millennium.
@@ -472,6 +474,7 @@ A survey of art made for and with the internet, from early websites and email ar
 ## Brandon
 - id: vy14 · type: read · creator: Shu Lea Cheang (Guggenheim Museum) · year: 1998 · length: about 2 hours
 - access: free | free online
+- link: https://brandon.guggenheim.org/
 
 ### Introduction
 The Guggenheim's first commissioned web artwork, a sprawling site about gender and the murder of Brandon Teena, a transgender man.
@@ -756,6 +759,7 @@ The authors explain why digital and new media art is at risk of disappearing and
 ## Permanence Through Change: The Variable Media Approach
 - id: vy23 · type: read · creator: Guggenheim Museum and the Daniel Langlois Foundation · year: 2003 · length: about 4 hours
 - access: free | free online
+- link: https://www.variablemedia.net/pdf/Permanence.pdf
 
 ### Introduction
 A free book proposing that artists describe their works apart from any one technology, so they can be stored, emulated, moved or reinterpreted later.

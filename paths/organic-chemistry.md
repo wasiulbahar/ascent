@@ -189,6 +189,7 @@ This stage teaches the language of organic chemistry: bonding and hybridisation,
 ## Bonding and hybridisation
 - id: oc5 · type: read · creator: LibreTexts Organic Chemistry · length: about 8 hours
 - access: free | free online
+- link: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_I_(Liu)/01:_Basic_Concepts_in_Chemical_Bonding_and_Organic_Molecules/1.06:_Valence_Bond_Theory_and_Hybridization
 
 ### Introduction
 Carbon forms four bonds; sp3, sp2 and sp hybridisation explain single, double and triple bonds and the shapes of molecules.
@@ -245,6 +246,7 @@ The IUPAC system names compounds from the longest carbon chain, numbered so that
 ## Functional groups
 - id: oc7 · type: read · creator: James Ashenhurst, *Master Organic Chemistry* · length: about 5 hours
 - access: free-and-paid | articles are free
+- link: https://www.masterorganicchemistry.com/2010/10/06/functional-groups-organic-chemistry/
 
 ### Introduction
 Alcohols, aldehydes, ketones, carboxylic acids, amines and other functional groups decide how molecules react.
@@ -273,6 +275,7 @@ Alcohols, aldehydes, ketones, carboxylic acids, amines and other functional grou
 ## Stereochemistry and chirality
 - id: oc8 · type: read · creator: LibreTexts Organic Chemistry · length: about 8 hours
 - access: free | free online
+- link: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_(Morsch_et_al.)/05%3A_Stereochemistry_at_Tetrahedral_Centers
 
 ### Introduction
 Chiral molecules exist as non-superimposable mirror images; they can smell, taste or act as drugs differently.
@@ -317,6 +320,7 @@ This stage teaches mechanisms: curved arrows, acids and bases, substitution and 
 ## Curved arrows and mechanisms
 - id: oc9 · type: read · creator: Ashenhurst, *Master Organic Chemistry* · length: about 5 hours
 - access: free | free online
+- link: https://www.masterorganicchemistry.com/2012/02/15/curved-arrows-for-reactions/
 
 ### Introduction
 Curved arrows show electron pairs moving from nucleophiles (electron-rich) to electrophiles (electron-poor), explaining how bonds break and form.
@@ -575,6 +579,7 @@ This stage teaches how chemists build complex molecules: retrosynthesis, carbon�
 ## Retrosynthetic analysis
 - id: oc17 · type: read · creator: E. J. Corey, Nobel lecture · year: 1990 · length: about 3 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1990/corey/lecture/
 
 ### Introduction
 Corey's method works backwards from a target molecule, breaking it into simpler starting materials step by step.
@@ -631,6 +636,7 @@ Grignard reagents, aldol reactions and other carbonyl chemistry join carbon atom
 ## The art of total synthesis
 - id: oc19 · type: read · creator: R. B. Woodward Nobel materials; the vitamin B12 synthesis · year: 1965–1972 · length: about 3 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1965/woodward/lecture/
 
 ### Introduction
 Woodward made quinine, cholesterol, chlorophyll and, with Albert Eschenmoser, vitamin B12, showing synthesis as an art.
@@ -659,6 +665,7 @@ Woodward made quinine, cholesterol, chlorophyll and, with Albert Eschenmoser, vi
 ## Palladium-catalysed cross-coupling
 - id: oc20 · type: read · creator: Nobel Prize 2010 popular information · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2010/popular-information/
 
 ### Introduction
 Heck, Negishi and Suzuki found palladium-catalysed reactions that join carbon atoms precisely; they are used to make medicines and electronics.
@@ -787,6 +794,7 @@ Green chemistry designs reactions that prevent waste, use safer solvents and ren
 ## Click chemistry
 - id: oc24 · type: read · creator: Nobel Prize 2022 popular information · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2022/popular-information/
 
 ### Introduction
 Simple, reliable reactions snap molecules together; Bertozzi adapted them to work inside living organisms.

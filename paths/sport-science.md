@@ -114,6 +114,7 @@ A science journalist explores what limits endurance: the heart, muscles, heat, h
 ## WHO Guidelines on Physical Activity and Sedentary Behaviour
 - id: ss3 · type: read · creator: World Health Organization · year: 2020 · length: about 2 hours
 - access: free | free on the WHO website
+- link: https://www.ncbi.nlm.nih.gov/books/NBK566045/
 
 ### Introduction
 Global recommendations on how much activity people of all ages, including those with disabilities and chronic conditions, need for health.
@@ -178,6 +179,7 @@ This stage studies how the body powers movement: energy systems, the heart and l
 ## Anatomy and Physiology 2e (muscle, heart and lungs chapters)
 - id: ss5 · type: read · creator: OpenStax · year: 2022 · length: about 20 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/preface
 
 ### Introduction
 A free textbook. Read the chapters on muscle tissue, the heart, blood vessels, the respiratory system and metabolism.
@@ -474,6 +476,7 @@ A consensus statement on depression, anxiety, eating disorders and other conditi
 ## Nutrition and Athletic Performance (joint position statement)
 - id: ss15 · type: read · creator: American College of Sports Medicine, Academy of Nutrition and Dietetics, and Dietitians of Canada · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.dietitians.ca/DietitiansOfCanada/media/Documents/Resources/noap-position-paper.pdf
 
 ### Introduction
 A joint statement on energy needs, carbohydrate, protein, fluids and timing for athletes, based on the evidence.

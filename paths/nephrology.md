@@ -92,6 +92,7 @@ A kidney physiologist tells the story of how the kidney evolved as animals moved
 ## Your kidneys and how they work
 - id: qwe2 · type: read · creator: US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) · length: about 1 hour
 - access: free | free online
+- link: https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work
 
 ### Introduction
 A plain guide to how kidneys filter blood, balance water and salts, and make hormones.
@@ -345,6 +346,7 @@ The standard reference textbook of nephrology, from kidney physiology to every m
 ## KDIGO Clinical Practice Guideline for Acute Kidney Injury
 - id: qwe10 · type: read · creator: Kidney Disease: Improving Global Outcomes (KDIGO) · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf
 
 ### Introduction
 A global guideline defining sudden kidney injury by changes in creatinine and urine output, with advice on prevention and care.
@@ -373,6 +375,7 @@ A global guideline defining sudden kidney injury by changes in creatinine and ur
 ## New creatinine- and cystatin C-based equations to estimate GFR without race
 - id: qwe11 · type: read · creator: Lesley Inker and colleagues, *New England Journal of Medicine* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8822996
 
 ### Introduction
 A study offering equations for kidney filtration rate that no longer adjust for race, after wide debate about fairness.
@@ -573,6 +576,7 @@ This stage covers a global atlas of kidney care, a mysterious kidney disease amo
 ## Global Kidney Health Atlas
 - id: qwe17 · type: read · creator: International Society of Nephrology · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://theisn.org/wcn/wp-content/uploads/sites/2/2021/04/GKDAtlas_2017_FinalVersion.pdf
 
 ### Introduction
 A survey of kidney care in countries worldwide, showing large gaps in dialysis, transplants and specialists.
@@ -729,6 +733,7 @@ A trial stopped early because a diabetes medicine slowed kidney decline, even in
 ## Association of trypanolytic ApoL1 variants with kidney disease in African Americans
 - id: qwe22 · type: read · creator: Giulio Genovese and colleagues, *Science* · year: 2010 · length: about 2 hours
 - access: free | free summaries online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2980843
 
 ### Introduction
 Gene variants that protect against sleeping sickness in Africa also raise the risk of kidney disease, explaining part of a long-known gap.

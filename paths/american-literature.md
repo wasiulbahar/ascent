@@ -768,6 +768,7 @@ Cora escapes a Georgia plantation on an Underground Railroad imagined as a real 
 ## Toni Morrison's Nobel lecture
 - id: ox23 · type: read · creator: Toni Morrison · year: 1993 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/
 
 ### Introduction
 A lecture built around a parable of a wise old blind woman and young people who ask her whether the bird in their hands is living or dead.

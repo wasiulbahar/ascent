@@ -529,6 +529,7 @@ Most English conversations are between non-native speakers, who adapt it in thei
 ## Universal Declaration of Linguistic Rights
 - id: ns16 · type: read · creator: World Conference on Linguistic Rights, Barcelona · year: 1996 · length: about 1 hour
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20151227140932/http://www.unesco.org/cpp/uk/declarations/linguistic.pdf
 
 ### Introduction
 A declaration by civil society groups that every language community has rights to use, teach and develop its language.
@@ -657,6 +658,7 @@ Recordings of real talk in offices, factories and hospitals in New Zealand show 
 ## Federal Plain Language Guidelines
 - id: ns20 · type: read · creator: Plain Language Action and Information Network (US) · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://digital.gov/guides/plain-language
 
 ### Introduction
 Practical rules for writing government documents people can understand: short sentences, everyday words and clear structure.
@@ -729,6 +731,7 @@ Treats language and language learning as complex, changing systems in which smal
 ## Racial disparities in automated speech recognition
 - id: ns22 · type: read · creator: Allison Koenecke and colleagues, *PNAS* · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7149386/
 
 ### Introduction
 Five commercial speech recognition systems made nearly twice as many errors with Black speakers as with white speakers.

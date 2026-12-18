@@ -150,6 +150,7 @@ A university course on representing games, Nash equilibrium, mixed strategies, e
 ## The prisoner's dilemma
 - id: gt4 · type: read · creator: Stanford Encyclopedia of Philosophy · year: 1950 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/prisoner-dilemma/
 
 ### Introduction
 Two players each do better by betraying the other, yet both end up worse off than if they had cooperated.
@@ -188,6 +189,7 @@ This stage covers Nash's paper, a standard textbook, mixed strategies in real sp
 ## Equilibrium Points in n-Person Games
 - id: gt5 · type: read · creator: John Nash, *PNAS* · year: 1950 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1063129
 
 ### Introduction
 Nash proved every finite game has an equilibrium where no player can gain by changing strategy alone.
@@ -272,6 +274,7 @@ Penalty takers and goalkeepers randomise their choices in ways close to the mixe
 ## Game Theory lecture notes
 - id: gt8 · type: read · creator: Thomas S. Ferguson, UCLA · length: about 25 hours
 - access: free | free online
+- link: https://www.math.ucla.edu/~tom/GameTheory.html
 
 ### Introduction
 Free notes covering impartial games, two-person zero-sum games and general games, with exercises.
@@ -372,6 +375,7 @@ When games repeat with no known end, the shadow of the future can sustain cooper
 ## Subgame perfection
 - id: gt11 · type: read · creator: Nobel Prize 1994 materials (Nash, Harsanyi and Selten) · year: 1994 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/1994/press-release/
 
 ### Introduction
 Reinhard Selten refined Nash's idea to rule out empty threats that players wouldn't carry out.
@@ -444,6 +448,7 @@ This stage covers signalling, Bayesian games, designing mechanisms, and stable m
 ## Job market signalling
 - id: gt13 · type: read · creator: Nobel Prize 2001 materials (Spence, Akerlof and Stiglitz) · year: 1973 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2001/popular-information/
 
 ### Introduction
 Workers may gain education partly to signal ability to employers who can't observe it directly.
@@ -472,6 +477,7 @@ Workers may gain education partly to signal ability to employers who can't obser
 ## Bayesian games
 - id: gt14 · type: read · creator: Nobel Prize 1994 materials (John Harsanyi) · year: 1967–1968 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/1994/press-release/
 
 ### Introduction
 Harsanyi showed how to model games where players don't know each other's types, using probabilities and beliefs.
@@ -500,6 +506,7 @@ Harsanyi showed how to model games where players don't know each other's types, 
 ## Mechanism design
 - id: gt15 · type: read · creator: Nobel Prize 2007 materials (Hurwicz, Maskin and Myerson) · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2007.pdf
 
 ### Introduction
 Designing rules so that people acting in their own interest still produce a good outcome, as in auctions and voting.
@@ -600,6 +607,7 @@ The hawk–dove game explains why animals often fight with restraint; evolution 
 ## Elinor Ostrom's Nobel lecture
 - id: gt18 · type: read · creator: Nobel Prize 2009 · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf
 
 ### Introduction
 Communities often manage shared resources well through rules they design themselves, beyond markets and states.
@@ -700,6 +708,7 @@ The final stage covers nuclear deterrence, climate agreements, behavioural exper
 ## Game theory and nuclear deterrence
 - id: gt21 · type: read · creator: Nobel Prize 2005 materials (Aumann and Schelling) · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2005.pdf
 
 ### Introduction
 Cold War strategists used game theory to think about deterrence, credible threats and avoiding nuclear war.
@@ -728,6 +737,7 @@ Cold War strategists used game theory to think about deterrence, credible threat
 ## Climate Clubs
 - id: gt22 · type: read · creator: William Nordhaus, *American Economic Review* · year: 2015 · length: about 2 hours
 - access: free-and-paid | summaries free
+- link: https://ycsg.yale.edu/sites/default/files/files/nordhaus-climate-clubs.pdf
 
 ### Introduction
 Climate action is a public goods game with free riders; clubs that penalise non-members could make cooperation stable.
@@ -756,6 +766,7 @@ Climate action is a public goods game with free riders; clubs that penalise non-
 ## In Search of Homo Economicus
 - id: gt23 · type: read · creator: Joseph Henrich and colleagues, *American Economic Review* · year: 2001 · length: about 2 hours
 - access: free-and-paid | summaries free
+- link: https://authors.library.caltech.edu/11498
 
 ### Introduction
 Ultimatum games in 15 small-scale societies found offers and rejections varied with local customs of sharing and markets.

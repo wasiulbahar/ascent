@@ -244,6 +244,7 @@ Dead loads (the structure's own weight), live loads (people, vehicles), wind and
 ## Trusses and beams
 - id: cv7 · type: read · creator: *Engineering Statics: Open and Interactive* (truss chapters); The Efficient Engineer · length: about 10 hours
 - access: free | free online
+- link: https://engineeringstatics.org/
 
 ### Introduction
 Trusses use triangles so members carry only tension or compression; beams resist bending.
@@ -474,6 +475,7 @@ In 1858 the stench of the Thames pushed Parliament to fund Joseph Bazalgette's s
 ## Water supply and treatment
 - id: cv14 · type: read · creator: WHO guidelines for drinking-water quality (summary); water treatment explainers · length: about 5 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240121225
 
 ### Introduction
 Water is collected, filtered, disinfected and distributed by pressure; treatment removes particles and kills pathogens.
@@ -502,6 +504,7 @@ Water is collected, filtered, disinfected and distributed by pressure; treatment
 ## Sanitation for all
 - id: cv15 · type: read · creator: WHO/UNICEF Joint Monitoring Programme; Water and Sanitation for the Urban Poor · length: about 4 hours
 - access: free | free online
+- link: https://washdata.org/data
 
 ### Introduction
 Billions of people still lack safely managed sanitation; engineers design affordable toilets, faecal sludge management and community systems.
@@ -603,6 +606,7 @@ Roads are layered systems; water and heavy trucks cause most damage, which is wh
 ## Traffic and induced demand
 - id: cv18 · type: read · creator: Victoria Transport Policy Institute; Duranton and Turner (2011) on road building · year: 2011 · length: about 4 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w15376
 
 ### Introduction
 Adding road lanes often attracts more traffic until congestion returns, called induced demand.
@@ -659,6 +663,7 @@ Tunnel boring machines dig long tunnels; the Gotthard Base Tunnel (2016) is the 
 ## Transport for people
 - id: cv20 · type: read · creator: ITDP's BRT Standard; Bogotá TransMilenio and Copenhagen cycling case studies · length: about 4 hours
 - access: free | free online
+- link: https://itdp.org/publication/the-brt-standard/
 
 ### Introduction
 Bus rapid transit, walking and cycling move many people cheaply; Bogotá's TransMilenio and Copenhagen's cycle network are famous examples.

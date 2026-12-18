@@ -120,6 +120,7 @@ Explains how a brain that evolved long before writing learns to read, by recycli
 ## Aphasia fact sheet
 - id: nq3 · type: read · creator: US National Institute on Deafness and Other Communication Disorders (NIDCD) · length: about 1 hour
 - access: free | free online
+- link: https://www.nidcd.nih.gov/health/aphasia
 
 ### Introduction
 A clear guide to aphasia: its causes, main types, how it is diagnosed and how speech and language therapy helps.
@@ -371,6 +372,7 @@ Grammatical errors produced a positive wave about 600 milliseconds later, differ
 ## Cortical representation of the constituent structure of sentences
 - id: nq11 · type: read · creator: Christophe Pallier, Anne-Dominique Devauchelle and Stanislas Dehaene, *PNAS* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3038732
 
 ### Introduction
 Activity in language areas grew with the size of the phrases people read, suggesting the brain builds sentence structure.
@@ -471,6 +473,7 @@ A leading researcher sets out how fibre pathways link frontal and temporal regio
 ## Functional specificity for high-level linguistic processing in the human brain
 - id: nq14 · type: read · creator: Evelina Fedorenko, Michael Behr and Nancy Kanwisher, *PNAS* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3182706
 
 ### Introduction
 Language regions found in each person responded to sentences but hardly at all to arithmetic, music or memory tasks.
@@ -499,6 +502,7 @@ Language regions found in each person responded to sentences but hardly at all t
 ## Natural speech reveals the semantic maps that tile human cerebral cortex
 - id: nq15 · type: read · creator: Alexander Huth and colleagues, *Nature* · year: 2016 · length: about 2 hours
 - access: free-and-paid | a free interactive brain viewer accompanies it
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4852309
 
 ### Introduction
 People listened to hours of stories in a scanner, and word meanings turned out to be mapped across wide areas of both hemispheres.
@@ -527,6 +531,7 @@ People listened to hours of stories in a scanner, and word meanings turned out t
 ## MUC (memory, unification, control) and beyond
 - id: nq16 · type: read · creator: Peter Hagoort, *Frontiers in Psychology* · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3709422
 
 ### Introduction
 Proposes that language needs memory for words, unification to combine them and control to manage speaking and listening.
@@ -699,6 +704,7 @@ The final stage covers language models compared with brains, decoding meaning fr
 ## The neural architecture of language: integrative modeling converges on predictive processing
 - id: nq21 · type: read · creator: Martin Schrimpf and colleagues, *PNAS* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8694052
 
 ### Introduction
 Language models that were best at predicting the next word also best predicted human brain responses to sentences.

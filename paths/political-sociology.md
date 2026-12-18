@@ -401,6 +401,7 @@ The authors show how movements link their message to people's own views through 
 ## Global Nonviolent Action Database
 - id: iz12 · type: read · creator: Swarthmore College · year: 2011 · length: about 3 hours to explore
 - access: free | free online
+- link: https://nvdatabase.swarthmore.edu
 
 ### Introduction
 A free database describing more than a thousand nonviolent campaigns from many countries, with their goals, methods and outcomes.
@@ -757,6 +758,7 @@ Laclau and Mouffe rework Gramsci's idea of hegemony, arguing that political iden
 ## Democracy Report 2024
 - id: iz23 · type: read · creator: V-Dem Institute, University of Gothenburg · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://www.v-dem.net/documents/43/v-dem_dr2024_lowres.pdf
 
 ### Introduction
 V-Dem's yearly report uses expert-coded data to track democracy and autocracy, and found that about 71 per cent of the world's people lived in autocracies in 2023.

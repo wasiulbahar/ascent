@@ -186,6 +186,7 @@ This stage teaches the maths of motion: coordinate frames and transformations, f
 ## Modern Robotics
 - id: rb5 · type: read · creator: Kevin M. Lynch and Frank C. Park · year: 2017 · length: about 30 hours for selected chapters
 - access: free | free PDF and videos from Northwestern University
+- link: https://hades.mech.northwestern.edu/images/2/25/MR-v2.pdf
 
 ### Introduction
 A university textbook with free videos on configuration space, rigid-body motion, forward and inverse kinematics and dynamics.
@@ -496,6 +497,7 @@ How a robot builds a map of an unknown place while working out where it is on th
 ## Path planning
 - id: rb15 · type: read · creator: Steven M. LaValle, *Planning Algorithms* · year: 2006 · length: about 15 hours for selected chapters
 - access: free | free online from the author
+- link: https://lavalle.pl/planning/
 
 ### Introduction
 How robots plan routes around obstacles: grid search such as A*, and sampling-based planners such as RRT for robot arms.

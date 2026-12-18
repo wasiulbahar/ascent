@@ -92,6 +92,7 @@ A textbook covering displays, air data, inertial sensors, navigation, autopilots
 ## Advanced Avionics Handbook
 - id: ht2 · type: read · creator: US Federal Aviation Administration · year: 2009 · length: about 6 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/GOVPUB-TD4-PURL-gpo46261/pdf/GOVPUB-TD4-PURL-gpo46261.pdf
 
 ### Introduction
 A free FAA handbook for pilots on glass cockpits, moving maps, autopilots and the risks of relying too much on automation.
@@ -315,6 +316,7 @@ This stage covers flight instruments, inertial navigation, radio and satellite n
 ## Instrument Flying Handbook
 - id: ht9 · type: read · creator: US Federal Aviation Administration · year: 2012 · length: about 15 hours
 - access: free | free online
+- link: https://www.faa.gov/sites/faa.gov/files/pilots/FAA-H-8083-15B.pdf
 
 ### Introduction
 A free FAA handbook explaining the flight instruments, the illusions pilots suffer in cloud and how radio navigation works.
@@ -399,6 +401,7 @@ A reference covering every major navigation method, from radio beacons and landi
 ## Aeronautical Information Manual
 - id: ht12 · type: read · creator: US Federal Aviation Administration · length: about 10 hours
 - access: free | free online (updated regularly)
+- link: https://www.faa.gov/air_traffic/publications/atpubs/aim_html/
 
 ### Introduction
 The official guide to flight procedures, with chapters on navigation aids, satellite-based approaches and surveillance systems.
@@ -443,6 +446,7 @@ This stage covers NASA's pioneering digital fly-by-wire project, the Airbus and 
 ## Computers Take Flight: A History of NASA's Pioneering Digital Fly-By-Wire Project
 - id: ht13 · type: read · creator: James Tomayko, NASA · year: 2000 · length: about 10 hours
 - access: free | free online (NASA history)
+- link: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4224.pdf
 
 ### Introduction
 How NASA fitted a Navy F-8 jet with a surplus Apollo computer in 1972 and proved that digital computers could fly aircraft.
@@ -599,6 +603,7 @@ The standard that sets how much evidence is needed for airborne software, with s
 ## Partitioning in avionics architectures: requirements, mechanisms, and assurance
 - id: ht18 · type: read · creator: John Rushby, NASA · year: 1999 · length: about 3 hours
 - access: free | free online (NASA report)
+- link: https://ntrs.nasa.gov/citations/19990052867
 
 ### Introduction
 Explains how one computer can safely host many avionics functions by keeping each in its own protected space and time slot.
@@ -756,6 +761,7 @@ A famous training talk warning pilots not to follow the magenta line of the auto
 ## Automatic Dependent Surveillance–Broadcast (ADS-B) Out final rule
 - id: ht23 · type: read · creator: US Federal Aviation Administration · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/FR-2010-05-28/html/2010-12645.htm
 
 ### Introduction
 The rule requiring aircraft to broadcast their satellite-derived position, letting controllers and other aircraft see them without radar.

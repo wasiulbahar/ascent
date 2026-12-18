@@ -243,6 +243,7 @@ A practical textbook with worked examples of BLUP, animal models, repeated recor
 ## The genetic basis for constructing selection indexes
 - id: qti7 · type: read · creator: Lanoy Hazel, *Genetics* · year: 1943 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1209225
 
 ### Introduction
 The classic paper showing how to weight several traits by their economic value and genetic links to select for overall merit.
@@ -343,6 +344,7 @@ Guides to rotational and terminal crossbreeding, which use hybrid vigour and the
 ## Breeding Strategies for Sustainable Management of Animal Genetic Resources
 - id: qti10 · type: read · creator: FAO · year: 2010 · length: about 6 hours
 - access: free | free online
+- link: https://www.fao.org/3/i1103e/i1103e00.htm
 
 ### Introduction
 FAO guidelines on setting breeding goals, recording animals and organising breeding programmes for local breeds in developing countries.
@@ -471,6 +473,7 @@ The paper that described the genomic relationship matrix and fast methods that m
 ## Computing procedures for genetic evaluation including phenotypic, full pedigree, and genomic information
 - id: qti14 · type: read · creator: Ignacy Misztal, Andrés Legarra and Ignacio Aguilar, *Journal of Dairy Science* · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://hal.inrae.fr/hal-02668727
 
 ### Introduction
 A paper showing how to combine genotyped and ungenotyped animals in one evaluation, the basis of single-step methods.
@@ -627,6 +630,7 @@ A documentary showing how breeding for looks and closed pedigrees caused painful
 ## Global Plan of Action for Animal Genetic Resources and the Interlaken Declaration
 - id: qti19 · type: read · creator: FAO · year: 2007 · length: about 4 hours
 - access: free | free online
+- link: https://www.fao.org/3/a1404e/a1404e.pdf
 
 ### Introduction
 An agreement by FAO member countries to describe, use, develop and conserve livestock breeds, many of which are at risk.
@@ -699,6 +703,7 @@ The final stage covers breeding for lower methane, gene-edited heat-tolerant cat
 ## Animal board invited review: genetic possibilities to reduce enteric methane emissions from ruminants
 - id: qti21 · type: read · creator: Natalie Pickering and colleagues, *Animal* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4574172
 
 ### Introduction
 A review showing that methane output varies between animals and is partly heritable, so breeding can help cut emissions.
@@ -755,6 +760,7 @@ Regulators cleared beef cattle edited to carry the SLICK coat mutation, found na
 ## Opportunities to improve resilience in animal breeding programs
 - id: qti23 · type: read · creator: Tom Berghof, Marieke Poppe and Han Mulder, *Frontiers in Genetics* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6339870
 
 ### Introduction
 A review on using daily data from sensors to breed animals that bounce back quickly from disease, heat and other stress.

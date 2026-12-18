@@ -120,6 +120,7 @@ UNESCO's pages on the Persian qanats and the Dujiangyan irrigation system show h
 ## SDG 6 Synthesis Report on Water and Sanitation
 - id: we3 · type: read · creator: UN-Water · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://www.unwater.org/sites/default/files/2023-08/UN-Water_SDG6_SynthesisReport_2023.pdf
 
 ### Introduction
 The United Nations' review of progress towards safe water and sanitation for everyone, with data on access, water stress and efficiency worldwide.
@@ -345,6 +346,7 @@ A standard engineering hydrology textbook: rainfall, infiltration, unit hydrogra
 ## Urban Hydrology for Small Watersheds (TR-55)
 - id: we10 · type: read · creator: US Soil Conservation Service · year: 1986 · length: about 5 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/CZIC-gb980-u73-1986/html/CZIC-gb980-u73-1986.htm
 
 ### Introduction
 A short, widely copied method for estimating runoff from small catchments using curve numbers based on soil and land use.
@@ -658,6 +660,7 @@ An assessment of making fresh water from seawater and brackish water: reverse os
 ## The Challenge of Reducing Non-Revenue Water in Developing Countries
 - id: we20 · type: read · creator: Bill Kingdom, Roland Liemberger and Philippe Marin, World Bank · year: 2006 · length: about 4 hours
 - access: free | free online
+- link: https://documents1.worldbank.org/curated/en/385761468330326484/pdf/394050Reducing1e0water0WSS81PUBLIC1.pdf
 
 ### Introduction
 Many cities lose a third or more of their treated water to leaks, theft and bad meters. This report estimates the losses and shows how utilities have cut them.
@@ -730,6 +733,7 @@ The paper that defined integrated water resources management: managing water, la
 ## Climate Change and Water (Technical Paper VI)
 - id: we22 · type: read · creator: Intergovernmental Panel on Climate Change (Bryson Bates and colleagues) · year: 2008 · length: about 8 hours
 - access: free | free online
+- link: https://www.ipcc.ch/site/assets/uploads/2018/03/climate-change-water-en.pdf
 
 ### Introduction
 The IPCC's review of how warming changes rainfall, snowmelt, droughts and floods, and what that means for water engineering.

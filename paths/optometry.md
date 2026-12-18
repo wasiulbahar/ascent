@@ -473,6 +473,7 @@ A Czech chemist invented soft hydrogel lenses, making the first prototypes at ho
 ## Convergence Insufficiency Treatment Trial
 - id: of14 · type: read · creator: Convergence Insufficiency Treatment Trial Study Group · year: 2008 · length: about 2 hours
 - access: free-and-paid | free summaries are available online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2779032/
 
 ### Introduction
 A trial in children found that office-based vision therapy with home exercises worked best for difficulty turning the eyes inward to read.
@@ -573,6 +574,7 @@ This stage covers a global commission on eye health, the scale of untreated pres
 ## The Lancet Global Health Commission on Global Eye Health
 - id: of17 · type: read · creator: Matthew Burton and colleagues · year: 2021 · length: about 6 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7966694/
 
 ### Introduction
 A global report finding that over a billion people live with vision loss that could have been prevented or not yet treated.
@@ -658,6 +660,7 @@ An eye surgeon describes Peek, a smartphone kit that lets health workers test vi
 ## The PROSPER trial
 - id: of20 · type: read · creator: Priya Reddy, Nathan Congdon and colleagues, *The Lancet Global Health* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S2214-109X(18)30329-2
 
 ### Introduction
 A trial in India found that giving reading glasses to tea pickers with presbyopia raised their daily harvest by about a fifth.
@@ -702,6 +705,7 @@ The final stage covers the rise of myopia, outdoor time at school, low-dose atro
 ## Global prevalence of myopia and high myopia and temporal trends from 2000 through 2050
 - id: of21 · type: read · creator: Brien Holden and colleagues, *Ophthalmology* · year: 2016 · length: about 2 hours
 - access: free-and-paid | free summaries are available online
+- link: https://doi.org/10.1016/j.ophtha.2016.01.006
 
 ### Introduction
 A study predicting that about half the world's people will be short-sighted by 2050, with a big rise in high myopia.

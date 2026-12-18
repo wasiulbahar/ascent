@@ -149,6 +149,7 @@ Free modules on loading data, building a model, creating visuals and sharing rep
 ## Tableau Public
 - id: ul4 · type: read · creator: Tableau (Salesforce), free tool and gallery · year: 2010 · length: about 6 hours
 - access: free | free online
+- link: https://public.tableau.com/app/about
 
 ### Introduction
 A free version of a leading BI tool, with a public gallery of thousands of dashboards to study and copy.
@@ -215,6 +216,7 @@ The white paper that named online analytical processing and listed rules for too
 ## Data Cube: a relational aggregation operator generalizing group-by, cross-tab, and sub-totals
 - id: ul6 · type: read · creator: Jim Gray and colleagues, *Data Mining and Knowledge Discovery* · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/cs/0701155
 
 ### Introduction
 Gray's team added a CUBE operator to SQL so one query could compute totals for every combination of dimensions.
@@ -628,6 +630,7 @@ Redman argues that firms should manage data as an asset, fixing quality at the s
 ## The Government Data Quality Framework
 - id: ul19 · type: read · creator: UK Government Data Quality Hub · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/the-government-data-quality-framework
 
 ### Introduction
 Practical guidance on data quality dimensions, action plans and how to describe the quality of data to users.
@@ -656,6 +659,7 @@ Practical guidance on data quality dimensions, action plans and how to describe 
 ## Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff
 - id: ul20 · type: read · creator: Thomas Herndon, Michael Ash and Robert Pollin · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://peri.umass.edu/publication/does-high-public-debt-consistently-stifle-economic-growth-a-critique-of-reinhart-and-rogoff/
 
 ### Introduction
 A graduate student found a spreadsheet error and data choices in an influential study, showing why analyses must be checked.
@@ -728,6 +732,7 @@ Van der Aalst shows how event logs from IT systems can reveal how business proce
 ## Spider: a large-scale human-labeled dataset for complex and cross-domain semantic parsing and text-to-SQL task
 - id: ul22 · type: read · creator: Tao Yu and colleagues, Yale University · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1809.08887
 
 ### Introduction
 A benchmark of thousands of plain-language questions paired with SQL queries, used to test systems that answer questions from databases.
@@ -756,6 +761,7 @@ A benchmark of thousands of plain-language questions paired with SQL queries, us
 ## Apache Superset
 - id: ul23 · type: read · creator: Apache Software Foundation, open-source software and documentation · year: 2015 · length: about 6 hours
 - access: free | free online
+- link: https://superset.apache.org/
 
 ### Introduction
 An open-source BI platform, first built at Airbnb, for exploring data and building dashboards on top of SQL databases.

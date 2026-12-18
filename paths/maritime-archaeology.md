@@ -150,6 +150,7 @@ The explorer who found the Titanic argues that the deep ocean holds more history
 ## The Mary Rose
 - id: jn4 · type: read · creator: Mary Rose Trust · length: about 2 hours
 - access: free | free online
+- link: https://maryrose.org/discover/history/timeline
 
 ### Introduction
 The museum of Henry VIII's warship explains how it sank in 1545, how it was raised in 1982 and what the crew's belongings reveal about Tudor life.
@@ -400,6 +401,7 @@ The Belitung wreck, an Arab-style ship found off Indonesia, carried tens of thou
 ## The Skuldelev ships
 - id: jn12 · type: read · creator: Viking Ship Museum, Roskilde · length: about 2 hours
 - access: free | free online
+- link: https://vikingeskibsmuseet.dk/en/visit-the-museum/exhibitions/the-five-viking-ships
 
 ### Introduction
 The museum explains how five Viking ships were sunk around 1070 to block Roskilde Fjord, excavated in 1962 and used to build sailing replicas.
@@ -600,6 +602,7 @@ The treaty protects traces of human life under water for at least 100 years, pre
 ## *Odyssey Marine Exploration v Unidentified Shipwrecked Vessel*
 - id: jn18 · type: read · creator: US Court of Appeals for the Eleventh Circuit, with free case summaries · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://media.ca11.uscourts.gov/opinions/pub/files/201010269.pdf
 
 ### Introduction
 A treasure-hunting company had to return about 17 tonnes of coins to Spain because the wreck was a Spanish warship protected by sovereign immunity.
@@ -656,6 +659,7 @@ A clear study of the law of the sea, salvage law, warships and the UNESCO conven
 ## Agreement concerning the shipwrecked vessel RMS Titanic
 - id: jn20 · type: read · creator: United Kingdom and United States · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.gov.uk/government/publications/agreement-concerning-the-shipwrecked-vessel-rms-titanic-ts-no82019
 
 ### Introduction
 A treaty, in force since 2019, that treats the Titanic as a memorial and requires permits for any work that could disturb the wreck.

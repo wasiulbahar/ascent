@@ -577,6 +577,7 @@ Free shared technical rules for testing the safety, quality and effectiveness of
 ## Global trends in antimicrobial use in food-producing animals: 2020 to 2030
 - id: um19 · type: read · creator: Ranya Mulchandani and colleagues, *PLOS Global Public Health* · year: 2023 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10021213
 
 ### Introduction
 An open study estimating how much antibiotic is used in farm animals around the world, and forecasting rises in Asia, Africa and South America by 2030.
@@ -602,6 +603,7 @@ An open study estimating how much antibiotic is used in farm animals around the 
 ## Removing the threat of diclofenac to critically endangered Asian vultures
 - id: um20 · type: read · creator: Gerry Swan and colleagues, *PLoS Biology* · year: 2006 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1351921
 
 ### Introduction
 An open study showing that meloxicam is safe for vultures, giving governments a replacement for diclofenac, the cattle painkiller that was killing vultures across South Asia.
@@ -643,6 +645,7 @@ The final stage looks at what happens when farms cut antibiotics, the drivers of
 ## Restricting the use of antibiotics in food-producing animals
 - id: um21 · type: read · creator: Karen Tang and colleagues, *The Lancet Planetary Health* · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5785333
 
 ### Introduction
 An open review of many studies finding that limiting farm antibiotic use cut resistant bacteria in animals, and probably in people working with them.
@@ -668,6 +671,7 @@ An open review of many studies finding that limiting farm antibiotic use cut res
 ## Drivers, dynamics and epidemiology of antimicrobial resistance in animal production
 - id: um22 · type: read · creator: Food and Agriculture Organization of the United Nations (FAO) · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/3/a-i6209e.pdf
 
 ### Introduction
 A free FAO report on why resistance grows in farming, including crowding, poor hygiene, growth promoters and weak control of drug sales.

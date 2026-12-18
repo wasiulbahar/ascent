@@ -120,6 +120,7 @@ How the human body builds itself from one cell with no blueprint, through cells 
 ## The Virtual Human Embryo
 - id: dx3 · type: read · creator: Carnegie Collection, with free online images · length: about 3 hours
 - access: free | free online
+- link: https://ehd.org/virtual-human-embryo
 
 ### Introduction
 Digitised sections of real human embryos at each stage of the first eight weeks of development.
@@ -148,6 +149,7 @@ Digitised sections of real human embryos at each stage of the first eight weeks 
 ## The Node
 - id: dx4 · type: read · creator: The Company of Biologists · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://thenode.biologists.com/
 
 ### Introduction
 A community website for developmental biologists with research stories, images and careers advice.
@@ -316,6 +318,7 @@ This stage covers the great fly screen, Hox genes, Turing's patterns and the wor
 ## The Heidelberg screen
 - id: dx9 · type: read · creator: Christiane Nüsslein-Volhard and Eric Wieschaus, Nobel Prize materials · year: 1980 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1995/summary
 
 ### Introduction
 A systematic search for mutant fly embryos found the genes that divide the embryo into segments.
@@ -344,6 +347,7 @@ A systematic search for mutant fly embryos found the genes that divide the embry
 ## Hox genes
 - id: dx10 · type: read · creator: Edward Lewis, Nobel Prize materials and free explainers · year: 1978 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1995/summary
 
 ### Introduction
 Genes lined up along a chromosome in the same order as the body parts they shape, from head to tail.
@@ -400,6 +404,7 @@ Turing showed that two reacting, spreading chemicals can form spots and stripes,
 ## WormBook and *C. elegans*
 - id: dx12 · type: read · creator: WormBook community · length: about 3 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK19662/
 
 ### Introduction
 A free online guide to a tiny worm whose every cell division has been mapped, a key model for development.
@@ -728,6 +733,7 @@ Stem cells can now self-organise into structures resembling early embryos, raisi
 ## ISSCR Guidelines for Stem Cell Research
 - id: dx22 · type: read · creator: International Society for Stem Cell Research · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.isscr.org/guidelines
 
 ### Introduction
 International guidelines setting limits and review processes for embryo, stem cell and embryo model research.

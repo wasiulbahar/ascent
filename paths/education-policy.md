@@ -120,6 +120,7 @@ A journalist follows three American exchange students in Finland, South Korea an
 ## The Learning Generation: Investing in Education for a Changing World
 - id: qj3 · type: read · creator: International Commission on Financing Global Education Opportunity · year: 2016 · length: about 5 hours
 - access: free | free online
+- link: https://report.educationcommission.org/report/
 
 ### Introduction
 A global commission's report calling for a large increase in education spending so that all young people are learning by 2030.
@@ -187,6 +188,7 @@ This stage covers the Jomtien declaration, the Dakar framework, the Incheon decl
 ## World Declaration on Education for All
 - id: qj5 · type: read · creator: World Conference on Education for All, Jomtien · year: 1990 · length: about 1 hour
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20160711192841/http://www.unescobkk.org/fileadmin/user_upload/efa/JomtienDeclaration.pdf
 
 ### Introduction
 The declaration that launched the Education for All movement, calling for basic learning needs to be met for every child, youth and adult.
@@ -215,6 +217,7 @@ The declaration that launched the Education for All movement, calling for basic 
 ## The Dakar Framework for Action
 - id: qj6 · type: read · creator: World Education Forum, Dakar · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://sdgs.un.org/publications/dakar-framework-action-17848
 
 ### Introduction
 A framework adopted in Senegal setting six Education for All goals, including free primary education for all children by 2015.
@@ -443,6 +446,7 @@ This stage covers vouchers, a famous report on top-performing systems, the meani
 ## The role of government in education
 - id: qj13 · type: read · creator: Milton Friedman · year: 1955 · length: about 1 hour
 - access: free | free online
+- link: https://www.edchoice.org/about/legacy/articles/the-role-of-government-in-education/
 
 ### Introduction
 The essay proposing that governments fund schooling through vouchers that parents can spend at schools of their choice.
@@ -599,6 +603,7 @@ A comparison of unequal US schooling with high-performing nations that invested 
 ## Teaching and Learning: Achieving Quality for All
 - id: qj18 · type: read · creator: UNESCO, EFA Global Monitoring Report 2013/4 · year: 2014 · length: about 6 hours
 - access: free | free online
+- link: https://en.unesco.org/gem-report/report/2014/teaching-and-learning-achieving-quality-all
 
 ### Introduction
 A global report finding that about 250 million children were not learning the basics, and setting out strategies to provide good teachers for all.
@@ -699,6 +704,7 @@ The final stage covers cost-effective programmes, learning loss after COVID-19, 
 ## Cost-effective approaches to improve global learning: what does recent evidence tell us are “Smart Buys”?
 - id: qj21 · type: read · creator: Global Education Evidence Advisory Panel · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.worldbank.org/en/topic/teachingandlearning/publication/cost-effective-approaches-to-improve-global-learning
 
 ### Introduction
 An expert panel's ranking of programmes by cost-effectiveness, naming great buys such as teaching at the right level and structured lessons.
@@ -727,6 +733,7 @@ An expert panel's ranking of programmes by cost-effectiveness, naming great buys
 ## Where are we on education recovery?
 - id: qj22 · type: read · creator: UNICEF · year: 2022 · length: about 1 hour
 - access: free | free online
+- link: https://www.unicef.org/reports/where-are-we-education-recovery
 
 ### Introduction
 A short report on COVID-19 school closures, finding that about 147 million children missed more than half of in-person schooling.

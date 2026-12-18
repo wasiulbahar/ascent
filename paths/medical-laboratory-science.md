@@ -121,6 +121,7 @@ Short interviews with authors of new papers on laboratory tests, from heart mark
 ## WHO Model List of Essential In Vitro Diagnostics
 - id: gq3 · type: read · creator: World Health Organization · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241210263
 
 ### Introduction
 WHO's first list of the laboratory and point-of-care tests every health system should have.
@@ -373,6 +374,7 @@ The classic laboratory manual of haematology, covering blood counts, blood films
 ## Use of glycated haemoglobin (HbA1c) in the diagnosis of diabetes mellitus
 - id: gq11 · type: read · creator: World Health Organization · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/i/item/use-of-glycated-haemoglobin-(-hba1c)-in-diagnosis-of-diabetes-mellitus
 
 ### Introduction
 A WHO report accepting HbA1c of 6.5 per cent or more as a diagnosis of diabetes, if the test is properly standardised.
@@ -401,6 +403,7 @@ A WHO report accepting HbA1c of 6.5 per cent or more as a diagnosis of diabetes,
 ## Basic Malaria Microscopy
 - id: gq12 · type: read · creator: World Health Organization · year: 2010 · length: about 6 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9241547820
 
 ### Introduction
 A training manual on preparing, staining and reading thick and thin blood films to find malaria parasites.
@@ -445,6 +448,7 @@ This stage covers quality management, laboratory biosafety, antimicrobial suscep
 ## Laboratory Quality Management System Handbook
 - id: gq13 · type: read · creator: World Health Organization, US CDC and Clinical and Laboratory Standards Institute · year: 2011 · length: about 8 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241548274
 
 ### Introduction
 A handbook organised around twelve quality system essentials, from staff and equipment to documents and assessment.
@@ -473,6 +477,7 @@ A handbook organised around twelve quality system essentials, from staff and equ
 ## Laboratory biosafety manual, fourth edition
 - id: gq14 · type: read · creator: World Health Organization · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/I/item/9789240011311
 
 ### Introduction
 WHO's manual on protecting laboratory staff and the public, now built on assessing the risks of each task.
@@ -573,6 +578,7 @@ This stage covers a rapid molecular test for tuberculosis, screening donated blo
 ## Rapid molecular detection of tuberculosis and rifampin resistance (Xpert MTB/RIF)
 - id: gq17 · type: read · creator: Catharina Boehme and colleagues, *New England Journal of Medicine* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2947799
 
 ### Introduction
 A study showing that an automated cartridge test can detect tuberculosis and resistance to a key drug in under two hours.
@@ -601,6 +607,7 @@ A study showing that an automated cartridge test can detect tuberculosis and res
 ## Screening donated blood for transfusion-transmissible infections
 - id: gq18 · type: read · creator: World Health Organization · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241547888
 
 ### Introduction
 WHO recommendations that all donated blood be screened for HIV, hepatitis B, hepatitis C and syphilis.
@@ -757,6 +764,7 @@ A study showing that mass spectrometry can identify bacteria from a colony in mi
 ## Global Antimicrobial Resistance and Use Surveillance System (GLASS)
 - id: gq23 · type: read · creator: World Health Organization · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241549400
 
 ### Introduction
 A WHO system that collects laboratory data from many countries to track drug-resistant infections.

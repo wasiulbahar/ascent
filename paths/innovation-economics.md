@@ -92,6 +92,7 @@ Mokyr argues that a European “market for ideas” among scholars and craftsmen
 ## Technology over the long run
 - id: tq2 · type: read · creator: Max Roser, Our World in Data · year: 2023 · length: about 1 hour
 - access: free | free online
+- link: https://ourworldindata.org/technology-long-run
 
 ### Introduction
 A short illustrated essay showing how slowly technology changed for most of history and how fast it has changed in the last two centuries.
@@ -148,6 +149,7 @@ A short book arguing that rich economies picked the “low-hanging fruit” of c
 ## Innovation-driven economic growth
 - id: tq4 · type: read · creator: The Nobel Prize, popular information on the 2025 economics prize · year: 2025 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2025/popular-information/
 
 ### Introduction
 The Nobel committee's plain-language explanation of why Mokyr, Aghion and Howitt were honoured for showing how innovation sustains growth.
@@ -270,6 +272,7 @@ Firms follow routines, search for better ones and are selected by markets, much 
 ## Economic Welfare and the Allocation of Resources for Invention
 - id: tq8 · type: read · creator: Kenneth Arrow, in *The Rate and Direction of Inventive Activity* (NBER) · year: 1962 · length: about 2 hours
 - access: free | free online from NBER
+- link: https://www.nber.org/system/files/chapters/c2144/c2144.pdf
 
 ### Introduction
 Arrow argued that because knowledge is hard to own and risky to produce, free markets will spend too little on invention.
@@ -342,6 +345,7 @@ Solow measured how much US growth came from more capital per worker and found mo
 ## Endogenous Technological Change
 - id: tq10 · type: read · creator: Paul Romer, *Journal of Political Economy* · year: 1990 · length: about 3 hours
 - access: free | a free working paper version is available
+- link: https://www.nber.org/papers/w3210
 
 ### Introduction
 Romer built a model where profit-seeking researchers create new ideas, and because ideas are nonrival, growth can continue without limit.
@@ -598,6 +602,7 @@ Essays arguing that a country's firms, universities, banks and governments form 
 ## Science, the Endless Frontier
 - id: tq18 · type: read · creator: Vannevar Bush · year: 1945 · length: about 3 hours
 - access: free | free online
+- link: https://nsf-gov-resources.nsf.gov/2023-04/EndlessFrontier75th_w.pdf
 
 ### Introduction
 A report to the US president arguing that government should fund basic research in universities, which led to the National Science Foundation.

@@ -149,6 +149,7 @@ Three young UN workers describe idealism and disillusion on missions in Cambodia
 ## Principles of peacekeeping
 - id: tn4 · type: read · creator: United Nations Peacekeeping · length: about 2 hours
 - access: free | free online
+- link: https://peacekeeping.un.org/en/node/132275
 
 ### Introduction
 The UN's own guide to what peacekeepers do, where missions serve and the principles that guide them.
@@ -187,6 +188,7 @@ This stage covers the lessons of the first armed peacekeeping force, an agenda f
 ## Summary study of the experience derived from the establishment and operation of the Force
 - id: tn5 · type: read · creator: Dag Hammarskjöld, UN Secretary-General · year: 1958 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/594711/files/A_3943-EN.pdf
 
 ### Introduction
 The Secretary-General's lessons from the first armed UN force in Egypt, setting out ideas such as consent of the host country and impartiality.
@@ -271,6 +273,7 @@ A standard textbook on the theory and practice of peace operations, from traditi
 ## United Nations Peacekeeping Operations: Principles and Guidelines
 - id: tn8 · type: read · creator: UN Department of Peacekeeping Operations · year: 2008 · length: about 4 hours
 - access: free | free online
+- link: https://peacekeeping.un.org/sites/default/files/capstone_eng_0.pdf
 
 ### Introduction
 The UN's doctrine, often called the Capstone Doctrine, built on consent, impartiality and the non-use of force except in self-defence and defence of the mandate.
@@ -343,6 +346,7 @@ An inquiry finding that the UN ignored warnings, gave its mission too few troops
 ## Report of the Panel on United Nations Peace Operations (the Brahimi Report)
 - id: tn10 · type: read · creator: Lakhdar Brahimi and panel · year: 2000 · length: about 5 hours
 - access: free | free online
+- link: https://documents.un.org/doc/undoc/gen/n00/594/71/pdf/n0059471.pdf
 
 ### Introduction
 A landmark review calling for clear, achievable mandates, robust rules of engagement and enough troops and money to do the job.
@@ -371,6 +375,7 @@ A landmark review calling for clear, achievable mandates, robust rules of engage
 ## Uniting Our Strengths for Peace: Politics, Partnership and People
 - id: tn11 · type: read · creator: High-Level Independent Panel on Peace Operations, chaired by José Ramos-Horta · year: 2015 · length: about 5 hours
 - access: free | free online
+- link: https://documents.un.org/doc/undoc/gen/n15/181/45/pdf/n1518145.pdf
 
 ### Introduction
 A review arguing that political solutions, not military force alone, must drive peace operations, with partnerships and a focus on people.
@@ -527,6 +532,7 @@ A book arguing that peacekeepers succeed mainly through persuasion, inducement a
 ## The extraordinary relationship between peacekeeping and peace
 - id: tn16 · type: read · creator: Barbara Walter, Lise Morjé Howard and Virginia Page Fortna, *British Journal of Political Science* · year: 2021 · length: about 2 hours
 - access: free | open access
+- link: https://www.cambridge.org/core/journals/british-journal-of-political-science/article/extraordinary-relationship-between-peacekeeping-and-peace/D2D5D262B60315387B0B23D1D4F79CC9
 
 ### Introduction
 A review of studies concluding that peacekeeping reliably reduces violence and helps peace last, one of the strongest findings in the field.
@@ -571,6 +577,7 @@ This stage covers the Security Council's first resolution on protecting civilian
 ## UN Security Council Resolution 1265 on the protection of civilians in armed conflict
 - id: tn17 · type: read · creator: United Nations Security Council · year: 1999 · length: about 1 hour
 - access: free | free online
+- link: https://digitallibrary.un.org/record/285718/files/S_RES_1265%281999%29-EN.pdf
 
 ### Introduction
 The Council's first resolution on protecting civilians in war, which opened the way for missions mandated to protect them.

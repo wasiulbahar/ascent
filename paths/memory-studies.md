@@ -121,6 +121,7 @@ A documentary set in Chile's Atacama Desert, where astronomers study the distant
 ## Hiroshima Peace Memorial Museum online
 - id: qd3 · type: read · creator: Hiroshima Peace Memorial Museum · year: 1955 · length: about 3 hours
 - access: free | free online
+- link: https://hpmmuseum.jp
 
 ### Introduction
 Free online exhibitions, survivor testimonies and objects about the atomic bombing of Hiroshima on 6 August 1945.
@@ -472,6 +473,7 @@ A study of Holocaust memorials in several countries, including 'counter-monument
 ## Kigali Genocide Memorial
 - id: qd14 · type: read · creator: Kigali Genocide Memorial and Aegis Trust · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://kgm.rw
 
 ### Introduction
 The memorial and its free website remember the 1994 genocide against the Tutsi in Rwanda, where more than 250,000 victims are buried.
@@ -528,6 +530,7 @@ A report documenting thousands of racial terror lynchings in the United States, 
 ## Vietnam Veterans Memorial
 - id: qd16 · type: read · creator: Maya Lin and the US National Park Service · year: 1982 · length: about 1 hour
 - access: free | free online
+- link: https://www.nps.gov/vive/index.htm
 
 ### Introduction
 A black granite wall in Washington carved with the names of more than 58,000 Americans who died in the Vietnam War, designed by a young student.
@@ -656,6 +659,7 @@ A philosopher compares how Germany has worked through the Nazi past with how the
 ## Stolpersteine
 - id: qd20 · type: read · creator: Gunter Demnig · year: 1992 · length: about 1 hour
 - access: free | free online
+- link: https://www.stolpersteine.eu/en
 
 ### Introduction
 Small brass plaques set in the pavement outside the last chosen homes of victims of the Nazis, now the largest decentralised memorial in the world.

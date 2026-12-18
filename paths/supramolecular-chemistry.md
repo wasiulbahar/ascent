@@ -243,6 +243,7 @@ Pedersen tells how an unexpected by-product led him to ring-shaped molecules tha
 ## The design of molecular hosts, guests, and their complexes
 - id: ys7 · type: read · creator: Donald J. Cram, Nobel lecture · year: 1987 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/cram-lecture.pdf
 
 ### Introduction
 Cram explains how he designed rigid host molecules, built from molecular models, that are shaped in advance to fit guests.
@@ -271,6 +272,7 @@ Cram explains how he designed rigid host molecules, built from molecular models,
 ## Supramolecular chemistry: scope and perspectives
 - id: ys8 · type: read · creator: Jean-Marie Lehn, Nobel lecture · year: 1987 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1987/lehn/lecture/
 
 ### Introduction
 Lehn sets out the new field: cryptands that trap ions, receptors, carriers across membranes and future molecular devices.
@@ -443,6 +445,7 @@ This stage covers the Nobel lectures on interlocked molecules, Feringa's first l
 ## From chemical topology to molecular machines
 - id: ys13 · type: read · creator: Jean-Pierre Sauvage, Nobel lecture · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/sauvage-lecture.pdf
 
 ### Introduction
 Sauvage explains how a copper ion can hold two rings in place so they can be linked like a chain.
@@ -471,6 +474,7 @@ Sauvage explains how a copper ion can hold two rings in place so they can be lin
 ## Mechanically interlocked molecules: molecular shuttles, switches, and machines
 - id: ys14 · type: read · creator: J. Fraser Stoddart, Nobel lecture · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/stoddart-lecture.pdf
 
 ### Introduction
 Stoddart describes rotaxanes, rings threaded on axles, that shuttle between stations when chemists change conditions.
@@ -655,6 +659,7 @@ Yaghi shows how metal clusters and organic linkers can be stitched into porous f
 ## The Nobel Prize in Chemistry 2025: metal–organic frameworks
 - id: ys20 · type: read · creator: The Royal Swedish Academy of Sciences · year: 2025 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2025/popular-information/
 
 ### Introduction
 Free explainers on the work of Susumu Kitagawa, Richard Robson and Omar Yaghi on porous crystals that can harvest water and trap gases.

@@ -188,6 +188,7 @@ This stage builds foundations: a free textbook, functions and graphs, limits and
 ## Calculus Volume 1
 - id: cc5 · type: read · creator: OpenStax · year: 2016 · length: about 30 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/calculus-volume-1/pages/preface
 
 ### Introduction
 A free textbook. Read the chapters on functions, limits and continuity.
@@ -274,6 +275,7 @@ Clear free notes and practice problems on limits, one-sided limits, limits at in
 ## The derivative as a limit
 - id: cc8 · type: read · creator: OpenStax *Calculus Volume 1*, chapter 3 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/calculus-volume-1/pages/3-introduction
 
 ### Introduction
 The derivative is the limit of the slope between two points as they come together: the slope of the tangent line.
@@ -373,6 +375,7 @@ The chain rule differentiates functions inside functions: multiply the outer der
 ## Optimisation
 - id: cc11 · type: read · creator: OpenStax *Calculus Volume 1*, chapter 4 · length: about 8 hours
 - access: free | free online
+- link: https://openstax.org/books/calculus-volume-1/pages/4-introduction
 
 ### Introduction
 Maxima and minima occur where the derivative is zero or undefined; use this to find the largest area, least cost or best design.
@@ -446,6 +449,7 @@ This stage teaches integration: Riemann sums, the fundamental theorem, technique
 ## Riemann sums and area
 - id: cc13 · type: read · creator: OpenStax *Calculus Volume 1*, chapter 5 · length: about 8 hours
 - access: free | free online
+- link: https://openstax.org/books/calculus-volume-1/pages/5-introduction
 
 ### Introduction
 Approximate the area under a curve with rectangles; as they get thinner, the sum approaches the integral.
@@ -532,6 +536,7 @@ Substitution, integration by parts and partial fractions turn hard integrals int
 ## Applications: area, volume and work
 - id: cc16 · type: read · creator: OpenStax *Calculus Volume 1*, chapter 6 · length: about 8 hours
 - access: free | free online
+- link: https://openstax.org/books/calculus-volume-1/pages/6-introduction
 
 ### Introduction
 Integrals find the area between curves, volumes of solids of revolution, and work done by a varying force.
@@ -576,6 +581,7 @@ This stage studies infinite series and differential equations: convergence, Tayl
 ## Sequences and series
 - id: cc17 · type: read · creator: OpenStax *Calculus Volume 2*, chapters 5–6 · length: about 12 hours
 - access: free | free online
+- link: https://openstax.org/books/calculus-volume-2/pages/5-introduction
 
 ### Introduction
 When do infinite sums add up to a finite number? 1 + 1/2 + 1/4 + … converges to 2; 1 + 1/2 + 1/3 + … diverges.

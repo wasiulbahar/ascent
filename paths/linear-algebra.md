@@ -150,6 +150,7 @@ A free online textbook with interactive figures you can rotate and drag, coverin
 ## Systems of linear equations
 - id: la4 · type: read · creator: OpenStax *College Algebra*, chapter 7 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/college-algebra/pages/7-1-systems-of-linear-equations-two-variables
 
 ### Introduction
 Solving several linear equations at once by substitution, elimination and matrices, and recognising when there are no or infinitely many solutions.
@@ -245,6 +246,7 @@ Strang's textbook, companion to his lectures, with clear explanations and many e
 ## Interactive Linear Algebra
 - id: la7 · type: read · creator: Dan Margalit and Joseph Rabinoff, Georgia Tech · length: about 25 hours
 - access: free | free online
+- link: https://textbooks.math.gatech.edu/ila/
 
 ### Introduction
 A free textbook with interactive demos on linear independence, span, matrix transformations and composition.
@@ -273,6 +275,7 @@ A free textbook with interactive demos on linear independence, span, matrix tran
 ## Determinants and inverses
 - id: la8 · type: read · creator: Margalit and Rabinoff, *Interactive Linear Algebra*, chapters 3 and 4 · length: about 8 hours
 - access: free | free online
+- link: https://textbooks.math.gatech.edu/ila/
 
 ### Introduction
 A square matrix has an inverse exactly when its determinant is not zero; the determinant is the factor by which it scales volume.
@@ -375,6 +378,7 @@ An eigenvector keeps its direction under a transformation and is only stretched 
 ## The $25,000,000,000 Eigenvector
 - id: la11 · type: read · creator: Kurt Bryan and Tanya Leise, *SIAM Review* · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://rose-hulman.edu/~bryan/google.html
 
 ### Introduction
 Explains how Google's PageRank ranks web pages by finding an eigenvector of a huge matrix of links.
@@ -403,6 +407,7 @@ Explains how Google's PageRank ranks web pages by finding an eigenvector of a hu
 ## Orthogonality and least squares
 - id: la12 · type: read · creator: Strang, MIT 18.06 lectures 14–17 · length: about 6 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-14-orthogonal-vectors-and-subspaces/
 
 ### Introduction
 When a system has no exact solution, least squares finds the best fit by projecting onto the column space; this is how lines are fitted to data.
@@ -447,6 +452,7 @@ This stage moves from computing to proving: a guide to proofs, Axler's free proo
 ## Book of Proof
 - id: la13 · type: read · creator: Richard Hammack · year: 2009 · length: about 20 hours
 - access: free | free online
+- link: https://open.umn.edu/opentextbooks/textbooks/book-of-proof
 
 ### Introduction
 A free introduction to proofs: logic, sets, direct proof, contradiction and induction.
@@ -475,6 +481,7 @@ A free introduction to proofs: logic, sets, direct proof, contradiction and indu
 ## Linear Algebra Done Right
 - id: la14 · type: read · creator: Sheldon Axler · year: 1995 · length: about 50 hours
 - access: free | free online
+- link: https://linear.axler.net/
 
 ### Introduction
 A proof-based textbook that develops linear maps and vector spaces with minimal use of determinants; the fourth edition is free online.
@@ -503,6 +510,7 @@ A proof-based textbook that develops linear maps and vector spaces with minimal 
 ## Inner products and the spectral theorem
 - id: la15 · type: read · creator: Axler, *Linear Algebra Done Right*, chapters 6 and 7 · length: about 15 hours
 - access: free | free online
+- link: https://linear.axler.net/
 
 ### Introduction
 Inner products give lengths and angles; the spectral theorem says symmetric (self-adjoint) matrices can be diagonalised by an orthonormal basis.
@@ -605,6 +613,7 @@ A practical course using Python notebooks: matrix decompositions for topic model
 ## NumPy linear algebra
 - id: la18 · type: read · creator: NumPy documentation · length: about 4 hours
 - access: free | free online
+- link: https://numpy.org/doc/stable/reference/routines.linalg.html
 
 ### Introduction
 NumPy's linalg module solves systems, computes eigenvalues and decompositions using fast, well-tested libraries.
@@ -633,6 +642,7 @@ NumPy's linalg module solves systems, computes eigenvalues and decompositions us
 ## Introduction to Applied Linear Algebra
 - id: la19 · type: read · creator: Stephen Boyd and Lieven Vandenberghe · year: 2018 · length: about 30 hours
 - access: free | free online
+- link: https://web.stanford.edu/~boyd/vmls/
 
 ### Introduction
 A free book on vectors, matrices and least squares applied to data fitting, classification, control and finance.
@@ -705,6 +715,7 @@ The final stage applies linear algebra: machine learning, computer graphics, qua
 ## Mathematics for Machine Learning
 - id: la21 · type: read · creator: Marc Peter Deisenroth, A. Aldo Faisal and Cheng Soon Ong · year: 2020 · length: about 30 hours
 - access: free | free online
+- link: https://mml-book.github.io/
 
 ### Introduction
 A free book on the linear algebra, geometry and calculus behind machine learning, including principal component analysis.
@@ -789,6 +800,7 @@ Quantum states are unit vectors of complex numbers and quantum gates are unitary
 ## Markov chains
 - id: la24 · type: read · creator: Victor Powell and Lewis Lehe, *Markov Chains Explained Visually* · length: about 2 hours
 - access: free | free online
+- link: https://setosa.io/ev/markov-chains/
 
 ### Introduction
 A Markov chain moves between states with fixed probabilities; its long-run behaviour is an eigenvector of the transition matrix.

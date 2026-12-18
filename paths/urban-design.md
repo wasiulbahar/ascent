@@ -401,6 +401,7 @@ Lynch proposes measures of a good city: vitality, sense, fit, access and control
 ## Charter of the New Urbanism
 - id: uc12 · type: read · creator: Congress for the New Urbanism · year: 1996 · length: about 1 hour
 - access: free | free online
+- link: https://www.cnu.org/who-we-are/charter-new-urbanism
 
 ### Introduction
 A short charter of principles for walkable, mixed-use neighbourhoods, arranged at the scales of the region, the neighbourhood and the block.
@@ -601,6 +602,7 @@ Seoul removed an elevated highway and restored the buried stream beneath it, cre
 ## A New Strategy of Sustainable Neighbourhood Planning: Five Principles
 - id: uc18 · type: read · creator: UN-Habitat · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://unhabitat.org/sites/default/files/download-manager-files/A%20New%20Strategy%20of%20Sustainable%20Neighbourhood%20Planning%20Five%20principles.pdf
 
 ### Introduction
 Five principles for fast-growing cities: enough street space, high density, mixed land use, social mix and limited single-use zones.

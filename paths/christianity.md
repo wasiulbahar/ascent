@@ -368,6 +368,7 @@ Councils such as Nicaea (325) and Chalcedon (451) defined beliefs about the Trin
 ## Confessions
 - id: ch11 · type: read · creator: Augustine of Hippo · year: c. 397–400 · length: about 10 hours
 - access: free | free online (out of copyright translations)
+- link: https://www.gutenberg.org/cache/epub/3296/pg3296-images.html
 
 ### Introduction
 The North African bishop's autobiography of his restless youth and conversion, which deeply shaped Western Christian thought on sin, grace and the self.
@@ -469,6 +470,7 @@ An introduction to Eastern Orthodoxy: its history, the 1054 schism with Rome, ic
 ## The Catholic Church and Vatican II
 - id: ch14 · type: read · creator: Documents of the Second Vatican Council; John O'Malley, *What Happened at Vatican II* · year: 1962–65 / 2008 · length: about 8 hours
 - access: free-and-paid | council documents are free
+- link: https://www.vatican.va/archive/hist_councils/ii_vatican_council/index.htm
 
 ### Introduction
 The Catholic Church, led by the pope, is the largest Christian body; the Second Vatican Council (1962–65) allowed Mass in local languages and opened dialogue with other faiths.
@@ -569,6 +571,7 @@ This stage studies Christian thought: Aquinas, mystics, modern theologians, and 
 ## Thomas Aquinas (Summa Theologiae selections)
 - id: ch17 · type: read · creator: Thomas Aquinas; Edward Feser or Brian Davies on Aquinas · year: 1265–1274 · length: about 8 hours
 - access: free-and-paid | the *Summa* is free online
+- link: https://www.newadvent.org/summa/
 
 ### Introduction
 Aquinas combined Christian faith with Aristotle's philosophy, including his “five ways” arguing for God's existence.

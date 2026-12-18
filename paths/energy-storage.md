@@ -187,6 +187,7 @@ This stage teaches what happens inside a battery: oxidation and reduction, elect
 ## Batteries and fuel cells
 - id: gz5 · type: read · creator: OpenStax *Chemistry 2e*, section 17.5 · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells
 
 ### Introduction
 A free textbook section explaining how primary and rechargeable batteries and fuel cells turn chemical energy into electricity.
@@ -344,6 +345,7 @@ A course series on modelling cells and estimating their state of charge and stat
 ## BATTERY 2030+ Roadmap
 - id: gz10 · type: read · creator: BATTERY 2030+ initiative (Kristina Edström and colleagues) · year: 2020 · length: about 5 hours
 - access: free | free online
+- link: https://strategiska.se/wp-content/uploads/battery-2030_roadmap-24-march.pdf
 
 ### Introduction
 A European research roadmap for future batteries: discovering materials faster with AI and robots, and building cells that sense their own health and even heal themselves.
@@ -372,6 +374,7 @@ A European research roadmap for future batteries: discovering materials faster w
 ## Auxiliary Power Unit Battery Fire, Japan Airlines Boeing 787
 - id: gz11 · type: read · creator: US National Transportation Safety Board · year: 2014 · length: about 4 hours
 - access: free | free online
+- link: https://www.ntsb.gov/investigations/accidentreports/reports/air1401.pdf
 
 ### Introduction
 In 2013 a lithium-ion battery caught fire on a parked 787 in Boston. The NTSB found an internal short circuit spread thermal runaway from cell to cell.
@@ -444,6 +447,7 @@ Power grids need storage over seconds, hours, days and seasons. This stage cover
 ## The Future of Energy Storage
 - id: gz13 · type: read · creator: MIT Energy Initiative · year: 2022 · length: about 8 hours for the summary chapters
 - access: free | free online
+- link: https://economics.mit.edu/sites/default/files/2022-08/The-Future-of-Energy-Storage%20Final_0.pdf
 
 ### Introduction
 An MIT study showing how storage of different durations lets grids rely on wind and solar, and what policies and technologies are needed.
@@ -472,6 +476,7 @@ An MIT study showing how storage of different durations lets grids rely on wind 
 ## Global pumped hydro atlas
 - id: gz14 · type: read · creator: Andrew Blakers and colleagues, Australian National University · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://re100.eng.anu.edu.au/global/
 
 ### Introduction
 An interactive world map of hundreds of thousands of possible off-river pumped hydro sites, showing that far more storage is possible than is needed.
@@ -528,6 +533,7 @@ A textbook covering thermal, mechanical, chemical and electrochemical storage, w
 ## Innovation Outlook: Thermal Energy Storage
 - id: gz16 · type: read · creator: International Renewable Energy Agency · year: 2020 · length: about 5 hours
 - access: free | free online
+- link: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Nov/IRENA_Innovation_Outlook_TES_2020.pdf
 
 ### Introduction
 IRENA's review of storing energy as heat or cold, from molten salt at solar power plants to ice and hot water tanks in buildings.
@@ -756,6 +762,7 @@ An open-access review of how spent car batteries can be reused, taken apart and 
 ## Battery Passport
 - id: gz23 · type: read · creator: Global Battery Alliance · length: about 2 hours
 - access: free | free online
+- link: https://globalbattery.org/battery-passport/
 
 ### Introduction
 A digital record for each battery showing where its materials came from, its carbon footprint and its health, which European law will require for many batteries.

@@ -316,6 +316,7 @@ This stage covers guidelines on sickness from cancer treatment, life after cance
 ## MASCC/ESMO antiemetic guidelines
 - id: vj9 · type: read · creator: Multinational Association of Supportive Care in Cancer and European Society for Medical Oncology · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10937211/
 
 ### Introduction
 International guidance on preventing nausea and vomiting caused by chemotherapy and radiotherapy.
@@ -472,6 +473,7 @@ A tested set of questions that helps clinicians ask patients what they understan
 ## PREPARE for Your Care
 - id: vj14 · type: read · creator: Rebecca Sudore and colleagues · length: about 2 hours
 - access: free | free online
+- link: https://prepareforyourcare.org/en/prepare/welcome
 
 ### Introduction
 A free, easy-to-read website with videos that helps people choose a medical decision-maker and talk about their wishes.
@@ -572,6 +574,7 @@ This stage covers palliative care in primary health care, fair access to pain me
 ## Integrating palliative care and symptom relief into primary health care
 - id: vj17 · type: read · creator: World Health Organization · year: 2018 · length: about 5 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/integrating-palliative-care-and-symptom-relief-into-primary-health-care
 
 ### Introduction
 A guide for planners on bringing pain and symptom relief into everyday local health services.
@@ -628,6 +631,7 @@ Guidance on making medicines such as morphine available to patients while preven
 ## APCA Standards for Providing Quality Palliative Care across Africa
 - id: vj19 · type: read · creator: African Palliative Care Association · year: 2010 · length: about 4 hours
 - access: free | free online
+- link: https://www.africanpalliativecare.org/pdf/Standards%20for%20Providing%20Quality%20Palliative%20Care%20Across%20Africa.pdf
 
 ### Introduction
 Standards for palliative services across Africa, covering pain control, home care, children and work with communities.

@@ -64,6 +64,7 @@ Begin with a warning about a digital dark age, a magazine story about archiving 
 ## Avoiding a Digital Dark Age
 - id: wr1 · type: read · creator: Kurt D. Bollacker, *American Scientist* · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://longnow.org/ideas/avoiding-a-digital-dark-age
 
 ### Introduction
 Explains why digital data is more fragile than paper or stone: storage media decay, formats go out of date and nobody may remember how to read them.
@@ -188,6 +189,7 @@ This stage covers the 1996 report that defined the problem, a famous warning abo
 ## Preserving Digital Information
 - id: wr5 · type: read · creator: Donald Waters and John Garrett, Task Force on Archiving of Digital Information · year: 1996 · length: about 4 hours
 - access: free | free online
+- link: https://www.clir.org/pubs/reports/pub63/
 
 ### Introduction
 The founding report: it argued that the creators and owners of digital information must take responsibility for it, and that archives need a rescue mechanism for material at risk.
@@ -244,6 +246,7 @@ Imagines grandchildren in 2045 finding a CD they can no longer read, and argues 
 ## The Open Archival Information System (OAIS) Reference Model: Introductory Guide
 - id: wr7 · type: read · creator: Brian Lavoie, Digital Preservation Coalition · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.7207/twr14-02
 
 ### Introduction
 A plain guide to OAIS, the standard model of an archive, with packages for submission, storage and access and a “designated community” of users.
@@ -316,6 +319,7 @@ This stage covers how to judge whether a file format will last, the case for emu
 ## Sustainability of Digital Formats
 - id: wr9 · type: read · creator: Library of Congress · length: about 4 hours
 - access: free | free online
+- link: https://www.loc.gov/preservation/digital/formats/index.html
 
 ### Introduction
 A free website that judges hundreds of file formats against factors such as openness, adoption, self-documentation and dependence on other software.
@@ -344,6 +348,7 @@ A free website that judges hundreds of file formats against factors such as open
 ## Avoiding Technological Quicksand
 - id: wr10 · type: read · creator: Jeff Rothenberg, Council on Library and Information Resources · year: 1999 · length: about 4 hours
 - access: free | free online
+- link: https://www.clir.org/pubs/reports/rothenberg/pub77/
 
 ### Introduction
 Argues that repeatedly converting files to new formats loses meaning, and that running original software on emulated hardware is a sounder foundation.
@@ -372,6 +377,7 @@ Argues that repeatedly converting files to new formats loses meaning, and that r
 ## PREMIS Data Dictionary for Preservation Metadata
 - id: wr11 · type: read · creator: PREMIS Editorial Committee, Library of Congress · year: 2015 · length: about 6 hours
 - access: free | free online
+- link: https://loc.gov/standards/premis/v3/
 
 ### Introduction
 The standard list of what to record to keep digital objects usable, organised around objects, events, agents and rights.
@@ -528,6 +534,7 @@ A practitioner's guide to building a programme step by step, from policy and sel
 ## Levels of Digital Preservation
 - id: wr16 · type: read · creator: National Digital Stewardship Alliance · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.ndsa.org/publications/levels-of-digital-preservation/
 
 ### Introduction
 A one-page grid that helps any organisation rate itself from level 1 to 4 across storage, integrity, control, metadata and content.
@@ -572,6 +579,7 @@ This stage covers forensic methods for writers' hard drives, a programme rescuin
 ## Digital Forensics and Born-Digital Content in Cultural Heritage Collections
 - id: wr17 · type: read · creator: Matthew Kirschenbaum, Richard Ovenden and Gabriela Redwine, CLIR · year: 2010 · length: about 4 hours
 - access: free | free online
+- link: https://www.clir.org/wp-content/uploads/sites/6/pub149.pdf
 
 ### Introduction
 Shows how archives can borrow police forensic tools, such as write blockers and disk images, to collect writers' and scientists' computers safely.
@@ -600,6 +608,7 @@ Shows how archives can borrow police forensic tools, such as write blockers and 
 ## Endangered Archives Programme
 - id: wr18 · type: read · creator: British Library · year: 2004 · length: about 3 hours
 - access: free | free online collections
+- link: https://eap.bl.uk
 
 ### Introduction
 Funds local teams to copy fragile archives in danger, from palm-leaf manuscripts to photographs, in dozens of countries, and puts them online free.
@@ -656,6 +665,7 @@ A declaration from a conference of experts urging governments and institutions t
 ## Does Information Really Want to be Free? Indigenous Knowledge Systems and the Question of Openness
 - id: wr20 · type: read · creator: Kimberly Christen, *International Journal of Communication* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://ijoc.org/index.php/ijoc/article/view/1618
 
 ### Introduction
 Describes the Mukurtu platform built with Warumungu people in Australia, which lets communities set who may see sacred or private material.
@@ -700,6 +710,7 @@ The final stage covers a study of broken links in science, storing data in DNA, 
 ## Scholarly Context Not Found: One in Five Articles Suffers from Reference Rot
 - id: wr21 · type: read · creator: Martin Klein, Herbert Van de Sompel and colleagues, *PLOS ONE* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4277367
 
 ### Introduction
 Checked web links in millions of science articles and found that about one in five articles cited at least one web page that had changed or vanished.

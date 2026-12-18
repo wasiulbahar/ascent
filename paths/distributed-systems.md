@@ -271,6 +271,7 @@ An algorithm that records a consistent picture of a running system, including me
 ## Distributed Systems
 - id: dy8 · type: read · creator: Maarten van Steen and Andrew Tanenbaum · year: 2002 · length: about 50 hours
 - access: free-and-paid | a free digital edition is available
+- link: https://www.distributed-systems.net/index.php/books/ds3/
 
 ### Introduction
 A standard textbook covering architectures, communication, naming, synchronisation, replication and fault tolerance.
@@ -315,6 +316,7 @@ This stage covers the impossibility of consensus, Byzantine faults, the Paxos pr
 ## Impossibility of Distributed Consensus with One Faulty Process
 - id: dy9 · type: read · creator: Michael Fischer, Nancy Lynch and Michael Paterson · year: 1985 · length: about 3 hours
 - access: free | free online
+- link: https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf
 
 ### Introduction
 The FLP result: no algorithm can guarantee consensus in an asynchronous system if even one process may crash.
@@ -399,6 +401,7 @@ A short explanation of the Paxos protocol, in which proposers and acceptors agre
 ## Practical Byzantine Fault Tolerance
 - id: dy12 · type: read · creator: Miguel Castro and Barbara Liskov · year: 1999 · length: about 3 hours
 - access: free | free online
+- link: https://www.usenix.org/legacy/events/osdi99/full_papers/castro/castro_html/castro.html
 
 ### Introduction
 A protocol fast enough for real services that tolerates nodes that behave arbitrarily or maliciously.
@@ -443,6 +446,7 @@ This stage covers linearizability, eventual consistency, data types that merge t
 ## Linearizability
 - id: dy13 · type: read · creator: Maurice Herlihy and Jeannette Wing · year: 1990 · length: about 3 hours
 - access: free | free online
+- link: https://www.cs.columbia.edu/~wing/publications/HerlihyWing90.pdf
 
 ### Introduction
 A strong consistency model: every operation appears to happen at one instant between its start and finish.
@@ -471,6 +475,7 @@ A strong consistency model: every operation appears to happen at one instant bet
 ## Eventually Consistent
 - id: dy14 · type: read · creator: Werner Vogels · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://www.allthingsdistributed.com/2008/12/eventually_consistent.html
 
 ### Introduction
 Amazon's chief technology officer explains why large services accept temporary disagreement between copies.
@@ -499,6 +504,7 @@ Amazon's chief technology officer explains why large services accept temporary d
 ## Conflict-free replicated data types
 - id: dy15 · type: read · creator: Marc Shapiro, Nuno Preguiça, Carlos Baquero and Marek Zawirski · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://hal.archives-ouvertes.fr/inria-00609399v1
 
 ### Introduction
 Data types designed so that copies edited separately always merge to the same result, used in collaborative apps.
@@ -527,6 +533,7 @@ Data types designed so that copies edited separately always merge to the same re
 ## Chain Replication for Supporting High Throughput and Availability
 - id: dy16 · type: read · creator: Robbert van Renesse and Fred Schneider · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://www.usenix.org/legacy/events/osdi04/tech/full_papers/renesse/renesse_html/
 
 ### Introduction
 Servers arranged in a chain: writes enter at the head, reads go to the tail, giving strong consistency simply.
@@ -599,6 +606,7 @@ A way to spread data across servers so that adding or removing one server moves 
 ## Bigtable: A Distributed Storage System for Structured Data
 - id: dy18 · type: read · creator: Fay Chang and colleagues, Google · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://research.google/pubs/bigtable-a-distributed-storage-system-for-structured-data/
 
 ### Introduction
 A huge sorted table spread over thousands of machines, used for web indexing, maps and more.
@@ -627,6 +635,7 @@ A huge sorted table spread over thousands of machines, used for web indexing, ma
 ## ZooKeeper: Wait-free Coordination for Internet-scale Systems
 - id: dy19 · type: read · creator: Patrick Hunt and colleagues, Yahoo! · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.usenix.org/conference/usenix-atc-10/zookeeper-wait-free-coordination-internet-scale-systems
 
 ### Introduction
 A small, reliable service that other systems use for configuration, locks and leader election.
@@ -699,6 +708,7 @@ The final stage covers breaking databases on purpose, formal methods at a cloud 
 ## Jepsen
 - id: dy21 · type: read · creator: Kyle Kingsbury · year: 2013 · length: about 4 hours
 - access: free | free online
+- link: https://jepsen.io/
 
 ### Introduction
 Detailed public analyses that inject network partitions into databases and check whether they keep their promises.
@@ -755,6 +765,7 @@ Engineers wrote precise TLA+ specifications of designs and found serious bugs be
 ## Simple Testing Can Prevent Most Critical Failures
 - id: dy23 · type: read · creator: Ding Yuan and colleagues · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.usenix.org/conference/osdi14/technical-sessions/presentation/yuan
 
 ### Introduction
 A study of real failures in distributed systems found most came from poorly handled errors that simple tests would catch.

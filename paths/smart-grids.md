@@ -64,6 +64,7 @@ The grid is the largest machine people have built, and it is changing fast. This
 ## The Smart Grid: An Introduction
 - id: qve1 · type: read · creator: US Department of Energy · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://www.energy.gov/oe/downloads/smart-grid-introduction-0
 
 ### Introduction
 A short, illustrated guide explaining why the old one-way grid is struggling and how sensors, communications and two-way power flows can make it smarter.
@@ -148,6 +149,7 @@ A free roadmap setting out how smart grids could develop worldwide by 2050, with
 ## Electricity Grids and Secure Energy Transitions
 - id: qve4 · type: read · creator: International Energy Agency · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions
 
 ### Introduction
 A free report finding that grid building has fallen behind wind, solar and electric vehicles, and that about 80 million kilometres of lines must be added or replaced by 2040.
@@ -443,6 +445,7 @@ This stage covers the sources of flexibility a renewable grid needs: demand resp
 ## Assessment of Demand Response and Advanced Metering
 - id: qve13 · type: read · creator: US Federal Energy Regulatory Commission · year: 2006 · length: about 4 hours
 - access: free | free online
+- link: https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/FERC_Assessment_of_Demand_Response_and_Advance_Metering.pdf
 
 ### Introduction
 A free report, now updated yearly, on how customers can be paid or priced to use less power at peak times, and how advanced meters make this possible.
@@ -471,6 +474,7 @@ A free report, now updated yearly, on how customers can be paid or priced to use
 ## Initial operation of the Hornsdale Power Reserve Battery Energy Storage System
 - id: qve14 · type: read · creator: Australian Energy Market Operator (AEMO) · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.aemo.com.au/-/media/Files/Media_Centre/2018/Initial-operation-of-the-Hornsdale-Power-Reserve.pdf
 
 ### Introduction
 A free report on the big battery's first months, showing how it supplied fast frequency control and helped when a coal unit tripped.
@@ -655,6 +659,7 @@ A veteran journalist investigates how prepared governments and people would be i
 ## Final Report of the Investigation Committee on the 28 September 2003 Blackout in Italy
 - id: qve20 · type: read · creator: Union for the Co-ordination of Transmission of Electricity (UCTE) · year: 2004 · length: about 4 hours
 - access: free | free online
+- link: https://eepublicdownloads.entsoe.eu/clean-documents/pre2015/publications/ce/otherreports/20040427_UCTE_IC_Final_report.pdf
 
 ### Introduction
 A tree flashover on a Swiss line started a chain of failures that cut Italy off from its neighbours and blacked out almost the whole country.

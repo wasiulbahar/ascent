@@ -315,6 +315,7 @@ This stage reads the 1961 Vienna Convention, the leading commentary on it, the T
 ## Vienna Convention on Diplomatic Relations
 - id: zi9 · type: read · creator: United Nations · year: 1961 · length: about 3 hours
 - access: free | free online
+- link: https://legal.un.org/avl/HA/vcdr/vcdr.html
 
 ### Introduction
 The treaty making embassy premises inviolable, protecting the diplomatic bag and giving diplomats immunity from arrest and local courts.
@@ -371,6 +372,7 @@ The leading article-by-article commentary on the 1961 Convention, drawing on sta
 ## *United States Diplomatic and Consular Staff in Tehran*
 - id: zi11 · type: read · creator: International Court of Justice, with free case summaries · year: 1980 · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/case/64
 
 ### Introduction
 The court held Iran responsible for failing to protect the US embassy and for later endorsing the hostage-taking.
@@ -399,6 +401,7 @@ The court held Iran responsible for failing to protect the US embassy and for la
 ## *Asylum case* (Colombia v Peru)
 - id: zi12 · type: read · creator: International Court of Justice, with free case summaries · year: 1950 · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/case/7
 
 ### Introduction
 After Colombia sheltered a Peruvian political leader in its embassy, the court held that diplomatic asylum is not a general right in international law.
@@ -443,6 +446,7 @@ This stage reads the 1963 consular convention and three World Court cases about 
 ## Vienna Convention on Consular Relations
 - id: zi13 · type: read · creator: United Nations · year: 1963 · length: about 3 hours
 - access: free | free online
+- link: https://treaties.un.org/doc/Publication/UNTS/Volume%20596/volume-596-I-8638-English.pdf
 
 ### Introduction
 The treaty on consuls, including Article 36: arrested foreigners must be told without delay that they can contact their consulate.
@@ -471,6 +475,7 @@ The treaty on consuls, including Article 36: arrested foreigners must be told wi
 ## *LaGrand* (Germany v United States)
 - id: zi14 · type: read · creator: International Court of Justice, with free case summaries · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/case/104
 
 ### Introduction
 Two German brothers were executed in Arizona without consular notice; the court held its provisional measures are binding.
@@ -499,6 +504,7 @@ Two German brothers were executed in Arizona without consular notice; the court 
 ## *Avena* (Mexico v United States)
 - id: zi15 · type: read · creator: International Court of Justice, with free case summaries · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/case/128
 
 ### Introduction
 The court found the US had failed to inform 51 Mexican nationals on death row of their consular rights and ordered review of their cases.
@@ -527,6 +533,7 @@ The court found the US had failed to inform 51 Mexican nationals on death row of
 ## *Jadhav* (India v Pakistan)
 - id: zi16 · type: read · creator: International Court of Justice, with free case summaries · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/case/168
 
 ### Introduction
 An Indian national sentenced to death by a Pakistani military court for spying had been denied consular access; the court ordered effective review.
@@ -599,6 +606,7 @@ After a police officer was shot dead from the Libyan embassy in London, MPs aske
 ## *Immunities and Criminal Proceedings* (Equatorial Guinea v France)
 - id: zi18 · type: read · creator: International Court of Justice, with free case summaries · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/case/163
 
 ### Introduction
 France seized a Paris mansion linked to the son of Equatorial Guinea's president; the court held it never became embassy premises because France objected in time.
@@ -627,6 +635,7 @@ France seized a Paris mansion linked to the son of Equatorial Guinea's president
 ## Julian Assange and the Ecuadorian embassy
 - id: zi19 · type: read · creator: UN Working Group on Arbitrary Detention opinion, with free commentaries · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/3931464/files/A_HRC_WGAD_2015_54-EN.pdf
 
 ### Introduction
 Assange lived in Ecuador's London embassy for nearly seven years; British police could enter only after Ecuador withdrew his asylum in 2019.
@@ -655,6 +664,7 @@ Assange lived in Ecuador's London embassy for nearly seven years; British police
 ## The raid on Mexico's embassy in Quito
 - id: zi20 · type: read · creator: International Court of Justice filings (Mexico v Ecuador), with free commentaries · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/case/194
 
 ### Introduction
 Ecuadorian police stormed Mexico's embassy to arrest a former vice-president sheltering there, and Mexico took Ecuador to the World Court.
@@ -699,6 +709,7 @@ The final stage covers special missions, the immunities of the United Nations, a
 ## Convention on Special Missions
 - id: zi21 · type: read · creator: United Nations · year: 1969 · length: about 2 hours
 - access: free | free online
+- link: https://treaties.un.org/doc/Publication/UNTS/Volume%201400/volume-1400-I-23431-English.pdf
 
 ### Introduction
 A treaty giving temporary missions, such as delegations sent for talks, protections like those of embassies, though few states have joined.
@@ -727,6 +738,7 @@ A treaty giving temporary missions, such as delegations sent for talks, protecti
 ## Convention on the Privileges and Immunities of the United Nations
 - id: zi22 · type: read · creator: United Nations · year: 1946 · length: about 2 hours
 - access: free | free online
+- link: https://legal.un.org/avl/ha/cpiun-cpisa/cpiun-cpisa.html
 
 ### Introduction
 The UN and its officials are immune from legal process, a rule tested when victims of cholera in Haiti tried to sue.

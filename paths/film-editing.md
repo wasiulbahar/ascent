@@ -661,6 +661,7 @@ A practical guide to the whole editing workflow: organising footage, assembly, r
 ## Edited By
 - id: lo20 · type: read · creator: Su Friedrich · length: about 4 hours
 - access: free | free online
+- link: https://womenfilmeditors.princeton.edu/
 
 ### Introduction
 A free website, made by a filmmaker, listing hundreds of women film editors from many countries since the silent era, with filmographies.
@@ -733,6 +734,7 @@ A study of 150 Hollywood films from 1935 to 2005 finding that shot lengths have 
 ## Cinemetrics
 - id: lo22 · type: read · creator: Yuri Tsivian and Gunars Civjans · year: 2005 · length: about 4 hours
 - access: free | free online
+- link: https://cinemetrics.uchicago.edu/
 
 ### Introduction
 A free website and tool for counting shots and measuring their lengths, with a large shared database of measured films.

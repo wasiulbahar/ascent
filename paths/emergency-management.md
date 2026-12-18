@@ -149,6 +149,7 @@ A journalist's account of the 2011 tsunami in Japan, centred on a primary school
 ## Are You Ready? An In-depth Guide to Citizen Preparedness
 - id: tm4 · type: read · creator: US Federal Emergency Management Agency · length: about 5 hours
 - access: free | free online
+- link: https://www.ready.gov/collection/are-you-ready
 
 ### Introduction
 A practical guide to making a household plan and emergency kit and to acting safely in floods, fires, storms and other hazards.
@@ -243,6 +244,7 @@ A textbook comparing how countries and international agencies manage hazards, fr
 ## Principles of Emergency Management
 - id: tm7 · type: read · creator: Emergency Management Institute working group with the International Association of Emergency Managers · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://iaem.org/About/Principles-of-EM
 
 ### Introduction
 Eight agreed principles, saying that emergency management should be comprehensive, progressive, risk-driven, integrated, collaborative, coordinated, flexible and professional.
@@ -344,6 +346,7 @@ A free course on the Incident Command System, a common structure that lets many 
 ## INSARAG Guidelines
 - id: tm10 · type: read · creator: International Search and Rescue Advisory Group, UN OCHA · year: 2015 · length: about 6 hours
 - access: free | free online
+- link: https://insarag.org/wp-content/uploads/2021/06/INSARAG20Guidelines20Vol20I.pdf
 
 ### Introduction
 International guidelines for urban search and rescue teams after earthquakes and building collapses, including how teams are classified and coordinated.
@@ -400,6 +403,7 @@ Guidance on grouping aid agencies by sector, such as health or shelter, each led
 ## Core Humanitarian Standard on Quality and Accountability
 - id: tm12 · type: read · creator: CHS Alliance, Groupe URD and the Sphere Project · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.chsalliance.org/get-support/resource/core-humanitarian-standard-2014/
 
 ### Introduction
 Nine commitments that aid organisations make to people affected by crises, such as timely help, listening to complaints and avoiding harm.
@@ -444,6 +448,7 @@ This stage covers the science of public warnings, how people decide to protect t
 ## Communication of Emergency Public Warnings
 - id: tm13 · type: read · creator: Dennis Mileti and John Sorensen, Oak Ridge National Laboratory · year: 1990 · length: about 4 hours
 - access: free | free online
+- link: https://digital.library.unt.edu/ark:/67531/metadc1114590/m2/1/high_res_d/6137387.pdf
 
 ### Introduction
 A review showing that people act on warnings that are specific, consistent, repeated and from trusted sources, after confirming them with others.
@@ -572,6 +577,7 @@ This stage covers the evaluation of the response to the 2004 tsunami, an Austral
 ## Joint Evaluation of the International Response to the Indian Ocean Tsunami: Synthesis Report
 - id: tm17 · type: read · creator: John Telford, John Cosgrave and Rachel Houghton, Tsunami Evaluation Coalition · year: 2006 · length: about 5 hours
 - access: free | free online
+- link: https://sida.se/en/about-sida/publications-archive/joint-evaluation-of-the-international-response-to-the-indian-ocean-tsunami
 
 ### Introduction
 An evaluation finding that local people saved most lives and that a flood of international money was often poorly coordinated.
@@ -600,6 +606,7 @@ An evaluation finding that local people saved most lives and that a flood of int
 ## Royal Commission into National Natural Disaster Arrangements
 - id: tm18 · type: read · creator: Royal Commission chaired by Mark Binskin, Commonwealth of Australia · year: 2020 · length: about 8 hours
 - access: free | free online
+- link: https://oia.pmc.gov.au/sites/default/files/posts/2022/11/Royal%20Commission%20into%20National%20Natural%20Disaster%20Arrangements%20-%20Report%20%20%5Baccessible%5D.pdf
 
 ### Introduction
 An inquiry after Australia's Black Summer bushfires, recommending better national coordination, warnings and planning for compound disasters.
@@ -628,6 +635,7 @@ An inquiry after Australia's Black Summer bushfires, recommending better nationa
 ## IASC Guidelines on Mental Health and Psychosocial Support in Emergency Settings
 - id: tm19 · type: read · creator: Inter-Agency Standing Committee · year: 2007 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789953026275
 
 ### Introduction
 Guidelines for protecting mental health after disasters and conflicts, from basic services and community support to specialised care.
@@ -656,6 +664,7 @@ Guidelines for protecting mental health after disasters and conflicts, from basi
 ## After Great Disasters: How Six Countries Managed Community Recovery
 - id: tm20 · type: read · creator: Laurie Johnson and Robert Olshansky, Lincoln Institute of Land Policy · year: 2016 · length: about 10 hours
 - access: free | free online
+- link: https://www.lincolninst.edu/publications/policy-focus-reports/after-great-disasters
 
 ### Introduction
 A comparison of recovery in China, New Zealand, Japan, India, Indonesia and the United States, showing how money, speed and local control shape rebuilding.

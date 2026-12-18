@@ -399,6 +399,7 @@ After a year among nuclear strategists, Cohn showed how their abstract, often ge
 ## UN Security Council Resolution 1325
 - id: sv12 · type: read · creator: United Nations Security Council · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://documents.un.org/doc/undoc/gen/n00/720/18/pdf/n0072018.pdf
 
 ### Introduction
 The first Security Council resolution on women, peace and security, calling for women's participation and protection in conflict.
@@ -471,6 +472,7 @@ Waltz argues that more nuclear states may bring more caution; Sagan replies that
 ## Treaty on the Prohibition of Nuclear Weapons
 - id: sv14 · type: read · creator: United Nations · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://documents.un.org/doc/undoc/gen/n17/209/73/pdf/n1720973.pdf
 
 ### Introduction
 A treaty banning nuclear weapons for its members, which entered into force in 2021; no nuclear-armed state has joined.
@@ -727,6 +729,7 @@ Rid argues that cyber attacks are forms of sabotage, espionage and subversion ra
 ## Environment of Peace: Security in a New Era of Risk
 - id: sv22 · type: read · creator: Stockholm International Peace Research Institute · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://www.sipri.org/publications/2022/policy-reports/environment-peace-security-new-era-risk
 
 ### Introduction
 A report showing how climate change and ecological damage combine with conflict and poor governance to create new security risks.

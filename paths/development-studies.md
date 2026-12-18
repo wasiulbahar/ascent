@@ -114,6 +114,7 @@ Researchers followed poor households in Bangladesh, India and South Africa for a
 ## Gapminder and Dollar Street
 - id: dv3 · type: read · creator: Gapminder Foundation · length: about 3 hours
 - access: free | free online
+- link: https://www.gapminder.org/dollar-street/about
 
 ### Introduction
 Free tools showing how countries' health and wealth have changed, and photographs of homes and belongings of families at different incomes around the world.
@@ -202,6 +203,7 @@ A Nobel economist argues development should mean expanding people's real freedom
 ## Human Development Report
 - id: dv6 · type: read · creator: United Nations Development Programme (UNDP) · year: 1990 onwards · length: about 4 hours for the summary
 - access: free | free online
+- link: https://hdr.undp.org/reports-and-publications
 
 ### Introduction
 The annual UNDP report and its Human Development Index, created by Mahbub ul Haq with Amartya Sen in 1990, which ranks countries by health, education and income.
@@ -230,6 +232,7 @@ The annual UNDP report and its Human Development Index, created by Mahbub ul Haq
 ## Poverty and Inequality Platform
 - id: dv7 · type: read · creator: World Bank · length: about 3 hours
 - access: free | free online
+- link: https://pip.worldbank.org/
 
 ### Introduction
 The World Bank's data on extreme poverty, measured by the international poverty line (raised to $2.15 a day at 2017 prices in 2022, and updated again since). Read how the line is set and its critics.
@@ -258,6 +261,7 @@ The World Bank's data on extreme poverty, measured by the international poverty 
 ## Global Multidimensional Poverty Index
 - id: dv8 · type: read · creator: Oxford Poverty and Human Development Initiative (OPHI) and UNDP · year: 2010 onwards · length: about 2 hours
 - access: free | free online
+- link: https://hdr.undp.org/content/multidimensional-poverty-index-mpi
 
 ### Introduction
 An index measuring poverty across ten indicators of health, education and living standards, such as nutrition, schooling, cooking fuel and sanitation, not income alone.
@@ -562,6 +566,7 @@ A Nobel economist tells how much of humanity escaped early death and deprivation
 ## World Development Report 2018: Learning to Realize Education's Promise
 - id: dv18 · type: read · creator: World Bank · year: 2018 · length: about 4 hours for the overview
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/3f1e4f05-f20b-51e0-ad64-a5d6ea2bb994
 
 ### Introduction
 The report warned of a “learning crisis”: many children in low-income countries attend school but learn little. Schooling is not the same as learning.
@@ -659,6 +664,7 @@ The final stage reaches today's debates: the Sustainable Development Goals, a cr
 ## Transforming Our World: the 2030 Agenda
 - id: dv21 · type: read · creator: United Nations · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/3923923
 
 ### Introduction
 The 17 Sustainable Development Goals, agreed by every UN member, cover poverty, hunger, health, education, gender, climate and more by 2030. Progress reports show many targets off track.

@@ -600,6 +600,7 @@ The opening paper of the Lancet's Child Survival series estimated that about two
 ## Pneumonia: the forgotten killer of children
 - id: av18 · type: read · creator: UNICEF and World Health Organization · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789280640489
 
 ### Introduction
 A report showing that pneumonia killed more young children than any other illness and setting out cheap ways to prevent and treat it.
@@ -656,6 +657,7 @@ A peanut paste that needs no water or cooking lets families treat severe acute m
 ## The first malaria vaccine for children
 - id: av20 · type: read · creator: World Health Organization · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/news/item/06-10-2021-who-recommends-groundbreaking-malaria-vaccine-for-children-at-risk
 
 ### Introduction
 The WHO recommended the RTS,S vaccine for children in areas with moderate to high malaria after pilots in Ghana, Kenya and Malawi.
@@ -756,6 +758,7 @@ A single infusion of gene therapy helped babies with a usually fatal muscle dise
 ## BARNARDS: antibiotic resistance in newborn sepsis
 - id: av23 · type: read · creator: Kirsty Sands, Timothy Walsh and colleagues, *Nature Microbiology* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8007471/
 
 ### Introduction
 A study across seven low- and middle-income countries found that many bloodstream infections in newborns resist the usual first antibiotics.

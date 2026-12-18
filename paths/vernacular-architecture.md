@@ -64,6 +64,7 @@ Begin with a famous museum exhibition, a counterculture classic on handmade shel
 ## Architecture Without Architects
 - id: vc1 · type: read · creator: Bernard Rudofsky · year: 1964 · length: about 3 hours
 - access: free-and-paid | MoMA's exhibition catalogue is free online; the book is paid
+- link: https://www.moma.org/documents/moma_catalogue_3459_300062280.pdf
 
 ### Introduction
 A photographic exhibition at New York's Museum of Modern Art that celebrated “non-pedigreed” buildings, from cave towns to granaries, made by communities rather than famous architects.
@@ -655,6 +656,7 @@ A full study of Sri Lanka's Geoffrey Bawa, who blended local building traditions
 ## Aga Khan Award for Architecture
 - id: vc20 · type: read · creator: Aga Khan Development Network · year: 1977 · length: about 5 hours of browsing
 - access: free | free online
+- link: https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/aga-khan-award-for-architecture
 
 ### Introduction
 A three-yearly award whose free project records and films honour buildings, from mud mosques to restored villages, that serve communities in Muslim societies.
@@ -699,6 +701,7 @@ The final stage covers an international charter, a book on learning from vernacu
 ## Charter on the Built Vernacular Heritage
 - id: vc21 · type: read · creator: ICOMOS · year: 1999 · length: about 1 hour
 - access: free | free online
+- link: https://ciav.icomos.org/charter-on-the-built-vernacular-herigage-english/
 
 ### Introduction
 A short charter that asks for vernacular buildings to be protected as living traditions, respecting traditional skills, materials and the communities who use them.
@@ -755,6 +758,7 @@ A Swiss historian presents architects and builders who use local materials, skil
 ## World Housing Encyclopedia
 - id: vc23 · type: read · creator: Earthquake Engineering Research Institute and International Association for Earthquake Engineering · year: 2000 · length: about 4 hours
 - access: free | free online
+- link: https://world-housing.net/
 
 ### Introduction
 A free online collection of reports on how houses are built in many countries, including traditional ones, and how well they survive earthquakes.

@@ -121,6 +121,7 @@ A free video course from the Indian Institute of Technology Kanpur on fibres, ma
 ## Wood Handbook: Wood as an Engineering Material
 - id: hp3 · type: read · creator: US Forest Products Laboratory · year: 2010 · length: about 10 hours
 - access: free | free online
+- link: https://research.fs.usda.gov/treesearch/37440
 
 ### Introduction
 A government handbook on wood's structure and strength, showing why grain direction matters, just as fibre direction does in man-made composites.
@@ -187,6 +188,7 @@ This stage covers what nature teaches about tough composites, the history of ply
 ## Materials become insensitive to flaws at nanoscale: lessons from nature
 - id: hp5 · type: read · creator: Huajian Gao, Baohua Ji, Ingomar Jäger, Eduard Arzt and Peter Fratzl · year: 2003 · length: about 2 hours
 - access: free | free online (PNAS open access)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC156246
 
 ### Introduction
 Explains why bone and shell, built from tiny mineral platelets in protein, tolerate cracks so well.
@@ -471,6 +473,7 @@ A guide to prepreg lay-up, autoclave curing, resin infusion, filament winding an
 ## Aviation Maintenance Technician Handbook: Airframe, chapter on advanced composite materials
 - id: hp14 · type: read · creator: US Federal Aviation Administration · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://open.umn.edu/opentextbooks/textbooks/aviation-maintenance-technician-handbook-airframe-faa-h-8083-31b
 
 ### Introduction
 A free technician's chapter on fibres, resins, honeycomb cores, damage, inspection by tapping and ultrasound, and repair.
@@ -499,6 +502,7 @@ A free technician's chapter on fibres, resins, honeycomb cores, damage, inspecti
 ## Advisory Circular 20-107B: Composite Aircraft Structure
 - id: hp15 · type: read · creator: US Federal Aviation Administration · year: 2009 · length: about 4 hours
 - access: free | free online
+- link: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC20-107B.pdf
 
 ### Introduction
 Official guidance on proving composite aircraft parts safe, including damage tolerance, impact, moisture and repairs.
@@ -599,6 +603,7 @@ A free magazine article explaining why Boeing built the 787 largely from carbon-
 ## Materials for wind turbine blades: an overview
 - id: hp18 · type: read · creator: Leon Mishnaevsky Jr. and colleagues · year: 2017 · length: about 3 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.3390/ma10111285
 
 ### Introduction
 An open review of the glass and carbon fibre composites in wind blades, their fatigue, erosion and recycling.
@@ -627,6 +632,7 @@ An open review of the glass and carbon fibre composites in wind blades, their fa
 ## Aircraft Accident Report: American Airlines Flight 587
 - id: hp19 · type: read · creator: US National Transportation Safety Board · year: 2004 · length: about 4 hours
 - access: free | free online
+- link: https://www.faa.gov/sites/faa.gov/files/AAR0404.pdf
 
 ### Introduction
 The inquiry into a 2001 crash in New York, where large rudder movements overloaded the composite tail fin until it separated.

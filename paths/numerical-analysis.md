@@ -120,6 +120,7 @@ A small rounding error in the system clock grew over 100 hours of operation unti
 ## Fundamentals of Numerical Computation
 - id: nx3 · type: read · creator: Tobin Driscoll and Richard Braun · year: 2017 · length: about 50 hours
 - access: free-and-paid | a free online edition is available
+- link: https://fncbook.com/
 
 ### Introduction
 A modern textbook with runnable code in Julia, MATLAB and Python for every method.
@@ -344,6 +345,7 @@ Two ways to find roots: bisection always works slowly, while Newton's method is 
 ## The conjugate gradient method
 - id: nx10 · type: read · creator: Magnus Hestenes and Eduard Stiefel, with free notes · year: 1952 · length: about 3 hours
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/jres/049/6/V49.N06.A08.pdf
 
 ### Introduction
 An iterative method for huge symmetric systems that improves an answer step by step without storing a full matrix.
@@ -372,6 +374,7 @@ An iterative method for huge symmetric systems that improves an answer step by s
 ## LAPACK
 - id: nx11 · type: read · creator: LAPACK project, with free documentation · year: 1992 · length: about 3 hours
 - access: free | free online
+- link: https://www.netlib.org/lapack/lug/
 
 ### Introduction
 The standard library for solving linear systems and eigenvalue problems, used underneath NumPy, R and MATLAB.
@@ -530,6 +533,7 @@ The standard reference on Runge–Kutta and multistep methods for ordinary diffe
 ## Stiff equations
 - id: nx16 · type: read · creator: Charles Curtiss and Joseph Hirschfelder, with free explainers · year: 1952 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1063538
 
 ### Introduction
 Problems mixing very fast and very slow change force simple methods to take tiny steps, so implicit methods are used.
@@ -703,6 +707,7 @@ The final stage covers the supercomputer benchmark, low-precision arithmetic for
 ## The TOP500 list and the LINPACK benchmark
 - id: nx21 · type: read · creator: TOP500 project · year: 1993 · length: about 2 hours
 - access: free | free online
+- link: https://top500.org/
 
 ### Introduction
 A twice-yearly ranking of supercomputers by how fast they solve a huge dense linear system.
@@ -759,6 +764,7 @@ Formats such as bfloat16 use fewer bits per number, trading accuracy for speed i
 ## Finding Structure with Randomness
 - id: nx23 · type: read · creator: Nathan Halko, Per-Gunnar Martinsson and Joel Tropp · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/0909.4061
 
 ### Introduction
 Random sampling can find the main structure of a huge matrix quickly, with provable accuracy.

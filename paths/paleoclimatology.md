@@ -92,6 +92,7 @@ A readable history of how scientists discovered ice ages, what caused them and w
 ## NOAA Paleoclimatology data
 - id: fr2 · type: read · creator: US NOAA National Centers for Environmental Information · length: about 3 hours
 - access: free | free online
+- link: https://www.ncei.noaa.gov/products/paleoclimatology
 
 ### Introduction
 The world's largest free archive of past-climate records, from tree rings and corals to ice cores and lake sediments.
@@ -149,6 +150,7 @@ A documentary about the French glaciologist Claude Lorius, whose Antarctic ice c
 ## Paleoclimatology
 - id: fr4 · type: read · creator: Holli Riebeek, NASA Earth Observatory · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://science.nasa.gov/earth/earth-observatory/paleoclimatology-introduction/
 
 ### Introduction
 A free illustrated series explaining how scientists use proxies such as ice cores, sediments and corals to reconstruct past climates.
@@ -473,6 +475,7 @@ The GRIP core from Greenland showed that the last ice age was full of sudden war
 ## The great ocean conveyor
 - id: fr14 · type: read · creator: Wallace Broecker, *Oceanography* · year: 1991 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://tos.org/oceanography/article/the-great-ocean-conveyor
 
 ### Introduction
 Broecker described a global loop of ocean currents carrying heat and salt, and warned that it could switch modes.
@@ -701,6 +704,7 @@ The final stage covers 2,000 years of global temperature, the IPCC's assessment 
 ## Consistent multidecadal variability in global temperature reconstructions and simulations over the Common Era
 - id: fr21 · type: read · creator: PAGES 2k Consortium, *Nature Geoscience* · year: 2019 · length: about 3 hours
 - access: free | free online (open access)
+- link: https://link.springer.com/article/10.1038/s41561-019-0400-0
 
 ### Introduction
 Hundreds of proxy records from around the world reconstruct global temperature over 2,000 years and compare it with climate models.

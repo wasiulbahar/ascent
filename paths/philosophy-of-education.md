@@ -122,6 +122,7 @@ Essays warning against inert ideas, knowledge received but never used, and descr
 ## Philosophy of education (Stanford Encyclopedia of Philosophy)
 - id: qo3 · type: read · creator: Harvey Siegel, D. C. Phillips and Eamonn Callan · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/education-philosophy/
 
 ### Introduction
 A free, thorough overview of the field's history, its main questions and debates about aims, indoctrination, justice and knowledge.

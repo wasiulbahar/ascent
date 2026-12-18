@@ -93,6 +93,7 @@ A documentary following Bill Clinton's 1992 campaign strategists, James Carville
 ## Digital News Report 2024
 - id: jg2 · type: read · creator: Reuters Institute for the Study of Journalism, University of Oxford · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2024-06/DNR%202024%20Final%20lo-res-compressed.pdf
 
 ### Introduction
 A yearly survey of news use in 47 markets, covering trust, news avoidance, social media and how people pay for news.
@@ -149,6 +150,7 @@ Pomerantsev travels from Russia to the Philippines and Mexico to show how new fo
 ## Architects of Networked Disinformation
 - id: jg4 · type: read · creator: Jonathan Corpus Ong and Jason Vincent A. Cabañes · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://eprints.gold.ac.uk/37414/1/ARCHITECTS-OF-NETWORKED-DISINFORMATION-FULL-REPORT.pdf
 
 ### Introduction
 Interviews with people who run fake accounts in the Philippines show that advertising and PR strategists design disinformation campaigns, using poorly paid workers.
@@ -400,6 +402,7 @@ Zaller argues that people's answers to survey questions depend on which messages
 ## Political Polarization in the American Public
 - id: jg12 · type: read · creator: Pew Research Center · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.pewresearch.org/politics/2014/06/12/political-polarization-in-the-american-public/
 
 ### Introduction
 A survey of 10,000 American adults found that the share holding consistently liberal or consistently conservative views had doubled in twenty years, and that dislike of the other party had grown.
@@ -628,6 +631,7 @@ Chadwick argues that older and newer media now mix, as politicians, journalists 
 ## Social Media and Democracy: The State of the Field, Prospects for Reform
 - id: jg19 · type: read · creator: Nathaniel Persily and Joshua A. Tucker (editors) · year: 2020 · length: about 12 hours
 - access: free-and-paid | a free open-access edition is available
+- link: https://doi.org/10.1017/9781108890960
 
 ### Introduction
 Leading researchers review evidence on misinformation, bots, echo chambers, hate speech, political ads and researchers' access to platform data.
@@ -656,6 +660,7 @@ Leading researchers review evidence on misinformation, bots, echo chambers, hate
 ## Industrialized Disinformation: 2020 Global Inventory of Organized Social Media Manipulation
 - id: jg20 · type: read · creator: Samantha Bradshaw, Hannah Bailey and Philip N. Howard, Oxford Internet Institute · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://demtech.oii.ox.ac.uk/wp-content/uploads/sites/8/2021/01/CyberTroop-Report20-FINALv.3.pdf
 
 ### Introduction
 The inventory found evidence of organised social media manipulation campaigns in 81 countries, often run by governments, parties and private firms.

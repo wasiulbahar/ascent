@@ -188,6 +188,7 @@ This stage covers Benzer's fly screens, a single gene for foraging style, genes 
 ## Behavioral mutants of Drosophila isolated by countercurrent distribution
 - id: xr5 · type: read · creator: Seymour Benzer, *PNAS* · year: 1967 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC335755
 
 ### Introduction
 Benzer used a simple tube apparatus to sort fruit flies by how they moved towards light, finding mutants with odd behaviour.
@@ -500,6 +501,7 @@ Knudsen and Konishi found neurons in the barn owl's brain arranged as a map of w
 ## The molecular biology of memory storage: a dialogue between genes and synapses
 - id: xr15 · type: read · creator: Eric R. Kandel, Nobel lecture · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2000/kandel/lecture/
 
 ### Introduction
 Kandel explains how studying a sea slug's simple reflex revealed how short- and long-term memories form in nerve cells.
@@ -572,6 +574,7 @@ This stage covers Harlow's study of comfort, taste-aversion learning, maternal c
 ## The nature of love
 - id: xr17 · type: read · creator: Harry F. Harlow, *American Psychologist* · year: 1958 · length: about 2 hours
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Harlow/love.htm
 
 ### Introduction
 Infant monkeys clung to a soft cloth “mother” rather than a wire one that gave milk, showing comfort matters more than food.
@@ -700,6 +703,7 @@ The final stage covers computational ethology, machine-learned “syllables” o
 ## Toward a science of computational ethology
 - id: xr21 · type: read · creator: David Anderson and Pietro Perona, *Neuron* · year: 2014 · length: about 2 hours
 - access: free | free online (open archive)
+- link: https://authors.library.caltech.edu/records/xk9cz-jfc77
 
 ### Introduction
 Anderson and Perona argue that cameras and machine learning can measure behaviour more objectively and in far greater detail.
@@ -728,6 +732,7 @@ Anderson and Perona argue that cameras and machine learning can measure behaviou
 ## Mapping sub-second structure in mouse behavior
 - id: xr22 · type: read · creator: Alexander Wiltschko, Sandeep Robert Datta and colleagues, *Neuron* · year: 2015 · length: about 2 hours
 - access: free | free online (open archive)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4708087
 
 ### Introduction
 Using 3D cameras and machine learning, the team found mouse behaviour is built from short repeated units, like syllables.
@@ -756,6 +761,7 @@ Using 3D cameras and machine learning, the team found mouse behaviour is built f
 ## If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals?
 - id: xr23 · type: read · creator: Masanori Kohda and colleagues, *PNAS* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6366752
 
 ### Introduction
 Japanese researchers found cleaner wrasse fish tried to scrape off a mark they could see only in a mirror, sparking debate.

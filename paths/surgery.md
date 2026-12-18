@@ -318,6 +318,7 @@ This stage covers the WHO safety checklist trial, a classic surgical textbook, t
 ## A surgical safety checklist to reduce morbidity and mortality
 - id: su9 · type: read · creator: Alex Haynes and colleagues, *New England Journal of Medicine* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://dash.harvard.edu/server/api/core/bitstreams/c5287a52-75bc-4131-9262-4c598fcde8cc/content
 
 ### Introduction
 In eight hospitals around the world, a simple checklist used before, during and after operations cut deaths and complications.
@@ -448,6 +449,7 @@ This stage covers the first kidney and heart transplants, the first keyhole gall
 ## Joseph Murray and the first kidney transplant
 - id: su13 · type: read · creator: Nobel Prize 1990 materials · year: 1954 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1990/murray/lecture/
 
 ### Introduction
 A surgeon in Boston moved a kidney between identical twins, avoiding rejection and opening the age of transplants.
@@ -604,6 +606,7 @@ A commission found that five billion people cannot get safe, affordable surgery 
 ## Essential Surgery (Disease Control Priorities, third edition)
 - id: su18 · type: read · creator: Haile Debas and colleagues, World Bank · year: 2015 · length: about 8 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK333500
 
 ### Introduction
 A volume showing that a package of essential operations is among the most cost-effective health measures available.

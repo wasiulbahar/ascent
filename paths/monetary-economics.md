@@ -92,6 +92,7 @@ A short, funny history showing that money is a shared fiction, from early coins 
 ## The Fed Explained: What the Central Bank Does
 - id: mw2 · type: read · creator: Board of Governors of the Federal Reserve System · year: 2021 · length: about 5 hours
 - access: free | free online
+- link: https://www.federalreserve.gov/aboutthefed/files/the-fed-explained.pdf
 
 ### Introduction
 The US central bank's own plain guide to monetary policy, bank supervision and the payment system.
@@ -501,6 +502,7 @@ A Tokyo-based economist explains Japan's long slump as a balance-sheet recession
 ## The Great Inflation
 - id: mw15 · type: read · creator: Michael Bryan, Federal Reserve History · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.federalreservehistory.org/essays/great-inflation
 
 ### Introduction
 A short history of how US inflation rose to double digits between 1965 and 1982 and how Paul Volcker's high interest rates ended it.
@@ -529,6 +531,7 @@ A short history of how US inflation rose to double digits between 1965 and 1982 
 ## Unconventional Monetary Policies: A Re-appraisal
 - id: mw16 · type: read · creator: Claudio Borio and Anna Zabai, Bank for International Settlements · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.bis.org/publ/work570.pdf
 
 ### Introduction
 A review of quantitative easing, negative rates and forward guidance, finding real effects but warning of diminishing returns and side effects.
@@ -657,6 +660,7 @@ Rey showed that a global financial cycle driven by US policy moves credit everyw
 ## Fear of Floating
 - id: mw20 · type: read · creator: Guillermo Calvo and Carmen Reinhart, *Quarterly Journal of Economics* · year: 2002 · length: about 2 hours
 - access: free | a free working paper version is available
+- link: https://www.nber.org/papers/w7993
 
 ### Introduction
 Many emerging economies say their currencies float but in practice resist big swings, using interest rates and reserves.
@@ -701,6 +705,7 @@ The final stage covers the Bitcoin white paper, central bank digital currencies,
 ## Bitcoin: A Peer-to-Peer Electronic Cash System
 - id: mw21 · type: read · creator: Satoshi Nakamoto · year: 2008 · length: about 1 hour
 - access: free | free online
+- link: https://bitcoin.org/bitcoin.pdf
 
 ### Introduction
 A nine-page paper proposing electronic cash without banks, using a chain of proof-of-work blocks to stop double spending.
@@ -729,6 +734,7 @@ A nine-page paper proposing electronic cash without banks, using a chain of proo
 ## Central Bank Digital Currencies: Foundational Principles and Core Features
 - id: mw22 · type: read · creator: Bank for International Settlements and seven central banks · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.bis.org/publ/othp33.pdf
 
 ### Introduction
 A joint report setting out principles any central bank digital currency should meet, such as doing no harm to monetary or financial stability.

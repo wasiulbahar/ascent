@@ -122,6 +122,7 @@ A free simulation in which microwaves, infrared, visible and ultraviolet light h
 ## The molecular basis of visual excitation
 - id: ft3 · type: read · creator: George Wald, Nobel lecture · year: 1967 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1967/wald/lecture/
 
 ### Introduction
 Wald explained that seeing begins when light twists retinal, a small molecule bound inside the eye's protein rhodopsin.

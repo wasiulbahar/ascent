@@ -607,6 +607,7 @@ Wilkerson follows three people who left the South in the Great Migration, tellin
 ## The Four Freedoms speech
 - id: ui18 · type: read · creator: Franklin D. Roosevelt · year: 1941 · length: about 1 hour
 - access: free | free online
+- link: https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress
 
 ### Introduction
 Roosevelt named four freedoms for everyone in the world: of speech, of worship, from want and from fear.

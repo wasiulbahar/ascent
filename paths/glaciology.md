@@ -318,6 +318,7 @@ This stage covers Nye's mechanics of glacier flow, Glen's experiments on ice cre
 ## The mechanics of glacier flow
 - id: gl9 · type: read · creator: John F. Nye · year: 1952 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1017/s0022143000033967
 
 ### Introduction
 Nye treated glacier ice as a material that deforms under its own weight, explaining crevasses and the speed of flow.
@@ -374,6 +375,7 @@ Glen's laboratory tests showed that ice deforms faster than in proportion to str
 ## On the sliding of glaciers
 - id: gl11 · type: read · creator: Johannes Weertman · year: 1957 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.3189/S0022143000024709
 
 ### Introduction
 Weertman explained how a glacier slides over rough rock by melting around bumps and flowing around them.
@@ -446,6 +448,7 @@ This stage covers isotopes as thermometers, the Vostok record, a book on ice cor
 ## Stable isotopes in precipitation
 - id: gl13 · type: read · creator: Willi Dansgaard · year: 1964 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.3402/tellusa.v16i4.8993
 
 ### Introduction
 Dansgaard showed that the mix of heavy and light oxygen in snow tracks temperature, turning ice cores into thermometers.
@@ -630,6 +633,7 @@ Satellite radar showed that several large West Antarctic glaciers were retreatin
 ## Mass balance of the Antarctic Ice Sheet from 1992 to 2017
 - id: gl19 · type: read · creator: The IMBIE team, with free explainers · year: 2018 · length: about 2 hours
 - access: free | free explainers online
+- link: https://www.nature.com/articles/s41586-018-0179-y
 
 ### Introduction
 Scientists from many countries combined satellite measurements and found Antarctica's ice loss had tripled in a decade.
@@ -702,6 +706,7 @@ The final stage covers global glacier loss, the Hindu Kush Himalaya assessment, 
 ## Accelerated global glacier mass loss in the early twenty-first century
 - id: gl21 · type: read · creator: Romain Hugonnet and colleagues, with free explainers · year: 2021 · length: about 2 hours
 - access: free | free explainers online
+- link: https://www.nature.com/articles/s41586-021-03436-z
 
 ### Introduction
 Using satellite stereo images of almost all the world's glaciers, this team showed glacier loss sped up between 2000 and 2019.
@@ -730,6 +735,7 @@ Using satellite stereo images of almost all the world's glaciers, this team show
 ## The Hindu Kush Himalaya Assessment
 - id: gl22 · type: read · creator: ICIMOD (Philippus Wester and colleagues, editors) · year: 2019 · length: about 15 hours
 - access: free | free online
+- link: https://link.springer.com/book/10.1007/978-3-319-92288-1
 
 ### Introduction
 A large assessment by more than 300 researchers warning that up to two-thirds of the region's glaciers could vanish this century without strong action.
@@ -758,6 +764,7 @@ A large assessment by more than 300 researchers warning that up to two-thirds of
 ## Importance and vulnerability of the world's water towers
 - id: gl23 · type: read · creator: Walter Immerzeel and colleagues, with free explainers · year: 2020 · length: about 2 hours
 - access: free | free explainers online
+- link: https://pure.iiasa.ac.at/16215
 
 ### Introduction
 This study ranked the mountain regions whose snow and ice supply water to downstream people, finding the Indus basin both most important and most vulnerable.

@@ -148,6 +148,7 @@ A legal scholar and a finance professor explain the classical law of contracts a
 ## Islamic Finance Development Report
 - id: jv4 · type: read · creator: ICD and LSEG (formerly Thomson Reuters and Refinitiv) · length: about 3 hours
 - access: free | free online
+- link: https://www.lseg.com/en/data-analytics/islamic-finance/islamic-market-intelligence/islamic-finance-development-report-2026
 
 ### Introduction
 A free yearly report measuring the size and growth of Islamic banking, sukuk, funds and takaful across many countries.
@@ -470,6 +471,7 @@ Ahmad El Naggar opened savings banks in an Egyptian town that avoided interest a
 ## Islamic Financial Services Industry Stability Report
 - id: jv14 · type: read · creator: Islamic Financial Services Board (IFSB) · year: 2013 · length: about 4 hours
 - access: free | free online
+- link: https://www.ifsb.org/wp-content/uploads/2023/10/Islamic-Financial-Services-Industry-Stability-Report-2013_En.pdf
 
 ### Introduction
 A yearly report by the standard setter for Islamic banking supervisors on the industry's growth, risks and capital.
@@ -526,6 +528,7 @@ A law that requires Islamic banks and takaful operators to comply with Shariah a
 ## Islamic vs. conventional banking: Business model, efficiency and stability
 - id: jv16 · type: read · creator: Thorsten Beck, Asli Demirgüç-Kunt and Ouarda Merrouche, *Journal of Banking & Finance* · year: 2013 · length: about 3 hours
 - access: free | a free working paper version is available
+- link: https://openknowledge.worldbank.org/entities/publication/9afeddfc-6b8e-52b6-9965-1a2a91aa903d
 
 ### Introduction
 Comparing banks in many countries, the authors found few big differences in business model, while Islamic banks were better capitalised and held up better in the 2008 crisis.
@@ -698,6 +701,7 @@ The final stage covers Islamic finance and financial inclusion, the history and 
 ## The Role of Islamic Finance in Enhancing Financial Inclusion in Organization of Islamic Cooperation (OIC) Countries
 - id: jv21 · type: read · creator: Mahmoud Mohieldin, Zamir Iqbal, Ahmed Rostom and Xiaochen Fu, World Bank · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/8d79920e-460f-5e91-a956-2576c134fd01
 
 ### Introduction
 World Bank economists show that many adults in Muslim-majority countries lack bank accounts, some for religious reasons, and ask whether Islamic products could help.

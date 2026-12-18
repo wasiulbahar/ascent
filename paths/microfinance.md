@@ -64,6 +64,7 @@ Begin with a Nobel lecture, a classic study of how the poor save, the story of t
 ## Nobel Peace Prize lecture
 - id: jw1 · type: read · creator: Muhammad Yunus · year: 2006 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/peace/2006/yunus/lecture/
 
 ### Introduction
 Yunus describes lending to poor women in Bangladesh and his belief that credit can help end poverty.
@@ -527,6 +528,7 @@ Combining seven trials, Meager found the average effects on business profit and 
 ## Where Credit Is Due
 - id: jw16 · type: read · creator: J-PAL and Innovations for Poverty Action, policy bulletin · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://www.povertyactionlab.org/sites/default/files/publication/where-credit-is-due.pdf
 
 ### Introduction
 A free summary of seven trials on three continents, concluding that microcredit gives people more choices but is not a powerful tool against poverty.
@@ -727,6 +729,7 @@ Comparing lenders worldwide, the authors found profit-seeking microlenders made 
 ## Fintech and Household Resilience to Shocks: Evidence from Digital Loans in Kenya
 - id: jw22 · type: read · creator: Prashant Bharadwaj, William Jack and Tavneet Suri, National Bureau of Economic Research · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w25604
 
 ### Introduction
 Access to a phone-based loan product made Kenyan households less likely to go without essential spending after a shock.

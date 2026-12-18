@@ -187,6 +187,7 @@ This stage studies the experiments that forced quantum ideas on physicists: blac
 ## Blackbody radiation and Planck
 - id: qp5 · type: read · creator: OpenStax *University Physics Volume 3*, chapter 6 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation
 
 ### Introduction
 Classical physics predicted hot objects would emit infinite ultraviolet light (the “ultraviolet catastrophe”); Planck fixed it by assuming energy comes in quanta.
@@ -244,6 +245,7 @@ Light ejects electrons from metal only above a threshold frequency, however brig
 ## Atomic spectra and Bohr's atom
 - id: qp7 · type: read · creator: OpenStax *University Physics Volume 3*, chapter 6 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom
 
 ### Introduction
 Atoms emit light only at certain colours; Bohr explained hydrogen's spectrum by allowing electrons only certain energy levels.
@@ -373,6 +375,7 @@ A quantum system can be in a superposition of states; measurement gives definite
 ## The uncertainty principle
 - id: qp11 · type: read · creator: OpenStax *University Physics Volume 3*, chapter 7 · length: about 4 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle
 
 ### Introduction
 Position and momentum cannot both be known exactly; this is a property of nature, not just clumsy measurement.
@@ -532,6 +535,7 @@ A particle trapped in a box can only have certain energies; this simple model ex
 ## The hydrogen atom
 - id: qp16 · type: read · creator: OpenStax *University Physics Volume 3*, chapter 8 · length: about 6 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-3/pages/8-1-the-hydrogen-atom
 
 ### Introduction
 Solving the Schrödinger equation for hydrogen gives orbitals labelled by quantum numbers, which explain the periodic table.
@@ -604,6 +608,7 @@ Silver atoms passed through a magnetic field split into two beams: spin is quant
 ## Entanglement and Bell's theorem
 - id: qp18 · type: read · creator: Nobel Prize 2022 materials (Aspect, Clauser, Zeilinger) · year: 1964–2022 · length: about 4 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2022/popular-information/
 
 ### Introduction
 Entangled particles show correlations no local hidden-variable theory can explain; Bell tests confirmed this, winning the 2022 Nobel Prize.

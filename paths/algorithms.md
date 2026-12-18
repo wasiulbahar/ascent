@@ -188,6 +188,7 @@ This stage teaches the building blocks: lists, stacks, queues, hash tables, tree
 ## Open Data Structures
 - id: ad5 · type: read · creator: Pat Morin · year: 2013 · length: about 25 hours
 - access: free | free online
+- link: https://opendatastructures.org/
 
 ### Introduction
 A free textbook on lists, queues, hash tables, binary search trees, heaps and graphs, with code and analysis.
@@ -245,6 +246,7 @@ Princeton's course on union–find, stacks and queues, sorting, priority queues 
 ## Hash tables
 - id: ad7 · type: read · creator: Sedgewick and Wayne, *Algorithms* (booksite) · year: 2011 · length: about 4 hours
 - access: free-and-paid | booksite is free
+- link: https://algs4.cs.princeton.edu/34hash/
 
 ### Introduction
 Hash tables store key–value pairs and find them in constant average time by computing an index from each key; collisions must be handled.
@@ -347,6 +349,7 @@ Big-O notation describes how running time grows with input size, ignoring consta
 ## Sorting algorithms
 - id: ad10 · type: read · creator: Sedgewick and Wayne booksite; VisuAlgo · length: about 8 hours
 - access: free | free online
+- link: https://algs4.cs.princeton.edu/20sorting/
 
 ### Introduction
 Merge sort and quicksort sort in O(n log n) time; comparison sorts cannot do better in the worst case, a proven lower bound.
@@ -403,6 +406,7 @@ The standard reference textbook (“CLRS”), with rigorous analysis of sorting,
 ## Algorithms Illuminated
 - id: ad12 · type: read · creator: Tim Roughgarden · year: 2017 · length: about 20 hours
 - access: free-and-paid | video lectures free
+- link: https://algorithmsilluminated.org/
 
 ### Introduction
 Short books and free videos on divide and conquer, including Karatsuba multiplication, merge sort and the master method.
@@ -447,6 +451,7 @@ Graphs model roads, networks and dependencies. This stage teaches graph search, 
 ## Algorithms
 - id: ad13 · type: read · creator: Jeff Erickson · year: 2019 · length: about 40 hours
 - access: free | free online
+- link: https://jeffe.cs.illinois.edu/teaching/algorithms/
 
 ### Introduction
 A free, rigorous textbook from the University of Illinois, strong on graph search, recursion, dynamic programming and lower bounds.
@@ -475,6 +480,7 @@ A free, rigorous textbook from the University of Illinois, strong on graph searc
 ## Dijkstra's shortest-path algorithm
 - id: ad14 · type: read · creator: Erickson, chapter 8; Dijkstra's 1959 paper · year: 1959 · length: about 4 hours
 - access: free | free online
+- link: https://jeffe.cs.illinois.edu/teaching/algorithms/
 
 ### Introduction
 Dijkstra's algorithm finds shortest paths from one start point when edge weights are not negative, used in route planning.
@@ -503,6 +509,7 @@ Dijkstra's algorithm finds shortest paths from one start point when edge weights
 ## Minimum spanning trees
 - id: ad15 · type: read · creator: Erickson, chapter 7 · length: about 4 hours
 - access: free | free online
+- link: https://jeffe.cs.illinois.edu/teaching/algorithms/
 
 ### Introduction
 Kruskal's and Prim's algorithms connect all points of a network with the least total cost, a classic greedy success.
@@ -531,6 +538,7 @@ Kruskal's and Prim's algorithms connect all points of a network with the least t
 ## Network flow
 - id: ad16 · type: read · creator: Erickson, chapters 10 and 11 · year: 1956 · length: about 6 hours
 - access: free | free online
+- link: https://jeffe.cs.illinois.edu/teaching/algorithms/
 
 ### Introduction
 Ford and Fulkerson's method finds the maximum flow through a network, which equals the capacity of its minimum cut.
@@ -575,6 +583,7 @@ This stage teaches dynamic programming and greedy design, the P versus NP questi
 ## Dynamic programming
 - id: ad17 · type: read · creator: Erickson, chapter 3; MIT 6.006 lectures · length: about 10 hours
 - access: free | free online
+- link: https://jeffe.cs.illinois.edu/teaching/algorithms/
 
 ### Introduction
 Dynamic programming solves problems by combining answers to overlapping subproblems, storing them so each is solved once.
@@ -603,6 +612,7 @@ Dynamic programming solves problems by combining answers to overlapping subprobl
 ## Greedy algorithms
 - id: ad18 · type: read · creator: Erickson, chapter 4 · length: about 5 hours
 - access: free | free online
+- link: https://jeffe.cs.illinois.edu/teaching/algorithms/
 
 ### Introduction
 Greedy algorithms make the best local choice at each step; they are fast but correct only when you can prove the choice is safe.
@@ -703,6 +713,7 @@ The final stage builds fluency: a free competitive programming handbook, online 
 ## Competitive Programmer's Handbook
 - id: ad21 · type: read · creator: Antti Laaksonen · year: 2017 · length: about 25 hours
 - access: free | free online
+- link: https://cses.fi/book/book.pdf
 
 ### Introduction
 A free book on techniques for programming contests: complete search, greedy, dynamic programming, graphs, trees and range queries.

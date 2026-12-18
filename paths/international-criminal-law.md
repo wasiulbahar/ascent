@@ -121,6 +121,7 @@ A documentary following the court's first prosecutor, Luis Moreno Ocampo, throug
 ## The Nuremberg Principles
 - id: kf3 · type: read · creator: UN International Law Commission · year: 1950 · length: about 1 hour
 - access: free | free online
+- link: https://legal.un.org/ilc/texts/instruments/english/draft_articles/7_1_1950.pdf
 
 ### Introduction
 Seven principles drawn from the Nuremberg trial, including that official position and superior orders do not free a person from responsibility.
@@ -317,6 +318,7 @@ This stage covers the first international genocide judgment, a soldier who said 
 ## *Prosecutor v Akayesu*
 - id: kf9 · type: read · creator: International Criminal Tribunal for Rwanda, with free case summaries · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://static.un.org/en/preventgenocide/rwanda/pdf/AKAYESU%20-%20JUDGEMENT.pdf
 
 ### Introduction
 A Rwandan mayor was convicted of genocide in the first such judgment by an international court, which also held that rape can be an act of genocide.
@@ -373,6 +375,7 @@ A soldier who took part in the Srebrenica killings said he would have been shot 
 ## *Prosecutor v Krstić*
 - id: kf11 · type: read · creator: International Criminal Tribunal for the former Yugoslavia, with free case summaries · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://www.icty.org/x/cases/krstic/acjug/en/krs-aj040419e.pdf
 
 ### Introduction
 The appeals chamber held that the Srebrenica massacre was genocide and convicted a Bosnian Serb general of aiding and abetting it.
@@ -401,6 +404,7 @@ The appeals chamber held that the Srebrenica massacre was genocide and convicted
 ## *Bosnia and Herzegovina v Serbia and Montenegro*
 - id: kf12 · type: read · creator: International Court of Justice, with free case summaries · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://icj-cij.org/node/103164
 
 ### Introduction
 The court held that Serbia did not itself commit genocide but failed to prevent the Srebrenica genocide and to punish those responsible.
@@ -473,6 +477,7 @@ A clear guide to the court's history, crimes, jurisdiction, procedure and politi
 ## *Prosecutor v Al Mahdi*
 - id: kf14 · type: read · creator: International Criminal Court, with free case summaries · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.icc-cpi.int/court-record/icc-01/12-01/15-171
 
 ### Introduction
 A militant pleaded guilty to destroying shrines in Timbuktu, the court's first case on attacks on cultural heritage.
@@ -501,6 +506,7 @@ A militant pleaded guilty to destroying shrines in Timbuktu, the court's first c
 ## *Prosecutor v Ongwen*
 - id: kf15 · type: read · creator: International Criminal Court, with free case summaries · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.icc-cpi.int/court-record/icc-02/04-01/15-1762-red
 
 ### Introduction
 A Lord's Resistance Army commander who had been abducted as a child was convicted of many crimes, including forced marriage.
@@ -529,6 +535,7 @@ A Lord's Resistance Army commander who had been abducted as a child was convicte
 ## *Prosecutor v Bemba* (appeal judgment)
 - id: kf16 · type: read · creator: International Criminal Court, with free case summaries · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.icc-cpi.int/court-record/icc-01/05-01/08-3636-red
 
 ### Introduction
 The appeals chamber overturned a former Congolese vice-president's conviction for crimes by his troops, narrowing command responsibility.
@@ -573,6 +580,7 @@ This stage covers a former dictator arrested in London, a foreign minister's imm
 ## *R v Bow Street Magistrate, ex parte Pinochet (No 3)*
 - id: kf17 · type: read · creator: UK House of Lords, with free case summaries · year: 1999 · length: about 3 hours
 - access: free | free online
+- link: https://mansfield.bailii.org/uk/cases/UKHL/1999/17.html
 
 ### Introduction
 The Lords held that Chile's former dictator had no immunity in Britain for torture committed after the Torture Convention applied.
@@ -601,6 +609,7 @@ The Lords held that Chile's former dictator had no immunity in Britain for tortu
 ## *Arrest Warrant of 11 April 2000* (Democratic Republic of the Congo v Belgium)
 - id: kf18 · type: read · creator: International Court of Justice, with free case summaries · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://icj-cij.org/node/103177
 
 ### Introduction
 The court held that a serving foreign minister is immune from arrest by another state's courts, even on charges of war crimes.
@@ -657,6 +666,7 @@ Chad's former president was convicted in Senegal of crimes against humanity, tor
 ## *Case 001: Kaing Guek Eav (Duch)*
 - id: kf20 · type: read · creator: Extraordinary Chambers in the Courts of Cambodia, with free case summaries · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://eccc.gov.kh/sites/default/files/documents/E188_EN.PDF
 
 ### Introduction
 The head of the Khmer Rouge's S-21 prison was the first person convicted by Cambodia's hybrid tribunal.

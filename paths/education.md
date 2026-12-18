@@ -454,6 +454,7 @@ A teacher visits schools in Finland, Japan, Singapore, Shanghai and Canada, syst
 ## World Development Report 2018: Learning to Realize Education's Promise
 - id: ed14 · type: read · creator: World Bank · year: 2018 · length: about 6 hours for the overview and key chapters
 - access: free | free on the World Bank website
+- link: https://www.worldbank.org/wdr2018
 
 ### Introduction
 The World Bank's report on the “learning crisis”: millions of children attend school but learn little. It argues that schooling is not the same as learning, and sets out what helps: measuring learning, and aligning teachers and systems to it.
@@ -695,6 +696,7 @@ An MIT researcher explains why online courses and learning technology have not t
 ## The Salamanca Statement
 - id: ed22 · type: read · creator: UNESCO and the Government of Spain · year: 1994 · length: about 2 hours
 - access: free | free on the UNESCO website
+- link: https://webarchive.unesco.org/web/20160813215240/http://unesdoc.unesco.org/images/0009/000984/098427eo.pdf
 
 ### Introduction
 Adopted by representatives of 92 governments, it calls for inclusive education: ordinary schools should welcome all children, including those with disabilities, and adapt to their needs rather than sending them elsewhere.

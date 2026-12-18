@@ -149,6 +149,7 @@ The British chief executive of the Japanese camera maker Olympus tells how he wa
 ## A Framework for Ethical Decision Making
 - id: dk4 · type: read · creator: Markkula Center for Applied Ethics, Santa Clara University · length: about 1 hour
 - access: free | free online
+- link: https://www.scu.edu/ethics/ethics-resources/a-framework-for-ethical-decision-making/
 
 ### Introduction
 A short practical guide to looking at a decision through several lenses: consequences, rights, justice, the common good, virtue and care.
@@ -343,6 +344,7 @@ Two researchers explain “ethical fading”, when the ethical side of a decisio
 ## Giving Voice to Values
 - id: dk10 · type: read · creator: Mary C. Gentile · year: 2010 · length: about 6 hours
 - access: free-and-paid | the teaching materials are free online; the book is paid
+- link: https://store.darden.virginia.edu/giving-voice-to-values
 
 ### Introduction
 Instead of asking what is right, this programme assumes you know and practises how to speak up and act on your values when pressured.
@@ -471,6 +473,7 @@ The treaty that requires its members to make bribing foreign public officials a 
 ## The Ten Principles of the UN Global Compact
 - id: dk14 · type: read · creator: United Nations Global Compact · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://unglobalcompact.org/what-is-gc/mission/principles
 
 ### Introduction
 Ten principles that thousands of companies have signed, covering human rights, labour, the environment and anti-corruption. Critics say signing is easy and checking is weak.
@@ -627,6 +630,7 @@ A researcher reports from cobalt mines in the Democratic Republic of the Congo, 
 ## Global Estimates of Modern Slavery
 - id: dk19 · type: read · creator: International Labour Organization, Walk Free and the International Organization for Migration · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/global-estimates-modern-slavery-forced-labour-and-forced-marriage-1
 
 ### Introduction
 Estimates that about 50 million people were living in modern slavery in 2021, in forced labour or forced marriage, including in private companies' supply chains.
@@ -655,6 +659,7 @@ Estimates that about 50 million people were living in modern slavery in 2021, in
 ## Behind the Brands
 - id: dk20 · type: read · creator: Oxfam · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://oxfamilibrary.openrepository.com/server/api/core/bitstreams/663d79f1-9446-4bc8-9b1a-ef4bf29dc63a/content
 
 ### Introduction
 A campaign that scored the ten largest food and drink companies on their policies for land, water, women, farmers, workers and climate, and pushed them to improve.
@@ -755,6 +760,7 @@ The founder of Patagonia explains how he tried to run a profitable outdoor cloth
 ## Ethics Guidelines for Trustworthy AI
 - id: dk23 · type: read · creator: European Commission High-Level Expert Group on Artificial Intelligence · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai
 
 ### Introduction
 Seven requirements for trustworthy AI, including human oversight, privacy, transparency, fairness and accountability, which shaped later European law.

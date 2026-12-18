@@ -93,6 +93,7 @@ A statistician uses boxes, charts and stories to show that families are getting 
 ## World Fertility and Family Planning 2020: Highlights
 - id: uw2 · type: read · creator: UN Department of Economic and Social Affairs · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.un.org/development/desa/pd/node/3163
 
 ### Introduction
 A short UN report on birth rates and contraceptive use in every region, with clear charts and plain summaries.
@@ -215,6 +216,7 @@ Shows that a few direct factors, such as marriage, contraception, abortion and b
 ## Tools for Demographic Estimation
 - id: uw6 · type: read · creator: Tom Moultrie and colleagues, IUSSP and UNFPA · year: 2013 · length: about 20 hours
 - access: free | free online
+- link: https://demographicestimation.iussp.org/content/tools-demographic-estimation
 
 ### Introduction
 A free online manual of methods for estimating births and deaths when records are incomplete, with worked spreadsheets.
@@ -472,6 +474,7 @@ A critical account of population control programmes and the harm done when targe
 ## Desired Fertility and the Impact of Population Policies
 - id: uw14 · type: read · creator: Lant Pritchett, World Bank · year: 1994 · length: about 3 hours
 - access: free | free online
+- link: https://documents1.worldbank.org/curated/en/311251468766230197/pdf/multi0page.pdf
 
 ### Introduction
 Finds that the number of children parents want explains most differences in births, more than the supply of contraceptives.
@@ -700,6 +703,7 @@ The final stage covers a global study of fertility in every country, a data expl
 ## Global fertility in 204 countries and territories, 1950–2021, with forecasts to 2100
 - id: uw21 · type: read · creator: GBD 2021 Fertility and Forecasting Collaborators, *The Lancet* · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0140-6736(24)00550-6
 
 ### Introduction
 Estimates fertility in every country since 1950 and forecasts that most countries will have fertility below replacement level by 2100.

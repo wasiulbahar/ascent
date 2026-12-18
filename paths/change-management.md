@@ -92,6 +92,7 @@ The authors compare change to a rider steering an elephant along a path: you mus
 ## Slow Ideas
 - id: js2 · type: read · creator: Atul Gawande, *The New Yorker* · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.newyorker.com/magazine/2013/07/29/slow-ideas
 
 ### Introduction
 A surgeon asks why anaesthesia spread fast but antiseptic surgery spread slowly, and finds that changing practice needs person-to-person contact.
@@ -343,6 +344,7 @@ The authors contrast Theory E, which seeks economic value through top-down restr
 ## ADKAR: A Model for Change in Business, Government and our Community
 - id: js10 · type: read · creator: Jeffrey M. Hiatt, Prosci · year: 2006 · length: about 4 hours
 - access: free-and-paid | a free overview is on the Prosci website
+- link: https://www.prosci.com/methodology/adkar
 
 ### Introduction
 A model of individual change in five steps: awareness, desire, knowledge, ability and reinforcement.
@@ -527,6 +529,7 @@ Psychologists show how hidden competing commitments and assumptions keep people 
 ## Quality, Service Improvement and Redesign (QSIR) tools
 - id: js16 · type: read · creator: NHS England · length: about 4 hours
 - access: free | free online
+- link: https://www.england.nhs.uk/sustainableimprovement/qsir-programme/qsir-tools/
 
 ### Introduction
 Free practical tools used in the English health service for planning change, from stakeholder analysis to Plan-Do-Study-Act cycles.

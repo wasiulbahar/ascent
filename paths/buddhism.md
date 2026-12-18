@@ -184,6 +184,7 @@ This stage reads early texts: the first sermon, the Dhammapada, an anthology of 
 ## The First Sermon (Dhammacakkappavattana Sutta)
 - id: bu5 · type: read · creator: Pāli Canon (translated by Bhikkhu Bodhi or Ṭhānissaro Bhikkhu) · year: early text · length: about 2 hours
 - access: free | free online (Access to Insight, SuttaCentral)
+- link: https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html
 
 ### Introduction
 The Buddha's first teaching, setting out the Middle Way and the Four Noble Truths: suffering, its cause, its end and the path to its end.
@@ -597,6 +598,7 @@ Nāgārjuna argues all things are empty (śūnyatā) of independent existence be
 ## Yogācāra: mind-only
 - id: bu18 · type: read · creator: Stanford Encyclopedia of Philosophy entry; Dan Lusthaus · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/yogacara/
 
 ### Introduction
 Yogācāra philosophers such as Vasubandhu analysed consciousness and argued our experience of the world is shaped by mind.
@@ -753,6 +755,7 @@ Despite ideals of non-violence, Buddhist nationalist movements have backed viole
 ## Ambedkar and engaged Buddhism
 - id: bu23 · type: read · creator: B. R. Ambedkar, *The Buddha and His Dhamma*; Thich Nhat Hanh on engaged Buddhism · year: 1957–1990s · length: about 8 hours
 - access: free-and-paid | Ambedkar's book is free online
+- link: https://franpritchett.com/00ambedkar/ambedkar_buddha/
 
 ### Introduction
 Ambedkar led hundreds of thousands of Dalits to convert to Buddhism in 1956 to escape caste; Thich Nhat Hanh coined “engaged Buddhism” for social action.

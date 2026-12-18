@@ -173,6 +173,7 @@ This stage reads planning's foundations: the garden city, how people mentally ma
 ## Garden Cities of To-morrow
 - id: up5 · type: read · creator: Ebenezer Howard · year: 1898 (revised 1902) · length: about 4 hours
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/46134/pg46134-images.html
 
 ### Introduction
 Howard proposed new “garden cities” of limited size, surrounded by green belts, combining the best of town and country. His ideas shaped new towns and suburbs worldwide.

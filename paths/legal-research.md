@@ -64,6 +64,7 @@ Begin with a guide to reading a judgment, the first free law website, an introdu
 ## How to Read a Legal Opinion
 - id: xg1 · type: read · creator: Orin Kerr, *The Green Bag* · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://www.law.berkeley.edu/archive/files/How_to_Read_A_Legal_Opinion.pdf
 
 ### Introduction
 A short, friendly guide for new law students on what a court judgment contains and how to read one.
@@ -92,6 +93,7 @@ A short, friendly guide for new law students on what a court judgment contains a
 ## Legal Information Institute
 - id: xg2 · type: read · creator: Cornell Law School · year: 1992 · length: about 3 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/
 
 ### Introduction
 One of the first websites to publish law free online, with US law, a legal encyclopedia called Wex and world law links.
@@ -187,6 +189,7 @@ This stage covers free guides to foreign law, a free Indian search engine, free 
 ## Globalex
 - id: xg5 · type: read · creator: Hauser Global Law School Program, New York University · year: 2005 · length: about 4 hours
 - access: free | free online
+- link: https://www.nyulawglobal.org/globalex
 
 ### Introduction
 Free research guides, written by experts, to the law of many countries and to international law.
@@ -599,6 +602,7 @@ The dominant US citation guide, written by law review students and updated in ma
 ## OSCOLA
 - id: xg18 · type: read · creator: Faculty of Law, University of Oxford · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.law.ox.ac.uk/oscola
 
 ### Introduction
 The free Oxford University Standard for Citation of Legal Authorities, widely used in the UK and beyond; this is the fourth edition.
@@ -627,6 +631,7 @@ The free Oxford University Standard for Citation of Legal Authorities, widely us
 ## Introduction to Basic Legal Citation
 - id: xg19 · type: read · creator: Peter W. Martin, Legal Information Institute · year: 1993 · length: about 3 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/citation/pages/intro.html
 
 ### Introduction
 A free online primer on citing cases, statutes and other sources, with examples in both main US styles.
@@ -699,6 +704,7 @@ The final stage covers a judge's critique of legal scholarship, how research too
 ## The Growing Disjunction Between Legal Education and the Legal Profession
 - id: xg21 · type: read · creator: Harry T. Edwards, *Michigan Law Review* · year: 1992 · length: about 3 hours
 - access: free | free online
+- link: https://repository.law.umich.edu/mlr/vol91/iss1/3
 
 ### Introduction
 A federal judge argued that law schools were producing theory that judges and lawyers could not use.
@@ -727,6 +733,7 @@ A federal judge argued that law schools were producing theory that judges and la
 ## Legal Research and Legal Concepts: Where Form Molds Substance
 - id: xg22 · type: read · creator: Robert Berring, *California Law Review* · year: 1987 · length: about 2 hours
 - access: free | free online
+- link: https://lawcat.berkeley.edu/record/1112847/files/fulltext.pdf
 
 ### Introduction
 A law librarian argues that the digests and indexes lawyers use have quietly shaped how they think about law.
@@ -755,6 +762,7 @@ A law librarian argues that the digests and indexes lawyers use have quietly sha
 ## Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools
 - id: xg23 · type: read · creator: Varun Magesh, Daniel Ho and colleagues, Stanford · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2405.20362
 
 ### Introduction
 Researchers tested commercial AI legal research tools and found they still invented false answers surprisingly often.

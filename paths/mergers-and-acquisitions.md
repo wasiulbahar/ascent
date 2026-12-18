@@ -120,6 +120,7 @@ A journalist's account of how the merger of an internet company and a media gian
 ## The City Code on Takeovers and Mergers
 - id: jhu3 · type: read · creator: The Panel on Takeovers and Mergers (UK) · year: 1968 · length: about 4 hours
 - access: free | free online
+- link: https://code.thetakeoverpanel.org.uk/code.pdf
 
 ### Introduction
 Britain's takeover rules, which require equal treatment of shareholders and stop boards from blocking a bid without shareholders' approval.
@@ -270,6 +271,7 @@ Found that merger waves follow shocks to an industry, such as new technology or 
 ## A Century of Corporate Takeovers: What Have We Learned and Where Do We Stand?
 - id: jhu8 · type: read · creator: Marina Martynova and Luc Renneboog, *Journal of Banking and Finance* · year: 2008 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.ecgi.global/publications/working-papers/a-century-of-corporate-takeovers-what-have-we-learned-and-where-do-we
 
 ### Introduction
 Reviews waves of takeovers since the 1890s in the United States, Britain and Europe, comparing their causes, forms and results.
@@ -342,6 +344,7 @@ A practical guide to the methods bankers use to value deals, such as comparing s
 ## Stock Market Driven Acquisitions
 - id: jhu10 · type: read · creator: Andrei Shleifer and Robert Vishny, *Journal of Financial Economics* · year: 2003 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w8439
 
 ### Introduction
 Argues that firms with overvalued shares use them as currency to buy less overvalued targets, which helps explain merger waves in booming markets.
@@ -526,6 +529,7 @@ Argued that a target's managers should stay passive and not resist takeover bids
 ## The Powerful Antitakeover Force of Staggered Boards
 - id: jhu16 · type: read · creator: Lucian Bebchuk, John Coates and Guhan Subramanian, *Stanford Law Review* · year: 2002 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://laweconcenter.law.harvard.edu/wp-content/uploads/2024/11/353.pdf
 
 ### Introduction
 Found that staggered boards, where only some directors are elected each year, greatly help targets stay independent and lower returns to their shareholders.
@@ -570,6 +574,7 @@ This stage covers huge losses for buyers in the late 1990s, product similarity a
 ## Wealth Destruction on a Massive Scale? A Study of Acquiring-Firm Returns in the Recent Merger Wave
 - id: jhu17 · type: read · creator: Sara Moeller, Frederik Schlingemann and René Stulz, *Journal of Finance* · year: 2005 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w10200
 
 ### Introduction
 Found that shareholders of buying firms lost about 240 billion dollars on deal announcements from 1998 to 2001, mostly in a few very large deals.
@@ -598,6 +603,7 @@ Found that shareholders of buying firms lost about 240 billion dollars on deal a
 ## Product Market Synergies and Competition in Mergers and Acquisitions
 - id: jhu18 · type: read · creator: Gerard Hoberg and Gordon Phillips, *Review of Financial Studies* · year: 2010 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w14289
 
 ### Introduction
 Using text from company reports, found that mergers between firms with similar products, but different from their rivals, are more successful.

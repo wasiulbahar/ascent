@@ -140,6 +140,7 @@ A free podcast in which scientists discuss parasite cases and new research, from
 ## ESCCAP guidelines
 - id: uj4 · type: read · creator: European Scientific Counsel Companion Animal Parasites · length: about 4 hours
 - access: free | free online
+- link: https://www.esccap.org/guidelines/gl1/
 
 ### Introduction
 Free expert guidelines on worms, ticks, fleas and other parasites of dogs and cats, with advice on testing, treatment and protecting owners from zoonoses.
@@ -231,6 +232,7 @@ A lab guide with many photographs showing how to find and identify parasite eggs
 ## WHO/OIE Manual on Echinococcosis in Humans and Animals
 - id: uj7 · type: read · creator: Johannes Eckert, Michael Gemmell, François-Xavier Meslin and Zbigniew Pawłowski (eds) · year: 2001 · length: about 5 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/929044522X
 
 ### Introduction
 A free manual on the tapeworms that cause hydatid disease, which pass between dogs and livestock and can form large cysts in people.
@@ -256,6 +258,7 @@ A free manual on the tapeworms that cause hydatid disease, which pass between do
 ## Heartworm guidelines
 - id: uj8 · type: read · creator: American Heartworm Society · length: about 2 hours
 - access: free | free online
+- link: https://www.heartwormsociety.org/guidelines
 
 ### Introduction
 Free guidelines on preventing, testing for and treating heartworm, a mosquito-borne worm that lives in the hearts and lungs of dogs and cats.
@@ -325,6 +328,7 @@ A detailed book by the leading expert on *Toxoplasma*, a parasite that breeds in
 ## Programme Against African Trypanosomosis (PAAT)
 - id: uj10 · type: read · creator: FAO, WHO, IAEA and the African Union · year: 1997 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/paat/
 
 ### Introduction
 Free reports and maps from a joint programme fighting trypanosomes, the tsetse-borne parasites that cause sleeping sickness in people and nagana in cattle.
@@ -500,6 +504,7 @@ A free online atlas of parasites with images and life-cycle diagrams, including 
 ## Sterile Insect Technique: Principles and Practice in Area-Wide Integrated Pest Management
 - id: uj16 · type: read · creator: Victor A. Dyck, Jorge Hendrichs and Alan S. Robinson (eds) · year: 2021 · length: about 20 hours (selected chapters)
 - access: free | free online (open access)
+- link: https://www.taylorfrancis.com/books/oa-edit/10.1201/9781003035572/sterile-insect-technique-victor-dyck-jorge-hendrichs-robinson
 
 ### Introduction
 An open-access book on releasing huge numbers of sterile male insects to wipe out pests, the method that removed screwworm flies from North and Central America.
@@ -591,6 +596,7 @@ An open paper from South Africa describing a colour chart for the inside of the 
 ## Resistance management and integrated parasite control in ruminants: guidelines
 - id: uj19 · type: read · creator: Food and Agriculture Organization of the United Nations (FAO) · year: 2004 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/items/48cf6720-6c0e-4e80-bef9-d7210f10d1a1
 
 ### Introduction
 Free UN guidelines on testing for drug resistance on farms and combining drugs with grazing management, breeding and nutrition to control worms and ticks.
@@ -657,6 +663,7 @@ The final stage looks at how climate change may spread liver fluke, a free datab
 ## Predicting impacts of climate change on *Fasciola hepatica* risk
 - id: uj21 · type: read · creator: Naomi J. Fox and colleagues, *PLoS ONE* · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3018428/
 
 ### Introduction
 An open study using weather models to predict that warmer, wetter weather will raise the risk of liver fluke, which lives in snails and then in sheep and cattle.
@@ -682,6 +689,7 @@ An open study using weather models to predict that warmer, wetter weather will r
 ## WormBase ParaSite
 - id: uj22 · type: read · creator: European Bioinformatics Institute and the Wellcome Sanger Institute · length: about 3 hours
 - access: free | free online
+- link: https://parasite.wormbase.org/
 
 ### Introduction
 A free database of the genomes of parasitic worms, used to search for new drug and vaccine targets and to track resistance genes.

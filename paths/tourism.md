@@ -91,6 +91,7 @@ A classic arguing tourists seek authentic experiences, which destinations then s
 ## World Tourism Barometer
 - id: tu2 · type: read · creator: UN Tourism (formerly UNWTO) · length: about 2 hours
 - access: free | free online
+- link: https://www.untourism.int/un-tourism-world-tourism-barometer-data
 
 ### Introduction
 Regular data on international arrivals and spending by region, tracking tourism's growth and recovery.

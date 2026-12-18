@@ -92,6 +92,7 @@ Argues that policy is a struggle over ideas such as fairness, security and effic
 ## Policy Making in the Real World
 - id: pk2 · type: read · creator: Michael Hallsworth, Simon Parker and Jill Rutter, Institute for Government · year: 2011 · length: about 4 hours
 - access: free | free online
+- link: https://www.instituteforgovernment.org.uk/publications/policy-making-real-world
 
 ### Introduction
 A report based on interviews with officials and ministers, showing that policy rarely follows the neat textbook cycle and suggesting better ways to make it.
@@ -342,6 +343,7 @@ The Eightfold Path: define the problem, assemble evidence, construct alternative
 ## The Green Book
 - id: pk10 · type: read · creator: HM Treasury · length: about 6 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government/the-green-book-2026
 
 ### Introduction
 The UK government's guidance on appraising options, including cost-benefit analysis and discounting; similar guides exist in many countries.
@@ -499,6 +501,7 @@ A course on how to evaluate social programmes with randomised trials, including 
 ## PROGRESA and Its Impacts on the Welfare of Rural Households in Mexico
 - id: pk15 · type: read · creator: Emmanuel Skoufias, International Food Policy Research Institute · year: 2005 · length: about 4 hours
 - access: free | free online
+- link: https://ageconsearch.umn.edu/record/37891/files/rr139.pdf
 
 ### Introduction
 An evaluation of Mexico's cash transfers to poor mothers on condition that children attend school and health checks, using the random order of rollout.
@@ -571,6 +574,7 @@ This stage covers a World Bank report on behaviour, the regulatory pyramid, the 
 ## World Development Report 2015: Mind, Society, and Behavior
 - id: pk17 · type: read · creator: World Bank · year: 2015 · length: about 8 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/20597
 
 ### Introduction
 Shows how people think automatically, think socially and use mental models, and how policy in many countries can work with this.
@@ -699,6 +703,7 @@ The final stage covers finding a country's main barrier to growth, how Brazil bu
 ## Growth Diagnostics
 - id: pk21 · type: read · creator: Ricardo Hausmann, Dani Rodrik and Andrés Velasco · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://growthlab.hks.harvard.edu/wp-content/uploads/2015/08/growth-diagnostics.pdf
 
 ### Introduction
 Proposes a decision tree to find the single most binding constraint on a country's growth, rather than applying the same reforms everywhere.
@@ -727,6 +732,7 @@ Proposes a decision tree to find the single most binding constraint on a country
 ## The Nuts and Bolts of Brazil's Bolsa Família Program
 - id: pk22 · type: read · creator: Kathy Lindert, Anja Linder, Jason Hobbs and Bénédicte de la Brière, World Bank · year: 2007 · length: about 5 hours
 - access: free | free online
+- link: https://documents1.worldbank.org/curated/en/312121468013876967/pdf/706130NWP0P0890ORKING0PAPER0VERSION.pdf
 
 ### Introduction
 Explains how Brazil built a national cash transfer, including a single registry of poor households and conditions on schooling and health.

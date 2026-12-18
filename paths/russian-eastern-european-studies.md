@@ -145,6 +145,7 @@ A Polish reporter's journeys across the Soviet Union as it collapsed, from the C
 ## Seventeen Moments in Soviet History and Wilson Center archives
 - id: re4 · type: read · creator: Michigan State University and partners; Wilson Center · length: about 5 hours
 - access: free | free online
+- link: https://soviethistory.msu.edu/
 
 ### Introduction
 A free archive of Soviet documents, images, films and songs, organised by year, plus declassified documents from across the region.

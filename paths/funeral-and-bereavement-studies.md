@@ -273,6 +273,7 @@ A French historian traces Western attitudes to death over a thousand years, from
 ## Indigenous festivity dedicated to the dead
 - id: jli8 · type: read · creator: UNESCO · year: 2008 · length: about 1 hour
 - access: free | free online
+- link: https://ich.unesco.org/en/RL/indigenous-festivity-dedicated-to-the-dead-00054
 
 ### Introduction
 UNESCO's record of Mexico's Day of the Dead, when families welcome the returning dead with altars, food, flowers and visits to graves.
@@ -401,6 +402,7 @@ A consumer rule requiring funeral homes to give itemised prices and letting fami
 ## Management of Dead Bodies after Disasters: A Field Manual for First Responders
 - id: jli12 · type: read · creator: ICRC, PAHO, WHO and IFRC · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://www.icrc.org/en/publication/0880-management-dead-bodies-after-disasters-field-manual-first-responders
 
 ### Introduction
 A free manual on recovering, storing and identifying the dead after disasters with dignity, and on supporting families; it explains that bodies rarely cause epidemics.
@@ -573,6 +575,7 @@ This stage covers the research behind prolonged grief disorder, grief that other
 ## Prolonged grief disorder: psychometric validation of criteria proposed for DSM-V and ICD-11
 - id: jli17 · type: read · creator: Holly G. Prigerson and colleagues, *PLOS Medicine* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2711304/
 
 ### Introduction
 A study testing criteria for grief that stays intense and disabling for a long time, research that led to a new diagnosis.
@@ -629,6 +632,7 @@ Essays on grief that society does not recognise, such as for an ex-partner, a pe
 ## The Compassionate Friends
 - id: jli19 · type: read · creator: The Compassionate Friends · year: 1969 · length: about 2 hours
 - access: free | free online
+- link: https://www.compassionatefriends.org/
 
 ### Introduction
 A self-help group started by bereaved parents in England, now in many countries, offering peer support and free leaflets for families after a child dies.
@@ -657,6 +661,7 @@ A self-help group started by bereaved parents in England, now in many countries,
 ## The Dougy Center
 - id: jli20 · type: read · creator: The Dougy Center · year: 1982 · length: about 2 hours
 - access: free | free online guides
+- link: https://www.dougy.org/grief-support-resources
 
 ### Introduction
 A centre for grieving children and teens that offers peer groups and free guides for parents, schools and carers on supporting young people.
@@ -729,6 +734,7 @@ A process that turns a body into soil in a few weeks using wood chips and straw,
 ## International End of Life Doula Association
 - id: jli22 · type: read · creator: INELDA · year: 2015 · length: about 2 hours
 - access: free | free online resources
+- link: https://inelda.org/
 
 ### Introduction
 A group that trains non-medical companions who support dying people and their families with planning, vigils and the time after death.

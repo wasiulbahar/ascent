@@ -486,6 +486,7 @@ Two journalists document oppression of women in the developing world, from traff
 ## Beijing Declaration and Platform for Action
 - id: gs16 · type: read · creator: Fourth World Conference on Women · year: 1995 · length: about 3 hours
 - access: free | free on the UN Women website
+- link: https://www.un.org/womenwatch/daw/beijing/platform/
 
 ### Introduction
 Adopted by 189 countries, the Platform sets out twelve critical areas for women's equality, including poverty, education, health, violence, armed conflict, the economy, power and decision-making, and the girl child.
@@ -552,6 +553,7 @@ A difficult, influential book arguing that gender is “performative”: produce
 ## Demarginalizing the Intersection of Race and Sex
 - id: gs18 · type: read · creator: Kimberlé Crenshaw · year: 1989 · length: about 2 hours
 - access: free | free online
+- link: https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/
 
 ### Introduction
 A legal scholar shows how anti-discrimination law failed Black women, whose experience was neither just “race” nor just “sex” discrimination, and coins the term “intersectionality”.

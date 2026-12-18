@@ -121,6 +121,7 @@ A podcast that explains linguistics, including accents, politeness and language 
 ## Ethnologue and Glottolog
 - id: sl3 · type: read · creator: SIL International and the Max Planck Institute · length: about 2 hours
 - access: free-and-paid | Glottolog is free
+- link: https://glottolog.org/
 
 ### Introduction
 Catalogues of the world's roughly 7,000 languages, their speakers, families and vitality.
@@ -343,6 +344,7 @@ A pioneering, debated book arguing women were taught to speak in ways that marke
 ## Accent prejudice
 - id: sl10 · type: read · creator: Research summaries and the Accent Bias Britain project · length: about 2 hours
 - access: free | free online
+- link: https://accentbiasbritain.org/wp-content/uploads/2020/02/Accent-Bias-Report-2020.pdf
 
 ### Introduction
 Listeners judge people's intelligence and trustworthiness by accent, affecting jobs and justice; awareness can reduce bias.
@@ -527,6 +529,7 @@ In diglossia, a “high” variety is used for formal purposes and a “low” o
 ## Pidgins and creoles
 - id: sl16 · type: read · creator: Atlas of Pidgin and Creole Language Structures (APiCS) · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://apics-online.info/
 
 ### Introduction
 New languages formed in contact situations; creoles such as Haitian Creole and Tok Pisin are full languages with native speakers.
@@ -571,6 +574,7 @@ This stage covers why languages die, documentation, revitalisation success stori
 ## Language Vitality and Endangerment
 - id: sl17 · type: read · creator: UNESCO · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20151107062217/http://unesdoc.unesco.org/images/0018/001836/183699E.pdf
 
 ### Introduction
 Criteria for judging how endangered a language is, with intergenerational transmission the most important factor.

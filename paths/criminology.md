@@ -341,6 +341,7 @@ Foucault traces the shift from public torture to the modern prison, and argues t
 ## World Prison Brief
 - id: cr11 · type: read · creator: Institute for Crime and Justice Policy Research, Birkbeck, University of London · length: about 3 hours
 - access: free | free online
+- link: https://www.prisonstudies.org/
 
 ### Introduction
 A free database of prison populations in every country: totals, rates per 100,000 people, pre-trial detainees, women and juveniles. Compare three countries on different continents.
@@ -488,6 +489,7 @@ The founding text of restorative justice: instead of asking what law was broken 
 ## Global Study on Homicide
 - id: cr16 · type: read · creator: United Nations Office on Drugs and Crime · year: 2023 · length: about 4 hours
 - access: free | free on the UNODC website
+- link: https://www.unodc.org/unodc/en/data-and-analysis/global-study-on-homicide.html
 
 ### Introduction
 The UN's global data on intentional homicide: rates by region and country, who kills and who is killed, organised crime, and killings of women and girls by partners and family members.
@@ -582,6 +584,7 @@ A journalist travels from the Balkans to Russia, Nigeria, Brazil, India and Japa
 ## Crime victimisation surveys
 - id: cr19 · type: read · creator: UNODC and UNECE · year: 2010 onwards · length: about 3 hours
 - access: free | free manual online
+- link: https://www.unodc.org/unodc/en/data-and-analysis/Manual-on-victim-surveys.html
 
 ### Introduction
 Victimisation surveys ask the public directly about crimes they have suffered, revealing the “dark figure” of crime never reported to the police. Read how they are designed and what they show.
@@ -676,6 +679,7 @@ A law professor examines predictive policing, surveillance and data-driven tools
 ## Comprehensive Study on Cybercrime
 - id: cr22 · type: read · creator: United Nations Office on Drugs and Crime · year: 2013 (draft) · length: about 4 hours for the summary
 - access: free | free on the UNODC website
+- link: https://www.unodc.org/documents/organized-crime/UNODC_CCPCJ_EG.4_2013/CYBERCRIME_STUDY_210213.pdf
 
 ### Introduction
 The UN's global study of cybercrime: what it is, how much there is, how countries' laws differ, and the challenges of investigating crime across borders.

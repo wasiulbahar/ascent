@@ -148,6 +148,7 @@ A comet hunter listed fuzzy objects that were not comets; many of them turned ou
 ## Hubble's Andromeda panorama
 - id: gf4 · type: read · creator: NASA, ESA and the Panchromatic Hubble Andromeda Treasury team · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://esahubble.org/news/heic1502/
 
 ### Introduction
 A 1.5-billion-pixel Hubble image of part of the Andromeda Galaxy in which more than 100 million stars can be picked out.
@@ -446,6 +447,7 @@ This stage covers the theory of spiral arms, the halo that keeps discs stable, t
 ## On the spiral structure of disk galaxies
 - id: gf13 · type: read · creator: C. C. Lin and Frank Shu, *The Astrophysical Journal* · year: 1964 · length: about 3 hours
 - access: free | free online
+- link: https://articles.adsabs.harvard.edu/pdf/1964ApJ...140..646L
 
 ### Introduction
 Lin and Shu proposed that spiral arms are slowly turning density waves, solving the puzzle of why arms do not wind up.
@@ -474,6 +476,7 @@ Lin and Shu proposed that spiral arms are slowly turning density waves, solving 
 ## A numerical study of the stability of flattened galaxies
 - id: gf14 · type: read · creator: Jeremiah Ostriker and James Peebles, *The Astrophysical Journal* · year: 1973 · length: about 3 hours
 - access: free | free online
+- link: https://articles.adsabs.harvard.edu/pdf/1973ApJ...186..467O
 
 ### Introduction
 Computer models showed that flat discs of stars become unstable bars unless a massive unseen halo surrounds them.
@@ -502,6 +505,7 @@ Computer models showed that flat discs of stars become unstable bars unless a ma
 ## The structure of cold dark matter halos
 - id: gf15 · type: read · creator: Julio Navarro, Carlos Frenk and Simon White, *The Astrophysical Journal* · year: 1996 · length: about 4 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/astro-ph/9508025
 
 ### Introduction
 Simulations showed that dark matter halos of all sizes share one density profile, now called the NFW profile.
@@ -658,6 +662,7 @@ A short textbook on quasars and Seyfert galaxies, their spectra and the black ho
 ## Coevolution (or not) of supermassive black holes and host galaxies
 - id: gf20 · type: read · creator: John Kormendy and Luis Ho, *Annual Review of Astronomy and Astrophysics* · year: 2013 · length: about 8 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/1304.7762
 
 ### Introduction
 A major review of how black hole masses track the bulges of their galaxies, and where that link breaks down.
@@ -702,6 +707,7 @@ The final stage covers simulations of colliding galaxies, the history of star fo
 ## Galactic bridges and tails
 - id: gf21 · type: read · creator: Alar Toomre and Juri Toomre, *The Astrophysical Journal* · year: 1972 · length: about 3 hours
 - access: free | free online
+- link: https://articles.adsabs.harvard.edu/pdf/1972ApJ...178..623T
 
 ### Introduction
 Simple computer models of close encounters reproduced the long tails and bridges of pairs such as the Mice and the Antennae.
@@ -730,6 +736,7 @@ Simple computer models of close encounters reproduced the long tails and bridges
 ## Cosmic star-formation history
 - id: gf22 · type: read · creator: Piero Madau and Mark Dickinson, *Annual Review of Astronomy and Astrophysics* · year: 2014 · length: about 8 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/1403.0007
 
 ### Introduction
 A review showing that the universe made stars fastest about 10 billion years ago and has slowed since.

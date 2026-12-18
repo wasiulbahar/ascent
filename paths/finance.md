@@ -175,6 +175,7 @@ This stage builds the basics: a free finance textbook, free lessons on markets, 
 ## Principles of Finance
 - id: fn5 · type: read · creator: OpenStax · year: 2022 · length: about 20 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/principles-finance/pages/preface
 
 ### Introduction
 A free finance textbook. Read the chapters on the time value of money, interest rates, bonds, stocks, and risk and return.
@@ -256,6 +257,7 @@ A classic argument that stock prices are hard to predict, that few professional 
 ## Money creation in the modern economy
 - id: fn8 · type: read · creator: Bank of England (Michael McLeay, Amar Radia and Ryland Thomas) · year: 2014 · length: about 2 hours
 - access: free | free on the Bank of England website
+- link: https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy
 
 ### Introduction
 A short paper explaining that most money is created by commercial banks when they make loans, not by printing, and that the textbook “money multiplier” story is misleading.
@@ -458,6 +460,7 @@ The story of the academics, Markowitz, Sharpe, Fama, Black, Scholes, Merton and 
 ## Two Pillars of Asset Pricing (Nobel lecture)
 - id: fn15 · type: read · creator: Eugene F. Fama · year: 2013 · length: about 2 hours
 - access: free | free on the Nobel Prize website
+- link: https://www.nobelprize.org/prizes/economic-sciences/2013/fama/lecture/
 
 ### Introduction
 Fama's Nobel lecture on the efficient markets hypothesis, that prices quickly reflect available information, and on how asset prices are tested. He shared the 2013 prize with Shiller, who disagreed with him.
@@ -643,6 +646,7 @@ The final stage looks at finance beyond Wall Street: what rigorous trials found 
 ## Six Randomized Evaluations of Microcredit
 - id: fn21 · type: read · creator: Abhijit Banerjee, Dean Karlan and Jonathan Zinman · year: 2015 · length: about 2 hours
 - access: free | free open-access article
+- link: https://dspace.mit.edu/handle/1721.1/95940
 
 ### Introduction
 Microcredit, small loans to poor entrepreneurs, was once hailed as a cure for poverty. Six randomised trials on four continents found modest benefits for some borrowers but no transformation of average incomes.
@@ -696,6 +700,7 @@ An introduction to Islamic finance, which avoids interest (riba) and excessive u
 ## The future monetary system
 - id: fn23 · type: read · creator: Bank for International Settlements · year: 2022 · length: about 3 hours
 - access: free | free on the BIS website
+- link: https://www.bis.org/publications/aer-2022/future-monetary-system
 
 ### Introduction
 A chapter of the BIS Annual Economic Report on crypto-assets and the future of money: it argues that crypto has structural flaws, and that central bank digital currencies could support a better system.

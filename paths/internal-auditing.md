@@ -120,6 +120,7 @@ The bank's own review of the “London Whale” losses of over six billion dolla
 ## Lehman Brothers bankruptcy examiner's report
 - id: jte3 · type: read · creator: Anton R. Valukas, court-appointed examiner · year: 2010 · length: about 5 hours for selected sections
 - access: free | free online
+- link: https://www.jenner.com/print/v2/content/25094/lehman-brothers-holdings-inc-chapter-11-proceedings-examiner-s-report.pdf
 
 ### Introduction
 A report of over 2,000 pages on Lehman's collapse, showing how deals called Repo 105 temporarily moved debt off the balance sheet.
@@ -342,6 +343,7 @@ A fan-shaped diagram separates roles internal audit should take, roles it may ta
 ## The internal audit function in banks
 - id: jte10 · type: read · creator: Basel Committee on Banking Supervision · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.bis.org/publ/bcbs223.htm
 
 ### Introduction
 Twenty principles for bank supervisors on the independence, scope and reporting of internal audit in banks worldwide.
@@ -498,6 +500,7 @@ A study of over 200 large US frauds finding that employees, the media and regula
 ## The fraud diamond: considering the four elements of fraud
 - id: jte15 · type: read · creator: David T. Wolfe and Dana R. Hermanson, *CPA Journal* · year: 2004 · length: about 1 hour
 - access: free | free online
+- link: https://www.cpajournal.com/2024/05/01/the-fraud-diamond-considering-the-four-elements-of-fraud/
 
 ### Introduction
 The authors add a fourth element, capability, to the fraud triangle of pressure, opportunity and rationalisation.
@@ -754,6 +757,7 @@ An independent review of Barclays' business practices after scandals, finding a 
 ## Internal audit's role in ESG reporting
 - id: jte23 · type: read · creator: The Institute of Internal Auditors · year: 2021 · length: about 1 hour
 - access: free | free online
+- link: https://www.theiia.org/globalassets/documents/communications/2021/june/white-paper-internal-audits-role-in-esg-reporting.pdf
 
 ### Introduction
 A short paper arguing that internal audit should give independent assurance on environmental, social and governance reporting.

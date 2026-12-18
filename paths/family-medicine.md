@@ -187,6 +187,7 @@ This stage covers the research showing that primary care improves health, the co
 ## Contribution of primary care to health systems and health
 - id: gk5 · type: read · creator: Barbara Starfield, Leiyu Shi and James Macinko, *Milbank Quarterly* · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2690145
 
 ### Introduction
 A review finding that places with more primary care have better health and fairer outcomes, at lower cost.
@@ -271,6 +272,7 @@ A Welsh family doctor argued that the availability of good care varies inversely
 ## Primary Health Care on the Road to Universal Health Coverage: 2019 Monitoring Report
 - id: gk8 · type: read · creator: World Health Organization · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240004276
 
 ### Introduction
 A report tracking how many people can use essential health services and how much they pay out of their own pockets.
@@ -399,6 +401,7 @@ A Canadian team's method that explores both the disease and the patient's experi
 ## Shared decision making: a model for clinical practice
 - id: gk12 · type: read · creator: Glyn Elwyn and colleagues, *Journal of General Internal Medicine* · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3445676/
 
 ### Introduction
 A three-step model in which clinicians introduce choice, describe options and help patients decide what matters to them.
@@ -471,6 +474,7 @@ An Australian textbook organised around the problems patients bring, with a safe
 ## WHO Package of Essential Noncommunicable Disease Interventions (PEN)
 - id: gk14 · type: read · creator: World Health Organization · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241598996
 
 ### Introduction
 A practical package for primary care teams to detect and manage heart disease, diabetes, chronic lung disease and cancer risk.
@@ -499,6 +503,7 @@ A practical package for primary care teams to detect and manage heart disease, d
 ## Continuity of care with doctors: a matter of life and death?
 - id: gk15 · type: read · creator: Denis Pereira Gray and colleagues, *BMJ Open* · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6042583
 
 ### Introduction
 A systematic review finding that seeing the same doctor over time is linked with fewer deaths.
@@ -755,6 +760,7 @@ A Belgian family doctor's idea of protecting patients from unnecessary tests and
 ## WHO guideline: recommendations on digital interventions for health system strengthening
 - id: gk23 · type: read · creator: World Health Organization · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241550505
 
 ### Introduction
 WHO's review of which digital tools, such as telemedicine and mobile messages, help health workers and patients.

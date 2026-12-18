@@ -148,6 +148,7 @@ A botanist and a chemist describe plants used in ritual and healing around the w
 ## Dr. Duke's Phytochemical and Ethnobotanical Databases
 - id: jee4 · type: read · creator: James Duke, US Department of Agriculture · length: about 3 hours
 - access: free | free online
+- link: https://phytochem.nal.usda.gov/
 
 ### Introduction
 A free database linking plants to the chemicals they contain and the traditional uses recorded for them.
@@ -270,6 +271,7 @@ A classic book on the chemistry of how plants interact with pollinators, plant-e
 ## Plant secondary metabolites as defenses, regulators, and primary metabolites: the blurred functional trichotomy
 - id: jee8 · type: read · creator: Matthias Erb and Daniel Kliebenstein, *Plant Physiology* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7479915
 
 ### Introduction
 A modern review showing that many “secondary” plant chemicals also regulate growth and even serve basic metabolism.
@@ -472,6 +474,7 @@ A practical guide to extracting plant compounds and identifying them by chromato
 ## PubChem
 - id: jee14 · type: read · creator: US National Center for Biotechnology Information · length: about 3 hours
 - access: free | free online
+- link: https://pubchem.ncbi.nlm.nih.gov/
 
 ### Introduction
 A free database of chemical structures, properties and research for millions of compounds, including plant chemicals.
@@ -500,6 +503,7 @@ A free database of chemical structures, properties and research for millions of 
 ## Sharing and community curation of mass spectrometry data with Global Natural Products Social Molecular Networking
 - id: jee15 · type: read · creator: Mingxun Wang, Pieter Dorrestein and colleagues, *Nature Biotechnology* · year: 2016 · length: about 2 hours
 - access: free | free online at PubMed Central
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5321674
 
 ### Introduction
 A free platform where scientists share mass spectra and group related molecules into networks to spot new natural products.
@@ -628,6 +632,7 @@ The last unknown enzymes for making the precursors of a cancer drug were found i
 ## Six enzymes from mayapple that complete the biosynthetic pathway to the etoposide aglycone
 - id: jee19 · type: read · creator: Warren Lau and Elizabeth Sattely, *Science* · year: 2015 · length: about 2 hours
 - access: free | free online at PubMed Central
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6861171
 
 ### Introduction
 Six newly found enzymes let tobacco leaves make the core of a cancer drug normally taken from the mayapple plant.
@@ -656,6 +661,7 @@ Six newly found enzymes let tobacco leaves make the core of a cancer drug normal
 ## Plant Metabolic Network
 - id: jee20 · type: read · creator: Carnegie Institution for Science and Phoenix Bioinformatics · length: about 3 hours
 - access: free | free online
+- link: https://plantcyc.org/about/
 
 ### Introduction
 Free databases of metabolic pathways for many plant species, showing which enzymes make which compounds.
@@ -756,6 +762,7 @@ A survey showing that most countries' people use traditional and herbal medicine
 ## Natural products in drug discovery: advances and opportunities
 - id: jee23 · type: read · creator: Atanas Atanasov and colleagues, *Nature Reviews Drug Discovery* · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7841765
 
 ### Introduction
 A review of how new tools such as genome mining and molecular networking are reviving drug discovery from nature.

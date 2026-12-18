@@ -176,6 +176,7 @@ Before disease comes health. This stage teaches anatomy (the body's structure) a
 ## Anatomy and Physiology 2e
 - id: md5 · type: read · creator: OpenStax · year: 2022 · length: about 40 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/preface
 
 ### Introduction
 A complete free university textbook. Read the chapters on the organisation of the body, cells, tissues, and the cardiovascular, respiratory, nervous and immune systems. Its central idea is homeostasis: the body constantly adjusts to keep its inside stable.
@@ -484,6 +485,7 @@ The story of Paul Farmer, a doctor and anthropologist who co-founded Partners In
 ## World Health Statistics
 - id: md15 · type: read · creator: World Health Organization · year: yearly · length: about 4 hours
 - access: free | free on the WHO website
+- link: https://www.who.int/publications/i/item/9789240122482
 
 ### Introduction
 The yearly report on the world's health: life expectancy, child deaths, major diseases, and progress towards the health goals countries have agreed. Look up three countries on different continents and compare them.

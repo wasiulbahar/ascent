@@ -149,6 +149,7 @@ A documentary filmed in a Hong Kong hotel room as Edward Snowden passes document
 ## Studies in Intelligence
 - id: ib4 · type: read · creator: CIA Center for the Study of Intelligence · year: 1955 · length: about 3 hours
 - access: free | free online
+- link: https://www.cia.gov/resources/csi/studies-in-intelligence/
 
 ### Introduction
 A journal of articles by practitioners and historians on intelligence history, analysis and lessons learned, many declassified.
@@ -315,6 +316,7 @@ This stage covers cognitive bias in analysis, words of estimative probability, w
 ## Psychology of Intelligence Analysis
 - id: ib9 · type: read · creator: Richards Heuer, CIA Center for the Study of Intelligence · year: 1999 · length: about 8 hours
 - access: free | free online
+- link: https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf
 
 ### Introduction
 A former analyst explains how cognitive biases distort judgement and offers the method of analysis of competing hypotheses.
@@ -343,6 +345,7 @@ A former analyst explains how cognitive biases distort judgement and offers the 
 ## Words of Estimative Probability
 - id: ib10 · type: read · creator: Sherman Kent, *Studies in Intelligence* · year: 1964 · length: about 1 hour
 - access: free | free online
+- link: https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability
 
 ### Introduction
 Kent showed that officials read phrases such as ‘serious possibility’ very differently, and proposed linking words to numerical odds.
@@ -443,6 +446,7 @@ This stage covers the 9/11 Commission, Britain's review of Iraq intelligence, Is
 ## The 9/11 Commission Report
 - id: ib13 · type: read · creator: National Commission on Terrorist Attacks upon the United States · year: 2004 · length: about 20 hours
 - access: free | free online
+- link: https://www.govinfo.gov/features/911-commission-report
 
 ### Introduction
 An inquiry into the 2001 attacks that found agencies failed to share information and called the failure one of imagination.
@@ -599,6 +603,7 @@ A Senate inquiry that exposed spying on citizens and plots against foreign leade
 ## A Question of Trust
 - id: ib18 · type: read · creator: David Anderson, Independent Reviewer of Terrorism Legislation · year: 2015 · length: about 10 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/media/5a7f9b66ed915d74e622b7ca/IPR-Report-Web-Accessible1.pdf
 
 ### Introduction
 A UK review of investigatory powers recommending clearer law, judicial approval of warrants and stronger oversight.
@@ -627,6 +632,7 @@ A UK review of investigatory powers recommending clearer law, judicial approval 
 ## The Tshwane Principles
 - id: ib19 · type: read · creator: Open Society Justice Initiative and experts · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://www.justiceinitiative.org/publications/global-principles-national-security-and-freedom-information-tshwane-principles
 
 ### Introduction
 Fifty principles on balancing national security and the public's right to information, including protection for public-interest whistleblowers.

@@ -399,6 +399,7 @@ A study of a mass grave from the Battle of Towton in 1461, showing brutal head w
 ## Population genomics of the Viking world
 - id: xp12 · type: read · creator: Ashot Margaryan and colleagues, *Nature* · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-020-2688-8
 
 ### Introduction
 Over 400 ancient genomes showed that Viking Age people moved widely and that being a Viking was not only about ancestry.
@@ -571,6 +572,7 @@ This stage covers monastic archaeology, castles and social change, the rise of t
 ## Sacred Heritage: Monastic Archaeology, Identities, Beliefs
 - id: xp17 · type: read · creator: Roberta Gilchrist · year: 2020 · length: about 10 hours
 - access: free | free online, open access
+- link: https://doi.org/10.1017/9781108678087
 
 ### Introduction
 An open-access study of what monastic sites reveal about belief, memory and identity, and how they are presented today.
@@ -655,6 +657,7 @@ Hodges used excavated trading sites, called emporia, to explain the rise of town
 ## Evidence for European presence in the Americas in AD 1021
 - id: xp20 · type: read · creator: Margot Kuitems and colleagues, *Nature* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/s41586-021-03972-8
 
 ### Introduction
 Tree rings marked by a solar storm dated wood cut by Viking metal tools at L'Anse aux Meadows to a single year.

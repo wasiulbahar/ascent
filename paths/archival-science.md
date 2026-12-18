@@ -149,6 +149,7 @@ A one-page international statement on why archives matter for accountability, me
 ## Dictionary of Archives Terminology
 - id: in4 · type: read · creator: Society of American Archivists · length: about 3 hours
 - access: free | free online
+- link: https://dictionary.archivists.org/
 
 ### Introduction
 A free online dictionary that defines terms such as fonds, provenance, appraisal and finding aid, with notes and sources.
@@ -401,6 +402,7 @@ Samuels proposed a documentation strategy, where archives, creators and users pl
 ## What is past is prologue: a history of archival ideas since 1898
 - id: in12 · type: read · creator: Terry Cook · year: 1997 · length: about 3 hours
 - access: free | free online (*Archivaria*)
+- link: https://www.archivaria.ca/index.php/archivaria/article/view/12175
 
 ### Introduction
 A Canadian archivist traces a century of archival thinking, from the Dutch manual to postmodern ideas about appraisal and memory.
@@ -473,6 +475,7 @@ A model first built by space agencies that defines how a digital archive takes i
 ## The Long-term Preservation of Authentic Electronic Records: Findings of the InterPARES Project
 - id: in14 · type: read · creator: Luciana Duranti (editor) · year: 2005 · length: about 10 hours
 - access: free | free online
+- link: https://www.interpares.org/book
 
 ### Introduction
 An international research team asked how digital records can be kept so that people can trust they are what they claim to be.
@@ -501,6 +504,7 @@ An international research team asked how digital records can be kept so that peo
 ## Digital Preservation Handbook
 - id: in15 · type: read · creator: Digital Preservation Coalition · year: 2015 · length: about 8 hours
 - access: free | free online
+- link: https://www.dpconline.org/handbook
 
 ### Introduction
 A free practical guide to file formats, storage, risk assessment, metadata and planning for keeping digital material usable.
@@ -757,6 +761,7 @@ Milligan shows how web archives hold vast records of ordinary life and how histo
 ## Basic Principles on the Role of Archivists and Records Managers in Support of Human Rights
 - id: in23 · type: read · creator: International Council on Archives · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://www.ica.org/basic-principles-on-the-role-of-archivists-and-records-managers-in-support-of-human-rights-released-as-pcom-working-document/
 
 ### Introduction
 International principles on keeping and opening records so that people can prove their rights and abuses can be investigated.

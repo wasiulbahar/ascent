@@ -120,6 +120,7 @@ An A to Z guide to the elements: where they are found, how they are used and the
 ## Ptable
 - id: ic3 · type: read · creator: Michael Dayah · length: about 2 hours
 - access: free | free online
+- link: https://ptable.com/
 
 ### Introduction
 An interactive periodic table showing properties, electron configurations, isotopes and compounds for each element.
@@ -370,6 +371,7 @@ Boron hydrides share two electrons across three atoms, a bonding pattern that wo
 ## Zeolites
 - id: ic11 · type: read · creator: International Zeolite Association database and free explainers · length: about 3 hours
 - access: free | free online
+- link: https://www.iza-structure.org/databases/
 
 ### Introduction
 Porous aluminosilicate crystals act as molecular sieves and catalysts in fuel refining and detergents.
@@ -756,6 +758,7 @@ Rare earth elements behave alike chemically, are hard to separate, and power mag
 ## Cambridge Structural Database
 - id: ic23 · type: read · creator: Cambridge Crystallographic Data Centre · length: about 3 hours
 - access: free-and-paid | viewing single structures is free
+- link: https://www.ccdc.cam.ac.uk/structures/
 
 ### Introduction
 Over a million crystal structures measured by X-ray diffraction, which you can view and rotate in 3D.

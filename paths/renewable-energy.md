@@ -370,6 +370,7 @@ A short derivation showing that a turbine can capture at most 16/27, about 59%, 
 ## Global Wind Atlas
 - id: rj11 · type: read · creator: Technical University of Denmark (DTU) and the World Bank · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://globalwindatlas.info/
 
 ### Introduction
 A free online map of wind resources everywhere on Earth, used to find promising sites for wind farms.
@@ -398,6 +399,7 @@ A free online map of wind resources everywhere on Earth, used to find promising 
 ## Hydropower Special Market Report
 - id: rj12 · type: read · creator: International Energy Agency · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/hydropower-special-market-report
 
 ### Introduction
 Reviews hydropower, the largest renewable source of electricity, including ageing plants, pumped storage and new dams in Africa and Asia.
@@ -442,6 +444,7 @@ This stage covers the duck curve, why solar costs fell, how to forecast clean te
 ## What the duck curve tells us about managing a green grid
 - id: rj13 · type: read · creator: California Independent System Operator (CAISO) · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.caiso.com/Documents/FlexibleResourcesHelpRenewables_FastFacts.pdf
 
 ### Introduction
 Shows how solar power makes net demand dip at midday and rise steeply at sunset, creating a shape like a duck.
@@ -498,6 +501,7 @@ Finds that higher efficiency, cheaper silicon and larger factories drove most of
 ## Empirically grounded technology forecasts and the energy transition
 - id: rj15 · type: read · creator: Rupert Way, Matthew Ives, Penny Mealy and J. Doyne Farmer, *Joule* · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/j.joule.2022.08.009
 
 ### Introduction
 Uses past cost trends to argue that a fast switch to clean energy would likely save trillions of dollars compared with a slow one.
@@ -526,6 +530,7 @@ Uses past cost trends to argue that a fast switch to clean energy would likely s
 ## System Integration of Renewables: An Update on Best Practice
 - id: rj16 · type: read · creator: International Energy Agency · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/system-integration-of-renewables
 
 ### Introduction
 Describes phases of integrating variable renewables and the flexibility tools grids need, from better forecasts to storage and interconnectors.
@@ -698,6 +703,7 @@ The final stage covers a plan for a 100% wind, water and solar grid, a sharp reb
 ## Low-cost solution to the grid reliability problem with 100% penetration of intermittent wind, water, and solar for all purposes
 - id: rj21 · type: read · creator: Mark Z. Jacobson, Mark Delucchi, Mary Cameron and Bethany Frew, *PNAS* · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4679003
 
 ### Introduction
 Models a US energy system run entirely on wind, water and sunlight, balanced with storage and flexible demand.
@@ -726,6 +732,7 @@ Models a US energy system run entirely on wind, water and sunlight, balanced wit
 ## Evaluation of a proposal for reliable low-cost grid power with 100% wind, water, and solar
 - id: rj22 · type: read · creator: Christopher Clack and 20 co-authors, *PNAS* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5495290
 
 ### Introduction
 Twenty-one researchers argue that Jacobson's study relied on errors and implausible assumptions, such as greatly expanded hydropower.
@@ -754,6 +761,7 @@ Twenty-one researchers argue that Jacobson's study relied on errors and implausi
 ## Africa Energy Outlook 2022
 - id: rj23 · type: read · creator: International Energy Agency · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://www.iea.org/reports/africa-energy-outlook-2022
 
 ### Introduction
 Finds that Africa has 60% of the best solar resources but only 1% of installed solar, and sets out paths to universal access.

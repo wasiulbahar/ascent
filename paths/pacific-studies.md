@@ -472,6 +472,7 @@ Salmond tells Cook's voyages from both European and Pacific perspectives, showin
 ## Hawaiʻi's overthrow
 - id: pc14 · type: read · creator: Queen Liliʻuokalani, *Hawaii's Story by Hawaii's Queen*; the 1993 US Apology Resolution · year: 1898 / 1993 · length: about 8 hours
 - access: free | free online
+- link: https://library.si.edu/digital-library/book/hawaiisstorybyh00lili
 
 ### Introduction
 In 1893 US-backed businessmen overthrew Queen Liliʻuokalani; the US annexed Hawaiʻi in 1898 and formally apologised in 1993.
@@ -656,6 +657,7 @@ From tapa and tattoo to contemporary art: Pacific artists reclaim traditions and
 ## Pacific geopolitics
 - id: pc20 · type: read · creator: Lowy Institute Pacific Aid Map and analysis · year: 2018 onwards · length: about 4 hours
 - access: free | free online
+- link: https://pacificaidmap.lowyinstitute.org/
 
 ### Introduction
 China, Australia, the US and others compete for influence through aid and security deals, while Pacific states assert their own priorities, especially climate.

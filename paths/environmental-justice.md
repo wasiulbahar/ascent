@@ -93,6 +93,7 @@ A documentary about the Niger Delta, where oil wealth flows out while local comm
 ## Toxic Wastes and Race at Twenty: 1987–2007
 - id: rr2 · type: read · creator: Robert Bullard, Paul Mohai, Robin Saha and Beverly Wright, United Church of Christ · year: 2007 · length: about 4 hours
 - access: free | free online
+- link: https://www.ucc.org/what-we-do/justice-local-church-ministries/efam/environmental-justice/environmental-ministries_toxic-waste-20/
 
 ### Introduction
 Revisits the 1987 report with better methods and finds that people of colour still made up most residents near hazardous waste sites.
@@ -271,6 +272,7 @@ Two lawyers trace the movement to grassroots struggles in places like Kettleman 
 ## Locally undesirable land uses in minority neighborhoods: Disproportionate siting or market dynamics?
 - id: rr8 · type: read · creator: Vicki Been, *Yale Law Journal* · year: 1994 · length: about 3 hours
 - access: free | free online
+- link: https://openyls.law.yale.edu/entities/publication/f0263874-b9e5-448b-ba81-c457d8521271
 
 ### Introduction
 Asks whether hazards were placed in poor neighbourhoods or whether housing markets drew poorer people towards existing hazards.
@@ -343,6 +345,7 @@ The story of a Brazilian rubber tapper who organised forest workers against ranc
 ## *Orissa Mining Corporation v Ministry of Environment and Forest*
 - id: rr10 · type: read · creator: Supreme Court of India, with free case summaries · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://indiaenvironmentportal.org.in/in-court/supreme-court-judgement-dated-18042013-in-wpc-no1802011-orissa-mining-corpn-vs-moef-ors
 
 ### Introduction
 The court let village councils of the Dongria Kondh decide whether a bauxite mine could go ahead on their sacred Niyamgiri hills.
@@ -399,6 +402,7 @@ A journalist shows how national parks and protected areas have pushed Indigenous
 ## Defending Tomorrow
 - id: rr12 · type: read · creator: Global Witness · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://globalwitness.org/en/campaigns/land-and-environmental-defenders/defending-tomorrow/
 
 ### Introduction
 Records 212 land and environmental defenders killed in 2019, many of them Indigenous, with mining the deadliest sector.
@@ -471,6 +475,7 @@ Profiles communities living beside refineries and chemical plants, and how resid
 ## The Toxic Truth
 - id: rr14 · type: read · creator: Amnesty International and Greenpeace Netherlands · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://www.greenpeace.org/international/publication/7245/the-toxic-truth/
 
 ### Introduction
 Investigates how waste from the ship Probo Koala was dumped around Abidjan in 2006 and how those responsible escaped full accountability.
@@ -656,6 +661,7 @@ The Commission found that Kenya wrongly evicted the Endorois pastoralists from t
 ## Extractive industries and indigenous peoples
 - id: rr20 · type: read · creator: James Anaya, UN Special Rapporteur on the rights of indigenous peoples · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/762526/files/A_HRC_24_41-EN.pdf
 
 ### Introduction
 A UN report arguing that mining and oil on Indigenous lands should generally need their free, prior and informed consent.

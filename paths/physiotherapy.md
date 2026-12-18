@@ -90,6 +90,7 @@ Physiotherapists help people of all ages move and function, in hospitals, clinic
 ## Rehabilitation 2030
 - id: pt2 · type: read · creator: World Health Organization · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/docs/default-source/documents/health-topics/rehabilitation/call-for-action/rehab2030meetingreport_plain_text_version.pdf
 
 ### Introduction
 A call to scale up rehabilitation worldwide, since billions need it and many lack access, especially in low- and middle-income countries.
@@ -184,6 +185,7 @@ This stage covers muscles and joints, exercise as medicine, learning movement sk
 ## Muscles and joints
 - id: pt5 · type: read · creator: OpenStax *Anatomy and Physiology 2e*, chapters 9–11 · length: about 8 hours
 - access: free | free online
+- link: https://openstax.org/books/anatomy-and-physiology-2e/pages/preface
 
 ### Introduction
 Joints, muscle tissue and the muscular system: how muscles contract and move bones around joints.
@@ -496,6 +498,7 @@ Rehabilitation, assistive technology and accessible environments let people with
 ## Pulmonary rehabilitation
 - id: pt15 · type: read · creator: Global Initiative for Chronic Obstructive Lung Disease (GOLD) · length: about 2 hours
 - access: free | free online
+- link: https://goldcopd.org/wp-content/uploads/2024/11/GOLD-2025-Report-v1.0-15Nov2024_WMV.pdf
 
 ### Introduction
 Exercise training and education improve breathlessness and quality of life for people with chronic lung disease.
@@ -697,6 +700,7 @@ The final stage covers searching the evidence, telerehabilitation, the modern de
 ## PEDro
 - id: pt21 · type: read · creator: Physiotherapy Evidence Database · year: 1999 · length: about 3 hours
 - access: free | free online
+- link: https://pedro.org.au/
 
 ### Introduction
 A free database of physiotherapy trials, reviews and guidelines, with quality ratings to help find the best evidence.
@@ -753,6 +757,7 @@ Delivering rehabilitation by video and apps can widen access, especially in rura
 ## The revised definition of pain
 - id: pt23 · type: read · creator: International Association for the Study of Pain · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716
 
 ### Introduction
 Pain is an unpleasant sensory and emotional experience, always personal, influenced by biological, psychological and social factors.

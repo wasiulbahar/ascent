@@ -92,6 +92,7 @@ A geographer follows rare earth mining from China and Brazil to plans for the Mo
 ## Mineral Commodity Summaries
 - id: qfu2 · type: read · creator: US Geological Survey · length: about 4 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/publication/mcs2026
 
 ### Introduction
 A free yearly book of two-page summaries on about 90 minerals: world production, reserves, prices, uses and recycling.
@@ -120,6 +121,7 @@ A free yearly book of two-page summaries on about 90 minerals: world production,
 ## Mineral Resource Governance in the 21st Century
 - id: qfu3 · type: read · creator: UN Environment Programme International Resource Panel · year: 2020 · length: about 6 hours
 - access: free | free online
+- link: https://www.resourcepanel.org/reports/mineral-resource-governance-21st-century
 
 ### Introduction
 A UN report proposing a new “sustainable development licence to operate” so that mining helps the communities and countries where it happens.
@@ -271,6 +273,7 @@ A review of the giant deposits around ancient volcanoes that supply most of the 
 ## The JORC Code
 - id: qfu8 · type: read · creator: Joint Ore Reserves Committee · year: 1989 · length: about 4 hours
 - access: free | free online
+- link: https://jorc.org/docs/jorc_code2012.pdf
 
 ### Introduction
 The rules for how companies publicly report exploration results, mineral resources and ore reserves, a model for codes around the world.
@@ -399,6 +402,7 @@ A mineral economist compares the “fixed stock” and “opportunity cost” vi
 ## Super cycles of commodity prices since the mid-nineteenth century
 - id: qfu12 · type: read · creator: Bilge Erten and José Antonio Ocampo, *World Development* · year: 2013 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.un.org/en/desa/super-cycles-commodity-prices-mid-nineteenth-century
 
 ### Introduction
 A study finding long booms and busts in metal and other commodity prices lasting decades, driven mainly by world demand.
@@ -443,6 +447,7 @@ This stage covers a charter for governing natural resources, an edited book on e
 ## Natural Resource Charter
 - id: qfu13 · type: read · creator: Natural Resource Governance Institute · year: 2010 · length: about 4 hours
 - access: free | free online
+- link: https://resourcegovernance.org/sites/default/files/documents/nrcj1193_natural_resource_charter_19.6.14.pdf
 
 ### Introduction
 Twelve precepts for governments on deciding whether to extract, awarding rights, taxing, saving and spending resource revenues.
@@ -499,6 +504,7 @@ Chapters on why oil and mineral wealth often brings slow growth, corruption and 
 ## The EITI Standard
 - id: qfu15 · type: read · creator: Extractive Industries Transparency Initiative · year: 2003 · length: about 3 hours
 - access: free | free online
+- link: https://eiti.org/sites/default/files/2023-06/2023%20EITI%20Standard.pdf
 
 ### Introduction
 A global standard requiring countries to publish what companies pay and governments receive from oil, gas and mining.
@@ -527,6 +533,7 @@ A global standard requiring countries to publish what companies pay and governme
 ## Africa Mining Vision
 - id: qfu16 · type: read · creator: African Union · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://au.int/sites/default/files/documents/30995-doc-africa_mining_vision_english_1.pdf
 
 ### Introduction
 African governments' plan to use mining to build industries, skills and infrastructure at home rather than only export raw ore.
@@ -627,6 +634,7 @@ A tailings dam at an iron ore mine in Brazil burst, sending a mudflow over offic
 ## State of the Artisanal and Small-Scale Mining Sector
 - id: qfu19 · type: read · creator: World Bank and Delve · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://documents1.worldbank.org/curated/en/884541630559615834/pdf/Delve-2020-State-of-the-Artisanal-and-Small-Scale-Mining-Sector.pdf
 
 ### Introduction
 A report estimating that tens of millions of people work in small, often informal mines, and describing their incomes, risks and rights.
@@ -699,6 +707,7 @@ The final stage covers the minerals needed for clean energy, mining the deep sea
 ## Minerals for Climate Action: The Mineral Intensity of the Clean Energy Transition
 - id: qfu21 · type: read · creator: Kirsten Hund and colleagues, World Bank · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/4dd08d0c-ab51-4955-a464-35a95201a5eb
 
 ### Introduction
 A report estimating that production of graphite, lithium and cobalt could rise by around 500% by 2050 to build clean energy.

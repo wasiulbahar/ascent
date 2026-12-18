@@ -120,6 +120,7 @@ A free book on overlooked African grains such as pearl millet, sorghum, fonio an
 ## Global Drylands: A UN System-wide Response
 - id: yw3 · type: read · creator: United Nations Environment Management Group · year: 2011 · length: about 4 hours
 - access: free | free online
+- link: https://www.unccd.int/resources/publications/global-drylands-un-system-wide-response
 
 ### Introduction
 A report describing the world's drylands, their people and economies, and how UN agencies should work together for them.
@@ -344,6 +345,7 @@ A scientific monograph on dryland soils, water use, crops and farming systems ar
 ## Water Harvesting: Guidelines to Good Practice
 - id: yw10 · type: read · creator: Rima Mekdaschi Studer and Hanspeter Liniger · year: 2013 · length: about 8 hours
 - access: free | free online
+- link: https://wocat.net/documents/85/WaterHarvesting_lowresolution.pdf
 
 ### Introduction
 Free guidelines with case studies on collecting rainwater and runoff for crops, animals and homes in dry areas.
@@ -400,6 +402,7 @@ A paper showing that small amounts of water given at key times to rain-fed crops
 ## Save and Grow
 - id: yw12 · type: read · creator: Food and Agriculture Organization · year: 2011 · length: about 5 hours
 - access: free | free online
+- link: https://www.fao.org/4/i2215e/i2215e00.htm
 
 ### Introduction
 A guide for smallholders on growing more with fewer inputs through less tillage, soil cover and crop diversity.
@@ -472,6 +475,7 @@ A project that bred and spread maize varieties able to yield better in dry spell
 ## International Year of Millets
 - id: yw14 · type: read · creator: Food and Agriculture Organization · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/millets-2023/en
 
 ### Introduction
 A year of free materials on millets, hardy grains that grow with little water and poor soils and are rich in nutrients.
@@ -528,6 +532,7 @@ A paper explaining yield as water used, times how efficiently it is turned into 
 ## Crop Ecology, Cultivation and Uses of Cactus Pear
 - id: yw16 · type: read · creator: Paolo Inglese and colleagues (editors), FAO and ICARDA · year: 2017 · length: about 8 hours
 - access: free | free online
+- link: https://repo.mel.cgiar.org/handle/20.500.11766/8263
 
 ### Introduction
 A free book on the cactus pear, which stores water in its pads and gives fruit and animal feed in very dry places.
@@ -600,6 +605,7 @@ A guide to a simple index that compares rainfall over a period with the long-ter
 ## National Drought Management Policy Guidelines: A Template for Action
 - id: yw18 · type: read · creator: World Meteorological Organization and Global Water Partnership · year: 2014 · length: about 4 hours
 - access: free | free online
+- link: https://www.droughtmanagement.info/find/guidelines-tools/guidelines/
 
 ### Introduction
 Guidelines for moving from crisis response to planning ahead for drought, with monitoring, early warning and preparedness.
@@ -628,6 +634,7 @@ Guidelines for moving from crisis response to planning ahead for drought, with m
 ## World Atlas of Desertification
 - id: yw19 · type: read · creator: European Commission Joint Research Centre · year: 2018 · length: about 8 hours
 - access: free | free online
+- link: https://wad.jrc.ec.europa.eu/
 
 ### Introduction
 A free atlas mapping land degradation and its causes, from overgrazing and erosion to population pressure and climate.

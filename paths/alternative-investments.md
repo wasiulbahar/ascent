@@ -120,6 +120,7 @@ How the mathematician Jim Simons built Renaissance Technologies and its Medallio
 ## The Yale Endowment annual report
 - id: kyu3 · type: read · creator: Yale Investments Office · length: about 2 hours
 - access: free | free online
+- link: https://investments.yale.edu/the-endowment
 
 ### Introduction
 Yearly reports explaining how a large university endowment spreads its money across private equity, hedge funds, real assets and shares.
@@ -148,6 +149,7 @@ Yearly reports explaining how a large university endowment spreads its money acr
 ## Private Equity Demystified
 - id: kyu4 · type: read · creator: John Gilligan and Mike Wright, ICAEW · year: 2008 · length: about 8 hours
 - access: free | free online
+- link: https://www.icaew.com/technical/corporate-finance/corporate-finance-faculty/private-equity-demystified
 
 ### Introduction
 A plain-language guide from an accountancy body explaining how buyouts are financed, how funds are structured and how managers are paid.
@@ -270,6 +272,7 @@ Fung and Hsieh showed that trend-following funds behave like a set of options th
 ## The dynamics of the hedge fund industry
 - id: kyu8 · type: read · creator: Andrew W. Lo, CFA Institute Research Foundation · year: 2005 · length: about 5 hours
 - access: free | free online
+- link: https://rpc.cfainstitute.org/research/foundation/2005/the-dynamics-of-the-hedge-fund-industry
 
 ### Introduction
 A free monograph on hedge fund returns, smoothing, illiquidity and the systemic risk the industry can pose to the wider financial system.
@@ -442,6 +445,7 @@ This stage covers commodity futures, long-run returns on housing, the global nee
 ## Facts and fantasies about commodity futures
 - id: kyu13 · type: read · creator: Gary Gorton and K. Geert Rouwenhorst · year: 2006 · length: about 2 hours
 - access: free-and-paid | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w10595
 
 ### Introduction
 Over decades, a broad index of commodity futures earned returns similar to shares and tended to rise when shares and bonds fell.
@@ -470,6 +474,7 @@ Over decades, a broad index of commodity futures earned returns similar to share
 ## The rate of return on everything, 1870–2015
 - id: kyu14 · type: read · creator: Òscar Jordà, Katharina Knoll, Dmitry Kuvshinov, Moritz Schularick and Alan M. Taylor · year: 2019 · length: about 3 hours
 - access: free | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w24112
 
 ### Introduction
 A study of 16 rich countries finding that housing earned about as much as shares over the long run, with much smaller swings.
@@ -526,6 +531,7 @@ Forecasts of infrastructure needs in 50 countries to 2040, showing a large gap b
 ## The golden dilemma
 - id: kyu16 · type: read · creator: Claude B. Erb and Campbell R. Harvey · year: 2013 · length: about 2 hours
 - access: free-and-paid | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w18706
 
 ### Introduction
 Erb and Harvey find that gold is a poor hedge against inflation over periods most investors care about, and its real price swings widely.
@@ -626,6 +632,7 @@ An enthusiasts' guide that frames crypto-assets as a new asset class; read it al
 ## Risks and returns of cryptocurrency
 - id: kyu19 · type: read · creator: Yukun Liu and Aleh Tsyvinski · year: 2021 · length: about 2 hours
 - access: free-and-paid | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w24877
 
 ### Introduction
 Liu and Tsyvinski find that cryptocurrency returns have little exposure to stock market factors, but are driven by momentum and investor attention.
@@ -654,6 +661,7 @@ Liu and Tsyvinski find that cryptocurrency returns have little exposure to stock
 ## Private equity performance: what do we know?
 - id: kyu20 · type: read · creator: Robert S. Harris, Tim Jenkinson and Steven N. Kaplan · year: 2014 · length: about 3 hours
 - access: free-and-paid | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w17874
 
 ### Introduction
 Using cash-flow data from investors, the authors find buyout funds beat public markets in the 1980s to 2000s; later studies find the gap shrank.
@@ -726,6 +734,7 @@ The core textbook for the Chartered Alternative Investment Analyst programme, co
 ## The Santiago Principles
 - id: kyu22 · type: read · creator: International Working Group of Sovereign Wealth Funds · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://ifswf.org/sites/default/files/santiagoprinciples_0_0.pdf
 
 ### Introduction
 Twenty-four voluntary principles on governance, accountability and investment practice agreed by sovereign wealth funds from many countries.

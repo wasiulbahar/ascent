@@ -92,6 +92,7 @@ Waldron documents how polluting industries and dumps were placed near Mi'kmaq an
 ## Environmental Justice Atlas
 - id: je2 · type: read · creator: Joan Martinez-Alier, Leah Temper and colleagues, Autonomous University of Barcelona · year: 2014 · length: about 3 hours to explore
 - access: free | free online
+- link: https://ejatlas.org/
 
 ### Introduction
 A free interactive map of thousands of conflicts over mining, dams, waste, land and water, written up by researchers and activists worldwide.
@@ -628,6 +629,7 @@ Prepared for the American Sociological Association, the book shows how sociology
 ## Laudato si': On Care for Our Common Home
 - id: je19 · type: read · creator: Pope Francis · year: 2015 · length: about 5 hours
 - access: free | free online
+- link: https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html
 
 ### Introduction
 A papal letter linking environmental damage to poverty and consumerism, and calling for an “integral ecology”; it was welcomed by many activists and criticised by some economists.
@@ -700,6 +702,7 @@ The final stage covers a technology-optimist manifesto, a report on climate ineq
 ## An Ecomodernist Manifesto
 - id: je21 · type: read · creator: John Asafu-Adjaye and colleagues · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://thebreakthrough.org/manifesto/manifesto-english
 
 ### Introduction
 The authors argue that cities, intensive farming and nuclear power can decouple human wellbeing from environmental harm and spare nature; critics favour cutting consumption instead.

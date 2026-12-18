@@ -226,6 +226,7 @@ A geographer shows how rivers have shaped civilisation, from the first cities on
 ## NASA Earth Observatory
 - id: gg7 · type: read · creator: NASA · length: about 4 hours of exploring
 - access: free | free online
+- link: https://science.nasa.gov/earth/earth-observatory/
 
 ### Introduction
 Satellite images and short explanations of the Earth: storms, fires, glaciers, deserts, cities at night and changing coastlines. Choose five images from different continents and explain what each shows.
@@ -254,6 +255,7 @@ Satellite images and short explanations of the Earth: storms, fires, glaciers, d
 ## Köppen–Geiger climate classification
 - id: gg8 · type: read · creator: Murray Peel, Brian Finlayson and Thomas McMahon · year: 2007 · length: about 2 hours
 - access: free | free open-access article
+- link: https://hess.copernicus.org/articles/11/1633/2007/
 
 ### Introduction
 An updated world map of Köppen's climate zones, first proposed in 1884: tropical, dry, temperate, continental and polar climates, with their sub-types. Find your own climate zone and two very different ones.
@@ -289,6 +291,7 @@ This stage turns to people: a free textbook, how migrants from villages build ne
 ## Introduction to Human Geography
 - id: gg9 · type: read · creator: David Dorrell and Joseph Henderson · year: 2nd edition 2019 · length: about 20 hours for selected chapters
 - access: free | free open textbook
+- link: https://ung.edu/university-press/books/introduction-to-human-geography.php
 
 ### Introduction
 A free textbook on population, migration, culture, language, religion, political geography, agriculture, development and cities.
@@ -679,6 +682,7 @@ A science writer argues that climate change will force hundreds of millions of p
 ## World Cities Report
 - id: gg22 · type: read · creator: UN-Habitat · year: regularly · length: about 4 hours
 - access: free | free on the UN-Habitat website
+- link: https://unhabitat.org/reports/world-cities-report-2025
 
 ### Introduction
 The UN's report on the world's cities: growth, housing, inequality, climate and services. Compare what it says about cities on two different continents.

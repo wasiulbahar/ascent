@@ -187,6 +187,7 @@ This stage goes deeper into Swift and Kotlin, takes Stanford's iOS course, and c
 ## The Swift Programming Language
 - id: ma5 · type: read · creator: Apple · year: 2014 · length: about 15 hours
 - access: free | free online
+- link: https://docs.swift.org/swift-book/documentation/the-swift-programming-language/
 
 ### Introduction
 The official guide to Swift's syntax and features, including optionals, value types and concurrency.
@@ -215,6 +216,7 @@ The official guide to Swift's syntax and features, including optionals, value ty
 ## Kotlin documentation
 - id: ma6 · type: read · creator: JetBrains and the Kotlin Foundation · length: about 15 hours
 - access: free | free online
+- link: https://kotlinlang.org/docs/home.html
 
 ### Introduction
 Kotlin's official docs cover null safety, data classes, coroutines for concurrency, and multiplatform code.
@@ -272,6 +274,7 @@ Stanford's long-running iOS course, building apps with SwiftUI and explaining th
 ## React Native
 - id: ma8 · type: read · creator: Meta and the React Native community · length: about 10 hours
 - access: free | free online
+- link: https://reactnative.dev/docs/getting-started
 
 ### Introduction
 Build native apps with JavaScript and React; weigh its trade-offs against Flutter and fully native development.
@@ -316,6 +319,7 @@ This stage covers platform design guidelines, app quality, accessibility, and de
 ## Human Interface Guidelines
 - id: ma9 · type: read · creator: Apple · length: about 6 hours
 - access: free | free online
+- link: https://developer.apple.com/design/human-interface-guidelines
 
 ### Introduction
 Apple's guidance on layout, navigation, typography, gestures and accessibility for its platforms.
@@ -344,6 +348,7 @@ Apple's guidance on layout, navigation, typography, gestures and accessibility f
 ## Android core app quality guidelines
 - id: ma10 · type: read · creator: Google · length: about 3 hours
 - access: free | free online
+- link: https://developer.android.com/docs/quality-guidelines/core-app-quality
 
 ### Introduction
 A checklist for apps that look right, behave predictably, perform well and handle different screen sizes.
@@ -472,6 +477,7 @@ Store data in a local database so apps start fast and work offline, then sync wi
 ## Guide to app architecture
 - id: ma14 · type: read · creator: Google Android developers · length: about 4 hours
 - access: free | free online
+- link: https://developer.android.com/topic/architecture
 
 ### Introduction
 Separate the interface from data and logic in layers so apps are easier to test, change and keep running.
@@ -500,6 +506,7 @@ Separate the interface from data and logic in layers so apps are easier to test,
 ## Firebase documentation
 - id: ma15 · type: read · creator: Google Firebase · length: about 6 hours
 - access: free-and-paid | free tier available
+- link: https://firebase.google.com/docs
 
 ### Introduction
 Back-end services for apps: authentication, databases, storage, crash reporting and notifications.
@@ -528,6 +535,7 @@ Back-end services for apps: authentication, databases, storage, crash reporting 
 ## Working with web APIs and JSON
 - id: ma16 · type: read · creator: MDN Web Docs · length: about 3 hours
 - access: free | free online
+- link: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON
 
 ### Introduction
 Apps fetch and send data over HTTP, usually as JSON, and must handle slow responses and errors gracefully.
@@ -700,6 +708,7 @@ The final stage covers mobile money, the global mobile economy, web apps as an a
 ## State of the Industry Report on Mobile Money
 - id: ma21 · type: read · creator: GSMA · year: annual · length: about 3 hours
 - access: free | free online
+- link: https://www.gsma.com/sotir/wp-content/plugins/plugin_gsma_sotir/reports/The-State-of-the-Industry-Report-2026_English.pdf
 
 ### Introduction
 Mobile money, pioneered by M-Pesa in Kenya, now serves hundreds of millions of accounts, especially in Africa and Asia.
@@ -728,6 +737,7 @@ Mobile money, pioneered by M-Pesa in Kenya, now serves hundreds of millions of a
 ## The Mobile Economy reports
 - id: ma22 · type: read · creator: GSMA Intelligence · year: annual · length: about 3 hours
 - access: free | free online
+- link: https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2026/02/The-Mobile-Economy-2026.pdf
 
 ### Introduction
 Regional reports on mobile internet use, coverage gaps and how mobile technology contributes to economies.
@@ -756,6 +766,7 @@ Regional reports on mobile internet use, coverage gaps and how mobile technology
 ## Progressive Web Apps
 - id: ma23 · type: read · creator: web.dev · length: about 3 hours
 - access: free | free online
+- link: https://web.dev/learn/pwa
 
 ### Introduction
 Web apps that can be installed, work offline and send notifications, without going through an app store.

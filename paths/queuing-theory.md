@@ -121,6 +121,7 @@ A short video showing why a single line feeding several cashiers beats separate 
 ## Queueing Systems
 - id: qii3 · type: read · creator: Ivo Adan and Jacques Resing, Eindhoven University of Technology · year: 2015 · length: about 20 hours
 - access: free | free online
+- link: https://www.win.tue.nl/~iadan/4t400/queueing.pdf
 
 ### Introduction
 Free lecture notes covering Little's law, the M/M/1 queue, the M/G/1 queue and priority systems, with exercises and solutions.
@@ -400,6 +401,7 @@ The BCMP theorem extended simple product-form solutions to networks with several
 ## Reversibility and Stochastic Networks
 - id: qii12 · type: read · creator: Frank Kelly · year: 1979 · length: about 30 hours
 - access: free | free online
+- link: https://www.statslab.cam.ac.uk/~frank/BOOKS/kelly_book.html
 
 ### Introduction
 Kelly's book explains why many networks have simple solutions using time reversal, and is now free from its author.
@@ -444,6 +446,7 @@ This stage covers a free classic on system performance, mean value analysis, a m
 ## Quantitative System Performance
 - id: qii13 · type: read · creator: Edward Lazowska, John Zahorjan, G. Scott Graham and Kenneth Sevcik · year: 1984 · length: about 30 hours
 - access: free | free online
+- link: https://homes.cs.washington.edu/~lazowska/qsp/
 
 ### Introduction
 A classic book on modelling computer systems as queuing networks, now free from the University of Washington.
@@ -700,6 +703,7 @@ The final stage covers the power of two choices, throughput-optimal scheduling, 
 ## The Power of Two Choices in Randomized Load Balancing
 - id: qii21 · type: read · creator: Michael Mitzenmacher, *IEEE Transactions on Parallel and Distributed Systems* · year: 2001 · length: about 3 hours
 - access: free-and-paid | a free version is available
+- link: https://www.eecs.harvard.edu/~michaelm/postscripts/tpds2001.pdf
 
 ### Introduction
 Mitzenmacher shows that checking just two random servers and joining the shorter queue gives huge gains over random assignment.

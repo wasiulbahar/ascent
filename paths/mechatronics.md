@@ -216,6 +216,7 @@ A practical textbook on circuits, sensors, actuators, microcontrollers and measu
 ## Control of Stepping Motors: A Tutorial
 - id: mu6 · type: read · creator: Douglas W. Jones, University of Iowa · length: about 4 hours
 - access: free | free online
+- link: https://homepage.divms.uiowa.edu/~jones/step/
 
 ### Introduction
 A free classic tutorial on stepping motors: how they move in steps, how H-bridges drive them, and how microstepping smooths motion.
@@ -374,6 +375,7 @@ A free, open-source programmable logic controller that runs ladder logic and oth
 ## ESP-IDF Programming Guide
 - id: mu11 · type: read · creator: Espressif Systems · length: about 10 hours
 - access: free | free online
+- link: https://docs.espressif.com/projects/esp-idf/en/stable/
 
 ### Introduction
 The free official guide to programming Espressif's popular ESP32 chips, which add Wi-Fi and Bluetooth to small machines, using a real-time operating system.
@@ -503,6 +505,7 @@ A German guideline that organises mechatronic design around the V-model: define 
 ## RepRap
 - id: mu15 · type: read · creator: Adrian Bowyer and the RepRap community · year: 2005 · length: about 5 hours
 - access: free | free online
+- link: https://reprap.org/wiki/RepRap
 
 ### Introduction
 An open-source 3D printer designed to print many of its own parts. Its stepper motors, heaters, sensors and firmware make it a complete mechatronic system.
@@ -662,6 +665,7 @@ Free software for simulating systems that mix mechanics, electronics, hydraulics
 ## PX4 Autopilot
 - id: mu20 · type: read · creator: Dronecode Foundation and the PX4 community · length: about 8 hours
 - access: free | free online
+- link: https://docs.px4.io/main/en/
 
 ### Introduction
 An open-source flight controller for drones and other vehicles, joining sensor fusion, control loops and safety logic in real hardware.

@@ -187,6 +187,7 @@ This stage covers plant structure and transport, photosynthesis, a classic textb
 ## Plant structure and function
 - id: pb5 · type: read · creator: OpenStax *Biology 2e*, chapters 30–32 · length: about 10 hours
 - access: free | free online
+- link: https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
 
 ### Introduction
 Roots, stems and leaves; xylem carrying water up and phloem carrying sugars; and how flowers and seeds form.
@@ -215,6 +216,7 @@ Roots, stems and leaves; xylem carrying water up and phloem carrying sugars; and
 ## Photosynthesis and the Calvin cycle
 - id: pb6 · type: read · creator: Nobel Prize 1961 materials (Melvin Calvin) and OpenStax · year: 1961 · length: about 5 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/chemistry/1961/calvin/lecture
 
 ### Introduction
 Light reactions split water and release oxygen; the Calvin cycle uses that energy to turn carbon dioxide into sugar.
@@ -344,6 +346,7 @@ Experiments showing seedlings bend towards light because of a signal from the ti
 ## Pollinators and pollination
 - id: pb10 · type: read · creator: Food and Agriculture Organization (FAO) and IPBES · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/1664349/files/spm_deliverable_3a_pollination_20170222.pdf
 
 ### Introduction
 Bees, flies, birds, bats and wind move pollen; many food crops depend partly on animal pollinators, which face many threats.
@@ -602,6 +605,7 @@ Crops were domesticated in several regions, such as the Fertile Crescent, China,
 ## The Green Revolution
 - id: pb18 · type: read · creator: Nobel Peace Prize 1970 materials (Norman Borlaug) and later assessments · year: 1960s · length: about 3 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/peace/1970/borlaug/lecture
 
 ### Introduction
 High-yielding wheat and rice greatly increased food production, with later debate about water, fertiliser and inequality.

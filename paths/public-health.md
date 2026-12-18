@@ -201,6 +201,7 @@ A short guide to epidemiology: measuring disease in populations, study designs f
 ## Life expectancy and causes of death
 - id: pu6 · type: read · creator: Our World in Data · length: about 4 hours of exploring
 - access: free | free online
+- link: https://ourworldindata.org/causes-of-death
 
 ### Introduction
 Free charts of life expectancy, child mortality and causes of death for every country over time. Compare three countries on different continents and describe what changed.
@@ -229,6 +230,7 @@ Free charts of life expectancy, child mortality and causes of death for every co
 ## GBD Compare (Global Burden of Disease)
 - id: pu7 · type: read · creator: Institute for Health Metrics and Evaluation (IHME) · year: ongoing · length: about 3 hours
 - access: free | free online
+- link: https://www.healthdata.org/data-visualization/gbd-compare
 
 ### Introduction
 An interactive tool showing which diseases and risk factors cause the most death and disability in each country, measured in DALYs (disability-adjusted life years).
@@ -296,6 +298,7 @@ This stage studies the causes behind the causes: the WHO's landmark report on so
 ## Closing the Gap in a Generation
 - id: pu9 · type: read · creator: WHO Commission on Social Determinants of Health (chaired by Michael Marmot) · year: 2008 · length: about 4 hours for the summary
 - access: free | free on the WHO website
+- link: https://www.who.int/publications/i/item/9789241563703
 
 ### Introduction
 The landmark report concluding that “social injustice is killing people on a grand scale” and recommending action on daily living conditions and on the unequal distribution of power, money and resources.
@@ -346,6 +349,7 @@ Two epidemiologists argue that more unequal rich countries have worse health and
 ## WHO Framework Convention on Tobacco Control
 - id: pu11 · type: read · creator: World Health Organization · year: 2003 · length: about 2 hours
 - access: free | free on the WHO website
+- link: https://www.afro.who.int/sites/default/files/2017-06/english.pdf
 
 ### Introduction
 The first global public-health treaty, committing countries to measures such as tobacco taxes, smoke-free places, warning labels, advertising bans and help to quit. Tobacco still kills millions every year.
@@ -465,6 +469,7 @@ An epidemiologist's frank account of the HIV response: how money, politics and m
 ## Immunization coverage fact sheet
 - id: pu15 · type: read · creator: World Health Organization · year: updated regularly · length: about 1 hour
 - access: free | free on the WHO website
+- link: https://www.who.int/en/news-room/fact-sheets/detail/immunization-coverage
 
 ### Introduction
 The WHO's facts on vaccination: vaccines prevent millions of deaths every year, yet millions of children still miss basic vaccines. Read also how herd immunity protects people who cannot be vaccinated.
@@ -493,6 +498,7 @@ The WHO's facts on vaccination: vaccines prevent millions of deaths every year, 
 ## COVID-19: Make it the Last Pandemic
 - id: pu16 · type: read · creator: The Independent Panel for Pandemic Preparedness and Response · year: 2021 · length: about 3 hours for the summary
 - access: free | free online
+- link: https://theindependentpanel.org/wp-content/uploads/2021/05/COVID-19-Make-it-the-Last-Pandemic_final.pdf
 
 ### Introduction
 An independent panel, co-chaired by Helen Clark and Ellen Johnson Sirleaf, concluded that the COVID-19 disaster could have been prevented, and recommended stronger warning systems, financing and global coordination.
@@ -534,6 +540,7 @@ This stage looks at how societies organise and pay for health: the WHO's report 
 ## The World Health Report 2010: Health Systems Financing
 - id: pu17 · type: read · creator: World Health Organization · year: 2010 · length: about 4 hours for the summary
 - access: free | free on the WHO website
+- link: https://www.who.int/publications/i/item/9789241564021
 
 ### Introduction
 The WHO's guide to universal health coverage: raising enough money for health, reducing out-of-pocket payments that push families into poverty, and spending efficiently.
@@ -587,6 +594,7 @@ Case studies of global health programmes that worked at scale, and some that did
 ## Global Health 2035: A World Converging Within a Generation
 - id: pu19 · type: read · creator: Lancet Commission on Investing in Health (Dean Jamison, Lawrence Summers and others) · year: 2013 · length: about 3 hours
 - access: free | free in *The Lancet*
+- link: https://doi.org/10.1016/S0140-6736(13)62105-4
 
 ### Introduction
 A commission arguing that a “grand convergence” in health between poor and rich countries is achievable by 2035 with investment in infectious disease, maternal and child health, and that health is an excellent economic investment.
@@ -653,6 +661,7 @@ The final stage looks ahead: the One Health approach linking people, animals and
 ## One Health Joint Plan of Action
 - id: pu21 · type: read · creator: FAO, UNEP, WHO and WOAH (the Quadripartite) · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/Publications/i/Item/9789240059139
 
 ### Introduction
 Four UN and international bodies set out a joint plan for One Health: recognising that the health of people, animals and ecosystems is linked, to prevent pandemics, drug resistance and food-safety threats.
@@ -678,6 +687,7 @@ Four UN and international bodies set out a joint plan for One Health: recognisin
 ## Tackling Drug-Resistant Infections Globally
 - id: pu22 · type: read · creator: Review on Antimicrobial Resistance (chaired by Jim O'Neill) · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://iiif.wellcomecollection.org/file/b28644797_160525_Final%20paper_with%20cover.pdf
 
 ### Introduction
 The final report of a UK-commissioned review estimating that drug-resistant infections could kill 10 million people a year by 2050 without action, and recommending less antibiotic misuse, better diagnostics and new drugs.

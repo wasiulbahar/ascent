@@ -242,6 +242,7 @@ The paper behind Manning's equation, which links a river's velocity to its depth
 ## River channel patterns: braided, meandering and straight
 - id: qlo7 · type: read · creator: Luna B. Leopold and M. Gordon Wolman, US Geological Survey Professional Paper 282-B · year: 1957 · length: about 3 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/pp/0282b/report.pdf
 
 ### Introduction
 A free USGS study classifying river channels and linking their pattern to slope and discharge, showing why some rivers braid and others meander.
@@ -342,6 +343,7 @@ Shields's doctoral experiments in Berlin gave a rule, plotted as the Shields dia
 ## The Bed-Load Function for Sediment Transportation in Open Channel Flows
 - id: qlo10 · type: read · creator: Hans Albert Einstein, US Department of Agriculture Technical Bulletin 1026 · year: 1950 · length: about 4 hours
 - access: free | free online
+- link: https://ageconsearch.umn.edu/bitstream/156389/2/tb1026.pdf
 
 ### Introduction
 A free report in which Albert Einstein's son treated bed-load grains as making random hops, giving one of the first rigorous ways to calculate sediment transport.

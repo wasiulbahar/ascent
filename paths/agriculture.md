@@ -298,6 +298,7 @@ This stage weighs farming technology: the Green Revolution and its critics, the 
 ## The Green Revolution
 - id: ag9 · type: read · creator: Prabhu Pingali and others (for example, Pingali, “Green Revolution: Impacts, limits, and the path ahead”, PNAS) · year: 2012 · length: about 2 hours
 - access: free | free open-access article
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3411969/
 
 ### Introduction
 A review of the Green Revolution: high-yield rice and wheat, irrigation and fertiliser roughly doubled cereal production in developing countries and reduced hunger, but also brought environmental damage and uneven benefits.
@@ -417,6 +418,7 @@ This stage studies the people and systems behind food: the world's smallholder f
 ## The State of Food and Agriculture
 - id: ag13 · type: read · creator: Food and Agriculture Organization (FAO) · year: yearly · length: about 4 hours
 - access: free | free on the FAO website
+- link: https://www.fao.org/publications/fao-flagship-publications/the-state-of-food-and-agriculture/en
 
 ### Introduction
 The FAO's yearly flagship report on a different theme each year, such as women in agriculture, food loss and waste, or the true costs of food. Read one recent edition.
@@ -445,6 +447,7 @@ The FAO's yearly flagship report on a different theme each year, such as women i
 ## The State of Food Security and Nutrition in the World
 - id: ag14 · type: read · creator: FAO, IFAD, UNICEF, WFP and WHO · year: yearly · length: about 3 hours
 - access: free | free on the FAO website
+- link: https://openknowledge.fao.org/handle/20.500.14283/cd8306en
 
 ### Introduction
 The UN's yearly report on hunger and malnutrition: several hundred million people face hunger, and healthy diets are unaffordable for billions.
@@ -570,6 +573,7 @@ The standard text on agroecology: designing farms that work with ecological proc
 ## Creating a Sustainable Food Future
 - id: ag18 · type: read · creator: World Resources Institute (Tim Searchinger and others) · year: 2019 · length: about 4 hours for the synthesis
 - access: free | free online
+- link: https://research.wri.org/sites/default/files/2019-07/creating-sustainable-food-future_2_2.pdf
 
 ### Introduction
 A report showing how to feed nearly 10 billion people by 2050 while cutting emissions and saving forests: closing food gaps, reducing waste, shifting diets, raising yields on existing farmland and restoring land.
@@ -667,6 +671,7 @@ The final stage looks ahead: a planetary health diet, the future of fish and aqu
 ## Food in the Anthropocene: the EAT–Lancet Commission
 - id: ag21 · type: read · creator: Walter Willett, Johan Rockström and others · year: 2019 · length: about 3 hours
 - access: free | free summary and article
+- link: https://doi.org/10.1016/S0140-6736(18)31788-4
 
 ### Introduction
 A commission proposing a “planetary health diet”, rich in plants with modest amounts of meat and dairy, and a “great food transformation” to feed about 10 billion people within planetary limits. Critics question its affordability for poorer people.
@@ -692,6 +697,7 @@ A commission proposing a “planetary health diet”, rich in plants with modest
 ## The State of World Fisheries and Aquaculture
 - id: ag22 · type: read · creator: Food and Agriculture Organization (FAO) · year: every two years · length: about 3 hours
 - access: free | free on the FAO website
+- link: https://www.fao.org/publications/fao-flagship-publications/the-state-of-world-fisheries-and-aquaculture/en
 
 ### Introduction
 The FAO's report on fishing and fish farming: aquaculture now produces about as much as wild capture, many fish stocks are overfished, and fish feed billions of people.

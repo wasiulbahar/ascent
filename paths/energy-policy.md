@@ -121,6 +121,7 @@ A documentary in which a geologist visits coal mines, oil fields, dams, solar fa
 ## Global Electricity Review
 - id: rp3 · type: read · creator: Ember · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://ember-energy.org/latest-insights/global-electricity-review-2024/
 
 ### Introduction
 A yearly review of how the world makes electricity, tracking the rise of solar and wind and the fate of coal, country by country.
@@ -188,6 +189,7 @@ This stage covers a definition of energy security, why oil prices boom and bust,
 ## The concept of energy security: Beyond the four As
 - id: rp5 · type: read · creator: Aleh Cherp and Jessica Jewell, *Energy Policy* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://openresearch.ceu.edu/entities/publication/057e6a65-b50b-4162-bf06-bf8aeae3abe2
 
 ### Introduction
 Defines energy security as low vulnerability of vital energy systems, replacing a popular list of four words beginning with A.
@@ -244,6 +246,7 @@ A former White House energy adviser explains why oil prices swing so wildly and 
 ## A New World: The Geopolitics of the Energy Transformation
 - id: rp7 · type: read · creator: Global Commission on the Geopolitics of Energy Transformation, IRENA · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2019/Jan/A-new-world_web2.pdf
 
 ### Introduction
 Argues that renewables will shift power away from fossil fuel exporters and create new winners, losers and risks.
@@ -272,6 +275,7 @@ Argues that renewables will shift power away from fossil fuel exporters and crea
 ## A 10-Point Plan to Reduce the European Union's Reliance on Russian Natural Gas
 - id: rp8 · type: read · creator: International Energy Agency · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://www.iea.org/reports/a-10-point-plan-to-reduce-the-european-unions-reliance-on-russian-natural-gas
 
 ### Introduction
 A rapid plan after Russia's invasion of Ukraine, combining new suppliers, storage, efficiency, heat pumps and renewables.
@@ -372,6 +376,7 @@ A textbook on how electricity markets set prices, why they can fail to pay for e
 ## Do energy efficiency investments deliver? Evidence from the Weatherization Assistance Program
 - id: rp11 · type: read · creator: Meredith Fowlie, Michael Greenstone and Catherine Wolfram, *Quarterly Journal of Economics* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w21331
 
 ### Introduction
 A field study finding that home insulation upgrades saved far less energy than engineering models predicted.
@@ -500,6 +505,7 @@ A political scientist shows how electric utilities in US states weakened and rol
 ## Energy Transition: The German Energiewende
 - id: rp15 · type: read · creator: Craig Morris and Martin Pehnt, Heinrich Böll Foundation · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://pl.boell.org/sites/default/files/german-energy-transition.pdf
 
 ### Introduction
 Explains Germany's plan to replace nuclear and fossil power with renewables and efficiency, and its costs and benefits.
@@ -528,6 +534,7 @@ Explains Germany's plan to replace nuclear and fossil power with renewables and 
 ## An Energy Sector Roadmap to Carbon Neutrality in China
 - id: rp16 · type: read · creator: International Energy Agency · year: 2021 · length: about 5 hours
 - access: free | free online
+- link: https://www.iea.org/reports/an-energy-sector-roadmap-to-carbon-neutrality-in-china
 
 ### Introduction
 Sets out how China's energy system could reach carbon neutrality before 2060, from coal phase-down to clean industry.
@@ -572,6 +579,7 @@ This stage covers the global picture of energy access, an experiment on rural el
 ## Energy Access Outlook 2017: From Poverty to Prosperity
 - id: rp17 · type: read · creator: International Energy Agency · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/energy-access-outlook-2017
 
 ### Introduction
 Reviews progress in bringing electricity and clean cooking to the world's poorest and the role of off-grid solar.
@@ -600,6 +608,7 @@ Reviews progress in bringing electricity and clean cooking to the world's poores
 ## Experimental evidence on the economics of rural electrification
 - id: rp18 · type: read · creator: Kenneth Lee, Edward Miguel and Catherine Wolfram, *Journal of Political Economy* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://epic.uchicago.edu/research/experimental-evidence-on-the-economics-of-rural-electrification/
 
 ### Introduction
 A randomised experiment in Kenya finding that demand for grid connections was low and short-term benefits were modest.
@@ -700,6 +709,7 @@ The final stage covers a plan for cleaning up heavy industry, an oil company's o
 ## Mission Possible
 - id: rp21 · type: read · creator: Energy Transitions Commission · year: 2018 · length: about 5 hours
 - access: free | free online
+- link: https://www.energy-transitions.org/publications/mission-possible/
 
 ### Introduction
 Argues that hard-to-cut sectors such as steel, cement, shipping and aviation can reach net zero by mid-century at small cost to the economy.
@@ -728,6 +738,7 @@ Argues that hard-to-cut sectors such as steel, cement, shipping and aviation can
 ## Energy Outlook
 - id: rp22 · type: read · creator: bp · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.bp.com/press-and-publications/energy-outlook/downloads-and-archive
 
 ### Introduction
 An oil company's scenarios for world energy to 2050, from current trends to net zero, useful for comparing industry and agency views.
@@ -756,6 +767,7 @@ An oil company's scenarios for world energy to 2050, from current trends to net 
 ## Providing decent living with minimum energy: A global scenario
 - id: rp23 · type: read · creator: Joel Millward-Hopkins, Julia Steinberger, Narasimha Rao and Yannick Oswald, *Global Environmental Change* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://eprints.whiterose.ac.uk/id/eprint/165448/
 
 ### Introduction
 Estimates that decent living for everyone in 2050 could need about 60% less energy than the world uses today.

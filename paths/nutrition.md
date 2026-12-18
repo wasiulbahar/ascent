@@ -197,6 +197,7 @@ A free university textbook. Read the chapters on carbohydrates, lipids, proteins
 ## Healthy diet fact sheet
 - id: nu6 · type: read · creator: World Health Organization · year: updated regularly · length: about 1 hour
 - access: free | free on the WHO website
+- link: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
 
 ### Introduction
 The WHO's global guidance: plenty of fruit, vegetables, legumes and whole grains; limit free sugars to under 10% of energy, salt to under 5 grams a day, and favour unsaturated fats over saturated and trans fats.
@@ -225,6 +226,7 @@ The WHO's global guidance: plenty of fruit, vegetables, legumes and whole grains
 ## The Nutrition Source
 - id: nu7 · type: read · creator: Harvard T.H. Chan School of Public Health · length: about 5 hours of selected pages
 - access: free | free online
+- link: https://nutritionsource.hsph.harvard.edu/
 
 ### Introduction
 A free guide to nutrition evidence from a school of public health, including the Healthy Eating Plate: half vegetables and fruit, a quarter whole grains, a quarter healthy protein, with healthy oils and water.
@@ -288,6 +290,7 @@ Nutrition headlines often contradict each other. This stage teaches why: a rare 
 ## Ultra-processed diets cause excess calorie intake and weight gain
 - id: nu9 · type: read · creator: Kevin D. Hall and others (US National Institutes of Health) · year: 2019 · length: about 2 hours
 - access: free | free in *Cell Metabolism*
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7946062
 
 ### Introduction
 Twenty adults lived in a research ward for four weeks, eating an ultra-processed diet for two weeks and a minimally processed diet for two, matched for offered nutrients. On the ultra-processed diet they ate about 500 more kilocalories a day.
@@ -316,6 +319,7 @@ Twenty adults lived in a research ward for four weeks, eating an ultra-processed
 ## Health effects of dietary risks in 195 countries
 - id: nu10 · type: read · creator: GBD 2017 Diet Collaborators · year: 2019 · length: about 3 hours
 - access: free | free in *The Lancet*
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6899507/
 
 ### Introduction
 The Global Burden of Disease estimate that poor diet was linked to about 11 million deaths in 2017, with the leading risks being too much sodium, too few whole grains and too little fruit.
@@ -413,6 +417,7 @@ Needs change through life. This stage covers infant feeding, the gut and its mic
 ## Infant and young child feeding fact sheet
 - id: nu13 · type: read · creator: World Health Organization · year: updated regularly · length: about 1 hour
 - access: free | free on the WHO website
+- link: https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding
 
 ### Introduction
 The WHO and UNICEF recommend starting breastfeeding within an hour of birth, exclusive breastfeeding for six months, then adding safe, nutritious foods while breastfeeding continues to two years or beyond.
@@ -542,6 +547,7 @@ This stage widens to the world: the UN's yearly report on hunger, a critique of 
 ## The State of Food Security and Nutrition in the World
 - id: nu17 · type: read · creator: FAO, IFAD, UNICEF, WFP and WHO · year: yearly · length: about 4 hours
 - access: free | free on the FAO website
+- link: https://www.fao.org/state-of-food-security-nutrition/en
 
 ### Introduction
 The UN's yearly report on hunger and malnutrition. Several hundred million people face hunger, while overweight and obesity rise in the same countries: the “double burden of malnutrition”.
@@ -620,6 +626,7 @@ Sen shows, from famines including Bengal in 1943 and Ethiopia in the 1970s, that
 ## Taxes on sugary drinks
 - id: nu20 · type: read · creator: World Health Organization · year: 2016 onwards · length: about 2 hours
 - access: free | free on the WHO website
+- link: https://iris.who.int/bitstream/handle/10665/260253/WHO-NMH-PND-16.5Rev.1-eng.pdf
 
 ### Introduction
 The WHO recommends taxing sugar-sweetened drinks. Read how countries such as Mexico (2014) and the United Kingdom (2018) introduced such taxes, and what happened to sales and recipes.

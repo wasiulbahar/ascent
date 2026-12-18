@@ -120,6 +120,7 @@ A textbook that teaches chemistry through issues such as air quality, the ozone 
 ## Ozone layer
 - id: eq3 · type: read · creator: Hannah Ritchie and Max Roser, Our World in Data · length: about 2 hours
 - access: free | free online
+- link: https://ourworldindata.org/ozone-layer
 
 ### Introduction
 Free interactive charts showing the rise and fall of ozone-depleting chemicals and the slow recovery of the ozone layer.
@@ -148,6 +149,7 @@ Free interactive charts showing the rise and fall of ozone-depleting chemicals a
 ## The Montreal Protocol on Substances that Deplete the Ozone Layer
 - id: eq4 · type: read · creator: UN Environment Programme Ozone Secretariat · year: 1987 · length: about 3 hours
 - access: free | free online
+- link: https://ozone.unep.org/node/177
 
 ### Introduction
 The treaty that phased out CFCs and other ozone-destroying chemicals, ratified by every country in the world.
@@ -242,6 +244,7 @@ British Antarctic Survey measurements showed ozone over Antarctica falling sharp
 ## My life with O3, NOx and other YZOxs
 - id: eq7 · type: read · creator: Paul Crutzen, Nobel lecture · year: 1995 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1995/crutzen-lecture.html
 
 ### Introduction
 Crutzen's Nobel lecture on how nitrogen oxides and other compounds control ozone in the stratosphere and the lower air.
@@ -342,6 +345,7 @@ The standard text on chemical equilibria in natural waters: acids and bases, car
 ## The concentration and isotopic abundances of carbon dioxide in the atmosphere
 - id: eq10 · type: read · creator: Charles David Keeling · year: 1960 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.3402/tellusa.v12i2.9366
 
 ### Introduction
 Keeling's first careful measurements in California and Antarctica, showing a seasonal cycle and the start of a rising trend.
@@ -598,6 +602,7 @@ A network of stations around the world measuring CFCs, their replacements and ot
 ## Sentinel-5 Precursor (TROPOMI)
 - id: eq18 · type: read · creator: European Space Agency and the Netherlands · year: 2017 onwards · length: about 2 hours
 - access: free | free online
+- link: https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-5P/TROPOMI
 
 ### Introduction
 A satellite instrument that maps nitrogen dioxide, ozone, methane and other pollutants across the whole Earth every day.
@@ -654,6 +659,7 @@ Explains how modern mass spectrometers search water for thousands of chemicals a
 ## Pharmaceutical pollution of the world's rivers
 - id: eq20 · type: read · creator: John Wilkinson and colleagues · year: 2022 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8872717
 
 ### Introduction
 A survey of more than 1,000 sites in over 100 countries finding medicines in rivers, often at levels that could harm wildlife.

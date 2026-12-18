@@ -316,6 +316,7 @@ This stage covers construct validity, the multitrait-multimethod matrix, a unifi
 ## Construct validity in psychological tests
 - id: jk9 · type: read · creator: Lee J. Cronbach and Paul E. Meehl, *Psychological Bulletin* · year: 1955 · length: about 3 hours
 - access: free | free online
+- link: https://psychclassics.yorku.ca/Cronbach/construct.htm
 
 ### Introduction
 Cronbach and Meehl argued that tests of unseen qualities, such as anxiety, are validated by fitting them into a network of predictions.
@@ -528,6 +529,7 @@ A free, gentle introduction to item response theory, where each item has its own
 ## lavaan: an R package for structural equation modeling
 - id: jk16 · type: read · creator: Yves Rosseel, *Journal of Statistical Software* · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://www.jstatsoft.org/v48/i02
 
 ### Introduction
 Rosseel introduces free software for fitting factor analysis and structural equation models in R, now used worldwide.

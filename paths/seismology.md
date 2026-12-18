@@ -345,6 +345,7 @@ Rocks on each side of a fault bend as strain builds, then snap back in an earthq
 ## Moment magnitude
 - id: se10 · type: read · creator: Thomas Hanks and Hiroo Kanamori, with free explainers · year: 1979 · length: about 2 hours
 - access: free | free online
+- link: https://resolver.caltech.edu/CaltechAUTHORS:20150610-081914248
 
 ### Introduction
 A magnitude based on fault area, slip and rock stiffness that works for the very largest earthquakes, unlike Richter's scale.

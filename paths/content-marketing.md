@@ -271,6 +271,7 @@ A popular framework that casts the customer as the hero of a story and the brand
 ## What makes online content viral?
 - id: jio8 · type: read · creator: Jonah Berger and Katherine L. Milkman · year: 2012 · length: about 2 hours
 - access: free-and-paid | free copies online
+- link: https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf
 
 ### Introduction
 Analysing thousands of New York Times articles, the authors find content that stirs strong emotions like awe or anger is shared more.
@@ -343,6 +344,7 @@ A practical guide to blogs, podcasts, videos, ebooks and webinars that engage cu
 ## Creating helpful, reliable, people-first content
 - id: jio10 · type: read · creator: Google Search Central · year: 2022 · length: about 1 hour
 - access: free | free online
+- link: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
 
 ### Introduction
 Google's guidance on content its search systems aim to reward, asking who made it, how and why.
@@ -629,6 +631,7 @@ Readers more engaged with a website's content responded better to the adverts pl
 ## YouTube Culture and Trends Report
 - id: jio19 · type: read · creator: YouTube · length: about 1 hour
 - access: free | free online
+- link: https://www.youtube.com/trends/report/
 
 ### Introduction
 Reports on what audiences in many countries watch and share on YouTube, from creators to fan communities.
@@ -729,6 +732,7 @@ A report estimating that marketing and sales are among the business areas where 
 ## The Native Advertising Playbook
 - id: jio22 · type: read · creator: Interactive Advertising Bureau (IAB) · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.iab.com/wp-content/uploads/2015/05/IAB-Native-Advertising-Playbook2.pdf
 
 ### Introduction
 An industry guide sorting native ads into common types and urging clear, prominent disclosure.

@@ -700,6 +700,7 @@ The final stage covers a free guide to impact campaigns, a statement on fair use
 ## The Impact Field Guide and Toolkit
 - id: lp21 · type: read · creator: Doc Society · year: 2015 · length: about 5 hours
 - access: free | free online
+- link: https://impactguide.org/
 
 ### Introduction
 A free guide to planning how a documentary can change minds, policies and lives, with case studies from many countries.

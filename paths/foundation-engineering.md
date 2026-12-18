@@ -270,6 +270,7 @@ Geotechnical Engineering Circular No. 5 explains how to turn test results into t
 ## Guide to Cone Penetration Testing
 - id: qqa8 · type: read · creator: Peter K. Robertson and K. L. Cabal, Gregg Drilling · length: about 6 hours
 - access: free | free online
+- link: https://greggdrilling.com/wp-content/uploads/2025/04/CPT-Guide-7th-Final-SMALL.pdf
 
 ### Introduction
 A free guide to the cone penetration test, in which a cone is pushed steadily into the ground while sensors record resistance and water pressure to build a soil profile.

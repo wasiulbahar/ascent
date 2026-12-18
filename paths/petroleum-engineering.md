@@ -92,6 +92,7 @@ A compact, data-rich introduction to what oil is, how it is found, produced and 
 ## Oil and Gas Production Handbook
 - id: gw2 · type: read · creator: Håvard Devold, ABB · year: 2013 · length: about 6 hours
 - access: free | free online
+- link: https://library.e.abb.com/public/34d5b70e18f7d6c8c1257be500438ac3/Oil%20and%20gas%20production%20handbook%20ed3x0_web.pdf
 
 ### Introduction
 A free illustrated handbook following oil and gas from the well through separation, compression, pipelines and processing.
@@ -120,6 +121,7 @@ A free illustrated handbook following oil and gas from the well through separati
 ## Energy4me
 - id: gw3 · type: read · creator: Society of Petroleum Engineers · length: about 3 hours
 - access: free | free online
+- link: https://energy4me.org/find-resources
 
 ### Introduction
 The engineers' society's free education site explaining how oil and gas form, how wells work and how the industry fits into a wider energy mix.
@@ -371,6 +373,7 @@ A free magazine from a large oilfield services company, explaining drilling, wel
 ## IADC Drilling Lexicon
 - id: gw11 · type: read · creator: International Association of Drilling Contractors · length: about 3 hours
 - access: free | free online
+- link: https://iadclexicon.org/
 
 ### Introduction
 A free dictionary of drilling terms, from blowout preventer and kick to mud weight and tripping, with definitions from industry standards.
@@ -399,6 +402,7 @@ A free dictionary of drilling terms, from blowout preventer and kick to mud weig
 ## Deep Water: The Gulf Oil Disaster and the Future of Offshore Drilling
 - id: gw12 · type: read · creator: National Commission on the BP Deepwater Horizon Oil Spill and Offshore Drilling · year: 2011 · length: about 10 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/GPO-OILCOMMISSION/pdf/GPO-OILCOMMISSION-1.pdf
 
 ### Introduction
 The presidential commission's report on the 2010 blowout, which found that the disaster was avoidable and came from failures of management and regulation, not one mistake.
@@ -571,6 +575,7 @@ Oil and gas bring wealth and harm. This stage looks at methane leaks, pollution 
 ## Global Methane Tracker
 - id: gw17 · type: read · creator: International Energy Agency · length: about 3 hours
 - access: free | free online
+- link: https://www.iea.org/reports/global-methane-tracker-2026
 
 ### Introduction
 The IEA's yearly estimates of methane leaking from oil, gas and coal around the world, and how cheaply much of it could be stopped.
@@ -699,6 +704,7 @@ Climate change means oil and gas demand must fall. The final stage looks at what
 ## The Oil and Gas Industry in Energy Transitions
 - id: gw21 · type: read · creator: International Energy Agency · year: 2020 · length: about 5 hours
 - access: free | free online
+- link: https://www.iea.org/reports/the-oil-and-gas-industry-in-energy-transitions
 
 ### Introduction
 The IEA asks what oil and gas companies must do as the world tackles climate change, noting they then spent under 1% of their investment on clean energy.

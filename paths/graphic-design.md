@@ -93,6 +93,7 @@ A documentary about one typeface and the designers who love and hate it, showing
 ## Google Fonts Knowledge
 - id: gd2 · type: read · creator: Google Fonts · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://fonts.google.com/knowledge
 
 ### Introduction
 Free lessons on how type works, from anatomy and readability to choosing and pairing typefaces for different languages.
@@ -245,6 +246,7 @@ Exercises showing that colours change depending on their neighbours, training th
 ## Practical Typography
 - id: gd7 · type: read · creator: Matthew Butterick · year: 2010 · length: about 6 hours
 - access: free | free online
+- link: https://practicaltypography.com/
 
 ### Introduction
 A free online book of clear rules for body text, headings, spacing, line length and choosing fonts.
@@ -345,6 +347,7 @@ A step-by-step guide to creating identities, from research and strategy to logos
 ## NASA Graphics Standards Manual
 - id: gd10 · type: read · creator: Richard Danne and Bruce Blackburn · year: 1975 · length: about 2 hours
 - access: free | free online
+- link: https://www.nasa.gov/wp-content/uploads/2015/01/nasa_graphics_manual_nhb_1430-2_jan_1976.pdf
 
 ### Introduction
 The manual for NASA's “worm” logo shows how a complete identity system was specified, from rockets to letterheads.
@@ -573,6 +576,7 @@ This stage covers design systems for apps, inclusive design, animation principle
 ## Material Design
 - id: gd17 · type: read · creator: Google · year: 2014 · length: about 6 hours
 - access: free | free online
+- link: https://m3.material.io/get-started
 
 ### Introduction
 A design system for apps with guidance on layout, colour, type, components and motion.
@@ -601,6 +605,7 @@ A design system for apps with guidance on layout, colour, type, components and m
 ## Inclusive Design toolkit
 - id: gd18 · type: read · creator: Microsoft · length: about 2 hours
 - access: free | free online
+- link: https://inclusive.microsoft.design/
 
 ### Introduction
 Recognise exclusion, learn from diversity, and design for one person to extend to many, including permanent, temporary and situational disabilities.
@@ -757,6 +762,7 @@ A manifesto urging designers to put their skills to worthwhile use, not just con
 ## Noto: type for every script
 - id: gd23 · type: read · creator: Google Fonts Noto project · year: 2013 onwards · length: about 2 hours
 - access: free | free online
+- link: https://fonts.google.com/noto
 
 ### Introduction
 A free font family covering many of the world's writing systems, showing how much design work global scripts need.

@@ -92,6 +92,7 @@ A medical statistician's lively tour of probability, trials and the history of s
 ## Statistics Done Wrong
 - id: ba2 · type: read · creator: Alex Reinhart · year: 2015 · length: about 5 hours
 - access: free-and-paid | a free online edition is available
+- link: https://stats.libretexts.org/Bookshelves/Introductory_Statistics/Statistics_Done_Wrong_(Reinhart)
 
 ### Introduction
 A short guide to common statistical mistakes in research, from low power to misread P values.
@@ -120,6 +121,7 @@ A short guide to common statistical mistakes in research, from low power to misr
 ## Know Your Chances: Understanding Health Statistics
 - id: ba3 · type: read · creator: Steven Woloshin, Lisa Schwartz and H. Gilbert Welch · year: 2008 · length: about 4 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK115435/
 
 ### Introduction
 A free guide for the public on reading health statistics, such as the difference between relative and absolute risk.
@@ -346,6 +348,7 @@ A compact textbook in which each topic, from sampling to regression, fits on two
 ## Confidence intervals rather than P values: estimation rather than hypothesis testing
 - id: ba10 · type: read · creator: Martin Gardner and Douglas Altman, *BMJ* · year: 1986 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1339793
 
 ### Introduction
 A short paper urging medical journals to report the size of an effect with a confidence interval, not just whether P is below 0.05.
@@ -504,6 +507,7 @@ Cox's proportional hazards model lets researchers study how several factors affe
 ## CONSORT 2010 statement
 - id: ba15 · type: read · creator: Kenneth Schulz, Douglas Altman and David Moher · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2844940
 
 ### Introduction
 A checklist and flow diagram for reporting randomised trials clearly, now required by many journals.
@@ -604,6 +608,7 @@ The paper that gave the most widely used random-effects method for combining tri
 ## Bias in meta-analysis detected by a simple, graphical test
 - id: ba18 · type: read · creator: Matthias Egger, George Davey Smith and colleagues, *BMJ* · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2127453
 
 ### Introduction
 A regression test for asymmetry in funnel plots, a sign that small negative studies may be missing.
@@ -660,6 +665,7 @@ A guide to using prior evidence and Bayes' theorem to design, monitor and interp
 ## Regression Modeling Strategies
 - id: ba20 · type: read · creator: Frank Harrell · year: 2001 · length: about 30 hours
 - access: free-and-paid | free course notes are available
+- link: https://hbiostat.org/rms/
 
 ### Introduction
 A practical guide to building regression models that predict well and do not overfit, with free notes and R software.
@@ -704,6 +710,7 @@ The final stage covers reporting prediction models, genes as natural experiments
 ## The TRIPOD statement
 - id: ba21 · type: read · creator: Gary Collins, Johannes Reitsma, Douglas Altman and Karel Moons · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4284921
 
 ### Introduction
 A checklist for reporting studies that build or test prediction models, so readers can judge whether they work.

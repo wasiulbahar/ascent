@@ -402,6 +402,7 @@ Reconstructs the Chinese spoken about 3,000 years ago, using rhymes in old poetr
 ## The Austronesian Languages
 - id: hn12 · type: read · creator: Robert Blust · year: 2013 · length: about 30 hours (selections)
 - access: free | a free open-access edition is available
+- link: https://openresearch-repository.anu.edu.au/items/7f833770-bb0f-4c16-b651-44888d980d23
 
 ### Introduction
 A survey of more than a thousand languages spread from Madagascar to Easter Island, with their reconstructed ancestor and probable homeland in Taiwan.
@@ -630,6 +631,7 @@ Used computer methods from biology on word lists from 87 languages to date the I
 ## Indo-European Lexicon
 - id: hn19 · type: read · creator: Linguistics Research Center, University of Texas at Austin · length: about 4 hours
 - access: free | free online
+- link: https://lrc.la.utexas.edu/lex
 
 ### Introduction
 A free online dictionary of reconstructed Proto-Indo-European roots, each listed with its descendants in daughter languages.
@@ -702,6 +704,7 @@ The final stage covers the Bantu expansion, how irregular verbs fade, a free dat
 ## Bantu Expansion Shows That Habitat Alters the Route and Pace of Human Dispersals
 - id: hn21 · type: read · creator: Rebecca Grollemund and colleagues · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4629331
 
 ### Introduction
 A language tree of hundreds of Bantu languages shows how speakers spread from near the Nigeria–Cameroon border across central, eastern and southern Africa.
@@ -758,6 +761,7 @@ Tracked English irregular verbs over 1,200 years and found rare ones become regu
 ## Austronesian Basic Vocabulary Database
 - id: hn23 · type: read · creator: Simon Greenhill, Robert Blust and Russell Gray · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://abvd.clld.org/
 
 ### Introduction
 A free database of basic words in hundreds of Austronesian languages, used to build language trees of the settlement of the Pacific.

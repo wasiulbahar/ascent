@@ -64,6 +64,7 @@ Begin with a broadcaster's warning about television, a film about his stand agai
 ## “Wires and Lights in a Box” speech
 - id: nm1 · type: read · creator: Edward R. Murrow · year: 1958 · length: about 1 hour
 - access: free | free online
+- link: https://www.americanrhetoric.com/speeches/edwardmurrowrtnda.htm
 
 ### Introduction
 A famous speech warning that television could teach and inspire, but only if broadcasters chose to use it for that.
@@ -371,6 +372,7 @@ A writing coach's guide to clear broadcast scripts, with many before-and-after e
 ## BBC Editorial Guidelines
 - id: nm11 · type: read · creator: BBC · year: 2019 · length: about 5 hours
 - access: free | free online
+- link: https://www.bbc.co.uk/editorialguidelines
 
 ### Introduction
 Detailed public guidelines on accuracy, impartiality, fairness, privacy and harm, used by the BBC and studied by broadcasters worldwide.
@@ -627,6 +629,7 @@ A study testing whether television pictures push governments into military inter
 ## Public Broadcasting: Why? How?
 - id: nm19 · type: read · creator: UNESCO and the World Radio and Television Council · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://webarchive.unesco.org/web/20151221100403/http://unesdoc.unesco.org/images/0012/001240/124058eo.pdf
 
 ### Introduction
 A free guide setting out the principles of public broadcasting: universality, diversity, independence and distinctiveness.

@@ -92,6 +92,7 @@ A book of colourful visualisations on everything from diets to debts, showing ho
 ## Data Visualization: A Practical Introduction
 - id: dv2 · type: read · creator: Kieran Healy · year: 2018 · length: about 20 hours
 - access: free | free online
+- link: https://socviz.co/
 
 ### Introduction
 A free book teaching good principles and hands-on chart making in R with ggplot2, using real social science data.
@@ -149,6 +150,7 @@ Animated bubble charts of health and wealth across countries over time, the tool
 ## Our World in Data charts
 - id: dv4 · type: read · creator: Our World in Data · length: about 2 hours
 - access: free | free online
+- link: https://ourworldindata.org/charts
 
 ### Introduction
 Thousands of interactive charts and maps on global problems, each with sources and downloadable data.
@@ -243,6 +245,7 @@ Experiments showing people judge positions along a common scale most accurately,
 ## ColorBrewer and viridis
 - id: dv7 · type: read · creator: Cynthia Brewer's ColorBrewer and the viridis palettes · length: about 2 hours
 - access: free | free online
+- link: https://colorbrewer2.org/
 
 ### Introduction
 Choose sequential, diverging or categorical colour schemes that suit the data, print well and work for colour-blind readers.
@@ -315,6 +318,7 @@ This stage builds skills in four tools: R's ggplot2, Python's plotting libraries
 ## ggplot2: Elegant Graphics for Data Analysis
 - id: dv9 · type: read · creator: Hadley Wickham, Danielle Navarro and Thomas Lin Pedersen · year: 2009 · length: about 20 hours
 - access: free | free online
+- link: https://ggplot2-book.org/
 
 ### Introduction
 The book on ggplot2's grammar of graphics: map data to aesthetics, add layers, scales and facets.
@@ -343,6 +347,7 @@ The book on ggplot2's grammar of graphics: map data to aesthetics, add layers, s
 ## Python Graph Gallery
 - id: dv10 · type: read · creator: The Python Graph Gallery · length: about 8 hours
 - access: free | free online
+- link: https://python-graph-gallery.com/
 
 ### Introduction
 Hundreds of chart examples with code in Matplotlib, Seaborn and Plotly, organised by chart type.
@@ -400,6 +405,7 @@ D3 binds data to web page elements to build custom, interactive graphics; Observ
 ## Datawrapper Academy
 - id: dv12 · type: read · creator: Datawrapper · length: about 4 hours
 - access: free | free online
+- link: https://www.datawrapper.de/docs/
 
 ### Introduction
 Guides and a free no-code tool used by newsrooms to make clear, accessible charts and maps quickly.
@@ -574,6 +580,7 @@ This stage covers spotting misleading charts, showing uncertainty, making charts
 ## Calling Bullshit
 - id: dv17 · type: read · creator: Carl Bergstrom and Jevin West · year: 2020 · length: about 10 hours
 - access: free-and-paid | course videos free
+- link: https://callingbullshit.org/
 
 ### Introduction
 Teaches spotting misleading statistics and charts, such as truncated axes, cherry-picked data and correlation passed off as causation.
@@ -759,6 +766,7 @@ Two designers sent each other hand-drawn postcards of personal data every week f
 ## The Data Journalism Handbook
 - id: dv23 · type: read · creator: European Journalism Centre and contributors · year: 2012 (2nd edition 2021) · length: about 10 hours
 - access: free | free online
+- link: https://datajournalism.com/read/handbook/two
 
 ### Introduction
 Journalists worldwide explain how they find, analyse and visualise data to tell stories in the public interest.

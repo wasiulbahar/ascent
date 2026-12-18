@@ -230,6 +230,7 @@ Free interactive lessons in SQL, the language for asking questions of databases:
 ## Python Data Science Handbook
 - id: ds7 · type: read · creator: Jake VanderPlas · year: 2016 (2nd edition 2022) · length: about 20 hours
 - access: free | free online
+- link: https://jakevdp.github.io/PythonDataScienceHandbook/index.html
 
 ### Introduction
 A free handbook on the core Python libraries for data science: NumPy for arrays, pandas for data tables, Matplotlib for charts and scikit-learn for machine learning.
@@ -297,6 +298,7 @@ This stage covers the work most projects actually need: tidying data, telling cl
 ## Tidy Data
 - id: ds9 · type: read · creator: Hadley Wickham · year: 2014 · length: about 2 hours
 - access: free | free in the *Journal of Statistical Software*
+- link: https://www.jstatsoft.org/article/view/v059i10
 
 ### Introduction
 A short, influential paper defining tidy data: each variable a column, each observation a row, each type of observational unit a table, and showing how this makes analysis easier.
@@ -347,6 +349,7 @@ A practical guide to communicating with data: understanding the audience, choosi
 ## Fundamentals of Data Visualization
 - id: ds11 · type: read · creator: Claus O. Wilke · year: 2019 · length: about 10 hours
 - access: free | free online
+- link: https://clauswilke.com/dataviz/
 
 ### Introduction
 A free guide to making informative and honest figures: visualising amounts, distributions, proportions and relationships, using colour well, and avoiding common mistakes.
@@ -375,6 +378,7 @@ A free guide to making informative and honest figures: visualising amounts, dist
 ## Visual Vocabulary
 - id: ds12 · type: read · creator: Financial Times graphics team · year: 2016 onwards · length: about 1 hour
 - access: free | free online
+- link: https://ft-interactive.github.io/visual-vocabulary/
 
 ### Introduction
 A free poster and guide for choosing the right chart for what you want to show: change over time, ranking, distribution, part-to-whole, correlation and more.
@@ -441,6 +445,7 @@ A practical guide to building machine-learning systems: an end-to-end project, c
 ## scikit-learn User Guide
 - id: ds14 · type: read · creator: scikit-learn developers · year: ongoing · length: about 15 hours for selected sections
 - access: free | free online
+- link: https://scikit-learn.org/stable/user_guide.html
 
 ### Introduction
 The free guide to Python's main machine-learning library: preprocessing, model selection with cross-validation, and common algorithms, with runnable examples.
@@ -676,6 +681,7 @@ The standard guide to how large data systems work: storage, replication, partiti
 ## The Turing Way
 - id: ds22 · type: read · creator: The Turing Way community (Alan Turing Institute) · year: 2019 onwards · length: about 6 hours
 - access: free | free online
+- link: https://book.the-turing-way.org/
 
 ### Introduction
 A free, community-written handbook on reproducible, ethical and collaborative data science: version control, documentation, sharing code and data, and open research.
@@ -704,6 +710,7 @@ A free, community-written handbook on reproducible, ethical and collaborative da
 ## World Development Report 2021: Data for Better Lives
 - id: ds23 · type: read · creator: World Bank · year: 2021 · length: about 4 hours for the overview
 - access: free | free on the World Bank website
+- link: https://openknowledge.worldbank.org/handle/10986/35218
 
 ### Introduction
 How data can improve the lives of poor people, through better policies and services, and the risks of misuse, with proposals for a social contract for data.

@@ -186,6 +186,7 @@ This stage covers a church's turn towards other religions, a famous threefold ty
 ## Nostra Aetate
 - id: xi5 · type: read · creator: Second Vatican Council · year: 1965 · length: about 1 hour
 - access: free | free online
+- link: https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html
 
 ### Introduction
 A short declaration saying the Catholic Church rejects nothing true and holy in other religions and rejecting blame of Jews for Jesus' death.
@@ -314,6 +315,7 @@ This stage covers a Muslim letter to Christians, a Jewish statement on Christian
 ## A Common Word Between Us and You
 - id: xi9 · type: read · creator: 138 Muslim scholars · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://www.acommonword.com/the-acw-document/
 
 ### Introduction
 An open letter to Christian leaders arguing that love of God and love of neighbour are shared ground for peace.
@@ -371,6 +373,7 @@ A Jewish statement noting that Christians worship the God of Israel and calling 
 ## The Amman Message
 - id: xi11 · type: read · creator: King Abdullah II of Jordan and Muslim scholars · year: 2004 · length: about 1 hour
 - access: free | free online
+- link: https://www.ammanmessage.com/media/english.pdf
 
 ### Introduction
 A statement, later backed by hundreds of scholars, recognising the main schools of Islamic law and rejecting declaring other Muslims unbelievers.
@@ -599,6 +602,7 @@ A call to protect the rights of religious minorities in Muslim-majority countrie
 ## Document on Human Fraternity for World Peace and Living Together
 - id: xi18 · type: read · creator: Pope Francis and Ahmed el-Tayeb · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.vatican.va/content/francesco/en/travels/2019/outside/documents/papa-francesco_20190204_documento-fratellanza-umana.html
 
 ### Introduction
 A joint statement by the pope and the Grand Imam of al-Azhar condemning violence in God's name and calling for freedom of belief.
@@ -727,6 +731,7 @@ Ten ground rules for interreligious dialogue, starting with the idea that its fi
 ## Declaration Toward a Global Ethic
 - id: xi22 · type: read · creator: Parliament of the World's Religions, drafted by Hans Küng · year: 1993 · length: about 1 hour
 - access: free | free online
+- link: https://www.weltethos.org/wp-content/uploads/2023/08/Global-Ethic-Declaration_EN.pdf
 
 ### Introduction
 A statement of shared ethical commitments across religions, built around the Golden Rule.

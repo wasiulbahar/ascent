@@ -92,6 +92,7 @@ A biography of Karl Terzaghi, the Austrian engineer who turned soil from guesswo
 ## The Landslide Handbook
 - id: gc2 · type: read · creator: Lynn Highland and Peter Bobrowsky, US Geological Survey · year: 2008 · length: about 5 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/circ/1325/
 
 ### Introduction
 A free, well-illustrated guide to the types of landslide, their causes, and how communities can reduce the risk, written for a worldwide audience.
@@ -186,6 +187,7 @@ This stage treats soil as an engineering material: its grains, water and air, ho
 ## Soil mechanics (Verruijt)
 - id: gc5 · type: read · creator: Arnold Verruijt, Delft University of Technology · length: about 25 hours for selected chapters
 - access: free | free online
+- link: https://geo.verruijt.net/
 
 ### Introduction
 A complete free textbook from a Dutch professor, covering soil properties, stresses, flow, consolidation, strength and foundations, with worked problems.
@@ -571,6 +573,7 @@ This stage studies the ground in motion: slope stability and landslide preventio
 ## Geotechnical Manual for Slopes
 - id: gc17 · type: read · creator: Geotechnical Engineering Office, Hong Kong · year: 1984 · length: about 10 hours for selected chapters
 - access: free | free online
+- link: https://www.cedd.gov.hk/filemanager/eng/content_91/egms.pdf
 
 ### Introduction
 After deadly landslides in 1972, Hong Kong built a world-leading slope safety system. This free manual sets out how its slopes are investigated and designed.
@@ -655,6 +658,7 @@ In Niigata, Japan, liquefied sand let apartment blocks tilt and topple almost in
 ## Practical Rock Engineering
 - id: gc20 · type: read · creator: Evert Hoek · length: about 20 hours for selected chapters
 - access: free | free online
+- link: https://www.rocscience.com/assets/resources/learning/hoek/Practical-Rock-Engineering-Full-Text.pdf
 
 ### Introduction
 Free course notes from one of the world's leading rock engineers, covering rock mass classification, rock slopes, tunnels and the Hoek–Brown failure criterion.

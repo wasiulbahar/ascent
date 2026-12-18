@@ -144,6 +144,7 @@ A guide to the elements of jazz, rhythm, form, arrangement, improvisation and so
 ## Smithsonian Jazz Oral History Program
 - id: jz4 · type: read · creator: Smithsonian Institution · length: about 4 hours
 - access: free | free online
+- link: https://amhistory.si.edu/jazz/
 
 ### Introduction
 Transcripts of long interviews with jazz musicians about their lives, learning and music.

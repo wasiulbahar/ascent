@@ -92,6 +92,7 @@ A short introduction to what metadata is, the main kinds, famous standards and w
 ## Understanding Metadata: What is Metadata, and What is it For?
 - id: vg2 · type: read · creator: Jenn Riley, NISO · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.niso.org/publications/understanding-metadata-2017
 
 ### Introduction
 A free primer explaining descriptive, structural and administrative metadata, with examples of the standards used for each.
@@ -214,6 +215,7 @@ A faceted scheme that builds a class number from parts, summed up as personality
 ## Functional Requirements for Bibliographic Records
 - id: vg6 · type: read · creator: IFLA Study Group · year: 1998 · length: about 5 hours
 - access: free | free online
+- link: https://www.ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr/frbr.pdf
 
 ### Introduction
 A model that separates a work, its expressions such as translations, its manifestations such as editions, and single items on a shelf.
@@ -242,6 +244,7 @@ A model that separates a work, its expressions such as translations, its manifes
 ## TEI P5: Guidelines for Electronic Text Encoding and Interchange
 - id: vg7 · type: read · creator: Text Encoding Initiative Consortium · year: 2007 · length: about 15 hours
 - access: free | free online
+- link: https://tei-c.org/guidelines/
 
 ### Introduction
 The standard way for scholars to mark up texts such as manuscripts, plays and letters in XML so that structure and meaning are kept.
@@ -270,6 +273,7 @@ The standard way for scholars to mark up texts such as manuscripts, plays and le
 ## Dublin Core Metadata for Resource Discovery (RFC 2413)
 - id: vg8 · type: read · creator: Stuart Weibel, John Kunze, Carl Lagoze and Misha Wolf · year: 1998 · length: about 1 hour
 - access: free | free online
+- link: https://www.rfc-editor.org/rfc/rfc2413
 
 ### Introduction
 The short document that set out the 15 simple Dublin Core elements, such as title, creator and date, for describing web resources.
@@ -314,6 +318,7 @@ This stage covers a free Getty guide, a how-to manual for digital collections, t
 ## Introduction to Metadata
 - id: vg9 · type: read · creator: Murtha Baca (editor), Getty Research Institute · year: 2016 · length: about 5 hours
 - access: free | free online
+- link: https://www.getty.edu/publications/intrometadata/
 
 ### Introduction
 A free guide for museums, archives and libraries on types of metadata, standards and practical tips for describing collections.
@@ -526,6 +531,7 @@ Tells how search engines agreed on one shared vocabulary so that websites could 
 ## Bibliographic Framework as a Web of Data (BIBFRAME)
 - id: vg16 · type: read · creator: Library of Congress · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.loc.gov/bibframe/pdf/marcld-report-11-21-2012.pdf
 
 ### Introduction
 Proposes a linked data model to replace the MARC format, so that library records can join the wider web.
@@ -755,6 +761,7 @@ A set of shared standards that let libraries and museums serve images and their 
 ## The Open Graph protocol
 - id: vg23 · type: read · creator: Facebook · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://ogp.me/
 
 ### Introduction
 A small set of metadata tags, such as og:title and og:image, that decide how a web page looks when its link is shared.

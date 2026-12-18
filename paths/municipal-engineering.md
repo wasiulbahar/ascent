@@ -120,6 +120,7 @@ Uses diagrams to show how water, sewage, power, transport and rubbish move throu
 ## Lifelines: The Resilient Infrastructure Opportunity
 - id: zd3 · type: read · creator: Stéphane Hallegatte, Jun Rentschler and Julie Rozenberg, World Bank · year: 2019 · length: about 5 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/c3a753a6-2310-501b-a37e-5dcab3e96a0b
 
 ### Introduction
 Finds that power, water and transport failures cost households and firms in poorer countries hundreds of billions of dollars a year, and that resilience usually pays for itself.
@@ -271,6 +272,7 @@ Estimates that hundreds of millions of people get piped water only part of the t
 ## Water Safety Plan Manual
 - id: zd8 · type: read · creator: Jamie Bartram and colleagues, World Health Organization and International Water Association · year: 2009 · length: about 5 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241562638
 
 ### Introduction
 A step-by-step guide for utilities to find and control risks from the catchment to the consumer's tap.
@@ -315,6 +317,7 @@ This stage covers a free compendium of sanitation options, a textbook on urban d
 ## Compendium of Sanitation Systems and Technologies
 - id: zd9 · type: read · creator: Elizabeth Tilley and colleagues, Eawag · year: 2014 · length: about 6 hours
 - access: free | free online
+- link: https://www.eawag.ch/en/department/sandec/publications/compendium/
 
 ### Introduction
 A free catalogue of sanitation options grouped along the chain from user interface to collection, conveyance, treatment and reuse.
@@ -371,6 +374,7 @@ A textbook on combined and separate sewers, stormwater, flooding and sustainable
 ## The Experience of Condominial Water and Sewerage Systems in Brazil
 - id: zd11 · type: read · creator: José Carlos Melo, World Bank Water and Sanitation Program · year: 2005 · length: about 4 hours
 - access: free | free online
+- link: https://documents1.worldbank.org/curated/en/505601468226737476/pdf/344420rev0BR0Condominial0water.pdf
 
 ### Introduction
 Case studies from Brasília, Salvador and Parauapebas show how shallow block-level sewers, planned with residents, cut costs and reached poor neighbourhoods.
@@ -500,6 +504,7 @@ A free course on waste collection, recycling, composting and disposal in low- an
 ## Solid Waste Management in the World's Cities
 - id: zd15 · type: read · creator: UN-Habitat · year: 2010 · length: about 8 hours
 - access: free | free online
+- link: https://unhabitat.org/knowledge/publications/solid-waste-management-in-the-worlds-cities-water-and-sanitation-in-the-worlds-cities-2010
 
 ### Introduction
 Compares waste services in 20 cities on several continents and sets out a framework for integrated, sustainable waste management.
@@ -528,6 +533,7 @@ Compares waste services in 20 cities on several continents and sets out a framew
 ## Manual for Streets
 - id: zd16 · type: read · creator: UK Department for Transport · year: 2007 · length: about 5 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/manual-for-streets
 
 ### Introduction
 Guidance that puts walking and cycling first in residential streets, using design to slow traffic instead of relying only on signs.
@@ -600,6 +606,7 @@ Describes how Karachi residents built and paid for sewers in their own lanes whi
 ## Cities and Flooding: A Guide to Integrated Urban Flood Risk Management for the 21st Century
 - id: zd18 · type: read · creator: Abhas K. Jha, Robin Bloch and Jessica Lamond, World Bank · year: 2012 · length: about 15 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/2241
 
 ### Introduction
 A guide for city leaders that combines walls and drains with warnings, land-use planning and insurance to manage flood risk.
@@ -756,6 +763,7 @@ An engineer argues that towns build more pipes and roads than their taxes can ma
 ## Sustainable Development Goal 6: clean water and sanitation progress data
 - id: zd23 · type: read · creator: UN-Water SDG 6 Data Portal · length: about 3 hours
 - access: free | free online
+- link: https://sdg6data.org/
 
 ### Introduction
 A free data portal that shows each country's progress towards safe water, sanitation, wastewater treatment and water efficiency.

@@ -149,6 +149,7 @@ A guided tour of every major branch of the tree of life, explaining how living t
 ## Biodiversity data explorer
 - id: bl4 · type: read · creator: Hannah Ritchie, Fiona Spooner and Max Roser, Our World in Data · length: about 2 hours
 - access: free | free online
+- link: https://ourworldindata.org/biodiversity
 
 ### Introduction
 Free interactive charts on species numbers, extinctions, threatened species, protected areas and wildlife population trends.
@@ -215,6 +216,7 @@ Inspired by water bugs in a pond below a Sicilian shrine, Hutchinson asked why s
 ## How many species are there on Earth and in the ocean?
 - id: bl6 · type: read · creator: Camilo Mora and colleagues, *PLoS Biology* · year: 2011 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3160336/
 
 ### Introduction
 Using patterns in how species are grouped, the authors estimated about 8.7 million species, most still unnamed.
@@ -599,6 +601,7 @@ Pimm's team estimated that species are now going extinct about a thousand times 
 ## More than 75 percent decline over 27 years in total flying insect biomass in protected areas
 - id: bl18 · type: read · creator: Caspar Hallmann and colleagues, *PLoS ONE* · year: 2017 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0185809
 
 ### Introduction
 Volunteer entomologists' traps in German nature reserves showed a steep fall in flying insects, sparking worldwide concern.
@@ -627,6 +630,7 @@ Volunteer entomologists' traps in German nature reserves showed a steep fall in 
 ## Biological annihilation via the ongoing sixth mass extinction signaled by vertebrate population losses and declines
 - id: bl19 · type: read · creator: Gerardo Ceballos, Paul Ehrlich and Rodolfo Dirzo, *PNAS* · year: 2017 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5544311/
 
 ### Introduction
 Three ecologists, two from Mexico, argue that population declines, not just species extinctions, show the scale of loss.
@@ -655,6 +659,7 @@ Three ecologists, two from Mexico, argue that population declines, not just spec
 ## Global Biodiversity Outlook 5
 - id: bl20 · type: read · creator: Secretariat of the Convention on Biological Diversity · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://www.cbd.int/gbo5
 
 ### Introduction
 The final scorecard on the 20 Aichi Biodiversity Targets for 2011–2020: none was fully met, though some were partly achieved.
@@ -727,6 +732,7 @@ Hebert proposed using a short stretch of one gene, like a product barcode, to id
 ## The Nagoya Protocol on Access and Benefit-sharing
 - id: bl22 · type: read · creator: Convention on Biological Diversity · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.cbd.int/abs/doc/protocol/nagoya-protocol-en.pdf
 
 ### Introduction
 A treaty requiring consent and fair sharing of benefits when genetic resources and traditional knowledge are used, for example in medicines.

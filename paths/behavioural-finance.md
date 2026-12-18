@@ -188,6 +188,7 @@ This stage sets out the efficient-markets view and the classic challenges to it:
 ## Efficient Capital Markets: A Review of Theory and Empirical Work
 - id: by5 · type: read · creator: Eugene F. Fama · year: 1970 · length: about 4 hours
 - access: free-and-paid | free copies online; the journal is paid
+- link: https://doi.org/10.2307/2325486
 
 ### Introduction
 The classic statement that market prices fully reflect available information, in weak, semi-strong and strong forms. Behavioural finance began by testing it.
@@ -216,6 +217,7 @@ The classic statement that market prices fully reflect available information, in
 ## Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?
 - id: by6 · type: read · creator: Robert J. Shiller · year: 1981 · length: about 3 hours
 - access: free-and-paid | free summaries online; the journal is paid
+- link: https://www.nber.org/papers/w0456
 
 ### Introduction
 Shiller showed that share prices swing far more than the dividends companies later paid could justify, a finding known as excess volatility.
@@ -244,6 +246,7 @@ Shiller showed that share prices swing far more than the dividends companies lat
 ## The Limits of Arbitrage
 - id: by7 · type: read · creator: Andrei Shleifer and Robert W. Vishny · year: 1997 · length: about 3 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w5167
 
 ### Introduction
 Professional traders who bet against mispricing use other people's money. If prices move further away before correcting, their investors may pull out, forcing them to sell at the worst moment.
@@ -272,6 +275,7 @@ Professional traders who bet against mispricing use other people's money. If pri
 ## A Survey of Behavioral Finance
 - id: by8 · type: read · creator: Nicholas Barberis and Richard H. Thaler · year: 2003 · length: about 6 hours
 - access: free | a free NBER working paper
+- link: https://www.nber.org/papers/w9222
 
 ### Introduction
 A clear, detailed survey of the field, built on two pillars: limits to arbitrage and psychology. It applies them to market puzzles, investor behaviour and company decisions.
@@ -316,6 +320,7 @@ This stage looks at real investors' records: heavy traders who lose, people who 
 ## Trading Is Hazardous to Your Wealth
 - id: by9 · type: read · creator: Brad M. Barber and Terrance Odean · year: 2000 · length: about 2 hours
 - access: free | free from the authors
+- link: https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf
 
 ### Introduction
 Records from tens of thousands of households at a discount broker showed that those who traded most earned the lowest returns, a pattern linked to overconfidence.
@@ -400,6 +405,7 @@ Why have shares earned so much more than bonds? Because investors who feel losse
 ## Just How Much Do Individual Investors Lose by Trading?
 - id: by12 · type: read · creator: Brad M. Barber, Yi-Tsung Lee, Yu-Jane Liu and Terrance Odean · year: 2009 · length: about 2 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/justhowmuchdoindividualinvestorslose_rfs_2009.pdf
 
 ### Introduction
 Using every trade on the Taiwan Stock Exchange over five years, the authors found that individual investors lost heavily, roughly 2 per cent of Taiwan's GDP a year, while institutions gained.
@@ -500,6 +506,7 @@ Shares that had risen over the past three to twelve months kept rising for a whi
 ## Can the Market Add and Subtract? Mispricing in Tech Stock Carve-outs
 - id: by15 · type: read · creator: Owen A. Lamont and Richard H. Thaler · year: 2003 · length: about 2 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w8302
 
 ### Introduction
 In 2000, 3Com sold part of its Palm unit and planned to hand the rest to its shareholders. Palm's price implied that the rest of 3Com was worth less than nothing, and the gap lasted because betting against Palm was hard.
@@ -700,6 +707,7 @@ The final stage carries behavioural ideas into company boardrooms and regulators
 ## CEO Overconfidence and Corporate Investment
 - id: by21 · type: read · creator: Ulrike Malmendier and Geoffrey Tate · year: 2005 · length: about 2 hours
 - access: free-and-paid | a free working-paper version is available; the journal is paid
+- link: https://www.nber.org/papers/w10807
 
 ### Introduction
 Chief executives who held on to their own company's stock options too long, a sign of overconfidence, invested more when their firms had spare cash.
@@ -728,6 +736,7 @@ Chief executives who held on to their own company's stock options too long, a si
 ## Applying behavioural economics at the Financial Conduct Authority
 - id: by22 · type: read · creator: Kristine Erta, Stefan Hunt, Zanna Iscenko and Will Brambley · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.fca.org.uk/publication/occasional-papers/occasional-paper-1.pdf
 
 ### Introduction
 A regulator's paper on how consumers' biases in financial products, such as overconfidence and present bias, can be exploited by firms, and how rules can respond.

@@ -187,6 +187,7 @@ This stage studies how cells are built: the standard textbook, cells in numbers,
 ## Molecular Biology of the Cell
 - id: cb5 · type: read · creator: Bruce Alberts and colleagues · year: 1983 · length: about 100 hours
 - access: free-and-paid | an older edition is free on NCBI
+- link: https://www.ncbi.nlm.nih.gov/books/NBK21054/
 
 ### Introduction
 The standard textbook of cell biology, covering every topic in this path in depth.
@@ -215,6 +216,7 @@ The standard textbook of cell biology, covering every topic in this path in dept
 ## Cell Biology by the Numbers
 - id: cb6 · type: read · creator: Ron Milo and Rob Phillips · year: 2015 · length: about 15 hours
 - access: free | free online
+- link: https://book.bionumbers.org/
 
 ### Introduction
 How big, how many, how fast: estimates of cell sizes, concentrations, energies and rates that build intuition.
@@ -243,6 +245,7 @@ How big, how many, how fast: estimates of cell sizes, concentrations, energies a
 ## Membranes and transport
 - id: cb7 · type: read · creator: OpenStax *Biology 2e*, chapter 5 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/biology-2e/pages/5-introduction
 
 ### Introduction
 Phospholipid bilayers form a barrier; channels, carriers and pumps move substances in and out, some using energy.
@@ -343,6 +346,7 @@ DNA is transcribed into RNA, which ribosomes translate into protein; cells contr
 ## Cell signalling and G proteins
 - id: cb10 · type: read · creator: Nobel Prize 1994 materials (Gilman and Rodbell) · year: 1994 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1994/summary/
 
 ### Introduction
 Signals outside the cell trigger receptors that switch on G proteins inside, relaying messages such as hormones.
@@ -444,6 +448,7 @@ This stage follows the cell cycle and its checkpoints, programmed cell death, th
 ## Cell cycle control
 - id: cb13 · type: read · creator: Nobel Prize 2001 materials (Hartwell, Hunt and Nurse) · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2001/summary/
 
 ### Introduction
 Cyclins and cyclin-dependent kinases drive cells through the cycle, and checkpoints stop division when DNA is damaged.
@@ -472,6 +477,7 @@ Cyclins and cyclin-dependent kinases drive cells through the cycle, and checkpoi
 ## Programmed cell death
 - id: cb14 · type: read · creator: Nobel Prize 2002 materials (Brenner, Horvitz and Sulston) · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2002/summary/
 
 ### Introduction
 Apoptosis is a tidy, programmed death that shapes development and removes damaged cells; it was mapped in a tiny worm.
@@ -500,6 +506,7 @@ Apoptosis is a tidy, programmed death that shapes development and removes damage
 ## The Hallmarks of Cancer
 - id: cb15 · type: read · creator: Douglas Hanahan and Robert Weinberg, *Cell* · year: 2000 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.1016/S0092-8674(00)81683-9
 
 ### Introduction
 A landmark review describing the capabilities cancer cells acquire, such as sustained growth signals, evading death and invading tissue.
@@ -572,6 +579,7 @@ This stage explores how one cell becomes a body: reprogramming, a standard devel
 ## Reprogramming cells
 - id: cb17 · type: read · creator: Nobel Prize 2012 materials (Gurdon and Yamanaka) · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2012/summary/
 
 ### Introduction
 Gurdon showed specialised cells keep all their genes; Yamanaka reprogrammed adult cells into stem cells with just four factors.
@@ -628,6 +636,7 @@ The standard textbook on how embryos develop: fertilisation, gastrulation, cell 
 ## Autophagy
 - id: cb19 · type: read · creator: Nobel Prize 2016 materials (Yoshinori Ohsumi) · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2016/summary/
 
 ### Introduction
 Cells recycle their own parts by autophagy, “self-eating”, which helps them survive starvation and clear damage.
@@ -700,6 +709,7 @@ The final stage covers the tools that reveal cells: super-resolution microscopy,
 ## Super-resolution microscopy
 - id: cb21 · type: read · creator: Nobel Prize 2014 materials (Betzig, Hell and Moerner) · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2014/summary/
 
 ### Introduction
 Fluorescence tricks broke the old limit of light microscopes, letting scientists see single molecules in living cells.
@@ -728,6 +738,7 @@ Fluorescence tricks broke the old limit of light microscopes, letting scientists
 ## Cryo-electron microscopy
 - id: cb22 · type: read · creator: Nobel Prize 2017 materials (Dubochet, Frank and Henderson) · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2017/summary/
 
 ### Introduction
 Freezing samples quickly and imaging them with electrons reveals the 3D structures of proteins and cell machines.
@@ -756,6 +767,7 @@ Freezing samples quickly and imaging them with electrons reveals the 3D structur
 ## The Human Cell Atlas
 - id: cb23 · type: read · creator: Human Cell Atlas consortium · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.7554/eLife.27041
 
 ### Introduction
 An international project mapping every cell type in the human body using single-cell sequencing.

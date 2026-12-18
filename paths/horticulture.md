@@ -149,6 +149,7 @@ One of the world's longest-running radio programmes, in which expert panels answ
 ## RHS gardening advice
 - id: hd4 · type: read · creator: Royal Horticultural Society · length: about 5 hours
 - access: free | free online
+- link: https://www.rhs.org.uk/advice
 
 ### Introduction
 A large free library of advice on growing plants, pruning, propagation, pests and diseases.
@@ -530,6 +531,7 @@ A journalist tells how one banana variety took over the world trade, and how fun
 ## The Commercial Storage of Fruits, Vegetables, and Florist and Nursery Stocks
 - id: hd16 · type: read · creator: US Department of Agriculture, Agriculture Handbook 66 · year: 2016 · length: about 10 hours
 - access: free | free online
+- link: https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/food-quality-laboratory/docs/ah66/
 
 ### Introduction
 A free handbook on the temperature, humidity and handling that keep each kind of fresh produce in good condition after harvest.
@@ -658,6 +660,7 @@ After a sudden loss of fuel and fertiliser imports, Cuba's capital grew much of 
 ## Growing greener cities in Africa
 - id: hd20 · type: read · creator: Food and Agriculture Organization · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/items/b2b4a7e2-b00d-4f17-8af8-0782f25ed112
 
 ### Introduction
 A report on market gardens in and around African cities, which supply much of their fresh vegetables and employ many people.

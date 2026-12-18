@@ -92,6 +92,7 @@ A military historian's one-volume narrative of the war, from the July Crisis to 
 ## 1914-1918-online: International Encyclopedia of the First World War
 - id: wa2 · type: read · creator: Freie Universität Berlin and international contributors · year: 2014 · length: about 15 hours
 - access: free | free online
+- link: https://encyclopedia.1914-1918-online.net/
 
 ### Introduction
 A free online encyclopedia with over a thousand articles by historians from many countries, covering every front and theme.

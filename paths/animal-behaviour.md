@@ -700,6 +700,7 @@ The final stage covers a declaration on animal consciousness, deep-learning trac
 ## The Cambridge Declaration on Consciousness
 - id: aq21 · type: read · creator: Philip Low and colleagues · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://fcmconference.org/img/CambridgeDeclarationOnConsciousness.pdf
 
 ### Introduction
 Neuroscientists declared that many animals, including all mammals, birds and octopuses, have the brain systems needed for conscious experience.
@@ -728,6 +729,7 @@ Neuroscientists declared that many animals, including all mammals, birds and oct
 ## DeepLabCut
 - id: aq22 · type: read · creator: Alexander Mathis, Mackenzie Mathis and colleagues, *Nature Neuroscience* · year: 2018 · length: about 2 hours
 - access: free-and-paid | the software and preprint are free
+- link: https://arxiv.org/pdf/1804.03142
 
 ### Introduction
 Open software that uses deep learning to track animals' body parts in video, changing how behaviour is measured.

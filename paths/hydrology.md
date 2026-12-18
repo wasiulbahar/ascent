@@ -270,6 +270,7 @@ International guidance on measuring rainfall, river levels, flows and water qual
 ## Crop evapotranspiration (FAO-56)
 - id: hy8 · type: read · creator: Richard Allen and colleagues, FAO · year: 1998 · length: about 6 hours
 - access: free | free online
+- link: https://www.fao.org/4/X0490E/X0490E00.htm
 
 ### Introduction
 The standard method for estimating how much water crops and soils return to the air, used to plan irrigation.
@@ -342,6 +343,7 @@ Flow through sand is proportional to the slope of the water level, the basic law
 ## Groundwater
 - id: hy10 · type: read · creator: R. Allan Freeze and John A. Cherry · year: 1979 · length: about 40 hours
 - access: free | free online
+- link: https://gw-project.org/books/groundwater/
 
 ### Introduction
 The classic groundwater textbook, now free, covering aquifers, flow, chemistry and contamination.
@@ -370,6 +372,7 @@ The classic groundwater textbook, now free, covering aquifers, flow, chemistry a
 ## The Groundwater Project
 - id: hy11 · type: read · creator: The Groundwater Project · length: about 10 hours
 - access: free | free online
+- link: https://gw-project.org/
 
 ### Introduction
 Free open books on groundwater science, written by experts for learners around the world.
@@ -499,6 +502,7 @@ Free software for modelling river flow and flooding, with tutorials and example 
 ## Global Flood Awareness System
 - id: hy15 · type: read · creator: Copernicus Emergency Management Service · length: about 2 hours
 - access: free | free online
+- link: https://global-flood.emergency.copernicus.eu/
 
 ### Introduction
 Global forecasts of river floods weeks ahead, combining weather forecasts with hydrological models.
@@ -571,6 +575,7 @@ This stage covers a lake that vanished, sharing rivers across borders, integrate
 ## The Aral Sea
 - id: hy17 · type: read · creator: NASA Earth Observatory and free histories · year: 1960s · length: about 2 hours
 - access: free | free online
+- link: https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/
 
 ### Introduction
 Diverting rivers for cotton shrank a huge lake, destroying fisheries and harming health; part of the north has recovered.
@@ -599,6 +604,7 @@ Diverting rivers for cotton shrank a huge lake, destroying fisheries and harming
 ## Indus Waters Treaty
 - id: hy18 · type: read · creator: World Bank and free analyses · year: 1960 · length: about 2 hours
 - access: free | free online
+- link: https://treaties.un.org/doc/Publication/UNTS/Volume%20419/volume-419-I-6032-English.pdf
 
 ### Introduction
 A treaty dividing the Indus rivers between India and Pakistan, often cited as a case study in managing shared rivers.
@@ -627,6 +633,7 @@ A treaty dividing the Indus rivers between India and Pakistan, often cited as a 
 ## Transboundary Freshwater Dispute Database
 - id: hy19 · type: read · creator: Oregon State University · length: about 3 hours
 - access: free | free online
+- link: https://transboundarywaters.ceoas.oregonstate.edu/transboundary-freshwater-diplomacy-database/data
 
 ### Introduction
 Data on hundreds of shared rivers suggest cooperation over water is far more common than conflict.
@@ -655,6 +662,7 @@ Data on hundreds of shared rivers suggest cooperation over water is far more com
 ## Aqueduct water risk atlas
 - id: hy20 · type: read · creator: World Resources Institute · length: about 2 hours
 - access: free | free online
+- link: https://www.wri.org/aqueduct
 
 ### Introduction
 Maps of water stress, drought and flood risk for every region, used by governments and companies.

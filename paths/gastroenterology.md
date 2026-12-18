@@ -120,6 +120,7 @@ A neuroscientist explains the enteric nervous system, the web of nerves in the g
 ## Your digestive system and how it works
 - id: kju3 · type: read · creator: US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) · length: about 1 hour
 - access: free | free online
+- link: https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
 
 ### Introduction
 A plain guide to each organ of digestion and how food is broken down and absorbed.
@@ -628,6 +629,7 @@ A Dutch paediatrician noticed that children with coeliac disease improved during
 ## The global, regional and national burden of inflammatory bowel disease
 - id: kju19 · type: read · creator: GBD 2017 Inflammatory Bowel Disease Collaborators, *The Lancet Gastroenterology & Hepatology* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7026709/
 
 ### Introduction
 A study of inflammatory bowel disease in 195 countries, showing high rates in the West and rising cases in newly industrialised nations.
@@ -756,6 +758,7 @@ A swallowed capsule with a tiny camera can photograph the small intestine, which
 ## Real-time automatic detection system increases colonoscopic polyp and adenoma detection rates
 - id: kju23 · type: read · creator: Pu Wang and colleagues, *Gut* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6839720/
 
 ### Introduction
 A trial in China found that a computer system watching colonoscopy videos helped doctors find more polyps.

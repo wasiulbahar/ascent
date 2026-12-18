@@ -120,6 +120,7 @@ A brief guide to what hormones are, how glands release them and how they control
 ## Endotext
 - id: eo3 · type: read · creator: Kenneth Feingold and colleagues, MDText.com on NCBI Bookshelf · year: 2000 · length: about 20 hours
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/books/NBK278943/
 
 ### Introduction
 A free, regularly updated online textbook of endocrinology written by experts, covering every gland and disorder.
@@ -373,6 +374,7 @@ A Japanese surgeon described thyroid glands filled with immune cells, the most c
 ## Iodine Global Network
 - id: eo11 · type: read · creator: Iodine Global Network · length: about 2 hours
 - access: free | free online
+- link: https://www.ign.org/
 
 ### Introduction
 A network tracking iodine intake in every country and supporting salt iodisation to prevent goitre and brain damage in children.
@@ -501,6 +503,7 @@ A long trial in type 2 diabetes showed that better control of glucose and blood 
 ## Global report on diabetes
 - id: eo15 · type: read · creator: World Health Organization · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241565257
 
 ### Introduction
 A global report showing that the number of adults with diabetes nearly quadrupled since 1980, with the fastest rise in low- and middle-income countries.
@@ -529,6 +532,7 @@ A global report showing that the number of adults with diabetes nearly quadruple
 ## Diabetes Prevention Program
 - id: eo16 · type: read · creator: Diabetes Prevention Program Research Group, *New England Journal of Medicine* · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1370926/
 
 ### Introduction
 In people at high risk, diet and exercise cut the chance of developing type 2 diabetes by 58%, more than the drug metformin.
@@ -573,6 +577,7 @@ This stage covers an international guideline on polycystic ovary syndrome, a tri
 ## International evidence-based guideline for polycystic ovary syndrome
 - id: eo17 · type: read · creator: Helena Teede and colleagues · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://pubmed.ncbi.nlm.nih.gov/37580861/
 
 ### Introduction
 A guideline built with patients and experts from many countries on diagnosing and managing a common hormone condition in women.
@@ -629,6 +634,7 @@ A large trial of hormone therapy after menopause was stopped early after finding
 ## FRAX fracture risk tool
 - id: eo19 · type: read · creator: John Kanis and colleagues, University of Sheffield · year: 2008 · length: about 1 hour
 - access: free | free online
+- link: https://www.fraxplus.org/
 
 ### Introduction
 A free calculator that estimates a person's ten-year chance of breaking a bone from osteoporosis, adjusted for many countries.
@@ -657,6 +663,7 @@ A free calculator that estimates a person's ten-year chance of breaking a bone f
 ## State of the science of endocrine disrupting chemicals
 - id: eo20 · type: read · creator: World Health Organization and UN Environment Programme · year: 2012 · length: about 5 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241505031
 
 ### Introduction
 A review of evidence that some chemicals in plastics, pesticides and products can interfere with hormones in people and wildlife.
@@ -729,6 +736,7 @@ A trial showed that a weekly injection of a gut hormone mimic led to about 15% w
 ## Teplizumab delays type 1 diabetes
 - id: eo22 · type: read · creator: Kevan Herold and colleagues, *New England Journal of Medicine* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6776880/
 
 ### Introduction
 An antibody given to high-risk relatives of people with type 1 diabetes delayed the disease by about two years.
@@ -757,6 +765,7 @@ An antibody given to high-risk relatives of people with type 1 diabetes delayed 
 ## Home use of an artificial beta cell in type 1 diabetes
 - id: eo23 · type: read · creator: Hood Thabit, Roman Hovorka and colleagues, *New England Journal of Medicine* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4697362/
 
 ### Introduction
 A sensor, pump and computer program adjusted insulin automatically at home, improving glucose control over three months.

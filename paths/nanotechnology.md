@@ -64,6 +64,7 @@ Begin with Feynman's famous talk, a book linking nanotechnology to biology, a fi
 ## There's Plenty of Room at the Bottom
 - id: nb1 · type: read · creator: Richard Feynman · year: 1959 · length: about 1 hour
 - access: free | free online
+- link: https://calteches.library.caltech.edu/1976/
 
 ### Introduction
 A playful after-dinner talk imagining writing an encyclopedia on a pinhead and building machines atom by atom.
@@ -187,6 +188,7 @@ This stage covers the Nobel lecture on the tunnelling microscope, the atomic for
 ## Scanning tunneling microscopy – from birth to adolescence
 - id: nb5 · type: read · creator: Gerd Binnig and Heinrich Rohrer (Nobel lecture) · year: 1986 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/binnig-lecture.pdf
 
 ### Introduction
 The inventors explain how a sharp tip and a tiny tunnelling current let them map surfaces atom by atom.
@@ -573,6 +575,7 @@ This stage covers the Nobel Prize for molecular machines, how nanoparticles gath
 ## The Nobel Prize in Chemistry 2016: molecular machines
 - id: nb17 · type: read · creator: The Royal Swedish Academy of Sciences · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2016/advanced-information/
 
 ### Introduction
 Popular and scientific explainers on interlocked rings, molecular shuttles and light-driven rotors that won Sauvage, Stoddart and Feringa the prize.
@@ -657,6 +660,7 @@ A survey of a decade of studies finding that a median of only about 0.7 percent 
 ## Lipid nanoparticles for mRNA delivery
 - id: nb20 · type: read · creator: Xucheng Hou, Tal Zaks, Robert Langer and Yizhou Dong, *Nature Reviews Materials* · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8353930/
 
 ### Introduction
 A review of the fatty particles that protect mRNA and carry it into cells, the key delivery system in mRNA vaccines.
@@ -729,6 +733,7 @@ A bold vision of molecular assemblers building almost anything, which also warne
 ## Nanoscience and nanotechnologies: opportunities and uncertainties
 - id: nb22 · type: read · creator: The Royal Society and the Royal Academy of Engineering · year: 2004 · length: about 6 hours
 - access: free | free online
+- link: https://royalsociety.org/news-resources/publications/2004/nanoscience-nanotechnologies/
 
 ### Introduction
 A landmark report finding grey goo unlikely but calling for careful study of free nanoparticles and their effects on health.

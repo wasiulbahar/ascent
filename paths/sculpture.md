@@ -658,6 +658,7 @@ A free online record of Noguchi's sculptures, gardens, playgrounds, stage sets a
 ## National Monument Audit
 - id: sb20 · type: read · creator: Monument Lab · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://www.monumentlab.com/monumentlab-nationalmonumentaudit.pdf
 
 ### Introduction
 A study of about 50,000 public monuments in the United States, asking who is commemorated and who is left out.

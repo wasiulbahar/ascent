@@ -149,6 +149,7 @@ Eighty-five essays defending the proposed US Constitution, arguing that ambition
 ## Interactive Constitution
 - id: cl4 · type: read · creator: National Constitution Center · length: about 4 hours
 - access: free | free online
+- link: https://constitutioncenter.org/the-constitution
 
 ### Introduction
 Each clause of a constitution with explanations written by scholars who disagree, showing how one text supports rival readings.
@@ -376,6 +377,7 @@ Kelsen designed a special court to review laws, a model copied across Europe and
 ## *Brown v. Board of Education*
 - id: cl11 · type: read · creator: US Supreme Court, with free explainers · year: 1954 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-347/pdf/USREPORTS-347-483.pdf
 
 ### Introduction
 The court held racial segregation in public schools unconstitutional, showing judicial review used for equality.
@@ -404,6 +406,7 @@ The court held racial segregation in public schools unconstitutional, showing ju
 ## *S v Makwanyane*
 - id: cl12 · type: read · creator: Constitutional Court of South Africa, via SAFLII · year: 1995 · length: about 3 hours
 - access: free | free online
+- link: https://collections.concourt.org.za/items/0be0fea0-a6e0-4b9d-bee4-fc47d47ebfda
 
 ### Introduction
 The new court abolished the death penalty, drawing on dignity, the right to life and foreign law.
@@ -448,6 +451,7 @@ This stage covers dignity in Germany, India's basic structure, Canada's limits t
 ## Germany's Basic Law
 - id: cl13 · type: read · creator: German Bundestag, English translation · year: 1949 · length: about 4 hours
 - access: free | free online
+- link: https://www.gesetze-im-internet.de/englisch_gg/
 
 ### Introduction
 A post-war constitution putting human dignity first, with rights binding all state power and a strong constitutional court.
@@ -705,6 +709,7 @@ The final stage covers constitution-making, scholarly debate online, and current
 ## ConstitutionNet
 - id: cl21 · type: read · creator: International IDEA · length: about 4 hours
 - access: free | free online
+- link: https://constitutionnet.org
 
 ### Introduction
 News and guides on constitution-making around the world, from drafting assemblies to referendums.

@@ -345,6 +345,7 @@ Starting from a wild rice plant with sterile pollen, Yuan's team built a three-l
 ## Marker-assisted selection: an approach for precision plant breeding in the twenty-first century
 - id: fy10 · type: read · creator: Bertrand Collard and David Mackill, *Philosophical Transactions of the Royal Society B* · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2610170
 
 ### Introduction
 A clear review of how DNA markers linked to useful genes let breeders select plants early and precisely.
@@ -373,6 +374,7 @@ A clear review of how DNA markers linked to useful genes let breeders select pla
 ## Prediction of total genetic value using genome-wide dense marker maps
 - id: fy11 · type: read · creator: Theo Meuwissen, Ben Hayes and Mike Goddard, *Genetics* · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1461589
 
 ### Introduction
 The paper that proposed genomic selection: predicting breeding value from thousands of markers across the whole genome.
@@ -601,6 +603,7 @@ Using a disarmed plasmid from the crown gall bacterium, the authors made foreign
 ## FAO/IAEA Mutant Variety Database
 - id: fy18 · type: read · creator: FAO and the International Atomic Energy Agency · length: about 2 hours
 - access: free | free online
+- link: https://nucleus.iaea.org/Pages/mvd.aspx
 
 ### Introduction
 A free database of thousands of crop varieties bred by inducing mutations, often with radiation, in dozens of countries.
@@ -701,6 +704,7 @@ The final stage covers the treaty on crop genetic resources, farmers as breeders
 ## International Treaty on Plant Genetic Resources for Food and Agriculture
 - id: fy21 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/4/i0510e/i0510e00.htm
 
 ### Introduction
 A treaty creating a shared system for exchanging crop seeds for breeding and recognising farmers' rights.

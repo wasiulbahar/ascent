@@ -149,6 +149,7 @@ The researchers behind the famous experiment explain everyday illusions of atten
 ## Cognitive Science (Stanford Encyclopedia entry)
 - id: cs4 · type: read · creator: Paul Thagard (SEP) · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/cognitive-science/
 
 ### Introduction
 An overview of the field's history, methods, theories and challenges.
@@ -215,6 +216,7 @@ Marr proposed studying vision at three levels: what problem is solved (computati
 ## Visual illusions
 - id: cs6 · type: read · creator: Michael Bach's Optical Illusions site and the Best Illusion of the Year Contest · length: about 3 hours
 - access: free | free online
+- link: https://michaelbach.de/ot/
 
 ### Introduction
 Illusions reveal the assumptions the visual system makes, such as about light, shadow and size.
@@ -243,6 +245,7 @@ Illusions reveal the assumptions the visual system makes, such as about light, s
 ## Attention
 - id: cs7 · type: read · creator: Open textbook chapters (e.g. Noba Project) on attention · length: about 4 hours
 - access: free | free online
+- link: https://nobaproject.com/modules/attention
 
 ### Introduction
 Attention selects some information and ignores the rest; we cannot attend fully to two demanding tasks at once, which is why phones distract drivers.
@@ -315,6 +318,7 @@ This stage studies memory and learning: memory systems, false memory, the scienc
 ## Memory systems
 - id: cs9 · type: read · creator: Noba Project chapters; Alan Baddeley's working memory model · year: 1974 onwards · length: about 5 hours
 - access: free | free online
+- link: https://nobaproject.com/modules/memory-encoding-storage-retrieval
 
 ### Introduction
 Memory includes working memory (holding information briefly), episodic memory (events) and semantic memory (facts); Baddeley's model splits working memory into parts.
@@ -343,6 +347,7 @@ Memory includes working memory (holding information briefly), episodic memory (e
 ## False memories
 - id: cs10 · type: read · creator: Elizabeth Loftus's research (TED talk and papers) · year: 1974 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.ted.com/talks/elizabeth_loftus_how_reliable_is_your_memory
 
 ### Introduction
 Loftus showed memories can be changed by misleading questions and even implanted, with consequences for eyewitness testimony.
@@ -399,6 +404,7 @@ The science of learning: retrieval practice, spacing and interleaving work bette
 ## Connectionism and neural networks
 - id: cs12 · type: read · creator: Stanford Encyclopedia entry on connectionism; 3Blue1Brown neural network videos · length: about 5 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/connectionism/
 
 ### Introduction
 Connectionist models learn by adjusting connections in networks of simple units, a brain-inspired approach that led to today's deep learning.
@@ -727,6 +733,7 @@ Babies learn like scientists, testing hypotheses about objects, people and langu
 ## The weirdest people in the world
 - id: cs22 · type: read · creator: Joseph Henrich, Steven Heine and Ara Norenzayan (2010); Henrich, *The WEIRDest People in the World* · year: 2010–2020 · length: about 12 hours
 - access: free-and-paid | the 2010 paper is free
+- link: https://doi.org/10.1017/S0140525X0999152X
 
 ### Introduction
 Most psychology studies use Western, educated, industrialised, rich, democratic participants, who are unusual on many measures, so findings may not generalise.
@@ -755,6 +762,7 @@ Most psychology studies use Western, educated, industrialised, rich, democratic 
 ## Embodied and extended cognition
 - id: cs23 · type: read · creator: Andy Clark and David Chalmers, “The Extended Mind” (1998); Varela, Thompson and Rosch · year: 1991–1998 · length: about 5 hours
 - access: free-and-paid | the extended mind paper is free
+- link: https://era.ed.ac.uk/items/4830feaf-cf19-4870-964e-df0a4a96699e/full
 
 ### Introduction
 Clark and Chalmers argue a notebook can be part of a person's memory: minds may extend into bodies, tools and environments.

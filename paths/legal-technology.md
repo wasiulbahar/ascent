@@ -92,6 +92,7 @@ A short book arguing that technology and cost pressure will transform how legal 
 ## Artificial Lawyer
 - id: vp2 · type: read · creator: Richard Tromans · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.artificiallawyer.com/
 
 ### Introduction
 A free news and analysis site about legal technology and AI in law firms and courts worldwide.
@@ -187,6 +188,7 @@ This stage covers the birth of jurimetrics, an early law written as logic, an ex
 ## Jurimetrics: The Next Step Forward
 - id: vp5 · type: read · creator: Lee Loevinger, *Minnesota Law Review* · year: 1949 · length: about 2 hours
 - access: free | free online
+- link: https://scholarship.law.umn.edu/mlr/1796
 
 ### Introduction
 A lawyer argued that law should use scientific methods and measurement, and named the new field.
@@ -243,6 +245,7 @@ Researchers translated a nationality law into the Prolog language, exposing gaps
 ## Machine Learning and Law
 - id: vp7 · type: read · creator: Harry Surden, *Washington Law Review* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://digitalcommons.law.uw.edu/wlr/vol89/iss1/5
 
 ### Introduction
 A clear explanation of how machine learning finds patterns in data and which legal tasks it suits.
@@ -343,6 +346,7 @@ Susskind asks whether court is a service or a place, and argues online courts ca
 ## Online Dispute Resolution for Low Value Civil Claims
 - id: vp10 · type: read · creator: Civil Justice Council Online Dispute Resolution Advisory Group · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.judiciary.uk/guidance-and-resources/online-dispute-resolution-for-low-value-civil-claims-2/
 
 ### Introduction
 A report recommending an online court for small civil claims in England and Wales, with judges deciding cases online.
@@ -443,6 +447,7 @@ This stage covers predicting the US Supreme Court and the European Court of Huma
 ## A General Approach for Predicting the Behavior of the Supreme Court of the United States
 - id: vp13 · type: read · creator: Daniel Katz, Michael Bommarito and Josh Blackman, *PLOS ONE* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pone.0174698
 
 ### Introduction
 A model trained on two centuries of cases predicted US Supreme Court outcomes correctly about seven times in ten.
@@ -571,6 +576,7 @@ This stage covers a programming language for law, rules written for humans and m
 ## Catala: A Programming Language for the Law
 - id: vp17 · type: read · creator: Denis Merigoux, Nicolas Chataing and Jonathan Protzenko · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2103.03198
 
 ### Introduction
 A language designed with lawyers to turn tax and benefit rules into code that follows the structure of the legal text.
@@ -627,6 +633,7 @@ A report on rules as code, in which governments write rules in both human langua
 ## Contracts Ex Machina
 - id: vp19 · type: read · creator: Kevin Werbach and Nicolas Cornell, *Duke Law Journal* · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://scholarship.law.duke.edu/dlj/vol67/iss2/2
 
 ### Introduction
 The authors ask whether self-executing smart contracts are really contracts and what contract law still needs to do.
@@ -755,6 +762,7 @@ Pasquale proposes that AI should support professionals rather than replace them,
 ## GPT-4 Passes the Bar Exam
 - id: vp23 · type: read · creator: Daniel Katz, Michael Bommarito, Shang Gao and Pablo Arredondo · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10894685/
 
 ### Introduction
 Researchers tested a large language model on the full US bar exam and reported a passing score.

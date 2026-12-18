@@ -369,6 +369,7 @@ A paper describing China's system as regionally decentralised authoritarianism: 
 ## World Observatory on Subnational Government Finance and Investment
 - id: zr12 · type: read · creator: OECD and United Cities and Local Governments · length: about 4 hours
 - access: free | free online
+- link: https://www.sng-wofi.org/about/
 
 ### Introduction
 A free database and report comparing how local and regional governments in over 100 countries raise money, spend it and invest.
@@ -438,6 +439,7 @@ A sociologist studies neighbourhood assemblies in Porto Alegre, showing how ordi
 ## Participatory Budgeting (Public Sector Governance and Accountability Series)
 - id: zr14 · type: read · creator: Anwar Shah (ed.), World Bank · year: 2007 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/873a7bb8-8cde-591c-9ff0-4ea66fcc298b
 
 ### Introduction
 A free World Bank book explaining how participatory budgeting works and comparing experiences in Latin America, Africa, Asia and Europe.
@@ -529,6 +531,7 @@ Researchers have used experiments to test what makes local government honest and
 ## Monitoring corruption: evidence from a field experiment in Indonesia
 - id: zr17 · type: read · creator: Benjamin A. Olken · year: 2007 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w11753
 
 ### Introduction
 A field experiment in hundreds of Indonesian villages finding that announcing government audits of road projects cut missing funds far more than inviting villagers to meetings.
@@ -554,6 +557,7 @@ A field experiment in hundreds of Indonesian villages finding that announcing go
 ## Women as policy makers: evidence from a randomized policy experiment in India
 - id: zr18 · type: read · creator: Raghabendra Chattopadhyay and Esther Duflo · year: 2004 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w8615
 
 ### Introduction
 A study of village councils where the leader's post was reserved for a woman at random, finding that women leaders invested more in what women asked for, such as drinking water.
@@ -698,6 +702,7 @@ A free programme and set of reports in which local governments make public promi
 ## Global Covenant of Mayors for Climate & Energy
 - id: zr23 · type: read · creator: Global Covenant of Mayors · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.globalcovenantofmayors.org/
 
 ### Introduction
 Free pages and reports from a network of thousands of cities that set climate targets, report emissions and plan for climate risks.

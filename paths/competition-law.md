@@ -189,6 +189,7 @@ This stage covers a classic price-fixing case, the EU ban on anti-competitive ag
 ## *United States v Socony-Vacuum Oil Co*
 - id: do5 · type: read · creator: US Supreme Court, with free case summaries · year: 1940 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/USREPORTS-310/USREPORTS-310-150
 
 ### Introduction
 Oil companies bought up surplus petrol to keep prices high, and the Court held that price-fixing is illegal in itself.
@@ -245,6 +246,7 @@ The EU's ban on agreements between firms that restrict competition, with an exem
 ## *Leegin Creative Leather Products v PSKS*
 - id: do7 · type: read · creator: US Supreme Court, with free case summaries · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/06-480
 
 ### Introduction
 A maker of leather goods set minimum resale prices, and the Court ended the automatic ban, judging such deals case by case.
@@ -273,6 +275,7 @@ A maker of leather goods set minimum resale prices, and the Court ended the auto
 ## The US Corporate Leniency Policy
 - id: do8 · type: read · creator: US Department of Justice Antitrust Division · year: 1993 · length: about 2 hours
 - access: free | free online
+- link: https://www.justice.gov/sites/default/files/atr/legacy/2006/04/27/4ba.pdf
 
 ### Introduction
 A policy giving full immunity to the first cartel member that confesses, which made cartels far easier to uncover and was copied worldwide.
@@ -373,6 +376,7 @@ A banana company was found dominant and abusive, and the Court defined dominance
 ## *Google Shopping*
 - id: do11 · type: read · creator: European Commission decision, upheld by the Court of Justice, with free case summaries · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.bailii.org/eu/cases/EUECJ/2024/C4822P.html
 
 ### Introduction
 Google was fined €2.42 billion for showing its own shopping service above rivals in search results, a ruling the Court of Justice upheld in 2024.
@@ -445,6 +449,7 @@ This stage covers a landmark US merger case, the EU Merger Regulation, the 2023 
 ## *Brown Shoe Co v United States*
 - id: do13 · type: read · creator: US Supreme Court, with free case summaries · year: 1962 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/USREPORTS-370/USREPORTS-370-294
 
 ### Introduction
 The Court blocked a merger of two shoe companies and set out how to define markets and judge mergers under the Clayton Act.
@@ -501,6 +506,7 @@ Large mergers must be notified to the European Commission, which blocks those th
 ## The 2023 Merger Guidelines
 - id: do15 · type: read · creator: US Department of Justice and Federal Trade Commission · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://www.justice.gov/atr/2023-merger-guidelines
 
 ### Introduction
 New US guidelines explaining how the agencies judge mergers, with tougher concentration tests and attention to labour markets and platforms.
@@ -529,6 +535,7 @@ New US guidelines explaining how the agencies judge mergers, with tougher concen
 ## China's Anti-Monopoly Law
 - id: do16 · type: read · creator: National People's Congress of China, with free English translations · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://www.cecc.gov/resources/legal-provisions/prc-anti-monopoly-law-chinese-and-english-text
 
 ### Introduction
 China's competition law, under which regulators review global mergers and in 2009 blocked Coca-Cola's bid for a Chinese juice maker.
@@ -573,6 +580,7 @@ This stage covers Japan's post-war law, South Africa's public interest goals, Br
 ## Japan's Antimonopoly Act
 - id: do17 · type: read · creator: Japan Fair Trade Commission, with free English translation · year: 1947 · length: about 3 hours
 - access: free | free online
+- link: https://www.japaneselawtranslation.go.jp/en/laws/view/5212/en
 
 ### Introduction
 A law written under the American occupation to break up economic concentration, now enforced by the Japan Fair Trade Commission.
@@ -601,6 +609,7 @@ A law written under the American occupation to break up economic concentration, 
 ## South Africa's Competition Act
 - id: do18 · type: read · creator: Parliament of South Africa, with free guides from the Competition Commission · year: 1998 · length: about 3 hours
 - access: free | free online
+- link: https://www.gov.za/sites/default/files/gcis_document/201409/a89-98.pdf
 
 ### Introduction
 A competition law that also weighs jobs and the spread of ownership to historically disadvantaged people when reviewing mergers.
@@ -629,6 +638,7 @@ A competition law that also weighs jobs and the spread of ownership to historica
 ## Brazil's Competition Law
 - id: do19 · type: read · creator: National Congress of Brazil (Law 12,529), with free guides from CADE · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.gov.br/cade/en/content-hubs/legislation/laws/law-no-12-529-of-november-30-2011
 
 ### Introduction
 A reform that restructured Brazil's competition agency, CADE, and required mergers to be approved before they close.
@@ -657,6 +667,7 @@ A reform that restructured Brazil's competition agency, CADE, and required merge
 ## *Competition Commission of India v Google* (Android)
 - id: do20 · type: read · creator: Competition Commission of India, with free case summaries · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.cci.gov.in/antitrust/orders/details/1070/0
 
 ### Introduction
 India's regulator fined Google over 13 billion rupees for using Android to entrench its search and app store in the Indian market.
@@ -701,6 +712,7 @@ The final stage covers a famous article on Amazon, the EU's Digital Markets Act,
 ## Amazon's Antitrust Paradox
 - id: do21 · type: read · creator: Lina Khan, *Yale Law Journal* · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://www.yalelawjournal.org/note/amazons-antitrust-paradox
 
 ### Introduction
 A student note arguing that low prices hide Amazon's power, and that antitrust should look at market structure, not only consumer prices.
@@ -757,6 +769,7 @@ An EU law setting do's and don'ts for gatekeeper platforms, such as bans on favo
 ## Unlocking digital competition
 - id: do23 · type: read · creator: Digital Competition Expert Panel, chaired by Jason Furman · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/unlocking-digital-competition-report-of-the-digital-competition-expert-panel
 
 ### Introduction
 A report for the UK government recommending a new digital markets unit with a code of conduct for the most powerful platforms.

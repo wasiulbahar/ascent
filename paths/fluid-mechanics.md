@@ -120,6 +120,7 @@ Classic teaching films showing flow visualisation, viscosity, vorticity, boundar
 ## Gallery of Fluid Motion
 - id: fm3 · type: read · creator: American Physical Society Division of Fluid Dynamics · length: about 2 hours
 - access: free | free online
+- link: https://gfm.aps.org/
 
 ### Introduction
 Award-winning photos and videos of fluid flows, from droplets to vortices, made by researchers.
@@ -186,6 +187,7 @@ This stage covers buoyancy and pressure, Bernoulli's principle and its misuse, a
 ## Fluid statics and buoyancy
 - id: fm5 · type: read · creator: OpenStax *University Physics Volume 1*, chapter 14 · length: about 5 hours
 - access: free | free online
+- link: https://openstax.org/books/university-physics-volume-1/pages/chapter-14
 
 ### Introduction
 Pressure increases with depth, and the buoyant force equals the weight of fluid displaced, so ships float and divers feel pressure.
@@ -271,6 +273,7 @@ A standard engineering textbook covering statics, control volumes, viscous flow,
 ## Conservation of mass and momentum
 - id: fm8 · type: read · creator: MIT OpenCourseWare 2.06 notes · length: about 8 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/
 
 ### Introduction
 Control-volume analysis: what flows in must flow out, and forces equal the change in momentum flow, explaining jets and rockets.
@@ -315,6 +318,7 @@ This stage covers viscosity and pipe flow, Reynolds's experiment, boundary layer
 ## Viscosity and pipe flow
 - id: fm9 · type: read · creator: MIT 2.06 notes and free explainers · length: about 5 hours
 - access: free | free online
+- link: https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/
 
 ### Introduction
 Viscosity is a fluid's resistance to flow; in slow pipe flow the speed profile is a parabola and friction sets pressure loss.
@@ -401,6 +405,7 @@ A thin layer near surfaces, where viscosity matters, explains skin-friction drag
 ## Drag and why golf balls have dimples
 - id: fm12 · type: read · creator: NASA Glenn and free explainers · length: about 2 hours
 - access: free | free online
+- link: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-of-a-sphere/
 
 ### Introduction
 Dimples trip the boundary layer into turbulence, delaying separation and cutting pressure drag, so golf balls fly farther.
@@ -502,6 +507,7 @@ In turbulence, energy passes from big eddies to smaller ones until viscosity tur
 ## The Navier–Stokes Millennium Problem
 - id: fm15 · type: read · creator: Clay Mathematics Institute · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf
 
 ### Introduction
 Do smooth solutions always exist in three dimensions? Nobody knows, and the answer is worth $1 million.

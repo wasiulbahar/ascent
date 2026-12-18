@@ -92,6 +92,7 @@ A film about a strike by Mexican-American zinc miners in New Mexico, in which th
 ## Remembering the 1911 Triangle Factory Fire
 - id: lk2 · type: read · creator: Kheel Center, Cornell University · length: about 3 hours
 - access: free | free online
+- link: https://trianglefire.ilr.cornell.edu/
 
 ### Introduction
 A free online archive of photos, testimony and newspaper reports on the New York fire that killed 146 garment workers and spurred safety laws.
@@ -502,6 +503,7 @@ A memoir by a former Lowell mill worker of the young women who worked the New En
 ## The 1946 African Mine Workers' Strike
 - id: lk15 · type: read · creator: South African History Online · length: about 2 hours
 - access: free | free online
+- link: https://sahistory.org.za/article/1946-african-mineworkers-strike
 
 ### Introduction
 Tens of thousands of African miners struck for higher wages on the Witwatersrand gold mines, and police crushed the strike.
@@ -603,6 +605,7 @@ Founded with the Treaty of Versailles, the ILO joins governments, employers and 
 ## The 21 demands of the Gdańsk shipyard strike
 - id: lk18 · type: read · creator: Inter-Factory Strike Committee, with free translations · year: 1980 · length: about 1 hour
 - access: free | free online
+- link: https://mzprl.pl/21-demands/
 
 ### Introduction
 Polish strikers listed 21 demands, starting with free trade unions independent of the Communist Party, which led to the Solidarity movement.

@@ -64,6 +64,7 @@ Begin with a free encyclopedia entry, a free logic textbook and two standard mod
 ## Model theory (Stanford Encyclopedia of Philosophy)
 - id: kdu1 · type: read · creator: Wilfrid Hodges · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/model-theory/
 
 ### Introduction
 A clear free overview of what model theory studies, its basic notions and its place between logic and mathematics.
@@ -92,6 +93,7 @@ A clear free overview of what model theory studies, its basic notions and its pl
 ## A Friendly Introduction to Mathematical Logic
 - id: kdu2 · type: read · creator: Christopher Leary and Lars Kristiansen · year: 2015 · length: about 40 hours
 - access: free | free online
+- link: https://milneopentextbooks.org/a-friendly-introduction-to-mathematical-logic/
 
 ### Introduction
 An open textbook covering structures, deductions, completeness and incompleteness, with a gentle pace and many exercises.
@@ -655,6 +657,7 @@ A short book on o-minimal structures, where definable sets are tame: finitely ma
 ## O-minimality and the André–Oort conjecture for Cn
 - id: kdu20 · type: read · creator: Jonathan Pila, *Annals of Mathematics* · year: 2011 · length: about 5 hours
 - access: free | free online
+- link: https://annals.math.princeton.edu/2011/173-3/p11
 
 ### Introduction
 Pila used counting results from o-minimality to prove a case of the André–Oort conjecture, a striking use of logic in number theory.

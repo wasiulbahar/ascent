@@ -732,6 +732,7 @@ A working conductor explains what conductors really do, from earning trust to li
 ## Equality and Diversity in Global Repertoire
 - id: ku22 · type: read · creator: Donne, Women in Music · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://donne-uk.org/23-24-annual-report-launch/
 
 ### Introduction
 A yearly report counting the works orchestras around the world programme, showing how few are by women or by composers of colour.

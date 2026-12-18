@@ -149,6 +149,7 @@ A yearly statistics book on organic land, producers and markets in every country
 ## Principles of Organic Agriculture
 - id: wn4 · type: read · creator: IFOAM – Organics International · year: 2005 · length: about 1 hour
 - access: free | free online
+- link: https://ch.ifoam.bio/sites/default/files/2020-03/poa_english_web.pdf
 
 ### Introduction
 Four principles agreed by the world organic movement: health, ecology, fairness and care.
@@ -316,6 +317,7 @@ This stage covers international guidelines for organic food, the European Union'
 ## Guidelines for the production, processing, labelling and marketing of organically produced foods
 - id: wn9 · type: read · creator: Codex Alimentarius Commission (FAO and WHO) · year: 1999 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/fileadmin/user_upload/livestockgov/documents/cxg_032e.pdf
 
 ### Introduction
 International guidelines that define organic production and help countries set rules for trade.
@@ -372,6 +374,7 @@ The European Union's law setting what may be called organic, from banned substan
 ## Participatory Guarantee Systems
 - id: wn11 · type: read · creator: IFOAM – Organics International · length: about 2 hours
 - access: free | free online
+- link: https://ch.ifoam.bio/sites/default/files/2020-05/pgs_guidelines_en.pdf
 
 ### Introduction
 Low-cost certification in which farmers, buyers and local groups inspect each other, used widely in India, Brazil and elsewhere.
@@ -500,6 +503,7 @@ A long-running side-by-side comparison of organic and conventional grain systems
 ## Diversification practices reduce organic to conventional yield gaps
 - id: wn15 · type: read · creator: Lauren Ponisio and colleagues, *Proceedings of the Royal Society B* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4286047
 
 ### Introduction
 A meta-analysis finding the organic yield gap is smaller than once thought and shrinks further with crop rotations and mixtures.
@@ -572,6 +576,7 @@ This stage covers two reviews of organic food and health, a study of organic far
 ## Higher antioxidant and lower cadmium concentrations and lower incidence of pesticide residues in organically grown crops
 - id: wn17 · type: read · creator: Marcin Barański and colleagues, *British Journal of Nutrition* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.cambridge.org/core/journals/british-journal-of-nutrition/article/higher-antioxidant-and-lower-cadmium-concentrations-and-lower-incidence-of-pesticide-residues-in-organically-grown-crops-a-systematic-literature-review-and-metaanalyses/33F09637EAE6C4ED119E0C4BFFE2D5B1
 
 ### Introduction
 A meta-analysis finding organic crops had more antioxidants and fewer pesticide residues than conventional crops.
@@ -628,6 +633,7 @@ A review finding little strong evidence that organic foods are more nutritious, 
 ## The greenhouse gas impacts of converting food production in England and Wales to organic methods
 - id: wn19 · type: read · creator: Laurie Smith and colleagues, *Nature Communications* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6805889
 
 ### Introduction
 A study finding that a full switch to organic would cut direct emissions but could raise total emissions if more food had to be grown abroad.
@@ -700,6 +706,7 @@ The final stage covers the organic movement's plan for its future, whether organ
 ## Organic 3.0 for truly sustainable farming and consumption
 - id: wn21 · type: read · creator: Markus Arbenz, David Gould and Christopher Stopes, IFOAM – Organics International · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://ch.ifoam.bio/sites/default/files/2020-05/Organic3.0_v.2_web.pdf
 
 ### Introduction
 A plan to move organic farming beyond a small certified niche by focusing on innovation and wider sustainability.
@@ -728,6 +735,7 @@ A plan to move organic farming beyond a small certified niche by focusing on inn
 ## Strategies for feeding the world more sustainably with organic agriculture
 - id: wn22 · type: read · creator: Adrian Muller and colleagues, *Nature Communications* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5686079
 
 ### Introduction
 A modelling study finding organic farming could feed the world only if food waste and animal feed from crops were also cut.
@@ -756,6 +764,7 @@ A modelling study finding organic farming could feed the world only if food wast
 ## Peer review of the pesticide risk assessment of copper compounds
 - id: wn23 · type: read · creator: European Food Safety Authority · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7009614
 
 ### Introduction
 A review of copper sprays, widely used in organic farming against fungal disease, which build up in soil; the EU then lowered the allowed amount.

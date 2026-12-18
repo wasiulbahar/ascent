@@ -371,6 +371,7 @@ A free textbook chapter on pricing and reserving reinsurance, including experien
 ## The Market for Catastrophe Risk: A Clinical Examination
 - id: wu11 · type: read · creator: Kenneth Froot, *Journal of Financial Economics* · year: 2001 · length: about 3 hours
 - access: free | a free NBER working paper version is available
+- link: https://www.nber.org/papers/w8110
 
 ### Introduction
 Froot found that catastrophe reinsurance cost several times the expected losses and asked why insurers bought so little high-layer cover.
@@ -727,6 +728,7 @@ A stress test of the world economy suggesting that severe warming could cut glob
 ## Systemic Risk in Insurance
 - id: wu22 · type: read · creator: The Geneva Association · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://www.genevaassociation.org/sites/default/files/ga2010-systemic_risk_in_insurance_1.pdf
 
 ### Introduction
 After the 2008 crisis, this report argued that core insurance and reinsurance do not create systemic risk, though some non-core activities can.

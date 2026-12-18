@@ -92,6 +92,7 @@ A journalist traces measurement from ancient Egyptian cubits and Nile gauges to 
 ## The International System of Units (SI Brochure)
 - id: ty2 · type: read · creator: Bureau International des Poids et Mesures (BIPM) · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.bipm.org/en/si-brochure-9
 
 ### Introduction
 The official description of the SI, whose seven base units are now defined by fixing the values of seven constants of nature.
@@ -149,6 +150,7 @@ A free course on how common sensors such as thermistors, thermocouples and accel
 ## Lessons in Industrial Instrumentation
 - id: ty4 · type: read · creator: Tony R. Kuphaldt · year: 2008 · length: about 60 hours
 - access: free | free online
+- link: https://ibiblio.org/kuphaldt/socratic/sinst/doc/liii.html
 
 ### Introduction
 A free, openly licensed textbook used to train technicians, covering pressure, level, flow and temperature measurement, control valves and loops.
@@ -187,6 +189,7 @@ This stage covers the international guide to uncertainty, the vocabulary of metr
 ## Guide to the Expression of Uncertainty in Measurement (GUM)
 - id: ty5 · type: read · creator: Joint Committee for Guides in Metrology (JCGM 100:2008) · year: 2008 · length: about 8 hours
 - access: free | free online
+- link: https://www.bipm.org/en/doi/10.59161/jcgm100-2008e
 
 ### Introduction
 The world standard for stating measurement uncertainty, separating Type A estimates from statistics and Type B estimates from other information.
@@ -215,6 +218,7 @@ The world standard for stating measurement uncertainty, separating Type A estima
 ## International Vocabulary of Metrology (VIM)
 - id: ty6 · type: read · creator: Joint Committee for Guides in Metrology (JCGM 200:2012) · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://www.bipm.org/en/doi/10.59161/jcgm200-2012
 
 ### Introduction
 Defines the exact meanings of terms such as accuracy, precision, calibration and traceability so that laboratories everywhere speak the same language.
@@ -371,6 +375,7 @@ Groups sensors into resistive, reactive and self-generating types and shows the 
 ## Temperature-Electromotive Force Reference Functions and Tables for the Letter-Designated Thermocouple Types (NIST Monograph 175)
 - id: ty11 · type: read · creator: G. W. Burns and colleagues, US National Institute of Standards and Technology · year: 1993 · length: about 3 hours
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nistmonograph175.pdf
 
 ### Introduction
 The reference tables that turn a thermocouple's voltage into temperature for standard types such as K, J and T.
@@ -527,6 +532,7 @@ Compared converters of the day and showed that timing jitter and noise limit how
 ## About Lock-In Amplifiers (Application Note 3)
 - id: ty16 · type: read · creator: Stanford Research Systems · length: about 1 hour
 - access: free | free online
+- link: https://www.thinksrs.com/downloads/PDFs/ApplicationNotes/AboutLIAs.pdf
 
 ### Introduction
 Explains phase-sensitive detection, which uses a reference frequency to pull a tiny signal out of much larger noise.
@@ -699,6 +705,7 @@ The final stage covers how the SI was rebuilt on constants of nature, quantum se
 ## The revision of the SI: the result of three decades of progress in metrology
 - id: ty21 · type: read · creator: Michael Stock, Richard Davis, Estefanía de Mirandés and Martin Milton, *Metrologia* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1088/1681-7575/ab0013
 
 ### Introduction
 Explains how the kilogram, ampere, kelvin and mole were redefined in 2019 using fixed constants, measured with tools such as the Kibble balance.
@@ -727,6 +734,7 @@ Explains how the kilogram, ampere, kelvin and mole were redefined in 2019 using 
 ## Quantum sensing
 - id: ty22 · type: read · creator: Christian Degen, Friedemann Reinhard and Paola Cappellaro, *Reviews of Modern Physics* · year: 2017 · length: about 6 hours
 - access: free | free preprint online
+- link: https://arxiv.org/abs/1611.02427
 
 ### Introduction
 Reviews sensors that use quantum effects, such as defects in diamond and atomic clocks, to measure fields and time with extreme sensitivity.

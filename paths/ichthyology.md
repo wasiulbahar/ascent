@@ -243,6 +243,7 @@ A broad textbook covering fish anatomy, evolution, behaviour, ecology and conser
 ## Eschmeyer's Catalog of Fishes
 - id: kha7 · type: read · creator: California Academy of Sciences · length: about 3 hours
 - access: free | free online
+- link: https://researcharchive.calacademy.org/research/ichthyology/catalog/FishCatSearch.asp
 
 ### Introduction
 The authoritative free list of every scientific name ever given to a fish, with which names are valid today.
@@ -499,6 +500,7 @@ Experiments showing that young salmon learn the smell of their home stream and u
 ## Interspecific communicative and coordinated hunting between groupers and giant moray eels in the Red Sea
 - id: kha15 · type: read · creator: Redouan Bshary and colleagues, *PLoS Biology* · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pbio.0040431
 
 ### Introduction
 Groupers shake their heads to recruit giant moray eels, and the two hunt together, each catching prey the other flushes out.
@@ -600,6 +602,7 @@ An analysis of about 90 fish stocks showing that many showed little recovery eve
 ## Overfishing drives over one-third of all sharks and rays toward a global extinction crisis
 - id: kha18 · type: read · creator: Nicholas Dulvy and colleagues, *Current Biology* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/j.cub.2021.08.062
 
 ### Introduction
 A global assessment of more than 1,000 shark, ray and chimaera species found overfishing the main threat.

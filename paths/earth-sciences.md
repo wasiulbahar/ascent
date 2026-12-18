@@ -174,6 +174,7 @@ This stage builds the basics: a free textbook, the discovery of deep time, and l
 ## Physical Geology
 - id: es5 · type: read · creator: Steven Earle · year: 2nd edition 2019 · length: about 30 hours for selected chapters
 - access: free | free open textbook
+- link: https://opentextbc.ca/physicalgeology2ed/
 
 ### Introduction
 A free university textbook. Read the chapters on minerals, the rock cycle, igneous, sedimentary and metamorphic rocks, geological time and dating.
@@ -255,6 +256,7 @@ A database of the world's volcanoes and a weekly report of current eruptions. Lo
 ## Earthquake Hazards Program
 - id: es8 · type: read · creator: US Geological Survey · length: about 3 hours of exploring
 - access: free | free online
+- link: https://earthquake.usgs.gov/
 
 ### Introduction
 A live map of earthquakes around the world, with explanations of magnitude, faults and seismic waves. Watch a week of earthquakes and notice where they cluster.
@@ -293,6 +295,7 @@ This stage tells the story of the theory that unified the earth sciences: Wegene
 ## The Origin of Continents and Oceans
 - id: es9 · type: read · creator: Alfred Wegener · year: 1915 (English 1924) · length: about 6 hours for selected chapters
 - access: free | free online (out of copyright translations)
+- link: https://en.wikisource.org/wiki/The_Origin_of_Continents_and_Oceans
 
 ### Introduction
 Wegener argued that the continents were once joined in a single landmass and have drifted apart, using matching coastlines, fossils and rocks. Most geologists rejected it for decades because he could not explain the force that moved them.
@@ -565,6 +568,7 @@ The standard university textbook of the earth system: plates, rocks, the deep in
 ## Groundwater: Making the Invisible Visible
 - id: es18 · type: read · creator: UNESCO (UN World Water Development Report) · year: 2022 · length: about 4 hours
 - access: free | free on the UNESCO website
+- link: https://unhabitat.org/sites/default/files/2022/09/380721eng.pdf
 
 ### Introduction
 The UN's report on groundwater, which provides about half of the water people use at home worldwide. It covers overuse, pollution and how to manage this hidden resource.
@@ -681,6 +685,7 @@ An ecologist explains the idea that human activity has become a geological force
 ## The Role of Critical Minerals in Clean Energy Transitions
 - id: es22 · type: read · creator: International Energy Agency · year: 2021 · length: about 4 hours for the summary
 - access: free | free on the IEA website
+- link: https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions
 
 ### Introduction
 A report showing that clean-energy technologies need far more minerals than fossil-fuel systems, for example an electric car needs about six times the minerals of a conventional car, and asking whether supply can keep up.
@@ -706,6 +711,7 @@ A report showing that clean-energy technologies need far more minerals than foss
 ## Mars 2020 Perseverance mission
 - id: es23 · type: read · creator: NASA · year: 2021 onwards · length: about 3 hours
 - access: free | free on the NASA website
+- link: https://science.nasa.gov/mission/mars-2020-perseverance/
 
 ### Introduction
 The Perseverance rover landed in Jezero Crater, once a lake, in February 2021, to study its rocks, search for signs of ancient life, and collect samples for a future return to Earth.

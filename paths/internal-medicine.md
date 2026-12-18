@@ -245,6 +245,7 @@ Short videos teaching 25 bedside examination skills, from the eye to the pulse, 
 ## Clinical Methods: The History, Physical, and Laboratory Examinations
 - id: ih7 · type: read · creator: H. Kenneth Walker, W. Dallas Hall and J. Willis Hurst (editors) · year: 1990 · length: about 20 hours
 - access: free | free online
+- link: https://ncbi.nlm.nih.gov/books/n/cm
 
 ### Introduction
 A classic text, free on the NCBI Bookshelf, explaining each symptom, sign and basic laboratory test and what it means.
@@ -474,6 +475,7 @@ The leading textbook of internal medicine, covering how diseases work and how th
 ## Guideline for the pharmacological treatment of hypertension in adults
 - id: ih14 · type: read · creator: World Health Organization · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/9789240033986
 
 ### Introduction
 WHO's guideline on when to start blood-pressure medicines, which to use and what target to aim for.
@@ -502,6 +504,7 @@ WHO's guideline on when to start blood-pressure medicines, which to use and what
 ## KDIGO Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease
 - id: ih15 · type: read · creator: Kidney Disease: Improving Global Outcomes (KDIGO) · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://kdigo.org/wp-content/uploads/2017/02/KDIGO_2012_CKD_GL.pdf
 
 ### Introduction
 A global guideline that defines chronic kidney disease by filtration rate and protein in the urine, and guides its care.
@@ -530,6 +533,7 @@ A global guideline that defines chronic kidney disease by filtration rate and pr
 ## Global Strategy for the Diagnosis, Management and Prevention of COPD
 - id: ih16 · type: read · creator: Global Initiative for Chronic Obstructive Lung Disease (GOLD) · year: 2001 · length: about 3 hours
 - access: free | free online
+- link: https://goldcopd.org/2026-gold-report-and-pocket-guide/
 
 ### Introduction
 A yearly updated report on diagnosing chronic obstructive pulmonary disease with spirometry and treating it with inhalers and rehabilitation.
@@ -602,6 +606,7 @@ Estimates of how many people live with diabetes in every country, how many are u
 ## The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)
 - id: ih18 · type: read · creator: Mervyn Singer and colleagues, *JAMA* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574
 
 ### Introduction
 A consensus paper that defines sepsis as life-threatening organ dysfunction caused by the body's response to infection.
@@ -630,6 +635,7 @@ A consensus paper that defines sepsis as life-threatening organ dysfunction caus
 ## WHO consolidated guidelines on tuberculosis: treatment
 - id: ih19 · type: read · creator: World Health Organization · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240048126
 
 ### Introduction
 WHO's guidance on treating tuberculosis, including shorter regimens for drug-susceptible and drug-resistant disease.
@@ -658,6 +664,7 @@ WHO's guidance on treating tuberculosis, including shorter regimens for drug-sus
 ## World Gastroenterology Organisation Global Guidelines
 - id: ih20 · type: read · creator: World Gastroenterology Organisation · length: about 4 hours
 - access: free | free online
+- link: https://worldgastroenterology.org/guidelines
 
 ### Introduction
 Guidelines on gut and liver problems written with “cascades” that offer options for places with fewer resources.
@@ -730,6 +737,7 @@ A report on the growing number of people with two or more long-term conditions, 
 ## A randomized trial of intensive versus standard blood-pressure control (SPRINT)
 - id: ih22 · type: read · creator: SPRINT Research Group, *New England Journal of Medicine* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4689591
 
 ### Introduction
 A large trial found that aiming for a lower systolic pressure in high-risk adults reduced heart events and deaths.

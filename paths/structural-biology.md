@@ -317,6 +317,7 @@ This stage covers the prediction of the alpha helix, the Ramachandran plot, the 
 ## The structure of proteins: two hydrogen-bonded helical configurations of the polypeptide chain
 - id: sf9 · type: read · creator: Linus Pauling, Robert Corey and Herman Branson · year: 1951 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1063337
 
 ### Introduction
 Using model building and bond rules, Pauling's team predicted the alpha helix before it was seen in any protein.
@@ -373,6 +374,7 @@ Indian scientists worked out which backbone angles are allowed, giving the Ramac
 ## Hibernating bears, antibiotics and the evolving ribosome
 - id: sf11 · type: read · creator: Ada Yonath, Nobel lecture · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/yonath_lecture.pdf
 
 ### Introduction
 Yonath tells how ribosomes from hibernating bears inspired her to crystallise ribosomes and how antibiotics block them.
@@ -704,6 +706,7 @@ The final stage covers the coronavirus spike, proteins without a fixed shape, th
 ## Cryo-EM structure of the 2019-nCoV spike in the prefusion conformation
 - id: sf21 · type: read · creator: Daniel Wrapp, Jason McLellan and colleagues · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7164637
 
 ### Introduction
 The structure of the coronavirus spike protein, solved in weeks, which guided the design of vaccines and antibodies.

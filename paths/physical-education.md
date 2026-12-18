@@ -148,6 +148,7 @@ Whitehead explains physical literacy as the motivation, confidence, competence, 
 ## Global Matrix 4.0 report cards
 - id: vn4 · type: read · creator: Active Healthy Kids Global Alliance · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://strathprints.strath.ac.uk/84374/1/Aubert_etal_JPAH_2022_Global_matrix_4.0_physical_activity_report_card_grades_for_children_and_adolescents.pdf
 
 ### Introduction
 Report cards from dozens of countries grade children's physical activity, sport, active travel, screen time and school support.
@@ -527,6 +528,7 @@ The paper behind the “beep test”, in which runners go back and forth 20 metr
 ## Global trends in insufficient physical activity among adolescents
 - id: vn16 · type: read · creator: Regina Guthold and colleagues, *The Lancet Child & Adolescent Health* · year: 2020 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6919336/
 
 ### Introduction
 A WHO-led analysis of school surveys from many countries finding that about four in five adolescents were not active enough.
@@ -627,6 +629,7 @@ The standard textbook on adapting physical education and sport for pupils with d
 ## The Daily Mile
 - id: vn19 · type: read · creator: Elaine Wyllie (The Daily Mile Foundation) · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://www.thedailymile.co.uk/the-daily-mile/how-to-get-started
 
 ### Introduction
 A simple idea from a Scottish primary school: children run or jog outside for 15 minutes every day, now done in schools in many countries.
@@ -727,6 +730,7 @@ Metzler describes eight teaching models, from direct instruction to tactical gam
 ## Global Action Plan on Physical Activity 2018–2030: More Active People for a Healthier World
 - id: vn22 · type: read · creator: World Health Organization · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241514187
 
 ### Introduction
 The WHO's plan to cut physical inactivity by 15 percent by 2030, with actions for schools, cities, health systems and sport.

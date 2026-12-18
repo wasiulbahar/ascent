@@ -148,6 +148,7 @@ A Fields medallist's free video course, recorded at home, on varieties, sheaves 
 ## Algebraic Geometry (lecture notes)
 - id: qci4 · type: read · creator: Andreas Gathmann · length: about 40 hours
 - access: free | free online
+- link: https://agag-gathmann.math.rptu.de/alggeom
 
 ### Introduction
 Clear free lecture notes from Kaiserslautern, moving from affine varieties to schemes and intersection theory.
@@ -473,6 +474,7 @@ The standard graduate textbook on varieties, schemes, sheaf cohomology, curves a
 ## The Rising Sea: Foundations of Algebraic Geometry
 - id: qci14 · type: read · creator: Ravi Vakil · length: about 100 hours
 - access: free-and-paid | free drafts online
+- link: https://virtualmath1.stanford.edu/~vakil/216blog/
 
 ### Introduction
 A modern course in schemes, written over many years in public with free drafts, named after Grothendieck's image of a rising sea.
@@ -501,6 +503,7 @@ A modern course in schemes, written over many years in public with free drafts, 
 ## Elements of Algebraic Geometry (EGA)
 - id: qci15 · type: read · creator: Alexander Grothendieck with Jean Dieudonné · year: 1960 · length: about 20 hours for selected sections
 - access: free | free online
+- link: https://www.numdam.org/item/PMIHES_1960__4__5_0
 
 ### Introduction
 Grothendieck's vast treatise rebuilt algebraic geometry on schemes, published by the Institut des Hautes Études Scientifiques.
@@ -529,6 +532,7 @@ Grothendieck's vast treatise rebuilt algebraic geometry on schemes, published by
 ## The Stacks Project
 - id: qci16 · type: read · creator: Aise Johan de Jong and contributors · year: 2005 · length: about 20 hours for selected chapters
 - access: free | free online
+- link: https://stacks.math.columbia.edu/
 
 ### Introduction
 An open, collaborative online reference on schemes and stacks, with thousands of pages and stable tags for every result.
@@ -573,6 +577,7 @@ This stage covers the Weil conjectures, Deligne's proof, Hironaka's resolution o
 ## Numbers of solutions of equations in finite fields
 - id: qci17 · type: read · creator: André Weil, *Bulletin of the American Mathematical Society* · year: 1949 · length: about 3 hours
 - access: free | free online
+- link: https://projecteuclid.org/download/pdf_1/euclid.bams/1183513798
 
 ### Introduction
 Weil counted solutions of equations over finite fields and stated the conjectures that shaped the next 25 years of geometry.
@@ -601,6 +606,7 @@ Weil counted solutions of equations over finite fields and stated the conjecture
 ## The Weil conjecture I
 - id: qci18 · type: read · creator: Pierre Deligne · year: 1974 · length: about 5 hours
 - access: free | free online
+- link: https://www.numdam.org/item/PMIHES_1974__43__273_0/
 
 ### Introduction
 Deligne proved the last and hardest of the Weil conjectures, the analogue of the Riemann hypothesis, using étale cohomology.
@@ -758,6 +764,7 @@ Physicists used mirror symmetry from string theory to predict counts of rational
 ## Perfectoid spaces
 - id: qci23 · type: read · creator: Peter Scholze · year: 2012 · length: about 6 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1111.4914
 
 ### Introduction
 Scholze introduced perfectoid spaces to move problems between different characteristics, transforming arithmetic geometry.

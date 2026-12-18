@@ -114,6 +114,7 @@ A National Book Award-winning novel by an Ojibwe writer about a boy seeking just
 ## State of the World's Indigenous Peoples
 - id: is3 · type: read · creator: UN Permanent Forum on Indigenous Issues · year: 2009 onwards · length: about 4 hours
 - access: free | free online
+- link: https://desapublications.un.org/file/745/download
 
 ### Introduction
 UN reports on Indigenous peoples' health, education, land and rights worldwide.
@@ -303,6 +304,7 @@ This stage confronts colonisation: the Doctrine of Discovery, residential and bo
 ## The Doctrine of Discovery
 - id: is9 · type: read · creator: UN Permanent Forum study (2010) and the Vatican's 2023 statement · year: 2010–2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.un.org/esa/socdev/unpfii/documents/E.C.19.2010.13%20EN.pdf
 
 ### Introduction
 Papal bulls from the 1400s were used to justify European claims to Indigenous lands. In 2023 the Vatican repudiated the doctrine, though it remains embedded in some laws.
@@ -331,6 +333,7 @@ Papal bulls from the 1400s were used to justify European claims to Indigenous la
 ## Truth and Reconciliation Commission of Canada: Summary
 - id: is10 · type: read · creator: TRC of Canada · year: 2015 · length: about 8 hours
 - access: free | free online
+- link: https://publications.gc.ca/collections/collection_2015/trc/IR4-7-2015-eng.pdf
 
 ### Introduction
 Over 150,000 Indigenous children were taken to residential schools; thousands died. The commission called it cultural genocide and made 94 Calls to Action.
@@ -681,6 +684,7 @@ The final stage studies rights and research: UNDRIP, free, prior and informed co
 ## UN Declaration on the Rights of Indigenous Peoples (UNDRIP)
 - id: is21 · type: read · creator: United Nations · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://www.un.org/esa/socdev/unpfii/documents/DRIPS_en.pdf
 
 ### Introduction
 The declaration sets out rights to self-determination, land, culture and language. It was adopted in 2007; Australia, Canada, New Zealand and the US first voted against, later endorsing it.
@@ -709,6 +713,7 @@ The declaration sets out rights to self-determination, land, culture and languag
 ## Free, prior and informed consent
 - id: is22 · type: read · creator: FAO manual and UN Expert Mechanism on the Rights of Indigenous Peoples · year: 2016–2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/3/I6190E/i6190e.pdf
 
 ### Introduction
 Indigenous peoples have the right to give or withhold consent to projects affecting their lands, freely, before decisions, and with full information.

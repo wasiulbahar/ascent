@@ -372,6 +372,7 @@ Essays showing that farmers experiment and innovate themselves, and that researc
 ## Improving Agricultural Extension: A Reference Manual
 - id: xy11 · type: read · creator: Burton Swanson, Robert Bentz and Andrew Sofranko (editors), FAO · year: 1997 · length: about 15 hours
 - access: free | free online
+- link: https://www.fao.org/4/w5830e/w5830e00.htm
 
 ### Introduction
 A free manual covering extension approaches, planning, staff training, working with women farmers and evaluation.
@@ -528,6 +529,7 @@ An experiment showing that a small, well-timed offer at harvest helped farmers b
 ## Gender in Agriculture Sourcebook
 - id: xy16 · type: read · creator: World Bank, FAO and IFAD · year: 2009 · length: about 20 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/96b3a61b-47db-5e1b-bcd3-5bea8cf85429
 
 ### Introduction
 A large guide on women's roles in farming, with modules on extension, land, credit and markets.
@@ -629,6 +631,7 @@ A programme of plant clinics where trained plant doctors diagnose crop problems,
 ## ICT in Agriculture: Connecting Smallholders to Knowledge, Networks, and Institutions
 - id: xy19 · type: read · creator: World Bank · year: 2011 · length: about 15 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/20e761ff-89c1-56b2-8302-be059076a909
 
 ### Introduction
 A sourcebook on how mobile phones, radio and the internet are used for advice, markets and finance in farming.
@@ -757,6 +760,7 @@ A review finding that digital advice is cheap to deliver and can modestly raise 
 ## Agricultural Innovation Systems: An Investment Sourcebook
 - id: xy23 · type: read · creator: World Bank · year: 2012 · length: about 15 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/cb73650c-7ef4-555c-af9b-6ca602b29266
 
 ### Introduction
 A sourcebook arguing that innovation comes from networks of farmers, firms, researchers and advisers, not from research alone.

@@ -259,6 +259,7 @@ A clear account of the science of climate change by a physicist who led the IPCC
 ## CO₂ and Greenhouse Gas Emissions
 - id: en8 · type: read · creator: Our World in Data · length: about 4 hours of exploring
 - access: free | free online
+- link: https://ourworldindata.org/co2-and-greenhouse-gas-emissions
 
 ### Introduction
 Free interactive charts of emissions by country, per person, by sector and over history. Compare total, per-person and historical emissions for three countries on different continents.
@@ -347,6 +348,7 @@ The biodiversity counterpart of the IPCC's reports. It found that around one mil
 ## Ambient (outdoor) air pollution fact sheet
 - id: en11 · type: read · creator: World Health Organization · year: updated regularly · length: about 1 hour
 - access: free | free on the WHO website
+- link: https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
 
 ### Introduction
 Air pollution is one of the largest environmental threats to health. Read the WHO's fact sheets on outdoor and household air pollution: what fine particles do to the body, who is most exposed, and which policies reduce them.
@@ -416,6 +418,7 @@ This stage weighs the solutions with numbers: how much energy a society really u
 ## Sustainable Energy – Without the Hot Air
 - id: en13 · type: read · creator: David MacKay · year: 2008 · length: about 15 hours
 - access: free | free online from the author
+- link: https://withouthotair.com/
 
 ### Introduction
 A Cambridge physicist adds up how much energy a country uses and how much renewables could supply, in simple units. His motto: numbers, not adjectives. It shows the scale of change needed and why every option has limits.
@@ -469,6 +472,7 @@ A survey of a hundred existing solutions to climate change, from wind and solar 
 ## Net Zero by 2050
 - id: en15 · type: read · creator: International Energy Agency · year: 2021 · length: about 5 hours for the summary and key chapters
 - access: free | free on the IEA website
+- link: https://www.iea.org/reports/net-zero-by-2050
 
 ### Introduction
 A roadmap for the world's energy sector to reach net-zero emissions by 2050: rapid growth of solar and wind, electrification, efficiency, and, in its pathway, no new oil and gas fields approved for development.
@@ -494,6 +498,7 @@ A roadmap for the world's energy sector to reach net-zero emissions by 2050: rap
 ## Adapt Now
 - id: en16 · type: read · creator: Global Commission on Adaptation · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.wri.org/initiatives/global-commission-adaptation/adapt-now-report
 
 ### Introduction
 A report led by Ban Ki-moon, Bill Gates and Kristalina Georgieva arguing that preparing for climate impacts pays off: early warning systems, stronger infrastructure, dryland farming, mangrove protection and water resilience.
@@ -535,6 +540,7 @@ Knowing the science is not enough: someone must act and someone must pay. This s
 ## The Economics of Climate Change: The Stern Review
 - id: en17 · type: read · creator: Nicholas Stern · year: 2006 · length: about 6 hours for the summary
 - access: free | the summary and report are free online
+- link: https://webarchive.nationalarchives.gov.uk/ukgwa/+mp_/http://www.hm-treasury.gov.uk/media/4/3/Executive_Summary.pdf
 
 ### Introduction
 A report for the UK government that called climate change the greatest market failure the world has seen. It argued that the costs of strong early action are far smaller than the costs of doing nothing, and started a debate on how to value the future.
@@ -654,6 +660,7 @@ The final stage reaches the frontier: how the science of global warming was disc
 ## The Discovery of Global Warming
 - id: en21 · type: read · creator: Spencer Weart · year: 2003 (expanded online edition, updated) · length: about 10 hours
 - access: free-and-paid | the expanded edition is free online; the printed book is paid
+- link: https://history.aip.org/climate/summary.htm
 
 ### Introduction
 A historian tells how scientists slowly discovered global warming: Arrhenius's calculation in 1896, the Keeling curve from 1958, ice cores, computer models, and the long road to a scientific consensus.
@@ -682,6 +689,7 @@ A historian tells how scientists slowly discovered global warming: Arrhenius's c
 ## Planetary boundaries
 - id: en22 · type: read · creator: Stockholm Resilience Centre (Johan Rockström and others) · year: 2009 (updated 2015 and 2023) · length: about 3 hours
 - access: free | free on the Stockholm Resilience Centre website
+- link: https://www.stockholmresilience.org/research/planetary-boundaries.html
 
 ### Introduction
 A framework of nine Earth-system limits, such as climate change, biodiversity loss, nitrogen and phosphorus flows, and freshwater use, inside which humanity can safely operate. The 2023 update found six of the nine already crossed.

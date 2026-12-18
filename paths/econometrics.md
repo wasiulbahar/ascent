@@ -92,6 +92,7 @@ Stories of randomised experiments in medicine, policing, education and business,
 ## The Effect
 - id: ec2 · type: read · creator: Nick Huntington-Klein · year: 2021 · length: about 25 hours
 - access: free | free online
+- link: https://theeffectbook.net/
 
 ### Introduction
 A free book on research design and causality, using causal diagrams to decide what to control for.
@@ -401,6 +402,7 @@ Builds a weighted mix of untreated places that matches a treated place before a 
 ## Difference-in-differences with variation in treatment timing
 - id: ec12 · type: read · creator: Andrew Goodman-Bacon · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w25018.pdf
 
 ### Introduction
 When policies start at different times, the standard method can give misleading averages; newer estimators fix this.
@@ -501,6 +503,7 @@ One series helps predict another beyond its own past, a test of predictive rathe
 ## Volatility clustering and ARCH
 - id: ec15 · type: read · creator: Nobel Prize 2003 popular information · year: 1982 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2003/popular-information/
 
 ### Introduction
 Calm and turbulent periods cluster in financial data; Robert Engle's ARCH models capture this changing risk.
@@ -729,6 +732,7 @@ Machine learning excels at prediction, not at estimating causal effects, and eco
 ## Double/debiased machine learning
 - id: ec22 · type: read · creator: Victor Chernozhukov and colleagues · year: 2018 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1608.00060
 
 ### Introduction
 Uses machine learning for nuisance parts of a model while keeping valid estimates of a causal effect.
@@ -757,6 +761,7 @@ Uses machine learning for nuisance parts of a model while keeping valid estimate
 ## AEA Data and Code Availability Policy
 - id: ec23 · type: read · creator: American Economic Association Data Editor · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.aeaweb.org/journals/data/data-code-policy
 
 ### Introduction
 Journals now check that data and code reproduce published results before papers appear.

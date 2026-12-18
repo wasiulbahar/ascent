@@ -178,6 +178,7 @@ This stage builds the foundations: a free microbiology textbook, John Snow and t
 ## Microbiology
 - id: mb5 · type: read · creator: OpenStax · year: 2016 · length: about 25 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/details/books/microbiology
 
 ### Introduction
 A free textbook. Read the chapters on the history of microbiology, microscopy, prokaryotic cells, viruses, microbial growth and metabolism.
@@ -416,6 +417,7 @@ This stage studies microbes as partners: the human microbiome, a cautious scient
 ## Human Microbiome Project
 - id: mb13 · type: read · creator: US National Institutes of Health · year: 2007–2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.hmpdacc.org/
 
 ### Introduction
 A project that catalogued the microbes living in and on healthy people, finding communities that differ by body site and person. Read its summaries.

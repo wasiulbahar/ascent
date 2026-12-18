@@ -120,6 +120,7 @@ Louv argues that children growing up with little time outdoors suffer from what 
 ## Urban green spaces and health: a review of evidence
 - id: jj3 · type: read · creator: World Health Organization Regional Office for Europe · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/europe/publications/i/item/who-euro-2016-3352-43111-60341
 
 ### Introduction
 A free review of how parks and other green spaces in cities affect mental health, physical activity, heat and air quality.
@@ -399,6 +400,7 @@ Field experiments in the Netherlands showed that signs of others breaking rules,
 ## The impact of the 'open' workspace on human collaboration
 - id: jj12 · type: read · creator: Ethan S. Bernstein and Stephen Turban, *Philosophical Transactions of the Royal Society B* · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6030579
 
 ### Introduction
 When two firms moved to open-plan offices, face-to-face interaction fell by about 70% and email use rose.
@@ -599,6 +601,7 @@ Gifford sorts the psychological barriers to climate action into seven families, 
 ## Psychology and global climate change
 - id: jj18 · type: read · creator: American Psychological Association Task Force (Janet Swim and colleagues) · year: 2009 · length: about 4 hours
 - access: free | free online
+- link: https://www.apa.org/science/about/publications/climate-change
 
 ### Introduction
 A free task force report on how people understand climate risk, how behaviour drives emissions and how climate change affects wellbeing.
@@ -727,6 +730,7 @@ From years of observing a small Kansas town, Barker argued that places such as s
 ## Mental health and our changing climate
 - id: jj22 · type: read · creator: Susan Clayton, Christie Manning, Kirra Krygsman and Meighen Speiser (APA and ecoAmerica) · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://ecoamerica.org/wp-content/uploads/2017/03/ea_apa_mental_health_report_web.pdf
 
 ### Introduction
 A free report on how disasters, heat and slow environmental change harm mental health, and how communities can build resilience.
@@ -755,6 +759,7 @@ A free report on how disasters, heat and slow environmental change harm mental h
 ## The relationship between nature connectedness and happiness: a meta-analysis
 - id: jj23 · type: read · creator: Colin A. Capaldi, Raelyne L. Dopko and John M. Zelenski, *Frontiers in Psychology* · year: 2014 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4157607
 
 ### Introduction
 Pooling many studies, Capaldi and colleagues found that people who feel more connected to nature tend to be somewhat happier.

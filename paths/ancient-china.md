@@ -657,6 +657,7 @@ Hansen uses documents found at seven sites to show that Silk Road trade was most
 ## The Western Regions according to the Hou Hanshu
 - id: ah20 · type: read · creator: Translated by John E. Hill · year: 2003 · length: about 4 hours
 - access: free | free online
+- link: https://depts.washington.edu/silkroad/texts/hhshu/hou_han_shu.html
 
 ### Introduction
 A free annotated translation of the Han official history's chapter on the lands and peoples west of China, from Central Asia to Rome.
@@ -729,6 +730,7 @@ Shaughnessy shows how manuscripts excavated from tombs reveal that early texts w
 ## Asia for Educators: Classical China
 - id: ah22 · type: read · creator: Columbia University · length: about 4 hours
 - access: free | free online
+- link: https://afe.easia.columbia.edu/tps/1000bce_cn.htm
 
 ### Introduction
 Free units for teachers and learners on classical China, with primary sources, maps and short essays.

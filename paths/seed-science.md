@@ -371,6 +371,7 @@ Researchers grew a date palm from a seed about 2,000 years old, found in the rui
 ## Seed Storage Behaviour: A Compendium
 - id: qau11 · type: read · creator: T. D. Hong, S. Linington and R. H. Ellis, for IPGRI · year: 1996 · length: about 10 hours
 - access: free | free online
+- link: https://hdl.handle.net/10568/105158
 
 ### Introduction
 A reference sorting thousands of species by whether their seeds survive drying and freezing (orthodox) or die when dried (recalcitrant).
@@ -571,6 +572,7 @@ This stage covers national seed policy, plant breeders' rights, the political ec
 ## Voluntary Guide for National Seed Policy Formulation
 - id: qau17 · type: read · creator: FAO · year: 2015 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/items/e7106ac7-8e3f-42a7-93c0-8dd6a6175a46
 
 ### Introduction
 A guide for governments on supporting both commercial seed and farmers' own seed saving and exchange.

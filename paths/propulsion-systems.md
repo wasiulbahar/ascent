@@ -187,6 +187,7 @@ This stage covers the thermodynamics of engines, a classic short guide to jet de
 ## Thermodynamics and Propulsion
 - id: tw5 · type: read · creator: Zoltán Spakovszky, MIT · length: about 20 hours
 - access: free | free online
+- link: https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/
 
 ### Introduction
 Free MIT notes linking the laws of thermodynamics to the Brayton cycle, thrust and the efficiency of engines.
@@ -473,6 +474,7 @@ The final report on a Trent 900 engine that burst over Indonesia, traced to a ba
 ## Report on the accident to Boeing 777-236ER, G-YMMM (British Airways Flight 38)
 - id: tw14 · type: read · creator: UK Air Accidents Investigation Branch · year: 2010 · length: about 4 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/media/5422f3dbe5274a1314000495/1-2010_G-YMMM.pdf
 
 ### Introduction
 Ice in the fuel blocked heat exchangers so both engines lost power on final approach; the report led to design changes.

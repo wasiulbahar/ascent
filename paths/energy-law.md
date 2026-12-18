@@ -121,6 +121,7 @@ A documentary about villagers in Ecuador and their long lawsuit against an oil c
 ## The Energy Charter Treaty
 - id: kc3 · type: read · creator: Energy Charter Conference · year: 1994 · length: about 4 hours
 - access: free | free online
+- link: https://www.energycharter.org/process/energy-charter-treaty-1994/energy-charter-treaty/
 
 ### Introduction
 A treaty protecting foreign energy investment and transit that lets investors sue states in arbitration; several European states have since left it.
@@ -187,6 +188,7 @@ This stage covers the UN's declaration of sovereignty over resources, two famous
 ## UN General Assembly Resolution 1803
 - id: kc5 · type: read · creator: United Nations General Assembly · year: 1962 · length: about 1 hour
 - access: free | free online
+- link: https://legal.un.org/avl/ha/ga_1803/ga_1803.html
 
 ### Introduction
 The resolution declared permanent sovereignty over natural resources, allowing nationalisation with appropriate compensation.
@@ -471,6 +473,7 @@ A free IAEA guide to writing national nuclear laws on safety, security, safeguar
 ## Vienna Convention on Civil Liability for Nuclear Damage
 - id: kc14 · type: read · creator: International Atomic Energy Agency · year: 1963 · length: about 2 hours
 - access: free | free online
+- link: https://www.iaea.org/sites/default/files/infcirc500.pdf
 
 ### Introduction
 The treaty channels liability for a nuclear accident to the plant operator, makes it strict and requires insurance.

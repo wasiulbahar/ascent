@@ -214,6 +214,7 @@ A doctor argued that records should be organised by each patient's problems, lea
 ## Computer-aided diagnosis of acute abdominal pain
 - id: hb6 · type: read · creator: Tim de Dombal and colleagues, *British Medical Journal* · year: 1972 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1789017/
 
 ### Introduction
 A Leeds team used probability on a computer to diagnose abdominal pain more accurately than junior doctors.
@@ -242,6 +243,7 @@ A Leeds team used probability on a computer to diagnose abdominal pain more accu
 ## Rule-Based Expert Systems: The MYCIN Experiments
 - id: hb7 · type: read · creator: Bruce Buchanan and Edward Shortliffe (editors) · year: 1984 · length: about 20 hours
 - access: free | free online
+- link: https://people.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/MYCIN%20Book.htm
 
 ### Introduction
 The story of MYCIN, a program that used hundreds of rules to choose antibiotics for infections, and what it taught about AI in medicine.
@@ -342,6 +344,7 @@ The field's standard textbook, covering records, standards, decision support, pu
 ## HL7 FHIR
 - id: hb10 · type: read · creator: HL7 International · year: 2014 · length: about 6 hours
 - access: free | free online
+- link: https://www.hl7.org/fhir/
 
 ### Introduction
 Fast Healthcare Interoperability Resources, a standard that lets health systems share data using the same web methods as modern apps.
@@ -470,6 +473,7 @@ A study found 22 ways that a hospital's computer ordering system made medication
 ## OpenMRS
 - id: hb14 · type: read · creator: OpenMRS community · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://openmrs.org/
 
 ### Introduction
 An open-source medical record system started to support HIV care in Africa, now used in many low-resource settings.
@@ -498,6 +502,7 @@ An open-source medical record system started to support HIV care in Africa, now 
 ## DHIS2
 - id: hb15 · type: read · creator: HISP Centre, University of Oslo · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://docs.dhis2.org/
 
 ### Introduction
 An open-source system for collecting and analysing health data, used by health ministries in more than 80 countries.
@@ -526,6 +531,7 @@ An open-source system for collecting and analysing health data, used by health m
 ## Global strategy on digital health 2020–2025
 - id: hb16 · type: read · creator: World Health Organization · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240020924
 
 ### Introduction
 A global plan to help countries use digital health fairly and safely, with attention to standards, data protection and equity.
@@ -570,6 +576,7 @@ This stage covers an open intensive-care database, bias in a widely used algorit
 ## MIMIC-III, a freely accessible critical care database
 - id: hb17 · type: read · creator: Alistair Johnson and colleagues, *Scientific Data* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://link.springer.com/article/10.1038/sdata.2016.35
 
 ### Introduction
 A database of tens of thousands of anonymised intensive-care stays, shared openly with trained researchers.
@@ -626,6 +633,7 @@ A study found that an algorithm using health costs to predict need underestimate
 ## CONSORT-AI and SPIRIT-AI
 - id: hb19 · type: read · creator: Xiaoxuan Liu, Samantha Cruz Rivera and colleagues · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7788716/
 
 ### Introduction
 Reporting guidelines for trials of AI tools in health, asking researchers to explain the AI, its inputs and how errors were handled.
@@ -726,6 +734,7 @@ An independent test found that a sepsis warning model used in hundreds of hospit
 ## Large language models encode clinical knowledge
 - id: hb22 · type: read · creator: Karan Singhal and colleagues, *Nature* · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.nature.com/articles/s41586-023-06291-2
 
 ### Introduction
 A study testing a language model on medical exam questions and consumer health questions, with doctors judging its answers.

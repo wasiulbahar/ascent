@@ -120,6 +120,7 @@ A restaurant's guide to making koji, garums, vinegars, kombucha and lacto-fermen
 ## Fermented beverages of pre- and proto-historic China
 - id: gj3 · type: read · creator: Patrick McGovern and colleagues, *PNAS* · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC539767/
 
 ### Introduction
 Chemical analysis of pottery from Jiahu revealed a fermented drink of rice, honey and fruit made about 9,000 years ago.
@@ -447,6 +448,7 @@ This stage covers a standard laboratory manual, a database for predicting microb
 ## Bacteriological Analytical Manual (BAM)
 - id: gj13 · type: read · creator: US Food and Drug Administration · length: about 20 hours
 - access: free | free online
+- link: https://www.fda.gov/food/laboratory-methods-food/bacteriological-analytical-manual-bam
 
 ### Introduction
 The laboratory methods used to detect bacteria, yeasts, moulds, viruses and toxins in food, free online and updated chapter by chapter.
@@ -632,6 +634,7 @@ The genome of the koji mould used for sake, miso and soy sauce showed many extra
 ## Domestication and divergence of *Saccharomyces cerevisiae* beer yeasts
 - id: gj19 · type: read · creator: Brigida Gallone and colleagues, *Cell* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5018251/
 
 ### Introduction
 Genomes of industrial yeasts show that beer yeasts descend from a few domesticated lineages shaped by centuries of brewing.
@@ -660,6 +663,7 @@ Genomes of industrial yeasts show that beer yeasts descend from a few domesticat
 ## Expert consensus document: the International Scientific Association for Probiotics and Prebiotics consensus statement on the scope and appropriate use of the term probiotic
 - id: gj20 · type: read · creator: Colin Hill and colleagues, *Nature Reviews Gastroenterology & Hepatology* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://centaur.reading.ac.uk/40418/
 
 ### Introduction
 An expert panel defined probiotics as live microorganisms that give a health benefit when taken in adequate amounts.
@@ -704,6 +708,7 @@ The final stage covers a definition of fermented foods, cheese rinds as model ec
 ## The International Scientific Association for Probiotics and Prebiotics consensus statement on fermented foods
 - id: gj21 · type: read · creator: Maria Marco and colleagues, *Nature Reviews Gastroenterology & Hepatology* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7925329/
 
 ### Introduction
 An expert panel defined fermented foods as those made through desired microbial growth and enzyme action, whether or not live microbes remain.
@@ -732,6 +737,7 @@ An expert panel defined fermented foods as those made through desired microbial 
 ## Cheese rind communities provide tractable systems for in situ and in vitro studies of microbial diversity
 - id: gj22 · type: read · creator: Benjamin Wolfe and colleagues, *Cell* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4222527/
 
 ### Introduction
 Surveys of cheese rinds from many countries showed repeatable microbial communities that can be rebuilt in the lab as model ecosystems.
@@ -760,6 +766,7 @@ Surveys of cheese rinds from many countries showed repeatable microbial communit
 ## The diversity and function of sourdough starter microbiomes
 - id: gj23 · type: read · creator: Elizabeth Landis and colleagues, *eLife* · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://elifesciences.org/articles/61644
 
 ### Introduction
 Hundreds of home sourdough starters from four continents revealed which yeasts and bacteria live together and how they shape aroma and rise.

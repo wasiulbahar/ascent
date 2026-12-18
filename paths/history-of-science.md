@@ -123,6 +123,7 @@ Episodes tracing science from ancient Egypt and Mesopotamia through China, India
 ## Science Museum Group Collection
 - id: hs3 · type: read · creator: Science Museum Group · length: about 3 hours
 - access: free | free online
+- link: https://collection.sciencemuseumgroup.org.uk/
 
 ### Introduction
 Hundreds of thousands of objects online, from early instruments to computers and medical tools, with their stories.
@@ -450,6 +451,7 @@ This stage covers Darwin's letters, the periodic table, germ theory, and the Rom
 ## Darwin Correspondence Project
 - id: hs13 · type: read · creator: University of Cambridge · length: about 4 hours
 - access: free | free online
+- link: https://www.darwinproject.ac.uk/
 
 ### Introduction
 Thousands of Darwin's letters show how he gathered evidence from correspondents worldwide while developing his theory.

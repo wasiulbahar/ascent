@@ -244,6 +244,7 @@ A man with delusions made a valid will because he understood his act, his proper
 ## Substantial Compliance with the Wills Act
 - id: uu7 · type: read · creator: John Langbein, *Harvard Law Review* · year: 1975 · length: about 2 hours
 - access: free | free online from the Yale Law School repository
+- link: https://law.yale.edu/sites/default/files/documents/pdf/Faculty/Langbein_Substantial_Compliance.pdf
 
 ### Introduction
 Langbein argued that a will with a harmless slip in the formalities should still be upheld if the testator's intent is clear.
@@ -272,6 +273,7 @@ Langbein argued that a will with a harmless slip in the formalities should still
 ## *Ilott v The Blue Cross*
 - id: uu8 · type: read · creator: UK Supreme Court, with free case summaries · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://caselaw.nationalarchives.gov.uk/uksc/2017/17
 
 ### Introduction
 A mother left her estate to animal charities; her estranged adult daughter claimed under the family provision law and received a modest award.
@@ -500,6 +502,7 @@ A man left his bungalow to his housekeeper on the understanding she would leave 
 ## Hague Convention on the Law Applicable to Trusts and on their Recognition
 - id: uu15 · type: read · creator: Hague Conference on Private International Law · year: 1985 · length: about 2 hours
 - access: free | free online
+- link: https://www.hcch.net/en/instruments/conventions/full-text/?cid=59
 
 ### Introduction
 A treaty helping countries without trusts, such as civil law states, recognise trusts created elsewhere.
@@ -600,6 +603,7 @@ One law applies to a whole estate, usually that of the person's last habitual re
 ## Hague Convention on the Form of Testamentary Dispositions
 - id: uu18 · type: read · creator: Hague Conference on Private International Law · year: 1961 · length: about 2 hours
 - access: free | free online
+- link: https://www.hcch.net/en/instruments/conventions/full-text?cid=40
 
 ### Introduction
 A will is formally valid if it meets the rules of any of several connected places, such as where it was made or where the testator lived.
@@ -700,6 +704,7 @@ The final stage covers the rise of transfers outside wills, the return of inheri
 ## The Nonprobate Revolution and the Future of the Law of Succession
 - id: uu21 · type: read · creator: John Langbein, *Harvard Law Review* · year: 1984 · length: about 2 hours
 - access: free | free online from the Yale Law School repository
+- link: https://law.yale.edu/sites/default/files/documents/pdf/Faculty/Langbein_Nonprobate_Revolution.pdf
 
 ### Introduction
 Langbein showed that life insurance, pension accounts and joint accounts now pass much wealth outside wills and probate.

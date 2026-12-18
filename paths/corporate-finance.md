@@ -730,6 +730,7 @@ The rise and fall of Long-Term Capital Management, a fund run by star traders an
 ## Recommendations of the Task Force on Climate-related Financial Disclosures
 - id: bw22 · type: read · creator: Task Force on Climate-related Financial Disclosures (Financial Stability Board) · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://fsb.org/uploads/P290617-5.pdf
 
 ### Introduction
 A framework for companies to report climate-related risks and opportunities, now built into the ISSB's IFRS S2 standard used in many countries.
@@ -758,6 +759,7 @@ A framework for companies to report climate-related risks and opportunities, now
 ## The Short Long
 - id: bw23 · type: read · creator: Andrew G. Haldane and Richard Davies (Bank of England) · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://www.bankofengland.co.uk/-/media/boe/files/news/2011/may/the-short-long-paper-by-andy-haldane-and-richard-davies.pdf
 
 ### Introduction
 A short paper finding evidence that investors discount distant cash flows too heavily, which may lead companies to underinvest in long-term projects.

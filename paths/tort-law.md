@@ -64,6 +64,7 @@ Begin with the snail in the bottle, a documentary about a famous coffee case, a 
 ## *Donoghue v Stevenson*
 - id: tt1 · type: read · creator: UK House of Lords, with free case summaries · year: 1932 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1932/100.html
 
 ### Introduction
 A woman claimed she was made ill by a snail in a bottle of ginger beer, and the court held that manufacturers owe a duty to consumers.
@@ -244,6 +245,7 @@ Judge Learned Hand said care is owed when its burden is less than the probabilit
 ## *Caparo Industries v Dickman*
 - id: tt7 · type: read · creator: UK House of Lords, with free case summaries · year: 1990 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1990/2.html
 
 ### Introduction
 Auditors were not liable to investors because a duty needs foreseeability, closeness and fairness.
@@ -272,6 +274,7 @@ Auditors were not liable to investors because a duty needs foreseeability, close
 ## *Montgomery v Lanarkshire Health Board*
 - id: tt8 · type: read · creator: UK Supreme Court, with free case summaries · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://supremecourt.uk/cases/docs/uksc-2013-0136-judgment.pdf
 
 ### Introduction
 Doctors must tell patients about material risks and alternatives, so patients can make their own choices.
@@ -344,6 +347,7 @@ A hospital wrongly sent a poisoned man home, but was not liable because he would
 ## *Fairchild v Glenhaven Funeral Services*
 - id: tt10 · type: read · creator: UK House of Lords, with free case summaries · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/2002/22.html
 
 ### Introduction
 Workers exposed to asbestos by several employers could recover, though no one could prove which exposure caused the cancer.
@@ -372,6 +376,7 @@ Workers exposed to asbestos by several employers could recover, though no one co
 ## *The Wagon Mound (No 1)*
 - id: tt11 · type: read · creator: Privy Council, with free case summaries · year: 1961 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKPC/1961/1961_2.html
 
 ### Introduction
 Oil spilled in Sydney harbour caught fire, but the spiller was not liable because fire damage was not foreseeable.
@@ -473,6 +478,7 @@ Water from a new reservoir flooded a neighbouring mine, and the builder was liab
 ## *Escola v Coca-Cola Bottling Co*
 - id: tt14 · type: read · creator: Supreme Court of California, with free case summaries · year: 1944 · length: about 2 hours
 - access: free | free online
+- link: https://scocal.stanford.edu/opinion/escola-v-coca-cola-bottling-co-29248/
 
 ### Introduction
 A waitress was hurt by an exploding bottle, and Justice Traynor argued makers should be strictly liable for defective products.
@@ -573,6 +579,7 @@ This stage covers defamation of public officials, privacy against the press, Ger
 ## *New York Times v Sullivan*
 - id: tt17 · type: read · creator: US Supreme Court, with free case summaries · year: 1964 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/376/254
 
 ### Introduction
 Public officials can win defamation cases only if false statements were made knowingly or recklessly.

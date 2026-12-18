@@ -147,6 +147,7 @@ An interactive explainer where you run epidemic simulations and see how R, immun
 ## Smoking and Carcinoma of the Lung
 - id: ep4 · type: read · creator: Richard Doll and Austin Bradford Hill, *BMJ* · year: 1950 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2038856/
 
 ### Introduction
 A case-control study comparing lung cancer patients with other patients found a strong link with smoking.
@@ -242,6 +243,7 @@ A short guide to incidence, prevalence, rates and comparing groups, written for 
 ## Global Health Observatory
 - id: ep7 · type: read · creator: World Health Organization · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/data/gho
 
 ### Introduction
 The WHO's database of health statistics; comparing countries fairly needs age-standardised rates.
@@ -398,6 +400,7 @@ A short, clear introduction to measuring disease, study designs, confounding and
 ## The MRC streptomycin trial
 - id: ep12 · type: read · creator: The James Lind Library · year: 1948 · length: about 2 hours
 - access: free | free online
+- link: https://www.jameslindlibrary.org/records/medical-research-council-1948b/
 
 ### Introduction
 The trial of streptomycin for tuberculosis used random allocation, setting the model for modern randomised controlled trials.
@@ -442,6 +445,7 @@ This stage tackles the hardest question: is an association causal? It covers Bra
 ## The Environment and Disease: Association or Causation?
 - id: ep13 · type: read · creator: Austin Bradford Hill · year: 1965 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1898525/
 
 ### Introduction
 Hill's nine viewpoints, such as strength, consistency, temporality and dose–response, for judging whether an association is causal.
@@ -470,6 +474,7 @@ Hill's nine viewpoints, such as strength, consistency, temporality and dose–re
 ## Catalogue of Bias
 - id: ep14 · type: read · creator: Centre for Evidence-Based Medicine, University of Oxford · length: about 4 hours
 - access: free | free online
+- link: https://catalogofbias.org/
 
 ### Introduction
 Short entries on selection bias, recall bias, confirmation bias, publication bias and dozens more, with examples and how to prevent them.
@@ -498,6 +503,7 @@ Short entries on selection bias, recall bias, confirmation bias, publication bia
 ## Causal Inference: What If
 - id: ep15 · type: read · creator: Miguel Hernán and James Robins · year: 2020 · length: about 50 hours
 - access: free | free online
+- link: https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/
 
 ### Introduction
 A free textbook on estimating causal effects from data using counterfactuals, causal diagrams and methods for confounding.
@@ -627,6 +633,7 @@ Confirm the outbreak, define cases, describe by time, place and person, form and
 ## Smallpox and Its Eradication
 - id: ep19 · type: read · creator: Frank Fenner and colleagues, WHO · year: 1988 · length: about 20 hours
 - access: free | free online
+- link: https://iris.who.int/handle/10665/39485
 
 ### Introduction
 The official history of smallpox eradication, including surveillance and ring vaccination, which contained outbreaks by vaccinating around each case.
@@ -655,6 +662,7 @@ The official history of smallpox eradication, including surveillance and ring va
 ## Nextstrain
 - id: ep20 · type: read · creator: Nextstrain project (Hadfield, Neher, Bedford and others) · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://nextstrain.org
 
 ### Introduction
 An open platform that tracks how pathogens evolve and spread by analysing their genomes in near real time.
@@ -727,6 +735,7 @@ A global network of programmes in many countries training epidemiologists on the
 ## STROBE reporting guideline
 - id: ep22 · type: read · creator: STROBE Initiative · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://strobe-statement.org/
 
 ### Introduction
 A checklist for reporting observational studies clearly, so readers can judge their methods and biases.
@@ -755,6 +764,7 @@ A checklist for reporting observational studies clearly, so readers can judge th
 ## The GRADE approach
 - id: ep23 · type: read · creator: GRADE Working Group · length: about 3 hours
 - access: free | free online
+- link: https://gradeworkinggroup.org/
 
 ### Introduction
 A system for rating the certainty of a body of evidence from high to very low, used by the WHO and guideline developers.

@@ -216,6 +216,7 @@ Milgram and Kishino place displays on a continuum from the fully real to the ful
 ## A survey of augmented reality
 - id: qli6 · type: read · creator: Ronald Azuma · year: 1997 · length: about 3 hours
 - access: free | free online
+- link: https://www.cs.unc.edu/~azuma/azuma_AR.html
 
 ### Introduction
 Azuma defines AR by three features: it combines real and virtual, is interactive in real time and is registered in 3D.
@@ -316,6 +317,7 @@ This stage covers marker tracking with ARToolKit, tracking and mapping at the sa
 ## Marker tracking and HMD calibration for a video-based augmented reality conferencing system
 - id: qli9 · type: read · creator: Hirokazu Kato and Mark Billinghurst · year: 1999 · length: about 2 hours
 - access: free | free online
+- link: https://www.hitl.washington.edu/artoolkit/Papers/IWAR99.kato.pdf
 
 ### Introduction
 Kato and Billinghurst track square black markers with a camera, the method behind the widely used ARToolKit.
@@ -400,6 +402,7 @@ MonoSLAM builds a map and tracks a single moving camera at the same time, in rea
 ## Perceptual issues in augmented reality revisited
 - id: qli12 · type: read · creator: Ernst Kruijff, J. Edward Swan II and Steven Feiner · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://ed-swan.github.io/publications/papers/2010_Kruijff-etal_Perceptual-Issues_ISMAR.pdf
 
 ### Introduction
 A catalogue of ways AR can mislead the eye, from wrong depth cues and occlusion to glare and colour problems.
@@ -444,6 +447,7 @@ This stage covers what Pokémon Go did to walking, AR in education, a broad book
 ## Influence of Pokémon Go on Physical Activity: Study and Implications
 - id: qli13 · type: read · creator: Tim Althoff, Ryen White and Eric Horvitz · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5174727
 
 ### Introduction
 Using wearable data, the study found Pokémon Go players walked about a quarter more steps in the following month.
@@ -601,6 +605,7 @@ Many cameras capture a person in 3D and send them live to a remote AR headset, s
 ## Security and privacy for augmented reality systems
 - id: qli18 · type: read · creator: Franziska Roesner, Tadayoshi Kohno and David Molnar · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://homes.cs.washington.edu/~franzi/pdf/arsec-cacm2014-preprint.pdf
 
 ### Introduction
 AR devices see and record everything around them, which creates new risks for users and for bystanders.
@@ -629,6 +634,7 @@ AR devices see and record everything around them, which creates new risks for us
 ## Mobile augmented reality survey: from where we are to where we go
 - id: qli19 · type: read · creator: Dimitris Chatzopoulos, Carlos Bermejo, Zhanpeng Huang and Pan Hui · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.1109/ACCESS.2017.2698164
 
 ### Introduction
 A survey of AR on phones and wearables, covering hardware, tracking, networks and apps, from a team in Hong Kong.
@@ -657,6 +663,7 @@ A survey of AR on phones and wearables, covering hardware, tracking, networks an
 ## Revisiting trends in augmented reality research: a review of the 2nd decade of ISMAR (2008–2017)
 - id: qli20 · type: read · creator: Kangsoo Kim, Mark Billinghurst, Gerd Bruder, Henry Been-Lirn Duh and Gregory Welch · year: 2018 · length: about 3 hours
 - access: free-and-paid | free copies online
+- link: https://par.nsf.gov/biblio/10105851
 
 ### Introduction
 A review of ten years of papers at the main AR conference, showing which topics grew and which challenges remain.
@@ -757,6 +764,7 @@ A philosopher argues that virtual and augmented worlds are genuine realities, an
 ## The Ethics of Realism in Virtual and Augmented Reality
 - id: qli23 · type: read · creator: Mel Slater and colleagues · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.3389/frvir.2020.00001
 
 ### Introduction
 As AR and VR become more realistic, the authors warn of risks such as manipulation and harm, and suggest ethical guidelines.

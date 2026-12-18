@@ -92,6 +92,7 @@ A memoir by the scientist behind ImageNet, on immigration, curiosity and the ris
 ## The Summer Vision Project
 - id: cv2 · type: read · creator: Seymour Papert, MIT AI memo · year: 1966 · length: about 1 hour
 - access: free | free online
+- link: https://dspace.mit.edu/handle/1721.1/6125
 
 ### Introduction
 A short memo planning to build much of a vision system in one summer, a famous lesson in how hard seeing is.
@@ -120,6 +121,7 @@ A short memo planning to build much of a vision system in one summer, a famous l
 ## Receptive fields in the cat's visual cortex
 - id: cv3 · type: read · creator: David Hubel and Torsten Wiesel, with Nobel Prize materials · year: 1959 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1363130
 
 ### Introduction
 Neurons responded to lines at particular angles, revealing the brain builds vision from simple features.
@@ -187,6 +189,7 @@ This stage covers a free comprehensive textbook, finding edges, matching distinc
 ## Computer Vision: Algorithms and Applications
 - id: cv5 · type: read · creator: Richard Szeliski · year: 2010 · length: about 60 hours
 - access: free | free online
+- link: https://szeliski.org/Book/
 
 ### Introduction
 A comprehensive free textbook covering image formation, features, alignment, 3D reconstruction and recognition.
@@ -243,6 +246,7 @@ A detector that smooths, finds gradients, thins edges and links them, still wide
 ## Distinctive image features from scale-invariant keypoints
 - id: cv7 · type: read · creator: David G. Lowe · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf
 
 ### Introduction
 SIFT finds points that look the same at different scales and rotations, so images can be matched.
@@ -271,6 +275,7 @@ SIFT finds points that look the same at different scales and rotations, so image
 ## Foundations of Computer Vision
 - id: cv8 · type: read · creator: Antonio Torralba, Phillip Isola and William Freeman · year: 2024 · length: about 50 hours
 - access: free | free online
+- link: https://visionbook.mit.edu/
 
 ### Introduction
 A modern free textbook linking classic signal processing, learning and the physics of images.
@@ -315,6 +320,7 @@ This stage covers recognising faces with eigenfaces, real-time face detection, f
 ## Eigenfaces for recognition
 - id: cv9 · type: read · creator: Matthew Turk and Alex Pentland · year: 1991 · length: about 2 hours
 - access: free | free online
+- link: https://www.media.mit.edu/publications/eigenfaces-for-recognition-2
 
 ### Introduction
 Faces are represented by a few principal components, making recognition a matter of comparing short codes.
@@ -371,6 +377,7 @@ A cascade of quick tests rejects most non-face windows early, detecting faces in
 ## Histograms of oriented gradients for human detection
 - id: cv11 · type: read · creator: Navneet Dalal and Bill Triggs · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://hal.archives-ouvertes.fr/inria-00548512
 
 ### Introduction
 Counting edge directions in small cells gives a robust description for detecting people.
@@ -399,6 +406,7 @@ Counting edge directions in small cells gives a robust description for detecting
 ## ImageNet: a large-scale hierarchical image database
 - id: cv12 · type: read · creator: Jia Deng, Fei-Fei Li and colleagues · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://wordnet.cs.princeton.edu/papers/imagenet_cvpr09.pdf
 
 ### Introduction
 Millions of images labelled into thousands of categories, which made large-scale learning possible.
@@ -599,6 +607,7 @@ The standard reference on cameras, epipolar geometry and reconstructing 3D scene
 ## Building Rome in a Day
 - id: cv18 · type: read · creator: Sameer Agarwal and colleagues · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://grail.cs.washington.edu/rome/rome_paper.pdf
 
 ### Introduction
 Matching hundreds of thousands of tourist photos rebuilt 3D models of a city's landmarks.
@@ -699,6 +708,7 @@ The final stage covers eye disease screening, poverty maps from satellites, face
 ## Deep learning for diabetic retinopathy
 - id: cv21 · type: read · creator: Varun Gulshan and colleagues, *JAMA* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://research.google/pubs/pub45732/
 
 ### Introduction
 A network matched eye specialists at spotting diabetic eye disease in retinal photos, though real clinics proved harder.
@@ -755,6 +765,7 @@ Night lights and daytime satellite images helped estimate poverty in African cou
 ## Face Recognition Vendor Test: demographic effects
 - id: cv23 · type: read · creator: US National Institute of Standards and Technology · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf
 
 ### Introduction
 Tests of many algorithms found error rates often differed by age, sex and race, varying widely between vendors.

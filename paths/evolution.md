@@ -142,6 +142,7 @@ Free videos and a free website explaining natural selection, common ancestry, sp
 ## Nothing in Biology Makes Sense Except in the Light of Evolution
 - id: ev4 · type: read · creator: Theodosius Dobzhansky · year: 1973 · length: about 1 hour
 - access: free | widely available online
+- link: https://www.pbs.org/wgbh/evolution/library/10/2/l_102_01.html
 
 ### Introduction
 A famous short essay by a founder of evolutionary genetics, arguing that evolution is the idea that makes sense of all biology, and that faith and evolution need not conflict.
@@ -315,6 +316,7 @@ The Pulitzer-winning story of Peter and Rosemary Grant, who measured Galápagos 
 ## Evolution (open textbook chapters)
 - id: ev10 · type: read · creator: OpenStax Biology 2e and LibreTexts · length: about 15 hours for selected chapters
 - access: free | free online
+- link: https://openstax.org/books/biology-2e/pages/preface
 
 ### Introduction
 Free textbook chapters on population genetics: the Hardy–Weinberg principle, genetic drift, gene flow, mutation and natural selection.
@@ -484,6 +486,7 @@ A journalist explains Earth's five past mass extinctions, including the asteroid
 ## OneZoom and the Tree of Life Web Project
 - id: ev16 · type: read · creator: OneZoom and Tree of Life Web Project · length: about 3 hours
 - access: free | free online
+- link: https://www.onezoom.org/
 
 ### Introduction
 Free interactive maps of the tree of life, built from DNA and fossils, showing how all living things, from bacteria to humans, are related through common ancestors.
@@ -553,6 +556,7 @@ A Harvard biologist traces how our bodies evolved, for walking, running and eati
 ## Human Origins
 - id: ev18 · type: read · creator: Smithsonian National Museum of Natural History · length: about 4 hours
 - access: free | free online
+- link: https://humanorigins.si.edu/
 
 ### Introduction
 A free website on human evolution: fossils, species such as *Australopithecus* and *Homo erectus*, tools and the spread of *Homo sapiens* from Africa.
@@ -606,6 +610,7 @@ The story of the discovery of *Homo naledi* in a South African cave, a small-bra
 ## Evolutionary psychology: a primer and critics
 - id: ev20 · type: read · creator: Leda Cosmides and John Tooby; critics such as David Buller · year: 1997–2005 · length: about 5 hours
 - access: free-and-paid | the primer is free online; Buller's book is paid
+- link: https://www.cep.ucsb.edu/wp-content/uploads/2023/06/Evolutionary-Psychology-A-Primer-CosmidesTooby1993.pdf
 
 ### Introduction
 Evolutionary psychology argues the mind was shaped by natural selection. Read the founders' free primer and a philosopher's critique of its methods.
@@ -678,6 +683,7 @@ Since 1988, twelve populations of E. coli bacteria have been grown for tens of t
 ## Antimicrobial resistance
 - id: ev22 · type: read · creator: World Health Organization · length: about 2 hours
 - access: free | free on the WHO website
+- link: https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
 
 ### Introduction
 Bacteria evolve resistance to antibiotics through natural selection, and overuse of antibiotics speeds this up. The WHO calls it one of the top global public health threats.

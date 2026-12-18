@@ -272,6 +272,7 @@ A large illustrated guide to how streams, floodplains and their banks work, and 
 ## Predicting Rainfall Erosion Losses: A Guide to Conservation Planning
 - id: ze8 · type: read · creator: Walter H. Wischmeier and Dwight D. Smith, US Department of Agriculture · year: 1978 · length: about 4 hours
 - access: free | free online
+- link: https://www.ars.usda.gov/ARSUserFiles/60600505/RUSLE/AH_537%20Predicting%20Rainfall%20Soil%20Losses.pdf
 
 ### Introduction
 Sets out the Universal Soil Loss Equation, which estimates soil loss from rainfall, soil type, slope, crops and conservation practice.
@@ -316,6 +317,7 @@ This stage covers myths about forests and floods, what cities do to streams, how
 ## Forests and Floods: Drowning in Fiction or Thriving on Facts?
 - id: ze9 · type: read · creator: FAO and CIFOR · year: 2005 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/3/a-ae929e.pdf
 
 ### Introduction
 Finds that forests reduce small local floods but cannot prevent major floods in large river basins, challenging a popular belief.
@@ -472,6 +474,7 @@ Four principles: water is finite, management should involve users at all levels,
 ## The New Generation of Watershed Management Programmes and Projects
 - id: ze14 · type: read · creator: FAO (Forestry Paper 150) · year: 2006 · length: about 6 hours
 - access: free | free online
+- link: https://www.fao.org/docrep/pdf/009/a0644e/a0644e.pdf
 
 ### Introduction
 Reviews watershed projects worldwide and calls for programmes that link upstream and downstream people and involve local communities.
@@ -500,6 +503,7 @@ Reviews watershed projects worldwide and calls for programmes that link upstream
 ## A Handbook for Integrated Water Resources Management in Basins
 - id: ze15 · type: read · creator: Global Water Partnership and International Network of Basin Organizations · year: 2009 · length: about 4 hours
 - access: free | free online
+- link: https://www.gwp.org/globalassets/global/toolbox/references/a-handbook-for-integrated-water-resources-management-in-basins-inbo-gwp-2009-english.pdf
 
 ### Introduction
 A practical guide for organisations that manage river and lake basins, covering laws, planning, money and sharing information.
@@ -528,6 +532,7 @@ A practical guide for organisations that manage river and lake basins, covering 
 ## The Murray–Darling Basin Plan
 - id: ze16 · type: read · creator: Murray–Darling Basin Authority · year: 2012 · length: about 6 hours
 - access: free | free online
+- link: https://www.legislation.gov.au/F2012L02240/asmade/2012-11-23/text/original/epub/OEBPS/document_1/document_1.html
 
 ### Introduction
 Sets limits on how much water can be taken from Australia's largest river system, to return water to the environment.
@@ -572,6 +577,7 @@ This stage covers the restoration of China's Loess Plateau, a history of the Nil
 ## Restoring China's Loess Plateau
 - id: ze17 · type: read · creator: World Bank · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://www.worldbank.org/en/news/feature/2007/03/15/restoring-chinas-loess-plateau
 
 ### Introduction
 Describes how terraces, grazing bans and replanting in heavily eroded watersheds cut sediment in the Yellow River and raised farm incomes.
@@ -656,6 +662,7 @@ A pollution budget across a large watershed that set limits on nitrogen, phospho
 ## Rajendra Singh, 2015 Stockholm Water Prize laureate
 - id: ze20 · type: read · creator: Stockholm International Water Institute, with free accounts of Tarun Bharat Sangh · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://archive.siwi.org/stockholm-water-prize/laureates/2015-rajendra-singh
 
 ### Introduction
 The prize citation and accounts of how villages in Rajasthan rebuilt small earthen dams called johads and saw dry rivers flow again.

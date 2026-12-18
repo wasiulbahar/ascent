@@ -148,6 +148,7 @@ A step-by-step guide to the systematic post-mortem examination of domestic anima
 ## World Animal Health Information System (WAHIS)
 - id: ve4 · type: read · creator: World Organisation for Animal Health (WOAH) · length: about 2 hours
 - access: free | free online
+- link: https://www.woah.org/en/what-we-do/animal-health-and-welfare/disease-data-collection/world-animal-health-information-system/
 
 ### Introduction
 A free database where countries report outbreaks of listed animal diseases, many confirmed by pathology laboratories.
@@ -371,6 +372,7 @@ Zoo and wildlife pathologists described the brain and heart damage in dead crows
 ## Chytridiomycosis causes amphibian mortality associated with population declines in the rain forests of Australia and Central America
 - id: ve11 · type: read · creator: Lee Berger and colleagues, *PNAS* · year: 1998 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC21197/
 
 ### Introduction
 Pathologists found a fungus in the skin of dying frogs on two continents, explaining mysterious amphibian declines.
@@ -399,6 +401,7 @@ Pathologists found a fungus in the skin of dying frogs on two continents, explai
 ## Saigas on the brink: multidisciplinary analysis of the factors influencing mass mortality events
 - id: ve12 · type: read · creator: Richard Kock and colleagues, *Science Advances* · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5777396
 
 ### Introduction
 A team found that a normally harmless bacterium caused blood poisoning in saigas after unusually hot, humid weather in 2015.
@@ -471,6 +474,7 @@ A review of how antibodies are used to stain specific proteins in tissue section
 ## eClinPath
 - id: ve14 · type: read · creator: Cornell University College of Veterinary Medicine · length: about 15 hours
 - access: free | free online
+- link: https://eclinpath.com/
 
 ### Introduction
 A free online textbook of veterinary clinical pathology covering blood cells, blood chemistry, urine and cytology.
@@ -727,6 +731,7 @@ A free set of digital slides from dog skin tumours, with dividing cells marked b
 ## Transmission of SARS-CoV-2 on mink farms between humans and mink and back to humans
 - id: ve22 · type: read · creator: Bas Oude Munnink and colleagues, *Science* · year: 2021 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7857398
 
 ### Introduction
 Genetic and pathology studies on Dutch mink farms showed the COVID-19 virus passing from people to mink and back to people.

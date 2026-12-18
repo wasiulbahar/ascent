@@ -92,6 +92,7 @@ The story of the 1986 fire at the Los Angeles Central Library, woven with the hi
 ## IFLA–UNESCO Public Library Manifesto
 - id: lf2 · type: read · creator: International Federation of Library Associations and Institutions and UNESCO · year: 2022 · length: about 1 hour
 - access: free | free online in many languages
+- link: https://repository.ifla.org/items/0cd26664-4908-464c-8ade-f355c555730e
 
 ### Introduction
 A short international statement that public libraries should give free and equal access to knowledge for everyone, updated in 2022.
@@ -373,6 +374,7 @@ Cutter set out what a catalogue is for: to help a reader find a book by author, 
 ## Statement of International Cataloguing Principles
 - id: lf11 · type: read · creator: International Federation of Library Associations and Institutions · year: 2009 · length: about 2 hours
 - access: free | free online in many languages
+- link: https://repository.ifla.org/items/337c56f7-e78c-4812-835a-07c48fa86717
 
 ### Introduction
 International principles for describing resources and their creators so that catalogues around the world serve users in the same way.
@@ -445,6 +447,7 @@ This stage covers the reference interview, a model of how people search, a class
 ## Question-negotiation and information seeking in libraries
 - id: lf13 · type: read · creator: Robert S. Taylor · year: 1968 · length: about 2 hours
 - access: free | free online
+- link: https://crl.acrl.org/index.php/crl/rt/printerFriendly/16421/0
 
 ### Introduction
 Taylor described how a vague, felt need becomes the question a person finally asks, and how librarians help through the reference interview.
@@ -501,6 +504,7 @@ Kuhlthau's research with students showed that searching has stages and that feel
 ## On user studies and information needs
 - id: lf15 · type: read · creator: T. D. Wilson · year: 1981 · length: about 2 hours
 - access: free | free online
+- link: https://informationr.net/tdw/publ/papers/1981infoneeds.html
 
 ### Introduction
 Wilson argued that information needs arise from deeper human needs and from people's roles and settings, reshaping the study of users.
@@ -529,6 +533,7 @@ Wilson argued that information needs arise from deeper human needs and from peop
 ## Framework for Information Literacy for Higher Education
 - id: lf16 · type: read · creator: Association of College and Research Libraries · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.ala.org/acrl/standards/ilframework
 
 ### Introduction
 Six frames for teaching students to find, judge and use information, such as the idea that authority is constructed and depends on context.
@@ -757,6 +762,7 @@ A librarian exposed racist, sexist and colonial bias in standard subject heading
 ## IFLA Code of Ethics for Librarians and other Information Workers
 - id: lf23 · type: read · creator: International Federation of Library Associations and Institutions · year: 2012 · length: about 1 hour
 - access: free | free online in many languages
+- link: https://repository.ifla.org/handle/20.500.14598/1850
 
 ### Introduction
 An international code on access to information, privacy, neutrality, skills and fair treatment of users and colleagues.

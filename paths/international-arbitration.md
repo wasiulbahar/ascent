@@ -92,6 +92,7 @@ A clear guide to commercial and investment arbitration by one of its leading pra
 ## International Arbitration Survey
 - id: ym2 · type: read · creator: Queen Mary University of London and White & Case · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.qmul.ac.uk/arbitration/research/2021-international-arbitration-survey/
 
 ### Introduction
 A large survey of arbitration users on their preferred seats, rules and concerns, such as cost and delay.
@@ -120,6 +121,7 @@ A large survey of arbitration users on their preferred seats, rules and concerns
 ## Kluwer Arbitration Blog
 - id: ym3 · type: read · creator: Wolters Kluwer, with contributors worldwide · length: about 3 hours to explore
 - access: free | free online
+- link: https://legalblogs.wolterskluwer.com/arbitration-blog/
 
 ### Introduction
 A free blog where practitioners and scholars worldwide discuss new cases, rules and debates in arbitration.
@@ -214,6 +216,7 @@ Britain was ordered to pay the United States for damage done by Confederate wars
 ## New York Convention on the Recognition and Enforcement of Foreign Arbitral Awards
 - id: ym6 · type: read · creator: United Nations · year: 1958 · length: about 3 hours
 - access: free | free online
+- link: https://uncitral.un.org/en/texts/arbitration/conventions/foreign_arbitral_awards
 
 ### Introduction
 The treaty that makes arbitration work worldwide: courts must enforce foreign awards, refusing only on a short list of grounds.
@@ -242,6 +245,7 @@ The treaty that makes arbitration work worldwide: courts must enforce foreign aw
 ## UNCITRAL Model Law on International Commercial Arbitration
 - id: ym7 · type: read · creator: United Nations Commission on International Trade Law (UNCITRAL) · year: 1985 · length: about 3 hours
 - access: free | free online
+- link: https://uncitral.un.org/en/texts/arbitration/modellaw/commercial_arbitration
 
 ### Introduction
 A model statute, adopted in many countries, under which tribunals may rule on their own jurisdiction and courts intervene only where the law allows.
@@ -314,6 +318,7 @@ This stage covers how widely arbitration clauses are read, who is bound by them,
 ## *Fiona Trust v Privalov*
 - id: ym9 · type: read · creator: UK House of Lords, with free case summaries · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/2007/40.html
 
 ### Introduction
 Claims that a shipping contract was procured by bribery still went to arbitration, since businesspeople expect one tribunal to decide all their disputes.
@@ -342,6 +347,7 @@ Claims that a shipping contract was procured by bribery still went to arbitratio
 ## *Dallah v Pakistan*
 - id: ym10 · type: read · creator: UK Supreme Court, with free case summaries · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://caselaw.nationalarchives.gov.uk/uksc/2010/46
 
 ### Introduction
 The court refused to enforce an award against Pakistan's government because it had never agreed to arbitrate, while a French court took the opposite view.
@@ -370,6 +376,7 @@ The court refused to enforce an award against Pakistan's government because it h
 ## IBA Guidelines on Conflicts of Interest in International Arbitration
 - id: ym11 · type: read · creator: International Bar Association · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://www.ibanet.org/document?id=guidelines-on-conflicts-of-interest-in-international-arbitration-2024
 
 ### Introduction
 Guidelines sorting situations into red, orange and green lists according to how far they threaten an arbitrator's independence.
@@ -398,6 +405,7 @@ Guidelines sorting situations into red, orange and green lists according to how 
 ## *Halliburton v Chubb*
 - id: ym12 · type: read · creator: UK Supreme Court, with free case summaries · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://supremecourt.uk/cases/uksc-2018-0100.html
 
 ### Introduction
 An arbitrator sat in related cases without telling one party; the court held that disclosure of such overlapping appointments is a legal duty.
@@ -442,6 +450,7 @@ This stage compares the main rules for ad hoc and institutional arbitration and 
 ## UNCITRAL Arbitration Rules
 - id: ym13 · type: read · creator: United Nations Commission on International Trade Law (UNCITRAL) · year: 1976 · length: about 3 hours
 - access: free | free online
+- link: https://uncitral.un.org/en/texts/arbitration/contractualtexts/arbitration
 
 ### Introduction
 Rules for arbitration without an institution, used widely in commercial cases and by the Iran–United States Claims Tribunal.
@@ -498,6 +507,7 @@ A compromise between common and civil law on evidence, allowing narrow and speci
 ## ICC Arbitration Rules
 - id: ym15 · type: read · creator: International Chamber of Commerce · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://iccwbo.org/dispute-resolution/dispute-resolution-services/arbitration/rules-procedure/2021-arbitration-rules/
 
 ### Introduction
 The rules of the best-known arbitral institution, including Terms of Reference and the ICC Court's scrutiny of draft awards.
@@ -526,6 +536,7 @@ The rules of the best-known arbitral institution, including Terms of Reference a
 ## Prague Rules on the Efficient Conduct of Proceedings in International Arbitration
 - id: ym16 · type: read · creator: Working group of arbitration practitioners · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.praguerules.com/
 
 ### Introduction
 Rules inspired by civil law, giving the tribunal an active role and limiting document production to save time and cost.

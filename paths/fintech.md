@@ -243,6 +243,7 @@ The authors explain how M-Pesa grew so fast in Kenya through agents, a trusted b
 ## Fast payments: Enhancing the speed and availability of retail payments
 - id: jx7 · type: read · creator: Committee on Payments and Market Infrastructures, Bank for International Settlements · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://www.bis.org/publications/fast-payments-enhancing-speed-and-availability-retail-payments
 
 ### Introduction
 Central banks explain systems that move money between accounts in seconds, at any time of day, and what they mean for banks and users.
@@ -315,6 +316,7 @@ This stage covers fintech and financial inclusion, credit scoring from digital f
 ## On Fintech and Financial Inclusion
 - id: jx9 · type: read · creator: Thomas Philippon, National Bureau of Economic Research · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.bis.org/publications/working-paper-841-fintech-and-financial-inclusion
 
 ### Introduction
 Philippon asks whether fintech can lower the stubbornly high cost of finance and widen access, and warns that algorithms can still be biased.
@@ -443,6 +445,7 @@ This stage covers Ethereum's founding paper, a free textbook on cryptocurrencies
 ## Ethereum White Paper
 - id: jx13 · type: read · creator: Vitalik Buterin · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://ethereum.org/whitepaper/
 
 ### Introduction
 Buterin proposed a blockchain with a built-in programming language, so anyone could write smart contracts and new applications.
@@ -471,6 +474,7 @@ Buterin proposed a blockchain with a built-in programming language, so anyone co
 ## Bitcoin and Cryptocurrency Technologies
 - id: jx14 · type: read · creator: Arvind Narayanan, Joseph Bonneau, Edward Felten, Andrew Miller and Steven Goldfeder · year: 2016 · length: about 20 hours
 - access: free-and-paid | a free draft and a free course are online
+- link: https://bitcoinbook.cs.princeton.edu/
 
 ### Introduction
 A Princeton textbook explaining hashing, signatures, mining, consensus and anonymity, and where cryptocurrencies are weak.
@@ -499,6 +503,7 @@ A Princeton textbook explaining hashing, signatures, mining, consensus and anony
 ## Cryptocurrencies: looking beyond the hype
 - id: jx15 · type: read · creator: Bank for International Settlements, Annual Economic Report · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.bis.org/publications/aer-2018/cryptocurrencies-looking-beyond-hype
 
 ### Introduction
 The central banks' bank argues that decentralised trust is costly, that cryptocurrencies struggle to scale and that they are unstable as money.
@@ -599,6 +604,7 @@ Europe's payment law lets licensed third parties access bank accounts with custo
 ## Regulatory sandbox
 - id: jx18 · type: read · creator: UK Financial Conduct Authority · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.fca.org.uk/publication/research/regulatory-sandbox.pdf
 
 ### Introduction
 Britain's regulator proposed letting firms test new financial products with real customers under close supervision, an idea copied in many countries.
@@ -655,6 +661,7 @@ Europe's crypto law sets licences for service providers, reserve rules for stabl
 ## Financial Stability Implications from FinTech
 - id: jx20 · type: read · creator: Financial Stability Board · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://www.fsb.org/2017/06/financial-stability-implications-from-fintech/
 
 ### Introduction
 The body that coordinates financial regulators across the G20 lists fintech risks that need attention, such as cyber risk and reliance on a few outside providers.
@@ -699,6 +706,7 @@ The final stage covers China's digital currency, big tech firms in finance, arti
 ## Progress of Research and Development of E-CNY in China
 - id: jx21 · type: read · creator: People's Bank of China · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.pbc.gov.cn/en/3688110/3688172/4157443/4293696/2021072014364791207.pdf
 
 ### Introduction
 China's central bank explains its digital currency for retail payments, how it is issued through banks and how it limits anonymity.
@@ -727,6 +735,7 @@ China's central bank explains its digital currency for retail payments, how it i
 ## Big tech in finance: opportunities and risks
 - id: jx22 · type: read · creator: Bank for International Settlements, Annual Economic Report · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.bis.org/publications/aer-2019/big-tech-finance-opportunities-risks
 
 ### Introduction
 The BIS explains how firms such as Alibaba and Google use data, networks and activities to enter finance, and the new risks for competition and privacy.
@@ -755,6 +764,7 @@ The BIS explains how firms such as Alibaba and Google use data, networks and act
 ## The Financial Stability Implications of Artificial Intelligence
 - id: jx23 · type: read · creator: Financial Stability Board · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/
 
 ### Introduction
 The FSB examines how banks and insurers use AI and warns of risks such as reliance on a few providers, herd behaviour and cyber attacks.

@@ -727,6 +727,7 @@ Teaches the free R programming language for corpus work, from counting and regul
 ## Documenting large webtext corpora: a case study on the Colossal Clean Crawled Corpus
 - id: nv22 · type: read · creator: Jesse Dodge and colleagues, EMNLP · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://aclanthology.org/2021.emnlp-main.98/
 
 ### Introduction
 Examined a giant web corpus used to train language models and found that its filters removed minority voices disproportionately.
@@ -755,6 +756,7 @@ Examined a giant web corpus used to train language models and found that its fil
 ## Spoken BNC2014
 - id: nv23 · type: read · creator: Robbie Love and colleagues, Lancaster University and Cambridge University Press · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://eprints.whiterose.ac.uk/127536/1/ijcl.22.3.02lov.pdf
 
 ### Introduction
 About 11.5 million words of informal British conversation, recorded by members of the public on their smartphones.

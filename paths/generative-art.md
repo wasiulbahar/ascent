@@ -243,6 +243,7 @@ Plotter drawings of short lines on a grid, turned at random angles with gaps, by
 ## Computer Composition with Lines
 - id: wl7 · type: read · creator: A. Michael Noll (Bell Labs), with free explainers · year: 1964 · length: about 1 hour
 - access: free | free online
+- link: https://history.siggraph.org/artwork/a-michael-noll-computer-composition-with-lines
 
 ### Introduction
 Noll programmed a picture like a Mondrian painting and asked people which they preferred; most could not tell which was the computer's.
@@ -315,6 +316,7 @@ This stage covers instructions as art, threshold drawings from South India, medi
 ## Paragraphs on Conceptual Art
 - id: wl9 · type: read · creator: Sol LeWitt, *Artforum* · year: 1967 · length: about 1 hour
 - access: free | free online
+- link: https://www.artforum.com/features/paragraphs-on-conceptual-art-211354/
 
 ### Introduction
 LeWitt argues that the idea is what matters and that a plan, once made, can carry out the work like a machine.
@@ -399,6 +401,7 @@ The authors show that medieval designers used a set of girih tiles to make compl
 ## Schotter (Gravel)
 - id: wl12 · type: read · creator: Georg Nees, with free museum explainers · year: 1968 · length: about 1 hour
 - access: free | free online
+- link: https://collections.vam.ac.uk/item/O221321/schotter-print-nees-georg/
 
 ### Introduction
 A plotter drawing of rows of squares that become more and more disordered down the page, from order to chaos.
@@ -443,6 +446,7 @@ This stage covers a free book on growing plants with rules, a famous noise funct
 ## The Algorithmic Beauty of Plants
 - id: wl13 · type: read · creator: Przemysław Prusinkiewicz and Aristid Lindenmayer · year: 1990 · length: about 12 hours
 - access: free | free online
+- link: https://algorithmicbotany.org/papers/abop/abop.pdf
 
 ### Introduction
 A book showing how simple rewriting rules called L-systems can grow realistic branching plants and flowers on a computer.
@@ -527,6 +531,7 @@ A tour of fractals, chaos, cellular automata and adaptation, showing how simple 
 ## Form+Code in Design, Art, and Architecture
 - id: wl16 · type: read · creator: Casey Reas, Chandler McWilliams and LUST · year: 2010 · length: about 6 hours
 - access: free-and-paid | code examples are free online
+- link: https://formandcode.com/
 
 ### Introduction
 A short illustrated book on how code is used to repeat, transform, parameterise, visualise and simulate in design and art.
@@ -656,6 +661,7 @@ A platform where an artist's code is stored on a blockchain and each new piece i
 ## Flow fields
 - id: wl20 · type: read · creator: Tyler Hobbs (artist's website) · length: about 1 hour
 - access: free | free online
+- link: https://tylerxhobbs.com/words/flow-fields
 
 ### Introduction
 An artist's essay on drawing curves that follow a grid of angles, the technique behind his well-known series *Fidenza*.
@@ -729,6 +735,7 @@ Ridler photographed and labelled 10,000 tulips to train a network whose blooms c
 ## Excavating AI: The Politics of Images in Machine Learning Training Sets
 - id: wl22 · type: read · creator: Kate Crawford and Trevor Paglen · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://excavating.ai/
 
 ### Introduction
 An essay showing how labels for people in a famous image dataset contained offensive and biased categories, and what that means for AI art.

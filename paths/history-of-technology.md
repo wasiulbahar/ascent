@@ -374,6 +374,7 @@ A Ming dynasty scholar's illustrated encyclopedia of Chinese crafts, from rice f
 ## The Encyclopédie (plates and articles)
 - id: hh11 · type: read · creator: Denis Diderot and Jean le Rond d'Alembert (editors) · year: 1751–1772 · length: about 6 hours
 - access: free | free online, with English translations
+- link: https://encyclopedie.uchicago.edu/
 
 ### Introduction
 The French Enlightenment encyclopedia gave crafts and trades the same respect as philosophy, with thousands of detailed engraved plates of workshops.
@@ -760,6 +761,7 @@ A short book of big questions: can we predict technologies, do they determine hi
 ## Technology's Stories
 - id: hh23 · type: read · creator: Society for the History of Technology · length: about 4 hours
 - access: free | free online
+- link: https://www.technologystories.org/
 
 ### Introduction
 A free online magazine of short, readable essays by historians of technology on topics from bicycles to biotech.

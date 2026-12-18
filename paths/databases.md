@@ -217,6 +217,7 @@ Codd proposed storing data as relations (tables) independent of how it is stored
 ## PostgreSQL tutorial and SQLite documentation
 - id: db6 · type: read · creator: PostgreSQL Global Development Group and SQLite · length: about 15 hours
 - access: free | free online
+- link: https://www.postgresql.org/docs/current/tutorial.html
 
 ### Introduction
 Hands-on SQL with two open-source databases: joins, aggregates, subqueries, views and window functions.
@@ -317,6 +318,7 @@ This stage explains how databases work inside: B-trees, query optimisation, tran
 ## B-trees
 - id: db9 · type: read · creator: Rudolf Bayer and Edward McCreight's paper and CMU lectures · year: 1972 · length: about 4 hours
 - access: free | free online
+- link: https://doi.org/10.1007/BF00288683
 
 ### Introduction
 B-trees keep sorted data in wide, shallow trees so lookups need few disk reads; they power most database indexes.
@@ -345,6 +347,7 @@ B-trees keep sorted data in wide, shallow trees so lookups need few disk reads; 
 ## Access Path Selection in a Relational Database Management System
 - id: db10 · type: read · creator: Patricia Selinger and colleagues, IBM · year: 1979 · length: about 3 hours
 - access: free | free online
+- link: https://courses.cs.washington.edu/courses/cse444/25wi/papers/selinger79.pdf
 
 ### Introduction
 The paper behind cost-based query optimisation: estimate the cost of different plans and choose the cheapest.
@@ -401,6 +404,7 @@ Transactions are atomic, consistent, isolated and durable: all or nothing, even 
 ## Architecture of a Database System
 - id: db12 · type: read · creator: Joseph Hellerstein, Michael Stonebraker and James Hamilton · year: 2007 · length: about 8 hours
 - access: free | free online
+- link: https://www.cs.cmu.edu/~15721-f25/papers/DBMS_Architecture.pdf
 
 ### Introduction
 A free tour of how real database systems are organised: processes, query processors, storage managers and shared components.
@@ -473,6 +477,7 @@ A widely praised book on replication, partitioning, transactions and consistency
 ## CAP Twelve Years Later
 - id: db14 · type: read · creator: Eric Brewer · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed
 
 ### Introduction
 During a network partition, a distributed system must choose between consistency and availability; Brewer explains the nuance.
@@ -501,6 +506,7 @@ During a network partition, a distributed system must choose between consistency
 ## Dynamo: Amazon's Highly Available Key-value Store
 - id: db15 · type: read · creator: Giuseppe DeCandia and colleagues, Amazon · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html
 
 ### Introduction
 Amazon's shopping cart store chose availability, using consistent hashing and eventual consistency; it inspired many NoSQL databases.
@@ -529,6 +535,7 @@ Amazon's shopping cart store chose availability, using consistent hashing and ev
 ## Spanner: Google's Globally Distributed Database
 - id: db16 · type: read · creator: James Corbett and colleagues, Google · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://research.google/pubs/pub39966/
 
 ### Introduction
 Spanner uses atomic clocks and GPS to bound time uncertainty, giving consistent transactions across continents.
@@ -573,6 +580,7 @@ This stage covers making queries fast, how concurrency really works, a famous ba
 ## Use The Index, Luke
 - id: db17 · type: read · creator: Markus Winand · length: about 8 hours
 - access: free | free online
+- link: https://use-the-index-luke.com/
 
 ### Introduction
 A free guide to SQL indexing and performance for developers, explaining why queries are slow and how to fix them.
@@ -601,6 +609,7 @@ A free guide to SQL indexing and performance for developers, explaining why quer
 ## Concurrency control in PostgreSQL
 - id: db18 · type: read · creator: PostgreSQL documentation on MVCC · length: about 3 hours
 - access: free | free online
+- link: https://www.postgresql.org/docs/current/mvcc.html
 
 ### Introduction
 Multiversion concurrency control keeps old row versions so readers never block writers, with isolation levels choosing how strict to be.
@@ -629,6 +638,7 @@ Multiversion concurrency control keeps old row versions so readers never block w
 ## GitLab's 2017 database incident
 - id: db19 · type: read · creator: GitLab public postmortem · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/
 
 ### Introduction
 An engineer accidentally deleted a production database, and several backup methods turned out not to work; the company shared everything openly.
@@ -730,6 +740,7 @@ Seven principles for building privacy in from the start, such as privacy as the 
 ## SQL injection
 - id: db22 · type: read · creator: OWASP Foundation · length: about 2 hours
 - access: free | free online
+- link: https://owasp.org/www-community/attacks/SQL_Injection
 
 ### Introduction
 Building queries by pasting user input lets attackers run their own SQL; parameterised queries prevent it.
@@ -758,6 +769,7 @@ Building queries by pasting user input lets attackers run their own SQL; paramet
 ## Readings in Database Systems (the “Red Book”)
 - id: db23 · type: read · creator: Peter Bailis, Joseph Hellerstein and Michael Stonebraker · year: 2015 · length: about 15 hours
 - access: free | free online
+- link: https://www.kth.se/social/files/56dd988df27654517aa021e7/redbook-5th-edition.pdf
 
 ### Introduction
 Experts introduce the most important database papers, with candid commentary on what mattered and what didn't.

@@ -370,6 +370,7 @@ A long-running textbook on mortgages, loans, investment returns and the financin
 ## Land Value Capture: Tools to Finance Our Urban Future
 - id: xc11 · type: read · creator: Lourdes Germán and Allison Ehrich Bernstein, Lincoln Institute of Land Policy · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://www.lincolninst.edu/sites/default/files/pubfiles/land-value-capture-policy-brief.pdf
 
 ### Introduction
 Explains how governments can recover part of the rise in land value created by public investment, through fees, taxes and land sales.
@@ -398,6 +399,7 @@ Explains how governments can recover part of the rise in land value created by p
 ## Financing Transit-Oriented Development with Land Values
 - id: xc12 · type: read · creator: Hiroaki Suzuki, Jin Murakami, Yu-Hung Hong and Beth Tamayose, World Bank · year: 2015 · length: about 8 hours
 - access: free | free online
+- link: https://documents1.worldbank.org/curated/en/468551468165570019/pdf/936860PUB00ISB0TransportDevLV0final.pdf
 
 ### Introduction
 Studies how cities such as Hong Kong and Tokyo pay for rail by developing land around stations, and how others could follow.
@@ -470,6 +472,7 @@ Practical principles for building affordable homes, from working with communitie
 ## Remaking the Urban Mosaic: Participatory and Inclusive Land Readjustment
 - id: xc14 · type: read · creator: UN-Habitat and the Global Land Tool Network · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://unhabitat.org/sites/default/files/download-manager-files/Remaking%20the%20urban%20mosaic%20PILAR%20Book.pdf
 
 ### Introduction
 Explains how landowners can pool plots, give up some land for roads and services, and receive smaller but more valuable plots back.
@@ -626,6 +629,7 @@ A guide to projects that combine homes, offices, shops and public space, with ca
 ## The Business Case for Green Building
 - id: xc19 · type: read · creator: World Green Building Council · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://worldgbc.org/wp-content/uploads/2022/03/Business_Case_For_Green_Building_Report_WEB_2013-04-11-2.pdf
 
 ### Introduction
 Reviews evidence that green buildings need not cost much more to build and can bring higher values, lower running costs and healthier occupants.
@@ -726,6 +730,7 @@ Argues that the 2008 crisis and slow recovery were driven by household mortgage 
 ## Peak China Housing
 - id: xc22 · type: read · creator: Kenneth Rogoff and Yuanchen Yang, National Bureau of Economic Research · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w27697
 
 ### Introduction
 Argues that China's huge property sector, then about a quarter of its economy, had reached its peak and faced a long slowdown.
@@ -754,6 +759,7 @@ Argues that China's huge property sector, then about a quarter of its economy, h
 ## Report of the Special Rapporteur on adequate housing: the financialization of housing
 - id: xc23 · type: read · creator: Leilani Farha, UN Human Rights Council · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/861179/files/A_HRC_34_51-EN.pdf
 
 ### Introduction
 Warns that treating homes as assets for global investors has pushed up prices and pushed out residents, and calls for housing as a human right.

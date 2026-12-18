@@ -401,6 +401,7 @@ Essays on Ayurvedic, Unani and Chinese medicine as living traditions alongside b
 ## WHO traditional medicine strategy 2014–2023
 - id: mx12 · type: read · creator: World Health Organization · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241506096
 
 ### Introduction
 A strategy to help countries regulate traditional and complementary medicine, ensure safety and integrate useful practices into health systems.

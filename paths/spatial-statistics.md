@@ -628,6 +628,7 @@ A method that lets regression coefficients change from place to place, showing w
 ## Spatial Data Science: With Applications in R
 - id: qna19 · type: read · creator: Edzer Pebesma and Roger Bivand · year: 2023 · length: about 40 hours
 - access: free | free online
+- link: https://r-spatial.org/book/
 
 ### Introduction
 A free online book by two leading R developers covering data cubes, spatial regression, kriging and areal models.

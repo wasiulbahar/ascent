@@ -699,6 +699,7 @@ The final stage covers the IPCC on transport, shared, electric and automated veh
 ## Transport (IPCC AR6 Working Group III, Chapter 10)
 - id: tj21 · type: read · creator: Intergovernmental Panel on Climate Change · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter_10.pdf
 
 ### Introduction
 The IPCC's assessment of how passenger and freight transport can cut emissions through less travel demand, shifts to cleaner modes and electric vehicles.

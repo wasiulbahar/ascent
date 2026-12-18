@@ -120,6 +120,7 @@ An investigation into how antibiotics made cheap chicken possible and helped bre
 ## Poultry Development Review
 - id: tz3 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2013 · length: about 6 hours
 - access: free | free online
+- link: https://www.fao.org/3/a-i3531e.pdf
 
 ### Introduction
 A free review of poultry production systems worldwide, from backyard flocks to large farms, covering breeds, feed, disease and markets.
@@ -186,6 +187,7 @@ This stage covers the genomes behind chicken domestication, a new archaeological
 ## 863 genomes reveal the origin and domestication of chicken
 - id: tz5 · type: read · creator: Ming-Shan Wang and colleagues, *Cell Research* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7395088
 
 ### Introduction
 Genomes from chickens and wild junglefowl point to a red junglefowl subspecies in southern China and northern South-East Asia as the ancestor.
@@ -314,6 +316,7 @@ This stage covers the chicken genome, the standard text on bird physiology, how 
 ## Sequence and comparative analysis of the chicken genome provide unique perspectives on vertebrate evolution
 - id: tz9 · type: read · creator: International Chicken Genome Sequencing Consortium, *Nature* · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://www.nature.com/articles/nature03154
 
 ### Introduction
 The first bird genome, read from a red junglefowl hen, offered a bridge between mammal and fish genomes.
@@ -398,6 +401,7 @@ A free guide to how the hen's oviduct adds white, membranes and shell to the yol
 ## Growth, efficiency, and yield of commercial broilers from 1957, 1978, and 2005
 - id: tz12 · type: read · creator: Martin Zuidhof and colleagues, *Poultry Science* · year: 2014 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4988556
 
 ### Introduction
 Raising old and modern broiler strains side by side on the same feed showed how much breeding alone had changed growth.
@@ -470,6 +474,7 @@ A practical text on the energy, protein, amino acids, minerals and vitamins need
 ## Leg disorders in broiler chickens: prevalence, risk factors and prevention
 - id: tz14 · type: read · creator: Toby Knowles and colleagues, *PLoS ONE* · year: 2008 · length: about 1 hour
 - access: free | free online
+- link: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2212134/
 
 ### Introduction
 A survey of tens of thousands of birds found that more than a quarter walked poorly, linked to fast growth and farm conditions.
@@ -526,6 +531,7 @@ A scientific opinion recommending lower stocking densities and slower-growing br
 ## Council Directive 1999/74/EC on the protection of laying hens
 - id: tz16 · type: read · creator: Council of the European Union · year: 1999 · length: about 1 hour
 - access: free | free online
+- link: https://eur-lex.europa.eu/eli/dir/1999/74/oj/eng
 
 ### Introduction
 The law that banned conventional battery cages in the European Union from 2012, requiring nests, perches and more space.
@@ -570,6 +576,7 @@ This stage covers a field manual for village vaccination, how a leaky vaccine ma
 ## Controlling Newcastle Disease in Village Chickens: A Field Manual
 - id: tz17 · type: read · creator: Robyn Alders and Peter Spradbrow, ACIAR · year: 2001 · length: about 4 hours
 - access: free | free online
+- link: https://ageconsearch.umn.edu/record/114796/files/82.pdf
 
 ### Introduction
 A free manual on using a heat-tolerant vaccine, given as an eye drop by trained community vaccinators, to protect village flocks.
@@ -598,6 +605,7 @@ A free manual on using a heat-tolerant vaccine, given as an eye drop by trained 
 ## Imperfect vaccination can enhance the transmission of highly virulent pathogens
 - id: tz18 · type: read · creator: Andrew Read and colleagues, *PLoS Biology* · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002198
 
 ### Introduction
 Vaccines that stop chickens dying of Marek's disease but do not stop infection let deadlier strains of the virus survive and spread.
@@ -698,6 +706,7 @@ The final stage covers family poultry around the world, sexing eggs before they 
 ## Family poultry development: issues, opportunities and constraints
 - id: tz21 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2014 · length: about 4 hours
 - access: free | free online
+- link: https://www.fao.org/4/i3595e/i3595e.pdf
 
 ### Introduction
 Small flocks kept by families, often managed by women, supply food and cash in poor rural areas, and need simple support to thrive.

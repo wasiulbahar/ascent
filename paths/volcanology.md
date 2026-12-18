@@ -476,6 +476,7 @@ Newhall and Self proposed a simple 0 to 8 scale for eruption size, based on erup
 ## The 1980 Eruptions of Mount St. Helens, Washington
 - id: vo14 · type: read · creator: Peter Lipman and Donal Mullineaux (editors), US Geological Survey · year: 1981 · length: about 10 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/pp/1250/report.pdf
 
 ### Introduction
 The official scientific report on the eruption, which began with the largest landslide in recorded history and a sideways blast.
@@ -532,6 +533,7 @@ Voight explains how a small eruption melted ice and sent mudflows that killed ab
 ## Fire and Mud: Eruptions and Lahars of Mount Pinatubo, Philippines
 - id: vo16 · type: read · creator: Christopher Newhall and Raymundo Punongbayan (editors) · year: 1996 · length: about 20 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/pinatubo/contents.html
 
 ### Introduction
 Philippine and US scientists describe how they forecast the 1991 eruption in time to evacuate tens of thousands, and the lahars that followed for years.
@@ -661,6 +663,7 @@ A history of the 1815 eruption and its global effects, from famine in China and 
 ## Source of the great A.D. 1257 mystery eruption unveiled, Samalas volcano, Rinjani Volcanic Complex, Indonesia
 - id: vo20 · type: read · creator: Franck Lavigne and colleagues · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3801080/
 
 ### Introduction
 Ice cores showed a huge eruption around 1257 but not where; this team used old Javanese texts and fieldwork to find it on Lombok.
@@ -761,6 +764,7 @@ Lava poured from fissures in a neighbourhood for three months while the summit c
 ## Atmospheric waves and global seismoacoustic observations of the January 2022 Hunga eruption, Tonga
 - id: vo23 · type: read · creator: Robin Matoza and colleagues · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/api/citations/20230003439/downloads/Atmospheric%20waves%20and%20global%20seismoacoustic%20observations%20of%20the%20January%202022%20Hunga%20eruption%2C%20Tonga.pdf
 
 ### Introduction
 Instruments worldwide recorded a pressure wave from the Hunga eruption that circled the Earth several times, the largest since Krakatau.

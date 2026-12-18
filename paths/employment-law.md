@@ -121,6 +121,7 @@ A journalist worked undercover as a waitress, cleaner and shop worker to see whe
 ## The Declaration of Philadelphia
 - id: ef3 · type: read · creator: International Labour Organization · year: 1944 · length: about 1 hour
 - access: free | free online
+- link: https://webapps.ilo.org/static/english/inwork/cb-policy-guide/declarationofPhiladelphia1944.pdf
 
 ### Introduction
 The ILO's restatement of its aims, declaring that labour is not a commodity and that poverty anywhere is a danger to prosperity everywhere.
@@ -188,6 +189,7 @@ This stage covers lorry drivers who were not employees, app drivers who were wor
 ## *Ready Mixed Concrete v Minister of Pensions*
 - id: ef5 · type: read · creator: English High Court, with free case summaries · year: 1968 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/ew/cases/EWHC/QB/1967/3.html
 
 ### Introduction
 Owner-drivers of concrete lorries were held to be self-employed, in a judgment setting out a classic test of control and mutual obligation.
@@ -216,6 +218,7 @@ Owner-drivers of concrete lorries were held to be self-employed, in a judgment s
 ## *Uber BV v Aslam*
 - id: ef6 · type: read · creator: UK Supreme Court, with free case summaries · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.supremecourt.uk/cases/uksc-2019-0029.html
 
 ### Introduction
 Uber drivers were held to be workers, not independent contractors, because Uber controlled pay, terms and how they worked.
@@ -244,6 +247,7 @@ Uber drivers were held to be workers, not independent contractors, because Uber 
 ## *Dynamex Operations West v Superior Court*
 - id: ef7 · type: read · creator: Supreme Court of California, with free case summaries · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://courts.ca.gov/opinions/archive/S222732.PDF
 
 ### Introduction
 Delivery drivers were presumed employees unless the company could pass all three parts of an 'ABC' test.
@@ -344,6 +348,7 @@ Requirements for a school diploma and aptitude tests that excluded Black workers
 ## *Vishaka v State of Rajasthan*
 - id: ef10 · type: read · creator: Supreme Court of India, with free case summaries · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://ruralindiaonline.org/en/library/resource/vishaka-ors-vs-state-of-rajasthan-ors-1997/
 
 ### Introduction
 After a social worker was attacked for stopping a child marriage, the court laid down binding guidelines against sexual harassment at work.
@@ -372,6 +377,7 @@ After a social worker was attacked for stopping a child marriage, the court laid
 ## *Bostock v Clayton County*
 - id: ef11 · type: read · creator: US Supreme Court, with free case summaries · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.supremecourt.gov/opinions/19pdf/17-1618_hfci.pdf
 
 ### Introduction
 Firing someone for being gay or transgender was held to be discrimination because of sex under the Civil Rights Act.
@@ -400,6 +406,7 @@ Firing someone for being gay or transgender was held to be discrimination becaus
 ## Equal Remuneration Convention (C100)
 - id: ef12 · type: read · creator: International Labour Organization · year: 1951 · length: about 1 hour
 - access: free | free online
+- link: https://www.ilo.org/publications/equal-remuneration-convention-1951-no-100
 
 ### Introduction
 The ILO convention requiring equal pay for men and women for work of equal value, not just the same work.
@@ -444,6 +451,7 @@ This stage covers the case that ended the *Lochner* era, Europe's working time l
 ## *West Coast Hotel Co v Parrish*
 - id: ef13 · type: read · creator: US Supreme Court, with free case summaries · year: 1937 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/USREPORTS-300/USREPORTS-300-379
 
 ### Introduction
 A hotel chambermaid won back pay under Washington state's minimum wage law for women, ending the *Lochner* era.
@@ -500,6 +508,7 @@ EU rules limiting the average working week to 48 hours and guaranteeing daily re
 ## *Polkey v A E Dayton Services*
 - id: ef15 · type: read · creator: UK House of Lords, with free case summaries · year: 1987 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1987/8.html
 
 ### Introduction
 A van driver made redundant without consultation was unfairly dismissed, even if consultation would not have changed the outcome.
@@ -572,6 +581,7 @@ This stage covers the global standard on freedom of association, the case that u
 ## Freedom of Association and Protection of the Right to Organise Convention (C87)
 - id: ef17 · type: read · creator: International Labour Organization · year: 1948 · length: about 1 hour
 - access: free | free online
+- link: https://hrlibrary.umn.edu/instree/m1fapro.htm
 
 ### Introduction
 The ILO convention guaranteeing workers and employers the right to form and join organisations of their own choosing without prior permission.
@@ -600,6 +610,7 @@ The ILO convention guaranteeing workers and employers the right to form and join
 ## *NLRB v Jones & Laughlin Steel Corp*
 - id: ef18 · type: read · creator: US Supreme Court, with free case summaries · year: 1937 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/301/1
 
 ### Introduction
 A steel company fired union members, and the court upheld the National Labor Relations Act protecting the right to organise.
@@ -656,6 +667,7 @@ A Finnish ferry company wanted to reflag a ship to Estonia; strike action agains
 ## South Africa's Labour Relations Act
 - id: ef20 · type: read · creator: Parliament of South Africa, with free guides · year: 1995 · length: about 3 hours
 - access: free | free online
+- link: https://www.gov.za/sites/default/files/gcis_document/201409/act66-1995labourrelations.pdf
 
 ### Introduction
 A post-apartheid law protecting the right to strike and creating a body for conciliation, mediation and arbitration of workplace disputes.
@@ -700,6 +712,7 @@ The final stage covers the ILO's plan for the future of work, a philosopher's vi
 ## Work for a Brighter Future
 - id: ef21 · type: read · creator: ILO Global Commission on the Future of Work · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.ilo.org/publications/work-brighter-future
 
 ### Introduction
 A report calling for a human-centred agenda, including a universal labour guarantee, lifelong learning and fair rules for platform work.

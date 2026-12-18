@@ -764,6 +764,7 @@ A free digital library of millions of pages of old film magazines and trade pape
 ## Women Film Pioneers Project
 - id: lq23 · type: read · creator: Jane M. Gaines and colleagues (Columbia University Libraries) · year: 2013 · length: about 5 hours
 - access: free | free online
+- link: https://wfpp.columbia.edu/
 
 ### Introduction
 A free online resource with profiles of hundreds of women who worked in silent cinema around the world as directors, writers, producers and more.

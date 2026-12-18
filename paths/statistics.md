@@ -367,6 +367,7 @@ A Nobel-winning psychologist explains the mental shortcuts that make us misjudge
 ## Seeing Theory
 - id: st12 · type: read · creator: Daniel Kunin and others, Brown University · length: about 3 hours
 - access: free | free online
+- link: https://seeing-theory.brown.edu/
 
 ### Introduction
 Beautiful interactive visual explanations of probability and statistics: chance events, distributions, the central limit theorem and regression. Play with each one until the idea clicks.
@@ -586,6 +587,7 @@ Two economists, one of whom later shared a Nobel Prize, explain methods for find
 ## An Introduction to Statistical Learning
 - id: st19 · type: read · creator: Gareth James, Daniela Witten, Trevor Hastie and Robert Tibshirani · year: 2013 (2nd edition 2021) · length: about 30 hours for selected chapters
 - access: free | free PDF from the authors
+- link: https://www.statlearning.com/
 
 ### Introduction
 The standard introduction to statistical learning, the statistics behind machine learning: regression, classification, resampling, trees and more, with code labs.
@@ -614,6 +616,7 @@ The standard introduction to statistical learning, the statistics behind machine
 ## R for Data Science
 - id: st20 · type: read · creator: Hadley Wickham, Mine Çetinkaya-Rundel and Garrett Grolemund · year: 2017 (2nd edition 2023) · length: about 25 hours
 - access: free | free online
+- link: https://r4ds.hadley.nz/
 
 ### Introduction
 A free book on doing data analysis in the R language: importing, tidying, transforming, visualising and modelling data, then communicating results. (Learners who prefer Python can use the free *Python Data Science Handbook* instead.)
@@ -683,6 +686,7 @@ A psychologist explains the replication crisis: many published findings, especia
 ## Why Most Published Research Findings Are False
 - id: st22 · type: read · creator: John P. A. Ioannidis · year: 2005 · length: about 2 hours
 - access: free | free in *PLOS Medicine*
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1182327/
 
 ### Introduction
 A short, famous paper showing mathematically that when studies are small, effects are small, many relationships are tested, and there is flexibility and bias, most claimed findings are likely to be false.

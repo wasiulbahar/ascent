@@ -402,6 +402,7 @@ A comparison of national systems showing how they are coordinated by a triangle 
 ## The Road to Academic Excellence: The Making of World-Class Research Universities
 - id: qh12 · type: read · creator: Philip G. Altbach and Jamil Salmi (editors), World Bank · year: 2011 · length: about 10 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/930fdcf7-3d06-5645-ac35-0a6c7b5dbf0b
 
 ### Introduction
 Case studies of new and rising research universities in countries such as China, India, Chile, Nigeria and Russia.
@@ -630,6 +631,7 @@ Using data on millions of students, the study shows which US colleges admit poor
 ## The Bologna Declaration
 - id: qh19 · type: read · creator: European ministers of education · year: 1999 · length: about 1 hour
 - access: free | free online
+- link: https://ehea.info/media.ehea.info/file/Ministerial_conferences/02/8/1999_Bologna_Declaration_English_553028.pdf
 
 ### Introduction
 A declaration by 29 European countries to create comparable degrees and a European Higher Education Area, later joined by many more.
@@ -758,6 +760,7 @@ A comparison of four English-speaking countries showing universities and academi
 ## Higher Education in Developing Countries: Peril and Promise
 - id: qh23 · type: read · creator: Task Force on Higher Education and Society (World Bank and UNESCO) · year: 2000 · length: about 5 hours
 - access: free | free online
+- link: https://documents1.worldbank.org/curated/en/345111467989458740/text/multi-page.txt
 
 ### Introduction
 An international task force argued that higher education is essential for development, not a luxury, and called for more investment.

@@ -372,6 +372,7 @@ Experts explain how photos, videos and posts found online can be discovered, ver
 ## Global Right to Information Rating
 - id: lw11 · type: read · creator: Centre for Law and Democracy and Access Info Europe · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.rti-rating.org/
 
 ### Introduction
 A free ranking of access-to-information laws worldwide, scoring how well each country lets the public obtain government records.
@@ -400,6 +401,7 @@ A free ranking of access-to-information laws worldwide, scoring how well each co
 ## OpenCorporates
 - id: lw12 · type: read · creator: OpenCorporates · year: 2010 · length: about 2 hours
 - access: free | free to search
+- link: https://opencorporates.com/
 
 ### Introduction
 The largest open database of companies in the world, used by reporters to trace owners, directors and shell companies across borders.
@@ -528,6 +530,7 @@ South African reporters used a huge cache of leaked emails to show how a busines
 ## The Russian Laundromat
 - id: lw16 · type: read · creator: Organized Crime and Corruption Reporting Project (OCCRP) and *Novaya Gazeta* · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://www.occrp.org/en/project/the-russian-laundromat-exposed/the-russian-laundromat-exposed
 
 ### Introduction
 Reporters traced billions of dollars moved out of Russia through fake debts, Moldovan courts and banks in Latvia.

@@ -149,6 +149,7 @@ A podcast that interviews leading finance researchers about diversification, fac
 ## Foundations of portfolio theory
 - id: kdi4 · type: read · creator: Harry Markowitz (Nobel lecture) · year: 1990 · length: about 2 hours
 - access: free | free on the Nobel Prize website
+- link: https://www.nobelprize.org/nobel_prizes/economic-sciences/laureates/1990/markowitz-lecture.html
 
 ### Introduction
 Markowitz's Nobel lecture explains how he came to see a portfolio as a trade-off between mean and variance, and how the theory grew.
@@ -627,6 +628,7 @@ Across many data sets, none of fourteen optimised models reliably beat a portfol
 ## Leverage aversion and risk parity
 - id: kdi19 · type: read · creator: Clifford Asness, Andrea Frazzini and Lasse H. Pedersen · year: 2012 · length: about 2 hours
 - access: free-and-paid | a free version is on the AQR website
+- link: https://www.aqr.com/-/media/AQR/Documents/Insights/Journal-Article/Leverage-Aversion-and-Risk-Parity.pdf
 
 ### Introduction
 Risk parity spreads risk evenly across asset classes; the authors argue it works partly because many investors avoid borrowing.
@@ -699,6 +701,7 @@ The final stage covers value and momentum across markets, a free library of fact
 ## Value and momentum everywhere
 - id: kdi21 · type: read · creator: Clifford Asness, Tobias Moskowitz and Lasse H. Pedersen · year: 2013 · length: about 3 hours
 - access: free-and-paid | a free version is on the AQR website
+- link: https://pages.stern.nyu.edu/~lpederse/papers/ValMomEverywhere.pdf
 
 ### Introduction
 The authors find value and momentum premiums in shares, bonds, currencies and commodities across many countries.
@@ -727,6 +730,7 @@ The authors find value and momentum premiums in shares, bonds, currencies and co
 ## Kenneth R. French data library
 - id: kdi22 · type: read · creator: Kenneth R. French · length: about 3 hours
 - access: free | free online
+- link: https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html
 
 ### Introduction
 A free library of factor returns and portfolios for many countries, used by students and researchers around the world.
@@ -755,6 +759,7 @@ A free library of factor returns and portfolios for many countries, used by stud
 ## Responsible investing: the ESG-efficient frontier
 - id: kdi23 · type: read · creator: Lasse H. Pedersen, Shaun Fitzgibbons and Lukasz Pomorski · year: 2021 · length: about 3 hours
 - access: free-and-paid | a free working-paper version is available
+- link: https://research-api.cbs.dk/ws/portalfiles/portal/68795021/Heje_Pedersen_Fitzgibbons_Pomorski_Resposible_Investing_PublishersVersion.pdf
 
 ### Introduction
 The authors extend the efficient frontier to include sustainability scores, showing the trade-off between ESG goals and the Sharpe ratio.

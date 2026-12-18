@@ -259,6 +259,7 @@ A collection of short verses of the Buddha's teaching on mind, ethics and libera
 ## The Edicts of Ashoka
 - id: sa8 · type: read · creator: Emperor Ashoka (translated by Ven. S. Dhammika) · year: c. 260–232 BCE · length: about 2 hours
 - access: free | free online
+- link: https://accesstoinsight.org/lib/authors/dhammika/wheel386.html
 
 ### Introduction
 Inscriptions carved on rocks and pillars across the Mauryan Empire, in which Ashoka expresses remorse for the bloody conquest of Kalinga and promotes dhamma: tolerance, non-violence and welfare.

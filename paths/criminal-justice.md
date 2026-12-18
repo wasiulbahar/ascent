@@ -657,6 +657,7 @@ A study of the community courts that tried genocide suspects in Rwanda, judged b
 ## Drug Decriminalization in Portugal
 - id: dw20 · type: read · creator: Glenn Greenwald, Cato Institute · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://www.cato.org/white-paper/drug-decriminalization-portugal-lessons-creating-fair-successful-drug-policies
 
 ### Introduction
 A report on Portugal's 2001 decision to treat personal drug possession as an administrative matter rather than a crime.
@@ -757,6 +758,7 @@ An argument that expanding prisons and shrinking welfare together form a new way
 ## Machine Bias
 - id: dw23 · type: read · creator: Julia Angwin, Jeff Larson, Surya Mattu and Lauren Kirchner, ProPublica · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing
 
 ### Introduction
 An investigation finding that a risk-scoring algorithm used in US courts wrongly flagged black defendants as future criminals far more often than white ones.

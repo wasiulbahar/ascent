@@ -121,6 +121,7 @@ Explains why managers overestimate benefits and underestimate costs of new proje
 ## Guide to Cost-Benefit Analysis of Investment Projects
 - id: jhi3 · type: read · creator: European Commission · year: 2014 · length: about 10 hours
 - access: free | free online
+- link: https://jaspers.eib.org/files/library/2014/dg-regio-cba-guide-for-2014-2020.pdf
 
 ### Introduction
 A free guide showing step by step how to judge whether a road, rail line, power plant or other public project is worth funding.
@@ -343,6 +344,7 @@ Introduced adjusted present value: value a project as if paid for entirely with 
 ## Why Do Firms Use High Discount Rates?
 - id: jhi10 · type: read · creator: Ravi Jagannathan, David Matsa, Iwan Meier and Vefa Tarhan, *Journal of Financial Economics* · year: 2016 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://doi.org/10.1016/j.jfineco.2016.01.012
 
 ### Introduction
 A survey of finance chiefs finding that hurdle rates exceed the cost of capital, largely because firms lack the managers and staff to run every good project.
@@ -371,6 +373,7 @@ A survey of finance chiefs finding that hurdle rates exceed the cost of capital,
 ## Corporate Discount Rates
 - id: jhi11 · type: read · creator: Niels Gormsen and Kilian Huber, National Bureau of Economic Research · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w31329
 
 ### Introduction
 Using what managers say in earnings calls around the world, finds that the discount rates firms use move only weakly with their cost of capital.
@@ -399,6 +402,7 @@ Using what managers say in earnings calls around the world, finds that the disco
 ## Corporate Finance in Europe: Confronting Theory with Practice
 - id: jhi12 · type: read · creator: Dirk Brounen, Abe de Jong and Kees Koedijk, *Financial Management* · year: 2004 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://repub.eur.nl/pub/1111/ERS%202004%20002%20F&A.pdf
 
 ### Introduction
 A survey of firms in Britain, the Netherlands, Germany and France finding that the simple payback period was used more widely than in the United States.
@@ -599,6 +603,7 @@ A field study showing that investment decisions are shaped long before the board
 ## Agency, Information and Corporate Investment
 - id: jhi18 · type: read · creator: Jeremy Stein, *Handbook of the Economics of Finance* · year: 2003 · length: about 4 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w8342
 
 ### Introduction
 A survey of how managers' own goals and unequal information lead to too much or too little investment, from empire building to short-termism.
@@ -699,6 +704,7 @@ The final stage covers social cost-benefit analysis for developing countries, th
 ## Guidelines for Project Evaluation
 - id: jhi21 · type: read · creator: Partha Dasgupta, Stephen Marglin and Amartya Sen, UNIDO · year: 1972 · length: about 15 hours
 - access: free | free online
+- link: https://downloads.unido.org/ot/46/88/4688269/double%20-%20Guidelines%20for%20Project%20Evaluation.pdf
 
 ### Introduction
 A guide for developing countries on judging projects by their value to society, using shadow prices when market prices mislead.
@@ -727,6 +733,7 @@ A guide for developing countries on judging projects by their value to society, 
 ## Guidelines for the Economic Analysis of Projects
 - id: jhi22 · type: read · creator: Asian Development Bank · year: 2017 · length: about 8 hours
 - access: free | free online
+- link: https://www.adb.org/documents/guidelines-economic-analysis-projects
 
 ### Introduction
 The Asian Development Bank's rules for judging whether projects benefit the economy, including how to set the discount rate and value time and health.

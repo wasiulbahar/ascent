@@ -273,6 +273,7 @@ The MIT textbook that built chemical engineering on unit operations backed by ph
 ## The Houdry process for catalytic cracking
 - id: hu8 · type: read · creator: American Chemical Society (National Historic Chemical Landmark) · year: 1996 · length: about 1 hour
 - access: free | free online
+- link: https://www.acs.org/education/whatischemistry/landmarks/houdry.html
 
 ### Introduction
 How Eugène Houdry used a solid catalyst to break heavy oil into petrol, a process first run at large scale in 1937.

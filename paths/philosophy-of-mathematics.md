@@ -92,6 +92,7 @@ A lively, award-winning look at what mathematicians actually do, mixing history,
 ## Philosophy of Mathematics (Stanford Encyclopedia of Philosophy)
 - id: hx2 · type: read · creator: Leon Horsten · length: about 4 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/philosophy-mathematics/
 
 ### Introduction
 A free, carefully kept overview of the main schools, from logicism and intuitionism to structuralism and the philosophy of mathematical practice.
@@ -506,6 +507,7 @@ A careful logician explains what the incompleteness theorems really say and corr
 ## Gödel's Incompleteness Theorems (Stanford Encyclopedia of Philosophy)
 - id: hx15 · type: read · creator: Panu Raatikainen · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/goedel-incompleteness/
 
 ### Introduction
 A free, precise statement of both incompleteness theorems, how they are proved and what they imply for Hilbert's programme.
@@ -706,6 +708,7 @@ The final stage covers a great mathematician on what proof is for, the philosoph
 ## On Proof and Progress in Mathematics
 - id: hx21 · type: read · creator: William P. Thurston · year: 1994 · length: about 2 hours
 - access: free | free online (arXiv)
+- link: https://arxiv.org/abs/math/9404236
 
 ### Introduction
 Thurston argues that the point of proof is human understanding, and that mathematics advances by people sharing ways of thinking.

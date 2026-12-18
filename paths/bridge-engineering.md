@@ -345,6 +345,7 @@ A widely used textbook on bridge design by load and resistance factor design, co
 ## LRFD Design Example for Steel Girder Superstructure Bridge
 - id: kqa10 · type: read · creator: US Federal Highway Administration · year: 2003 · length: about 10 hours
 - access: free | free online
+- link: https://www.fhwa.dot.gov/bridge/lrfd/lrfdtoc.cfm
 
 ### Introduction
 A free, step-by-step worked design of a continuous steel girder bridge, showing every load combination and check a designer makes.
@@ -474,6 +475,7 @@ A Swiss designer of famous concrete bridges explains prestressing, girder and ar
 ## Steel Bridge Design Handbook
 - id: kqa14 · type: read · creator: US Federal Highway Administration · year: 2015 · length: about 20 hours for selected chapters
 - access: free | free online
+- link: https://www.fhwa.dot.gov/bridge/steel/pubs/hif16002/
 
 ### Introduction
 A free set of guides on steel bridge types, materials, fatigue, connections, corrosion protection and fabrication, with design examples.
@@ -602,6 +604,7 @@ A Danish engineer's standard book on suspension and cable-stayed bridges: cable 
 ## The Failure of the Tacoma Narrows Bridge
 - id: kqa18 · type: read · creator: Othmar Ammann, Theodore von Kármán and Glenn Woodruff · year: 1941 · length: about 4 hours
 - access: free | free online
+- link: https://authors.library.caltech.edu/records/q1ehq-5e206/preview/The_Failure_of_the_Tacoma_Narrows_Bridge.pdf
 
 ### Introduction
 The official report of the board of engineers on why the slender new bridge twisted apart in a 68 km/h wind, which made wind tunnel testing standard for long spans.
@@ -702,6 +705,7 @@ The final stage studies two collapse inquiries, the manual inspectors use to kee
 ## Collapse of I-35W Highway Bridge, Minneapolis
 - id: kqa21 · type: read · creator: US National Transportation Safety Board · year: 2008 · length: about 5 hours
 - access: free | free online
+- link: https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR0803.pdf
 
 ### Introduction
 In 2007 a steel truss bridge fell into the Mississippi River, killing 13 people. The NTSB traced the collapse to gusset plates that were too thin from the original design.
@@ -758,6 +762,7 @@ A steel box girder span collapsed during construction in Melbourne in 1970, kill
 ## Bridge Inspector's Reference Manual
 - id: kqa23 · type: read · creator: US Federal Highway Administration · year: 2012 · length: about 15 hours for selected chapters
 - access: free | free online
+- link: https://www.fhwa.dot.gov/bridge/nbis/pubs/nhi23024.pdf
 
 ### Introduction
 The free manual used to train bridge inspectors: how materials decay, what cracks and corrosion look like, and how to rate the condition of each part.

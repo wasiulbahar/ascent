@@ -92,6 +92,7 @@ A step-by-step guide to terminology work from Canada's Translation Bureau, cover
 ## IATE: Interactive Terminology for Europe
 - id: xx2 · type: read · creator: European Union institutions · length: about 3 hours
 - access: free | free online
+- link: https://iate.europa.eu/home
 
 ### Introduction
 The shared term bank of the EU institutions, used by translators to find agreed terms in every official EU language.
@@ -120,6 +121,7 @@ The shared term bank of the EU institutions, used by translators to find agreed 
 ## UNTERM
 - id: xx3 · type: read · creator: United Nations · length: about 2 hours
 - access: free | free online
+- link: https://unterm.un.org/unterm2/en
 
 ### Introduction
 The United Nations terminology database, giving terms and names in the six official UN languages, including Arabic and Chinese.
@@ -500,6 +502,7 @@ Chapters by experts on term extraction, term bases, standards, quality and termi
 ## SKOS Simple Knowledge Organization System Reference
 - id: xx15 · type: read · creator: World Wide Web Consortium (W3C) · year: 2009 · length: about 4 hours
 - access: free | free online
+- link: https://www.w3.org/TR/skos-reference/
 
 ### Introduction
 A web standard for publishing thesauri, classifications and term lists as linked data, with broader and narrower links between concepts.
@@ -628,6 +631,7 @@ The international list of anatomical names in Latin with English equivalents, de
 ## ICD-11: International Classification of Diseases
 - id: xx19 · type: read · creator: World Health Organization · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://icd.who.int/en
 
 ### Introduction
 The WHO's global classification of diseases and conditions, used to record causes of death and illness and available in many languages.
@@ -656,6 +660,7 @@ The WHO's global classification of diseases and conditions, used to record cause
 ## WIPO Pearl
 - id: xx20 · type: read · creator: World Intellectual Property Organization · length: about 2 hours
 - access: free | free online
+- link: https://www.wipo.int/wipopearl/
 
 ### Introduction
 A free multilingual term bank of technical terms from patents, with concept maps linking related terms across ten languages.
@@ -728,6 +733,7 @@ A classic review of how computers find terms in texts using word patterns and st
 ## AGROVOC
 - id: xx22 · type: read · creator: Food and Agriculture Organization of the United Nations (FAO) · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/agrovoc/?page=1
 
 ### Introduction
 The FAO's multilingual thesaurus of food, farming and environment concepts, published as linked data in more than 40 languages.
@@ -756,6 +762,7 @@ The FAO's multilingual thesaurus of food, farming and environment concepts, publ
 ## Wikidata
 - id: xx23 · type: read · creator: Wikimedia Foundation and volunteers · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.wikidata.org/wiki/Wikidata:Main_Page
 
 ### Introduction
 A free, shared knowledge base where each concept has an identifier and labels in hundreds of languages, used by many term projects.

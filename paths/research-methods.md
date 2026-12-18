@@ -92,6 +92,7 @@ A clear guide to judging research papers, especially in health: what question, w
 ## Research Methods Knowledge Base
 - id: rm2 · type: read · creator: William M. K. Trochim · length: about 15 hours
 - access: free | free online
+- link: https://conjointly.com/kb/
 
 ### Introduction
 A free online reference on research design, sampling, measurement, validity and analysis for the social sciences.
@@ -599,6 +600,7 @@ Repeating 100 psychology studies found fewer than half reproduced the original r
 ## Why Most Published Research Findings Are False
 - id: rm18 · type: read · creator: John Ioannidis, *PLOS Medicine* · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1371/journal.pmed.0020124
 
 ### Introduction
 Small studies, small effects, flexible analysis and bias make false positive findings common.
@@ -699,6 +701,7 @@ The final stage covers systematic reviews, reporting them, managing data, and re
 ## Cochrane Handbook for Systematic Reviews of Interventions
 - id: rm21 · type: read · creator: Cochrane · length: about 15 hours
 - access: free | free online
+- link: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current
 
 ### Introduction
 How to search, select, appraise and combine all relevant studies on a question, including meta-analysis.
@@ -727,6 +730,7 @@ How to search, select, appraise and combine all relevant studies on a question, 
 ## PRISMA 2020
 - id: rm22 · type: read · creator: PRISMA group · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8005924
 
 ### Introduction
 A checklist and flow diagram for reporting systematic reviews transparently, showing how studies were found and selected.
@@ -755,6 +759,7 @@ A checklist and flow diagram for reporting systematic reviews transparently, sho
 ## The FAIR Guiding Principles
 - id: rm23 · type: read · creator: Mark Wilkinson and colleagues, *Scientific Data* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://www.nature.com/articles/sdata201618
 
 ### Introduction
 Research data should be Findable, Accessible, Interoperable and Reusable.
@@ -783,6 +788,7 @@ Research data should be Findable, Accessible, Interoperable and Reusable.
 ## Singapore Statement on Research Integrity
 - id: rm24 · type: read · creator: World Conferences on Research Integrity · year: 2010 · length: about 1 hour
 - access: free | free online
+- link: https://wcrif.org/singapore-statement
 
 ### Introduction
 Global principles of honesty, accountability, professional courtesy and good stewardship in research.

@@ -64,6 +64,7 @@ Begin with the world's best-known wildlife photography contest, a master's portr
 ## Wildlife Photographer of the Year
 - id: kei1 · type: read · creator: Natural History Museum, London · year: 1965 · length: about 3 hours
 - access: free | free online galleries
+- link: https://www.nhm.ac.uk/wpy/gallery
 
 ### Introduction
 A yearly international contest whose winning images, from close-up insects to vast landscapes, are shown online with notes on how they were made.
@@ -445,6 +446,7 @@ This stage covers two ethics codes, a famous contest scandal and a report on cru
 ## Audubon's Guide to Ethical Bird Photography and Videography
 - id: kei13 · type: read · creator: National Audubon Society · length: about 1 hour
 - access: free | free online
+- link: https://www.audubon.org/get-outside/audubons-guide-ethical-bird-photography
 
 ### Introduction
 Rules for photographing birds without harm: keep distance, avoid nests, do not bait owls, and be careful with recorded calls and drones.
@@ -529,6 +531,7 @@ A winning picture of a wolf leaping a gate was disqualified when judges conclude
 ## A Close Up on Cruelty
 - id: kei16 · type: read · creator: World Animal Protection · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://www.worldanimalprotection.ca/siteassets/reports-pdfs/A-close-up-on-cruelty-2017-10
 
 ### Introduction
 A report on wild animals captured and held so tourists in the Amazon could take selfies with them, and a pledge for responsible animal photos.
@@ -629,6 +632,7 @@ A group of photographers who team up with scientists and campaigners to make ima
 ## Unmanned aircraft systems as a new source of disturbance for wildlife: a systematic review
 - id: kei19 · type: read · creator: Margarita Mulero-Pázmány and colleagues, *PLOS ONE* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178448
 
 ### Introduction
 A review of studies on how drones affect animals, finding that noise, height and approach angle matter and that birds can react strongly.
@@ -657,6 +661,7 @@ A review of studies on how drones affect animals, finding that noise, height and
 ## Memorial to a Species
 - id: kei20 · type: read · creator: Brent Stirton · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://www.nhm.ac.uk/wpy/gallery/2017-memorial-to-a-species
 
 ### Introduction
 A photograph of a black rhino killed for its horn in South Africa, which won Wildlife Photographer of the Year and sparked debate about showing death.

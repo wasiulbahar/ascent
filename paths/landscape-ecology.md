@@ -445,6 +445,7 @@ This stage covers a global synthesis of fragmentation, the Amazon fragments expe
 ## Habitat fragmentation and its lasting impact on Earth's ecosystems
 - id: le13 · type: read · creator: Nick Haddad and colleagues, *Science Advances* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4643828/
 
 ### Introduction
 A synthesis of long-term experiments on five continents shows that fragmentation lowers biodiversity and harms ecosystems over time.
@@ -601,6 +602,7 @@ Fahrig separated habitat loss from fragmentation itself and found that loss has 
 ## The Satoyama Initiative
 - id: le18 · type: read · creator: Japan's Ministry of the Environment and UNU-IAS · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://satoyamainitiative.org/concept/satoyama-initiative/
 
 ### Introduction
 An international effort, named after Japan's mosaic of villages, rice fields and woods, to support landscapes where farming and nature thrive together.
@@ -730,6 +732,7 @@ After wolves returned, elk and bison became more watchful, suggesting that fear 
 ## Sixteen years of change in the global terrestrial human footprint
 - id: le22 · type: read · creator: Oscar Venter and colleagues, *Nature Communications* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4996975/
 
 ### Introduction
 Global maps of roads, farms, night lights and population show that human pressure on land grew between 1993 and 2009, though slower than the economy.

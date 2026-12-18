@@ -64,6 +64,7 @@ Begin with a free encyclopedia entry, a free classic on proofs and types, a stan
 ## Proof theory (Stanford Encyclopedia of Philosophy)
 - id: jka1 · type: read · creator: Michael Rathjen and Wilfried Sieg · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/proof-theory/
 
 ### Introduction
 A free overview of proof theory's history and methods, from Hilbert's programme to ordinal analysis.
@@ -92,6 +93,7 @@ A free overview of proof theory's history and methods, from Hilbert's programme 
 ## Proofs and Types
 - id: jka2 · type: read · creator: Jean-Yves Girard, Yves Lafont and Paul Taylor · year: 1989 · length: about 25 hours
 - access: free | free online
+- link: https://www.paultaylor.eu/stable/Proofs+Types
 
 ### Introduction
 A short classic, now free online, on natural deduction, normalisation and the link between proofs and typed programs.
@@ -215,6 +217,7 @@ Frege's “concept script” gave the first fully formal language for logic, wit
 ## Hilbert's program (Stanford Encyclopedia of Philosophy)
 - id: jka6 · type: read · creator: Richard Zach · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/hilbert-program/
 
 ### Introduction
 A clear free account of Hilbert's plan to prove mathematics consistent by finite means, and what became of it after Gödel.
@@ -700,6 +703,7 @@ The final stage covers homotopy type theory, the formal proof of the four colour
 ## Homotopy Type Theory: Univalent Foundations of Mathematics
 - id: jka21 · type: read · creator: The Univalent Foundations Program · year: 2013 · length: about 40 hours
 - access: free | free online
+- link: https://arxiv.org/pdf/1308.0729
 
 ### Introduction
 A free book written collaboratively at the Institute for Advanced Study, linking type theory with homotopy and proposing new foundations.

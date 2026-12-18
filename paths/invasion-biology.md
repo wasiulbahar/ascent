@@ -120,6 +120,7 @@ A leading invasion biologist answers common questions about how invaders arrive,
 ## 100 of the World's Worst Invasive Alien Species
 - id: ig3 · type: read · creator: Sarah Lowe and colleagues, IUCN Invasive Species Specialist Group · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://portals.iucn.org/library/sites/library/files/documents/2000-126.pdf
 
 ### Introduction
 A free booklet profiling one hundred invaders, from rats and water hyacinth to the brown tree snake, chosen to illustrate the range of impacts.
@@ -271,6 +272,7 @@ A widely used scheme that splits invasion into transport, introduction, establis
 ## No saturation in the accumulation of alien species worldwide
 - id: ig8 · type: read · creator: Hanno Seebens and colleagues, *Nature Communications* · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/ncomms14435
 
 ### Introduction
 A database of tens of thousands of first records shows that new alien species keep arriving faster, with no sign of levelling off.
@@ -472,6 +474,7 @@ Using the InvaCost database, the authors estimate that invasions cost over a tri
 ## Invasive predators and global biodiversity loss
 - id: ig14 · type: read · creator: Tim Doherty and colleagues, *PNAS* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5056110
 
 ### Introduction
 Cats, rats, dogs, pigs and other invasive predators are linked to more than half of modern bird, mammal and reptile extinctions.
@@ -528,6 +531,7 @@ A global review finding that chytrid fungi spread by trade have caused declines 
 ## Ballast Water Management Convention
 - id: ig16 · type: read · creator: International Maritime Organization · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/media/6184f8fe8fa8f52979b6cbd4/MS_6.2021_Convention_Ships_Ballast_Water_Sediment_2004.pdf
 
 ### Introduction
 An international treaty requiring ships to manage the water they carry for balance, which can move organisms between ports.
@@ -629,6 +633,7 @@ A ladybird brought from Australia saved California's citrus orchards from a scal
 ## Invasive mammal eradication on islands results in substantial conservation gains
 - id: ig19 · type: read · creator: Holly Jones and colleagues, *PNAS* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4839448
 
 ### Introduction
 A review of hundreds of island eradications of rats, cats and goats, showing that native species often recover afterwards.

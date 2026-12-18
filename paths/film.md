@@ -709,6 +709,7 @@ Why many old films are lost: early film stock burned and decayed, and studios th
 ## The Greatest Films of All Time (Sight and Sound poll)
 - id: fi23 · type: read · creator: *Sight and Sound* (British Film Institute) · year: 2022 · length: about 3 hours
 - access: free | the results are free online
+- link: https://www.bfi.org.uk/news/revealed-results-2022-sight-sound-greatest-films-all-time-poll
 
 ### Introduction
 Every ten years since 1952, *Sight and Sound* asks critics to name the greatest films. In 2022 Chantal Akerman's *Jeanne Dielman* came first, the first film by a woman to top the poll. Read the list and ask what it includes and leaves out.

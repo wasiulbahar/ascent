@@ -120,6 +120,7 @@ Translations of early Meccan suras with essays on their sound and imagery, first
 ## Quran.com
 - id: qvu3 · type: read · creator: Quran.Foundation · length: about 5 hours
 - access: free | free online
+- link: https://quran.com/
 
 ### Introduction
 A free website with the Arabic text, many translations in dozens of languages and recordings by well-known reciters.
@@ -148,6 +149,7 @@ A free website with the Arabic text, many translations in dozens of languages an
 ## Quranic Arabic Corpus
 - id: qvu4 · type: read · creator: Kais Dukes, University of Leeds · year: 2009 · length: about 4 hours
 - access: free | free online
+- link: https://corpus.quran.com/
 
 ### Introduction
 A free online tool giving the grammar and meaning of every word of the Qur'an, useful for learners without full Arabic.
@@ -570,6 +572,7 @@ This stage covers a free library of classical commentaries, Sunni and Shia inter
 ## Altafsir.com
 - id: qvu17 · type: read · creator: Royal Aal al-Bayt Institute for Islamic Thought · length: about 5 hours
 - access: free | free online
+- link: https://altafsir.com/
 
 ### Introduction
 A free library of classical and modern commentaries, including al-Tabari and Ibn Kathir, with some English translations.

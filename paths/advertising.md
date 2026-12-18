@@ -701,6 +701,7 @@ The final stage studies the rules: the international self-regulation code, a WHO
 ## ICC Advertising and Marketing Communications Code
 - id: di21 · type: read · creator: International Chamber of Commerce · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.easa-alliance.org/wp-content/uploads/2018/09/icc-advertising-and-marketing-communications-code-int.pdf
 
 ### Introduction
 The global self-regulation code, first issued in 1937 and revised in 2018, requiring advertising to be legal, decent, honest and truthful, with rules on children and data.
@@ -729,6 +730,7 @@ The global self-regulation code, first issued in 1937 and revised in 2018, requi
 ## WHO Report on the Global Tobacco Epidemic 2013: Enforcing Bans on Tobacco Advertising, Promotion and Sponsorship
 - id: di22 · type: read · creator: World Health Organization · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://who.int/publications/i/item/9789241505871
 
 ### Introduction
 A report showing that complete bans on tobacco advertising, promotion and sponsorship reduce smoking, and how countries enforce them.
@@ -757,6 +759,7 @@ A report showing that complete bans on tobacco advertising, promotion and sponso
 ## Report of the APA Task Force on Advertising and Children
 - id: di23 · type: read · creator: American Psychological Association · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://www.apa.org/pubs/reports/advertising-children
 
 ### Introduction
 Psychologists reviewed evidence that young children cannot understand persuasive intent and recommended restricting advertising aimed at children under about eight.

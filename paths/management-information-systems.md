@@ -400,6 +400,7 @@ Markus shows that resistance to a new system often reflects shifts in power betw
 ## Why software fails
 - id: wf12 · type: read · creator: Robert N. Charette, *IEEE Spectrum* · year: 2005 · length: about 1 hour
 - access: free | free online
+- link: https://spectrum.ieee.org/why-software-fails
 
 ### Introduction
 A sweeping look at failed IT projects worldwide, arguing that most failures are predictable and avoidable.
@@ -600,6 +601,7 @@ Heeks explains that many systems fail in developing countries because of gaps be
 ## World Development Report 2016: Digital Dividends
 - id: wf18 · type: read · creator: World Bank · year: 2016 · length: about 8 hours
 - access: free | free online
+- link: https://www.worldbank.org/en/publication/wdr2016
 
 ### Introduction
 The World Bank finds that digital technologies spread fast but their benefits depend on skills, rules and institutions.

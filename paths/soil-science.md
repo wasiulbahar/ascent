@@ -92,6 +92,7 @@ A gardener's introduction to the soil food web of bacteria, fungi, protozoa and 
 ## Soil Atlas
 - id: ss2 · type: read · creator: Heinrich Böll Foundation and partners · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://th.boell.org/sites/default/files/soilatlas2015.pdf
 
 ### Introduction
 Short illustrated chapters on soils, land use, food, climate and who owns the land, around the world.
@@ -603,6 +604,7 @@ Drought and ploughing stripped the plains of topsoil, leading to a national soil
 ## Status of the World's Soil Resources
 - id: ss18 · type: read · creator: Food and Agriculture Organization · year: 2015 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/server/api/core/bitstreams/c0991a62-d870-4c95-8f33-3ed0516abff6/content
 
 ### Introduction
 A global report finding many of the world's soils in fair, poor or very poor condition, with erosion the biggest threat.

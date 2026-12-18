@@ -471,6 +471,7 @@ Rewiring a few links in a regular network makes paths short while neighbours sta
 ## Emergence of scaling in random networks
 - id: ik14 · type: read · creator: Albert-László Barabási and Réka Albert · year: 1999 · length: about 2 hours
 - access: free-and-paid | copies are often free online
+- link: https://arxiv.org/abs/cond-mat/9910332
 
 ### Introduction
 Growth plus preferential attachment, where new nodes link to popular ones, produces scale-free networks with a few huge hubs.
@@ -499,6 +500,7 @@ Growth plus preferential attachment, where new nodes link to popular ones, produ
 ## Network Science
 - id: ik15 · type: read · creator: Albert-László Barabási · year: 2016 · length: about 40 hours
 - access: free-and-paid | free online edition
+- link: https://www.networksciencebook.com/
 
 ### Introduction
 An illustrated textbook, free online, on random networks, scale-free networks, robustness, communities and spreading processes.
@@ -756,6 +758,7 @@ A physicist explains scaling laws: animals' metabolism grows slower than their s
 ## A New Kind of Science
 - id: ik23 · type: read · creator: Stephen Wolfram · year: 2002 · length: about 40 hours
 - access: free | free online
+- link: https://www.wolframscience.com/nks/
 
 ### Introduction
 A huge, controversial book arguing that very simple programs such as cellular automaton Rule 30 can produce endless complexity.

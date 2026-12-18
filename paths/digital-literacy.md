@@ -187,6 +187,7 @@ This stage teaches a quick checking method, a book on verification, smarter sear
 ## SIFT: Four moves
 - id: dl5 · type: read · creator: Mike Caulfield · length: about 1 hour
 - access: free | free online
+- link: https://hapgood.us/2019/06/19/sift-the-four-moves/
 
 ### Introduction
 Stop; Investigate the source; Find better coverage; Trace claims, quotes and media to the original context.
@@ -372,6 +373,7 @@ Practise spotting fake emails that try to steal passwords or money by checking s
 ## Surveillance Self-Defense
 - id: dl11 · type: read · creator: Electronic Frontier Foundation · length: about 4 hours
 - access: free | free online
+- link: https://ssd.eff.org/
 
 ### Introduction
 Guides to threat modelling, secure messaging, device encryption and protecting yourself online, in many languages.
@@ -629,6 +631,7 @@ AI can fake images, voices and videos; check the source and context, and look fo
 ## Guidance for generative AI in education and research
 - id: dl19 · type: read · creator: UNESCO · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research
 
 ### Introduction
 AI chatbots can help but also invent facts and sources; check outputs, protect privacy and follow your institution's rules.
@@ -757,6 +760,7 @@ How to prepare for, respond to and support others facing online abuse, including
 ## How people with disabilities use the web
 - id: dl23 · type: read · creator: W3C Web Accessibility Initiative · length: about 2 hours
 - access: free | free online
+- link: https://www.w3.org/WAI/people-use-web/
 
 ### Introduction
 Stories of people using screen readers, captions, keyboards and magnifiers show why accessible content matters.

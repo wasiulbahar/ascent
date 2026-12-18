@@ -120,6 +120,7 @@ A potter travels to Jingdezhen in China, Dresden in Germany, Cornwall in England
 ## Ceramics collection
 - id: ye3 · type: read · creator: Victoria and Albert Museum · length: about 3 hours
 - access: free | free online collections
+- link: https://www.vam.ac.uk/collections/ceramics
 
 ### Introduction
 A free online collection of ceramics from around the world, from Chinese porcelain and Islamic tiles to modern studio pottery.
@@ -148,6 +149,7 @@ A free online collection of ceramics from around the world, from Chinese porcela
 ## Digitalfire Reference Library
 - id: ye4 · type: read · creator: Tony Hansen · length: about 6 hours
 - access: free | free online
+- link: https://digitalfire.com/glossary/digitalfire+reference+library
 
 ### Introduction
 A free library on clays, glazes, materials and firing problems, explaining glaze chemistry for potters and technicians.
@@ -242,6 +244,7 @@ A readable textbook on properties, processing and design with ceramics, with exa
 ## Ceramics Data Portal
 - id: ye7 · type: read · creator: US National Institute of Standards and Technology · length: about 2 hours
 - access: free | free online
+- link: https://srdata.nist.gov/CeramicDataPortal/
 
 ### Introduction
 Free databases of measured properties of ceramics, such as strength, hardness and phase diagrams.
@@ -499,6 +502,7 @@ Explains what glass is, how it forms when a melt cools without crystallising and
 ## Orbiter Thermal Protection System
 - id: ye15 · type: read · creator: NASA · length: about 1 hour
 - access: free | free online
+- link: https://www3.nasa.gov/centers/kennedy/pdf/167473main_TPS-08.pdf
 
 ### Introduction
 Explains the silica tiles and reinforced carbon panels that protected the Space Shuttle from re-entry heat.
@@ -627,6 +631,7 @@ A handbook on the heat-resistant ceramics that line steel, glass and cement furn
 ## Control of exposure to silica dust: a guide for employees (INDG463)
 - id: ye19 · type: read · creator: UK Health and Safety Executive · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.hse.gov.uk/pubns/indg463.htm
 
 ### Introduction
 A short free guide on how breathing fine silica dust, common in pottery and brick making, causes lung disease and how to prevent it.
@@ -755,6 +760,7 @@ Shows that some ceramics can be made dense below 300 °C using a little liquid a
 ## Industrial Decarbonisation and Energy Efficiency Roadmaps to 2050: Ceramic Sector
 - id: ye23 · type: read · creator: UK Department of Energy and Climate Change and Department for Business, Innovation and Skills · year: 2015 · length: about 4 hours
 - access: free | free online
+- link: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/416676/Ceramic_Report.pdf
 
 ### Introduction
 Studies how the ceramics industry, from bricks to tableware, could cut emissions with efficient kilns, electric firing and other changes.

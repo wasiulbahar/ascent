@@ -398,6 +398,7 @@ A free chart grouping herbicides by the plant process they block, so farmers can
 ## Herbicide symptoms
 - id: qva12 · type: read · creator: Kassim Al-Khatib, UC Integrated Pest Management · length: about 3 hours
 - access: free | free online
+- link: https://ucanr.edu/site/herbicide-symptoms/herbicide-damage
 
 ### Introduction
 A free photo guide showing how leaves, stems and roots look after injury from each herbicide group.
@@ -442,6 +443,7 @@ This stage covers the global database of resistant weeds, a review of how resist
 ## International Herbicide-Resistant Weed Database
 - id: qva13 · type: read · creator: Ian Heap · length: about 3 hours
 - access: free | free online
+- link: https://weedscience.org/home.aspx
 
 ### Introduction
 A free global database recording every confirmed case of herbicide resistance by species, country and mode of action.
@@ -754,6 +756,7 @@ A book on how rising carbon dioxide and warming change weed growth, spread and t
 ## Gene drive systems: do they have a place in agricultural weed management?
 - id: qva23 · type: read · creator: Paul Neve, *Pest Management Science* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6282749/
 
 ### Introduction
 A paper weighing whether genetic systems that spread through wild populations could reverse resistance or suppress weeds, and the risks of trying.

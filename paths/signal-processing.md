@@ -92,6 +92,7 @@ A cartoon-filled book written by language students in Japan as they taught thems
 ## Seeing Circles, Sines and Signals
 - id: so2 · type: read · creator: Jack Schaedler · length: about 2 hours
 - access: free | free online
+- link: https://jackschaedler.github.io/circles-sines-signals/
 
 ### Introduction
 A free interactive essay with moving diagrams that shows how sine waves come from circles, and how sampling and the Fourier transform work.
@@ -345,6 +346,7 @@ A clear, practical textbook loved by working engineers, explaining filters, the 
 ## Introduction to Digital Filters with Audio Applications
 - id: so10 · type: read · creator: Julius O. Smith III, Stanford CCRMA · year: 2007 · length: about 20 hours for selected chapters
 - access: free | free online
+- link: https://ccrma.stanford.edu/~jos/filters/
 
 ### Introduction
 A free online book from Stanford's centre for computer music, explaining filters through audio examples such as echoes, tone controls and resonators.
@@ -758,6 +760,7 @@ Atal and Hanauer modelled speech as a source passed through a vocal-tract filter
 ## Graph Signal Processing: Overview, Challenges, and Applications
 - id: so23 · type: read · creator: Antonio Ortega and colleagues, *Proceedings of the IEEE* · year: 2018 · length: about 4 hours
 - access: free | free preprint online
+- link: https://arxiv.org/abs/1712.00468
 
 ### Introduction
 How to extend filtering and frequency to data on networks, such as sensor grids, brain connections and social graphs.

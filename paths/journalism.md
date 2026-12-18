@@ -200,6 +200,7 @@ A global news agency's standards for accuracy, sourcing, fairness, independence 
 ## Verification Handbook
 - id: jo6 · type: read · creator: European Journalism Centre (Craig Silverman, editor) · year: 2014 (later editions on disinformation) · length: about 6 hours
 - access: free | free online
+- link: https://verificationhandbook.com/
 
 ### Introduction
 A free guide to checking photos, videos and social media posts, especially in breaking news and emergencies: reverse image search, geolocation, checking metadata and sources.
@@ -313,6 +314,7 @@ A film based on the *Boston Globe*'s 2002 investigation into child abuse by Cath
 ## The Data Journalism Handbook
 - id: jo10 · type: read · creator: Jonathan Gray, Liliana Bounegru and others (editors) · year: 2012 (2nd edition 2021) · length: about 10 hours
 - access: free | free online
+- link: https://datajournalism.com/read/handbook/two
 
 ### Introduction
 A free handbook, written by data journalists around the world, on finding, cleaning, analysing and visualising data for stories, and on thinking critically about data itself.
@@ -341,6 +343,7 @@ A free handbook, written by data journalists around the world, on finding, clean
 ## The Panama Papers
 - id: jo11 · type: read · creator: International Consortium of Investigative Journalists (ICIJ) · year: 2016 · length: about 4 hours
 - access: free | free on the ICIJ website
+- link: https://www.icij.org/investigations/panama-papers/
 
 ### Introduction
 A leak of 11.5 million documents from the law firm Mossack Fonseca exposed how the rich and powerful hid money in offshore companies. Over 370 journalists in about 80 countries worked together in secret for a year.
@@ -527,6 +530,7 @@ This stage looks at the risks journalists face: the global press freedom index, 
 ## World Press Freedom Index
 - id: jo17 · type: read · creator: Reporters Without Borders (RSF) · year: yearly · length: about 3 hours
 - access: free | free on the RSF website
+- link: https://rsf.org/en/world-press-freedom-index
 
 ### Introduction
 The yearly ranking of press freedom in about 180 countries, based on political, economic, legal, social and safety indicators. Compare your country with two others.
@@ -555,6 +559,7 @@ The yearly ranking of press freedom in about 180 countries, based on political, 
 ## Attacks on the press
 - id: jo18 · type: read · creator: Committee to Protect Journalists (CPJ) · length: about 3 hours
 - access: free | free on the CPJ website
+- link: https://cpj.org/attacks/
 
 ### Introduction
 Data on journalists imprisoned and killed around the world each year, with cases and patterns. Note which countries jail the most journalists and why.
@@ -655,6 +660,7 @@ The final stage looks ahead: how people get news across many countries, how prop
 ## Digital News Report
 - id: jo21 · type: read · creator: Reuters Institute for the Study of Journalism, University of Oxford · year: yearly · length: about 4 hours
 - access: free | free online
+- link: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026
 
 ### Introduction
 A yearly survey of news use in nearly fifty countries: trust in news, the rise of video and social platforms, news avoidance, and willingness to pay. Compare three countries on different continents.

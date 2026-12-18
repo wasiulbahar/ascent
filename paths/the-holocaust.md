@@ -120,6 +120,7 @@ Bergen shows how the Holocaust was bound up with Nazi war aims and with the pers
 ## The Holocaust Explained
 - id: ho3 · type: read · creator: The Wiener Holocaust Library · length: about 6 hours
 - access: free | free online
+- link: https://www.theholocaustexplained.org/
 
 ### Introduction
 A free website for learners with short, sourced explanations of Nazi ideology, persecution, the camps, resistance and the aftermath.
@@ -527,6 +528,7 @@ A film of more than nine hours built only from interviews with survivors, witnes
 ## The Vrba–Wetzler report
 - id: ho16 · type: read · creator: Rudolf Vrba and Alfréd Wetzler · year: 1944 · length: about 2 hours
 - access: free | free online
+- link: https://germanhistorydocs.org/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944
 
 ### Introduction
 Two Slovak Jewish prisoners escaped Auschwitz in April 1944 and wrote a detailed account of the camp that reached the Allies and neutral governments.

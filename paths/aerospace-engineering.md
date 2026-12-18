@@ -92,6 +92,7 @@ How two bicycle makers from Ohio solved the problem of controlled, powered fligh
 ## Beginner's Guide to Aeronautics
 - id: ae2 · type: read · creator: NASA Glenn Research Center · length: about 6 hours
 - access: free | free online
+- link: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics
 
 ### Introduction
 Clear pages on the four forces of flight (lift, weight, thrust and drag), airfoils, engines and rockets.
@@ -216,6 +217,7 @@ The standard aerodynamics textbook: airfoils, finite wings, compressible flow an
 ## Incorrect theories of lift
 - id: ae6 · type: read · creator: NASA Glenn Research Center · length: about 2 hours
 - access: free | free online
+- link: https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html
 
 ### Introduction
 Why the “equal transit time” story is wrong, and how lift really comes from turning the flow and the pressure differences that creates.
@@ -657,6 +659,7 @@ A textbook on orbits, orbital manoeuvres, rendezvous and interplanetary trajecto
 ## Basics of Space Flight
 - id: ae20 · type: read · creator: NASA Jet Propulsion Laboratory · length: about 8 hours
 - access: free | free online
+- link: https://science.nasa.gov/learn/basics-of-space-flight/editorial/
 
 ### Introduction
 A free guide to orbits, Kepler's laws, gravity assists, Hohmann transfers and how deep-space missions are flown.
@@ -701,6 +704,7 @@ The final stage studies how accidents are investigated, a recent certification f
 ## Air France 447 final report
 - id: ae21 · type: read · creator: BEA (French accident investigation bureau) · year: 2012 · length: about 6 hours
 - access: free | free online
+- link: https://bea.aero/en/investigation-reports/notified-events/detail/accident-to-the-airbus-a330-203-registered-f-gzcp-and-operated-by-air-france-occured-on-06-01-2009-in-the-atlantic-ocean/
 
 ### Introduction
 After airspeed sensors iced over, the crew lost control of an A330 over the Atlantic; the report reshaped pilot training and sensor design.
@@ -729,6 +733,7 @@ After airspeed sensors iced over, the crew lost control of an A330 over the Atla
 ## The Boeing 737 MAX investigation
 - id: ae22 · type: read · creator: US House Committee on Transportation and Infrastructure final report · year: 2020 · length: about 6 hours
 - access: free | free online
+- link: https://democrats-transportation.house.gov/imo/media/doc/final_boeing_737_max_report.pdf
 
 ### Introduction
 Two crashes, in Indonesia and Ethiopia, were linked to a flight control system relying on a single sensor, and to failures in design and certification.

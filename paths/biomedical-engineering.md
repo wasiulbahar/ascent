@@ -121,6 +121,7 @@ An introduction to how engineers design devices, materials and imaging for medic
 ## Medical devices
 - id: be3 · type: read · creator: World Health Organization · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/health-topics/medical-devices
 
 ### Introduction
 The WHO's work on making appropriate medical devices available, affordable and safe, including lists of priority devices.
@@ -315,6 +316,7 @@ This stage covers CT and MRI from their Nobel Prizes, ultrasound for every setti
 ## Computed tomography
 - id: be9 · type: read · creator: Nobel Prize 1979 materials (Cormack and Hounsfield) · year: 1971 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/1979/summary/
 
 ### Introduction
 CT combines X-ray measurements from many angles into cross-sectional images using mathematics.
@@ -343,6 +345,7 @@ CT combines X-ray measurements from many angles into cross-sectional images usin
 ## Magnetic resonance imaging
 - id: be10 · type: read · creator: Nobel Prize 2003 materials (Lauterbur and Mansfield) · year: 1977 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2003/summary/
 
 ### Introduction
 MRI uses strong magnets and radio waves to image soft tissue in detail, without ionising radiation.
@@ -371,6 +374,7 @@ MRI uses strong magnets and radio waves to image soft tissue in detail, without 
 ## Manual of diagnostic ultrasound
 - id: be11 · type: read · creator: World Health Organization · length: about 6 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241547451
 
 ### Introduction
 Ultrasound is portable, cheap and safe, making it valuable for pregnancy care and diagnosis in clinics worldwide.
@@ -571,6 +575,7 @@ This stage covers hearing restored by implants, brain–computer interfaces, ope
 ## Cochlear implants
 - id: be17 · type: read · creator: US National Institute on Deafness and Other Communication Disorders · year: 1978 · length: about 2 hours
 - access: free | free online
+- link: https://www.nidcd.nih.gov/health/cochlear-implants
 
 ### Introduction
 Electrodes in the inner ear stimulate the hearing nerve directly, giving a sense of sound to many deaf people, alongside debates within Deaf communities.
@@ -655,6 +660,7 @@ Volunteers worldwide 3D-print low-cost hands and arms from free designs for peop
 ## Global report on assistive technology
 - id: be20 · type: read · creator: WHO and UNICEF · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240049178
 
 ### Introduction
 More than 2.5 billion people need assistive products such as glasses, hearing aids and wheelchairs, but many lack access.
@@ -727,6 +733,7 @@ Regulators require evidence of safety and performance before sale and monitor de
 ## Compendium of innovative health technologies for low-resource settings
 - id: be22 · type: read · creator: World Health Organization · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241564731
 
 ### Introduction
 Devices designed to work with unreliable power, heat, dust and limited training, such as solar-powered oxygen and low-cost incubators.
@@ -755,6 +762,7 @@ Devices designed to work with unreliable power, heat, dust and limited training,
 ## The Implant Files
 - id: be23 · type: read · creator: International Consortium of Investigative Journalists · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.icij.org/investigations/implant-files/
 
 ### Introduction
 A global investigation found weak testing and oversight of implants such as hip replacements and pelvic mesh, harming patients.

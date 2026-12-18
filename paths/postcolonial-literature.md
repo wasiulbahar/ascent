@@ -473,6 +473,7 @@ A comic and sad novel about Mohun Biswas, an Indo-Trinidadian man who spends his
 ## The Antilles: fragments of epic memory
 - id: oz14 · type: read · creator: Derek Walcott · year: 1992 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/nobel_prizes/literature/laureates/1992/walcott-lecture.html
 
 ### Introduction
 Walcott's Nobel lecture, which uses the image of a broken vase lovingly glued together to describe Caribbean culture built from fragments.
@@ -757,6 +758,7 @@ In a Himalayan town shaken by an uprising, a retired judge lives with his grandd
 ## Abdulrazak Gurnah's Nobel lecture
 - id: oz23 · type: read · creator: Abdulrazak Gurnah · year: 2021 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/literature/2021/gurnah/lecture/
 
 ### Introduction
 A lecture on why Gurnah writes: leaving Zanzibar as a young man, life as a refugee in England and telling stories that colonial histories left out.

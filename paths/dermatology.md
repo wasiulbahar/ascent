@@ -92,6 +92,7 @@ An anthropologist explains how human skin evolved, why its colours vary with sun
 ## DermNet
 - id: dc2 · type: read · creator: DermNet, founded by Amanda Oakley · year: 1996 · length: about 10 hours
 - access: free | free online
+- link: https://dermnetnz.org/
 
 ### Introduction
 A free online atlas with thousands of images and plain explanations of skin conditions, used by doctors and patients worldwide.
@@ -120,6 +121,7 @@ A free online atlas with thousands of images and plain explanations of skin cond
 ## Mind the Gap
 - id: dc3 · type: read · creator: Malone Mukwende, Margot Turner and Peter Tamony · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://sgul.figshare.com/articles/online_resource/Mind_the_Gap_A_handbook_of_clinical_signs_in_Black_and_Brown_skin/12769988
 
 ### Introduction
 A handbook started by a medical student showing how clinical signs look on Black and brown skin, which textbooks often leave out.
@@ -573,6 +575,7 @@ This stage covers neglected tropical diseases of the skin, mass treatment for sc
 ## Skin-related neglected tropical diseases: a strategic framework
 - id: dc17 · type: read · creator: World Health Organization · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240051423
 
 ### Introduction
 A plan to control skin diseases such as Buruli ulcer, leprosy, scabies and yaws together, since they share symptoms and are often seen side by side.
@@ -629,6 +632,7 @@ A trial in Fiji gave whole island communities ivermectin, cutting scabies from a
 ## The global burden of skin disease in 2010
 - id: dc19 · type: read · creator: Roderick Hay and colleagues, *Journal of Investigative Dermatology* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1038/jid.2013.446
 
 ### Introduction
 Using Global Burden of Disease data, the study found skin conditions are the fourth leading cause of non-fatal disease burden worldwide.

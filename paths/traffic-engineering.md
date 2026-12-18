@@ -243,6 +243,7 @@ A free monograph with chapters on traffic stream characteristics, human factors,
 ## Traffic and related self-driven many-particle systems
 - id: joi7 · type: read · creator: Dirk Helbing, *Reviews of Modern Physics* · year: 2001 · length: about 6 hours for selected sections
 - access: free | free online
+- link: https://arxiv.org/abs/cond-mat/0012229
 
 ### Introduction
 A long review by a physicist showing how stop-and-go waves and other traffic patterns emerge from simple driver rules, and linking traffic to crowds and other systems.
@@ -371,6 +372,7 @@ The free national standard for signs, road markings and signals in the United St
 ## Convention on Road Signs and Signals
 - id: joi11 · type: read · creator: United Nations Economic Commission for Europe · year: 1968 · length: about 4 hours
 - access: free | free online
+- link: https://treaties.un.org/doc/Publication/UNTS/Volume%201091/volume-1091-I-16743-English.pdf
 
 ### Introduction
 The international treaty, signed in Vienna, that sets common shapes, colours and symbols for road signs, signals and markings in many countries.

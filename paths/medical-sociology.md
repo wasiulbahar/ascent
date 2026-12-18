@@ -93,6 +93,7 @@ Moore contrasts American health care with care in Canada, Britain, France and Cu
 ## Global Report on Health Equity for Persons with Disabilities
 - id: jb2 · type: read · creator: World Health Organization · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240063600
 
 ### Introduction
 The WHO estimates that 1.3 billion people have a significant disability and that some die up to 20 years earlier, mostly because of unfair conditions rather than their impairments.
@@ -372,6 +373,7 @@ Link and Phelan argue that money, knowledge, power and connections let advantage
 ## Fair Society, Healthy Lives (the Marmot Review)
 - id: jb11 · type: read · creator: Michael Marmot and colleagues · year: 2010 · length: about 4 hours
 - access: free | free online
+- link: https://www.instituteofhealthequity.org/resources-reports/fair-society-healthy-lives-the-marmot-review
 
 ### Introduction
 A review for the English government found that people in the poorest neighbourhoods died about seven years earlier than those in the richest, and proposed “proportionate universalism”.
@@ -400,6 +402,7 @@ A review for the English government found that people in the poorest neighbourho
 ## World Report on Social Determinants of Health Equity
 - id: jb12 · type: read · creator: World Health Organization · year: 2025 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/teams/social-determinants-of-health/equity-and-health/world-report-on-social-determinants-of-health-equity
 
 ### Introduction
 The WHO reviews how income, education, housing, discrimination and conflict shape health between and within countries, and what governments can do.
@@ -528,6 +531,7 @@ Charmaz interviewed people with chronic illnesses and shows how illness changes 
 ## Fundamental Principles of Disability
 - id: jb16 · type: read · creator: Union of the Physically Impaired Against Segregation (UPIAS) and the Disability Alliance · year: 1976 · length: about 1 hour
 - access: free | free online
+- link: https://disability-studies.leeds.ac.uk/wp-content/uploads/sites/40/library/UPIAS-fundamental-principles.pdf
 
 ### Introduction
 Disabled activists distinguished impairment of the body from disability imposed by society, laying the ground for the social model of disability.

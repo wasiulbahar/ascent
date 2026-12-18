@@ -228,6 +228,7 @@ A reader of key texts on conservation from Ruskin and Viollet-le-Duc to Brandi a
 ## Code of Ethics and Guidelines for Practice
 - id: kr7 · type: read · creator: American Institute for Conservation · year: 1994 · length: about 2 hours
 - access: free | free online
+- link: https://www.culturalheritage.org/about-conservation/code-of-ethics
 
 ### Introduction
 The professional code for conservators: respect for the object's integrity, working within one's competence, documentation of every treatment, and using materials and methods that can be undone where possible.
@@ -253,6 +254,7 @@ The professional code for conservators: respect for the object's integrity, work
 ## The Conservator-Restorer: A Definition of the Profession
 - id: kr8 · type: read · creator: ICOM Committee for Conservation · year: 1984 · length: about 1 hour
 - access: free | free online
+- link: https://www.icom-cc.org/en/definition-of-the-profession-1984
 
 ### Introduction
 A short international document defining what conservator-restorers do and how they differ from artists and craftspeople, separating examination, preventive conservation, conservation and restoration.
@@ -319,6 +321,7 @@ A long-standing reference on pigments, oils, varnishes, grounds, tempera, fresco
 ## National Gallery Technical Bulletin
 - id: kr10 · type: read · creator: National Gallery, London · year: 1977 · length: about 5 hours for selected articles
 - access: free | free online
+- link: https://www.nationalgallery.org.uk/research/publications/technical-bulletin
 
 ### Introduction
 A free journal of technical studies of paintings in the National Gallery: X-rays, infrared images, paint samples and pigment analysis that reveal changes, underdrawings and the state of the paint.
@@ -344,6 +347,7 @@ A free journal of technical studies of paintings in the National Gallery: X-rays
 ## ColourLex
 - id: kr11 · type: read · creator: ColourLex · length: about 3 hours
 - access: free | free online
+- link: https://colourlex.com/about-colourlex/
 
 ### Introduction
 A free online guide to historical pigments, from lapis lazuli ultramarine to lead white and synthetic blues, with their history, chemistry and examples in famous paintings.
@@ -466,6 +470,7 @@ Short, practical free notes on caring for objects: handling, storage, light, pes
 ## Museum Handbook
 - id: kr15 · type: read · creator: US National Park Service · length: about 8 hours for selected chapters
 - access: free | free online
+- link: https://www.nps.gov/subjects/museums/museumhandbook.htm
 
 ### Introduction
 A large free manual on caring for collections in small and large museums: environment, pest management, emergency planning, storage and handling, written for non-specialists.
@@ -679,6 +684,7 @@ A landmark project from the Netherlands on conserving modern and contemporary ar
 ## Media Conservation Initiative
 - id: kr22 · type: read · creator: Museum of Modern Art · length: about 3 hours
 - access: free | free online
+- link: https://www.mediaconservation.io/intro
 
 ### Introduction
 Free resources on caring for time-based media art, such as video, film, slides, software and sound installations, whose equipment and file formats quickly become obsolete.
@@ -707,6 +713,7 @@ Free resources on caring for time-based media art, such as video, film, slides, 
 ## The Bizot Green Protocol
 - id: kr23 · type: read · creator: Bizot Group of museum directors · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://www.nationalmuseums.org.uk/what-we-do/climate-crisis/bizot-green-protocol/
 
 ### Introduction
 Guidelines from leading museum directors that relax strict climate rules for loans and displays, such as allowing a wider range of humidity, to save energy without harming most objects.

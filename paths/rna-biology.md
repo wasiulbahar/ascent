@@ -215,6 +215,7 @@ Experiments with virus-infected bacteria showed that short-lived RNA copies carr
 ## The molecular basis of eukaryotic transcription
 - id: qri6 · type: read · creator: Roger Kornberg, Nobel Prize 2006 materials · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/kornberg_lecture.pdf
 
 ### Introduction
 Atomic pictures of RNA polymerase II caught copying DNA into RNA in yeast cells.
@@ -399,6 +400,7 @@ The ribosome's active site contains no protein at all, so RNA itself joins amino
 ## Genome-wide analysis in vivo of translation with nucleotide resolution using ribosome profiling
 - id: qri12 · type: read · creator: Nicholas Ingolia, Jonathan Weissman and colleagues, *Science* · year: 2009 · length: about 3 hours
 - access: free | free online at PubMed Central
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2746483
 
 ### Introduction
 A method that sequences the RNA fragments protected by ribosomes, showing which messages a cell is translating at any moment.
@@ -499,6 +501,7 @@ A one-page essay proposing that early life used RNA both to store information an
 ## Riboswitches and the RNA world
 - id: qri15 · type: read · creator: Ronald Breaker, *Cold Spring Harbor Perspectives in Biology* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3281570
 
 ### Introduction
 Stretches of messenger RNA that fold around small molecules and switch genes on or off, perhaps relics of an ancient RNA world.
@@ -655,6 +658,7 @@ The discovery of *XIST*, a long RNA that coats one X chromosome in female cells 
 ## Rfam: the RNA families database
 - id: qri20 · type: read · creator: EMBL-EBI and the Rfam consortium · length: about 3 hours
 - access: free | free online
+- link: https://rfam.org/
 
 ### Introduction
 A free database of thousands of RNA families, each with its sequences, shared folded structure and links to research.

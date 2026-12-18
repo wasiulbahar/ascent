@@ -118,6 +118,7 @@ Short videos on wires and wireless, IP addresses and DNS, packets and routing, H
 ## Submarine Cable Map
 - id: cn3 · type: read · creator: TeleGeography · length: about 1 hour
 - access: free | free online
+- link: https://www.submarinecablemap.com/
 
 ### Introduction
 An interactive map of the hundreds of undersea cables linking continents, with their landing points and owners.
@@ -184,6 +185,7 @@ This stage teaches the layered model with two classic textbooks, a tool to see r
 ## Computer Networking: A Top-Down Approach
 - id: cn5 · type: read · creator: James Kurose and Keith Ross · year: 2000 · length: about 60 hours
 - access: free-and-paid | video lectures free
+- link: https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm
 
 ### Introduction
 The most widely used networking textbook, starting with applications and working down through transport, network and link layers.
@@ -212,6 +214,7 @@ The most widely used networking textbook, starting with applications and working
 ## Computer Networks: A Systems Approach
 - id: cn6 · type: read · creator: Larry Peterson and Bruce Davie · year: 1996 · length: about 50 hours
 - access: free | free online
+- link: https://book.systemsapproach.org/
 
 ### Introduction
 A classic textbook, now free and open source, explaining networks through the design choices behind real systems.
@@ -369,6 +372,7 @@ Routers forward packets hop by hop; the Border Gateway Protocol lets tens of tho
 ## How DNS works
 - id: cn11 · type: read · creator: howdns.works comic and Cloudflare guides · year: 1983 · length: about 2 hours
 - access: free | free online
+- link: https://dnsimple.com/comics/how-dns-works/
 
 ### Introduction
 DNS turns names like example.org into IP addresses through a hierarchy of root, top-level and authoritative servers.
@@ -441,6 +445,7 @@ This stage covers the web: HTTP, the web's invention, content delivery networks,
 ## HTTP
 - id: cn13 · type: read · creator: MDN Web Docs · length: about 4 hours
 - access: free | free online
+- link: https://developer.mozilla.org/en-US/docs/Web/HTTP
 
 ### Introduction
 How browsers and servers exchange requests and responses, with methods, status codes, headers and caching.
@@ -525,6 +530,7 @@ CDNs store copies of content near users, cutting delays; video streaming service
 ## High Performance Browser Networking
 - id: cn16 · type: read · creator: Ilya Grigorik · year: 2013 · length: about 20 hours
 - access: free | free online
+- link: https://hpbn.co/
 
 ### Introduction
 A free book on why latency matters more than bandwidth for the web, and how TCP, TLS, HTTP/2 and mobile networks affect speed.
@@ -597,6 +603,7 @@ Wi-Fi shares radio channels within a building; mobile networks hand users betwee
 ## The Illustrated TLS 1.3 Connection
 - id: cn18 · type: read · creator: Michael Driscoll · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://tls13.xargs.org/
 
 ### Introduction
 Every byte of a real TLS 1.3 handshake explained, showing how browsers and servers agree keys and verify certificates.
@@ -653,6 +660,7 @@ Firewalls filter traffic, VPNs encrypt tunnels, and distributed denial-of-servic
 ## The 2021 Facebook outage
 - id: cn20 · type: read · creator: Meta engineering post and Cloudflare analysis · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://blog.cloudflare.com/october-2021-facebook-outage
 
 ### Introduction
 A maintenance command withdrew Facebook's BGP routes; its DNS servers vanished from the internet, locking out even staff.
@@ -697,6 +705,7 @@ The final stage covers how internet standards are made, the digital divide, cabl
 ## The Tao of IETF
 - id: cn21 · type: read · creator: Internet Engineering Task Force · length: about 2 hours
 - access: free | free online
+- link: https://www.rfc-editor.org/rfc/rfc4677
 
 ### Introduction
 How internet standards are written openly by volunteers through rough consensus and running code, published as RFCs.
@@ -725,6 +734,7 @@ How internet standards are written openly by volunteers through rough consensus 
 ## Facts and Figures
 - id: cn22 · type: read · creator: International Telecommunication Union · year: annual · length: about 2 hours
 - access: free | free online
+- link: https://www.itu.int/en/ITU-D/Statistics/Pages/facts/default.aspx
 
 ### Introduction
 The ITU's yearly data on who is online; about a third of the world's people remain offline, mostly in low-income countries.

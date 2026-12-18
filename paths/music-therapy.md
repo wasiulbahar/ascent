@@ -121,6 +121,7 @@ A journalist visits scientists and therapists to report on how music affects the
 ## Definition of music therapy
 - id: kv3 · type: read · creator: World Federation of Music Therapy · year: 2011 · length: about 1 hour
 - access: free | free online
+- link: https://www.wfmt.info/post/announcing-wfmts-new-definition-of-music-therapy
 
 ### Introduction
 The world federation's definition: music therapy is the professional use of music and its elements in health and everyday settings, by a qualified practitioner.
@@ -527,6 +528,7 @@ A review of trials finding that music therapy probably helps autistic people's o
 ## Effects of improvisational music therapy vs enhanced standard care on symptom severity among children with autism (TIME-A)
 - id: kv16 · type: read · creator: Łucja Bieleninik and colleagues, *JAMA* · year: 2017 · length: about 1 hour
 - access: free-and-paid | free summaries online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5817481
 
 ### Introduction
 A large trial in nine countries that found improvisational music therapy did not reduce autism symptom severity more than enhanced usual care.
@@ -655,6 +657,7 @@ Therapists describe sessions that include parents and siblings, from premature b
 ## What is the evidence on the role of the arts in improving health and well-being? A scoping review
 - id: kv20 · type: read · creator: Daisy Fancourt and Saoirse Finn, World Health Organization · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/europe/publications/i/item/9789289054553
 
 ### Introduction
 A WHO review of over 3,000 studies on how music, dance, theatre and other arts help prevent illness and support treatment.

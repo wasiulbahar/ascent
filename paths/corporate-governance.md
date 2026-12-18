@@ -120,6 +120,7 @@ Two reporters follow how billions were taken from 1MDB, a Malaysian state invest
 ## The UK Corporate Governance Code
 - id: jt3 · type: read · creator: Financial Reporting Council · length: about 2 hours
 - access: free | free online
+- link: https://frc.org.uk/Our-Work/Corporate-Governance-Reporting/Corporate-governance/UK-Corporate-Governance-Code.aspx
 
 ### Introduction
 Britain's code for listed companies on board leadership, independence, audit and pay, applied on a “comply or explain” basis.
@@ -214,6 +215,7 @@ The authors explain why large organisations separate decision management, done b
 ## A Survey of Corporate Governance
 - id: jt6 · type: read · creator: Andrei Shleifer and Robert W. Vishny, *Journal of Finance* · year: 1997 · length: about 5 hours
 - access: free | a free working paper version is available
+- link: https://www.nber.org/papers/w5554
 
 ### Introduction
 A classic survey defining governance as the ways investors assure themselves of a return, and comparing legal protection and large owners worldwide.
@@ -242,6 +244,7 @@ A classic survey defining governance as the ways investors assure themselves of 
 ## A Team Production Theory of Corporate Law
 - id: jt7 · type: read · creator: Margaret M. Blair and Lynn A. Stout, *Virginia Law Review* · year: 1999 · length: about 4 hours
 - access: free | free on SSRN
+- link: https://ir.vanderbilt.edu/handle/1803/5806
 
 ### Introduction
 The authors argue that boards are mediators who balance the interests of all team members who invest in a firm, not simply agents of shareholders.
@@ -370,6 +373,7 @@ The authors argue that executives' power over boards lets them shape their own p
 ## The Role of Boards of Directors in Corporate Governance: A Conceptual Framework and Survey
 - id: jt11 · type: read · creator: Renée B. Adams, Benjamin E. Hermalin and Michael S. Weisbach, *Journal of Economic Literature* · year: 2010 · length: about 4 hours
 - access: free | a free working paper version is available
+- link: https://www.nber.org/papers/w14486
 
 ### Introduction
 A survey of research on what boards do, why it is hard to study, and how board choices and firm performance shape each other.
@@ -442,6 +446,7 @@ This stage covers Britain's code for investors, an index of shareholder rights, 
 ## The UK Stewardship Code
 - id: jt13 · type: read · creator: Financial Reporting Council · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.frc.org.uk/library/standards-codes-policy/stewardship/uk-stewardship-code-2020
 
 ### Introduction
 A code asking asset managers and owners to use their votes and engagement responsibly, reporting each year on what they actually did.
@@ -498,6 +503,7 @@ The authors built an index of 24 rules limiting shareholder rights and found fir
 ## Index Funds and the Future of Corporate Governance
 - id: jt15 · type: read · creator: Lucian Bebchuk and Scott Hirst, *Columbia Law Review* · year: 2019 · length: about 4 hours
 - access: free | free on SSRN
+- link: https://www.nber.org/papers/w26543
 
 ### Introduction
 The authors argue that the Big Three index fund managers have incentives to spend too little on stewardship and to defer to company managers.
@@ -570,6 +576,7 @@ This stage covers Japan's governance reforms, Germany's two-tier boards, the gov
 ## Japan's Corporate Governance Code
 - id: jt17 · type: read · creator: Tokyo Stock Exchange, with free English versions · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.jpx.co.jp/english/equities/listing/cg/index.html
 
 ### Introduction
 Part of a wider reform push, the code asked listed Japanese companies to appoint independent directors and earn more from shareholders' capital.
@@ -598,6 +605,7 @@ Part of a wider reform push, the code asked listed Japanese companies to appoint
 ## The German Corporate Governance Code
 - id: jt18 · type: read · creator: Government Commission on the German Corporate Governance Code · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://dcgk.de/en/code/current-version.html
 
 ### Introduction
 Germany's code for a two-tier system with a management board and a supervisory board, where in large firms employees elect up to half the supervisory board.

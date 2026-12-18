@@ -92,6 +92,7 @@ A journalist visits Miami, Lagos, Venice, Jakarta and other cities to see how ri
 ## Coastal Wiki
 - id: gr2 · type: read · creator: Flanders Marine Institute (VLIZ) and coastal scientists · length: about 6 hours
 - access: free | free online
+- link: https://www.coastalwiki.org/wiki/Main_Page
 
 ### Introduction
 A free online encyclopedia written by coastal scientists and engineers, explaining waves, tides, sediment, structures and coastal management.
@@ -216,6 +217,7 @@ The classic engineering textbook on linear wave theory: wave speed and length, s
 ## Coastal Dynamics
 - id: gr6 · type: read · creator: Judith Bosboom and Marcel Stive, Delft University of Technology · year: 2021 · length: about 30 hours for selected chapters
 - access: free | free online
+- link: https://books.open.tudelft.nl/home/catalog/book/202
 
 ### Introduction
 A free open textbook from TU Delft covering waves, tides, sediment transport, coastal morphology and coastal management, with many worldwide examples.
@@ -472,6 +474,7 @@ A European guide to using rock in coastal and river engineering: choosing armour
 ## EurOtop: Manual on Wave Overtopping
 - id: gr14 · type: read · creator: Jentsje van der Meer and colleagues · year: 2018 · length: about 10 hours for selected chapters
 - access: free | free online
+- link: https://overtopping-manual.com/
 
 ### Introduction
 A European manual on how much water waves throw over sea walls and dikes, and how much overtopping people, cars and buildings can safely take.
@@ -600,6 +603,7 @@ Guidelines from a Dutch consortium on designing coastal and river projects that 
 ## Mangroves for Coastal Defence
 - id: gr18 · type: read · creator: Mark Spalding and colleagues, Wetlands International and The Nature Conservancy · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://www.wetlands.org/publication/mangroves-for-coastal-defence/
 
 ### Introduction
 A guidebook for coastal managers on how mangrove forests reduce waves, surges and erosion, and when they are not enough on their own.
@@ -628,6 +632,7 @@ A guidebook for coastal managers on how mangrove forests reduce waves, surges an
 ## The New Orleans Hurricane Protection System: What Went Wrong and Why
 - id: gr19 · type: read · creator: American Society of Civil Engineers Hurricane Katrina External Review Panel · year: 2007 · length: about 5 hours
 - access: free | free online
+- link: https://biotech.law.lsu.edu/katrina/reports/erpreport.pdf
 
 ### Introduction
 The engineering review of why the levees and flood walls of New Orleans failed in Hurricane Katrina, pointing to design flaws and fragmented responsibility.
@@ -728,6 +733,7 @@ The IPCC chapter assessing how fast seas have risen and will rise, from warming 
 ## Thames Estuary 2100 Plan
 - id: gr22 · type: read · creator: Environment Agency (England) · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://www.gov.uk/government/collections/thames-estuary-2100-te2100
 
 ### Introduction
 A long-term plan for London's tidal flood defences, famous for its adaptation pathways: decisions planned now but timed to how fast the sea actually rises.

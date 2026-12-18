@@ -149,6 +149,7 @@ A podcast pairing real stories with behavioural science research on how people m
 ## The Behavioral Economics Guide
 - id: bh4 · type: read · creator: BehavioralEconomics.com · year: 2014 · length: about 4 hours
 - access: free | free online
+- link: https://www.behavioraleconomics.com/be-guide/the-behavioral-economics-guide-2014/
 
 ### Introduction
 A free annual guide with short essays, concept glossaries and applications from around the world.
@@ -271,6 +272,7 @@ A short paper showing how mental shortcuts such as availability and anchoring pr
 ## Prospect theory
 - id: bh8 · type: read · creator: Daniel Kahneman and Amos Tversky, with free summaries · year: 1979 · length: about 3 hours
 - access: free | summaries are free online
+- link: https://doi.org/10.2307/1914185
 
 ### Introduction
 People judge outcomes as gains or losses from a reference point, and losses hurt about twice as much as equal gains.
@@ -399,6 +401,7 @@ A model of present bias: people value now much more than later, so they plan to 
 ## Paying Not to Go to the Gym
 - id: bh12 · type: read · creator: Stefano DellaVigna and Ulrike Malmendier · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://eml.berkeley.edu/~ulrike/Papers/gym.pdf
 
 ### Introduction
 Gym members chose monthly contracts but went so rarely that paying per visit would have been cheaper.
@@ -443,6 +446,7 @@ This stage covers the ultimatum game, fairness in pricing, a model of inequity a
 ## The first ultimatum game experiments
 - id: bh13 · type: read · creator: Werner Güth, Rolf Schmittberger and Bernd Schwarze · year: 1982 · length: about 2 hours
 - access: free | summaries are free online
+- link: https://doi.org/10.1016/0167-2681(82)90011-7
 
 ### Introduction
 One player splits money and the other can reject it, leaving both with nothing; many people reject unfair offers.
@@ -527,6 +531,7 @@ A model of inequity aversion: people dislike getting less than others, and many 
 ## A Fine Is a Price
 - id: bh16 · type: read · creator: Uri Gneezy and Aldo Rustichini · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://Rady.ucsd.edu/_files/faculty-research/uri-gneezy/fine.pdf
 
 ### Introduction
 Fining parents for late pickup at Israeli day-care centres increased lateness, because the fine turned guilt into a price.
@@ -571,6 +576,7 @@ This stage covers automatic pension enrolment, defaults for organ donation, vari
 ## The Power of Suggestion
 - id: bh17 · type: read · creator: Brigitte Madrian and Dennis Shea · year: 2001 · length: about 2 hours
 - access: free | summaries are free online
+- link: https://www.nber.org/papers/w7682
 
 ### Introduction
 When a firm enrolled new workers in its pension plan automatically, participation jumped and most kept the default rate.
@@ -727,6 +733,7 @@ A critique arguing that many claimed biases are reasonable in real environments,
 ## Data Colada and the honesty study
 - id: bh22 · type: read · creator: Uri Simonsohn, Joe Simmons and Leif Nelson · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://datacolada.org/98
 
 ### Introduction
 Investigators showed that data in a famous study on signing honesty pledges had been fabricated, and the paper was retracted.
@@ -755,6 +762,7 @@ Investigators showed that data in a famous study on signing honesty pledges had 
 ## Richard Thaler's Nobel Prize
 - id: bh23 · type: read · creator: Nobel Prize popular and scientific information · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2017/popular-information/
 
 ### Introduction
 Clear summaries of how behavioural economics entered the mainstream of economics.

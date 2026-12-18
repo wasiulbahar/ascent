@@ -372,6 +372,7 @@ The Swedish geographer's study that gave the Hjulström diagram, linking current
 ## An Approach to the Sediment Transport Problem from General Physics
 - id: kco11 · type: read · creator: Ralph Bagnold, US Geological Survey Professional Paper 422-I · year: 1966 · length: about 4 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/publication/pp422I
 
 ### Introduction
 Bagnold treated a stream as a machine doing work, linking the power of the flow to how much sediment it can move.
@@ -656,6 +657,7 @@ Bouma described the ideal vertical sequence of layers left by a turbidity curren
 ## Longest Sediment Flows Yet Measured Show How Major Rivers Connect Efficiently to Deep Sea
 - id: kco20 · type: read · creator: Peter Talling and colleagues, *Nature Communications* · year: 2022 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1038/s41467-022-31689-3
 
 ### Introduction
 Instruments in the Congo Canyon recorded flows running over a thousand kilometres to the deep sea, breaking seabed cables on the way.
@@ -700,6 +702,7 @@ The final stage covers the drilling that found a dried-up Mediterranean, an anci
 ## Initial Reports of the Deep Sea Drilling Project, Volume 13
 - id: kco21 · type: read · creator: William Ryan, Kenneth Hsü and colleagues · year: 1973 · length: about 10 hours
 - access: free | free online
+- link: https://deepseadrilling.org/13/dsdp_toc.htm
 
 ### Introduction
 The drilling reports that found thick salt and desert-like deposits beneath the Mediterranean, evidence that the sea once partly dried out.

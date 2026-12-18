@@ -120,6 +120,7 @@ A doctor argues the pharmaceutical system hides negative trial results and misle
 ## Pharmacology (open textbook)
 - id: ph3 · type: read · creator: OpenStax *Pharmacology for Nurses* and LibreTexts · year: 2024 · length: about 20 hours for selected chapters
 - access: free | free online
+- link: https://openstax.org/books/pharmacology/pages/1-introduction
 
 ### Introduction
 A free textbook covering principles of drug action, pharmacokinetics and major drug classes.
@@ -148,6 +149,7 @@ A free textbook covering principles of drug action, pharmacokinetics and major d
 ## WHO Model List of Essential Medicines
 - id: ph4 · type: read · creator: World Health Organization · year: 1977 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.02
 
 ### Introduction
 A list of about 500 medicines every health system should have available and affordable, used by over 150 countries to guide their own lists.
@@ -470,6 +472,7 @@ Opioids act on opioid receptors to relieve pain but cause dependence; aggressive
 ## Medicines from nature: artemisinin and more
 - id: ph14 · type: read · creator: Nobel Prize 2015 materials; Royal Botanic Gardens Kew *State of the World's Plants* · year: 2015–2020 · length: about 4 hours
 - access: free | free online
+- link: https://nobelprize.org/prizes/medicine/2015/advanced-information
 
 ### Introduction
 Many medicines come from plants and microbes: artemisinin from sweet wormwood, morphine from poppies, penicillin from mould. Tu Youyou's team drew on a 4th-century Chinese text.
@@ -726,6 +729,7 @@ Patents reward innovation but can keep prices high; generics, such as Indian-mad
 ## The antibiotic pipeline
 - id: ph22 · type: read · creator: WHO antibacterial pipeline reports · year: 2017 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240113091
 
 ### Introduction
 Few new antibiotics are being developed because they earn little money; new funding models aim to reward companies without encouraging overuse.

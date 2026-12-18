@@ -150,6 +150,7 @@ Black-and-white photographs of British moors, coasts and ancient sites, quietly 
 ## International Landscape Photographer of the Year
 - id: kzu4 · type: read · creator: International Landscape Photographer of the Year · year: 2014 · length: about 2 hours
 - access: free | free online galleries
+- link: https://internationallandscapephotographer.com/
 
 ### Introduction
 A yearly contest with free online galleries of winning landscapes from every continent, a good way to study light and composition.
@@ -372,6 +373,7 @@ A British photographer argues that strong landscapes come from personal feeling 
 ## The Photographer's Ephemeris
 - id: kzu11 · type: read · creator: Stephen Trainor · year: 2009 · length: about 2 hours
 - access: free | free web version
+- link: https://photoephemeris.com/en/about/
 
 ### Introduction
 A map tool that shows where the sun and moon will rise and set from any spot on any date, used to plan light on a landscape.

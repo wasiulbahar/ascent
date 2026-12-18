@@ -379,6 +379,7 @@ An Aboriginal Australian curator and a memory researcher explain songlines: netw
 ## The Kalevala
 - id: my12 · type: read · creator: compiled by Elias Lönnrot · year: 1835 (expanded 1849) · length: about 10 hours for selected songs
 - access: free | free online in older translations
+- link: https://www.gutenberg.org/cache/epub/5186/pg5186-images.html
 
 ### Introduction
 Finland's national epic, compiled from folk songs Lönnrot collected in Karelia: the creation of the world, the sage Väinämöinen, and the magic mill called the Sampo. It inspired Finnish independence and Tolkien.
@@ -477,6 +478,7 @@ A Russian folklorist analysed a hundred Russian fairy tales and found they are b
 ## Folklore and Mythology Electronic Texts
 - id: my15 · type: read · creator: D. L. Ashliman · year: ongoing · length: about 4 hours
 - access: free | free online
+- link: https://sites.pitt.edu/~dash/folktexts.html
 
 ### Introduction
 A free archive of folk tales grouped by tale type, showing how the same story, such as the Cinderella tale, appears in many cultures, from China's Ye Xian to Europe and beyond.
@@ -546,6 +548,7 @@ This stage reads the theories: Frazer's vast comparative study, Lévi-Strauss's 
 ## The Golden Bough
 - id: my17 · type: read · creator: James George Frazer · year: 1890 (abridged 1922) · length: about 10 hours for selected chapters
 - access: free | free online (out of copyright)
+- link: https://www.gutenberg.org/cache/epub/3623/pg3623-images.html
 
 ### Introduction
 A huge comparative study of magic, religion and myth, arguing that human thought moved from magic to religion to science. Very influential, now criticised for colonial assumptions and loose comparisons.

@@ -242,6 +242,7 @@ Shows how to estimate the properties of oil fractions, such as density and boili
 ## Crude oil assays
 - id: zg7 · type: read · creator: Equinor · length: about 2 hours
 - access: free | free online
+- link: https://www.equinor.com/energy/crude-oil-assays
 
 ### Introduction
 Free laboratory reports on dozens of crude oils, listing density, sulphur and the yield of each boiling range.
@@ -398,6 +399,7 @@ Chapters written by the companies that license refining processes, describing al
 ## Philadelphia Energy Solutions (PES) Refinery Fire and Explosions
 - id: zg12 · type: read · creator: US Chemical Safety and Hazard Investigation Board · year: 2022 · length: about 4 hours
 - access: free | free online
+- link: https://www.csb.gov/assets/1/6/pes_final_report_published_october_2022.pdf
 
 ### Introduction
 Finds that a thinned, corroded pipe elbow in an alkylation unit burst in 2019, releasing hydrofluoric acid and causing fires and explosions.
@@ -442,6 +444,7 @@ This stage covers the carmakers' world fuel charter, the hidden history of leade
 ## Worldwide Fuel Charter: Gasoline and Diesel Fuel
 - id: zg13 · type: read · creator: ACEA, Alliance of Automobile Manufacturers, EMA and JAMA · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://www.jama.or.jp/operation/ecology/wwfc/pdf/WWFC_2019_GASOLINE_and_DIESEL.pdf
 
 ### Introduction
 Carmakers and engine makers from several continents set out the fuel qualities, such as low sulphur, that modern engines need.
@@ -570,6 +573,7 @@ This stage covers the investigation of the Texas City disaster, the official emi
 ## Refinery Explosion and Fire: BP Texas City
 - id: zg17 · type: read · creator: US Chemical Safety and Hazard Investigation Board · year: 2007 · length: about 6 hours
 - access: free | free online
+- link: https://www.csb.gov/assets/1/20/CSBFinalReportBP.pdf?13841
 
 ### Introduction
 Finds that an overfilled column and an outdated blowdown drum released flammable liquid in 2005, and that cost cutting and weak safety culture played a part.
@@ -698,6 +702,7 @@ The final stage covers the growing role of petrochemicals, the carbon emissions 
 ## The Future of Petrochemicals
 - id: zg21 · type: read · creator: International Energy Agency · year: 2018 · length: about 6 hours
 - access: free | free online
+- link: https://www.iea.org/reports/the-future-of-petrochemicals
 
 ### Introduction
 Finds that plastics and other petrochemicals are becoming the largest driver of growth in world oil demand.
@@ -754,6 +759,7 @@ Compares hundreds of refineries around the world and finds large differences in 
 ## Advanced Biofuels: What Holds Them Back?
 - id: zg23 · type: read · creator: International Renewable Energy Agency (IRENA) · year: 2019 · length: about 4 hours
 - access: free | free online
+- link: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2019/Nov/IRENA_Advanced-biofuels_2019.pdf
 
 ### Introduction
 Reviews fuels made from wastes and non-food crops, some processed in converted refineries, and the costs and policies that slow them.

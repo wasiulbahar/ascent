@@ -342,6 +342,7 @@ The “knowledge argument”: Mary knows every physical fact about colour but ha
 ## Facing Up to the Problem of Consciousness
 - id: pm11 · type: read · creator: David J. Chalmers · year: 1995 · length: about 3 hours
 - access: free | free on the author's website
+- link: https://consc.net/papers/facing.html
 
 ### Introduction
 Chalmers distinguishes the “easy problems” of explaining brain functions from the “hard problem”: why any of it is accompanied by subjective experience at all.
@@ -652,6 +653,7 @@ The final stage looks outward: animal minds, the embodied mind, scientific theor
 ## The New York Declaration on Animal Consciousness
 - id: pm21 · type: read · creator: Scientists and philosophers at New York University · year: 2024 · length: about 1 hour
 - access: free | free online
+- link: https://sites.google.com/nyu.edu/nydeclaration/declaration
 
 ### Introduction
 A declaration that there is strong evidence for consciousness in mammals and birds, and at least a realistic possibility in all vertebrates and many invertebrates, such as octopuses and bees.

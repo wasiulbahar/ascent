@@ -148,6 +148,7 @@ Short, balanced overviews of debates from end-of-life care to gene editing and A
 ## Global health ethics
 - id: bx4 · type: read · creator: World Health Organization · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/health-topics/ethics-and-health
 
 ### Introduction
 The WHO's guidance on ethics in research, public health, emergencies and health systems.
@@ -186,6 +187,7 @@ This stage covers the Nuremberg Code, the Tuskegee study, the Declaration of Hel
 ## The Nuremberg Code
 - id: bx5 · type: read · creator: Nuremberg Military Tribunals · year: 1947 · length: about 1 hour
 - access: free | free online
+- link: https://avalon.law.yale.edu/imt/nurecode.asp
 
 ### Introduction
 Ten principles from the doctors' trial, beginning: voluntary consent of the human subject is absolutely essential.
@@ -242,6 +244,7 @@ Black men with syphilis were observed but denied treatment, even after penicilli
 ## Declaration of Helsinki
 - id: bx7 · type: read · creator: World Medical Association · year: 1964 (revised 2024) · length: about 2 hours
 - access: free | free online
+- link: https://www.wma.net/policies-post/wma-declaration-of-helsinki
 
 ### Introduction
 The core international statement of ethical principles for medical research involving people, regularly updated.
@@ -270,6 +273,7 @@ The core international statement of ethical principles for medical research invo
 ## International Ethical Guidelines for Health-related Research
 - id: bx8 · type: read · creator: CIOMS with the WHO · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://cioms.ch/publications/product/international-ethical-guidelines-for-health-related-research-involving-humans/
 
 ### Introduction
 Guidelines especially relevant to research in low-resource settings, including fair benefit-sharing and community engagement.
@@ -370,6 +374,7 @@ Some countries allow assisted dying under strict rules; debates weigh autonomy a
 ## Declaration of Istanbul on organ trafficking
 - id: bx11 · type: read · creator: The Transplantation Society and ISN · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2813140/
 
 ### Introduction
 Condemns organ trafficking and transplant tourism and calls for countries to meet their own needs for organs ethically.
@@ -442,6 +447,7 @@ This stage covers embryo research rules, mitochondrial donation, genetic testing
 ## The Warnock Report
 - id: bx13 · type: read · creator: UK Committee of Inquiry into Human Fertilisation and Embryology · year: 1984 · length: about 3 hours
 - access: free | free online
+- link: https://www.hfea.gov.uk/media/2608/warnock-report-of-the-committee-of-inquiry-into-human-fertilisation-and-embryology-1984.pdf
 
 ### Introduction
 Set the 14-day limit on embryo research and a model of regulation followed by many countries.
@@ -526,6 +532,7 @@ Genetic tests reveal information about relatives too; laws on genetic discrimina
 ## The Case for Conserving Disability
 - id: bx16 · type: read · creator: Rosemarie Garland-Thomson, *Journal of Bioethical Inquiry* · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1007/s11673-012-9380-0
 
 ### Introduction
 Argues disability brings valuable perspectives and that eliminating it through genetic selection can express harmful judgements.
@@ -570,6 +577,7 @@ This stage covers allocating scarce resources in pandemics, global access to med
 ## Ethics and COVID-19: resource allocation
 - id: bx17 · type: read · creator: World Health Organization ethics guidance · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-ethics-resource-allocation-and-priority-setting
 
 ### Introduction
 Guidance on fairly allocating ventilators, vaccines and care when demand exceeds supply.
@@ -654,6 +662,7 @@ Mandates can protect others but restrict choice; ethicists ask when they are jus
 ## Ethics and governance of artificial intelligence for health
 - id: bx20 · type: read · creator: World Health Organization · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240029200
 
 ### Introduction
 Six principles for AI in health, including protecting autonomy, ensuring transparency, and promoting fairness.
@@ -754,6 +763,7 @@ Many traditions stress relationships, family and community in decisions, offerin
 ## The 3Rs of animal research
 - id: bx23 · type: read · creator: NC3Rs and Russell and Burch's principles · year: 1959 · length: about 2 hours
 - access: free | free online
+- link: https://nc3rs.org.uk/who-we-are/3rs
 
 ### Introduction
 Replace animals where possible, reduce numbers, and refine methods to minimise suffering.

@@ -243,6 +243,7 @@ Crosby shows how plants, animals and diseases crossed the Atlantic after 1492, w
 ## The Slave Trade and the Origins of Mistrust in Africa
 - id: ey7 · type: read · creator: Nathan Nunn and Leonard Wantchekon · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://www.nber.org/papers/W14783
 
 ### Introduction
 Communities more exposed to the slave trades show lower trust today, evidence of history's long shadow.
@@ -271,6 +272,7 @@ Communities more exposed to the slave trades show lower trust today, evidence of
 ## The Colonial Origins of Comparative Development
 - id: ey8 · type: read · creator: Daron Acemoglu, Simon Johnson and James Robinson · year: 2001 · length: about 4 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w7771
 
 ### Introduction
 The authors argue colonisers built extractive or inclusive institutions depending on local conditions, shaping wealth today; critics dispute the data.
@@ -502,6 +504,7 @@ The Martinican poet argues that colonialism degrades the coloniser as well as th
 ## Neo-Colonialism: The Last Stage of Imperialism
 - id: ey15 · type: read · creator: Kwame Nkrumah · year: 1965 · length: about 8 hours
 - access: free | free online
+- link: https://www.marxists.org/subject/africa/nkrumah/neo-colonialism/index.htm
 
 ### Introduction
 Ghana's first president argues that formal independence can hide continued economic control by former powers.
@@ -602,6 +605,7 @@ Elkins documents Britain's detention camps and torture in Kenya during the Mau M
 ## Declaration on the Granting of Independence to Colonial Countries and Peoples
 - id: ey18 · type: read · creator: UN General Assembly Resolution 1514 · year: 1960 · length: about 1 hour
 - access: free | free online
+- link: https://digitallibrary.un.org/record/206145
 
 ### Introduction
 The UN declared that all peoples have a right to self-determination and that colonialism should end quickly.
@@ -630,6 +634,7 @@ The UN declared that all peoples have a right to self-determination and that col
 ## Independence Day speech
 - id: ey19 · type: read · creator: Patrice Lumumba · year: 1960 · length: about 1 hour
 - access: free | free online
+- link: https://www.marxists.org/subject/africa/lumumba/1960/06/independence.htm
 
 ### Introduction
 Congo's first prime minister answered the Belgian king's praise of colonial rule by naming its humiliations, months before his murder.
@@ -702,6 +707,7 @@ The final stage covers the Caribbean case for reparations, a student movement ab
 ## Ten-Point Plan for Reparatory Justice
 - id: ey21 · type: read · creator: CARICOM Reparations Commission · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://caricom.org/?p=19846
 
 ### Introduction
 Caribbean governments set out demands including a formal apology, debt cancellation and support for health and education.
@@ -758,6 +764,7 @@ Students in Cape Town campaigned to remove a statue of Cecil Rhodes, sparking de
 ## *Mutua v Foreign and Commonwealth Office*
 - id: ey23 · type: read · creator: High Court of England and Wales, with free case notes · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://caselaw.nationalarchives.gov.uk/ewhc/qb/2012/2678
 
 ### Introduction
 Kenyans tortured during the Mau Mau emergency won the right to sue Britain, leading to compensation and an expression of regret.

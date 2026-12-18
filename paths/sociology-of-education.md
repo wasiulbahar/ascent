@@ -698,6 +698,7 @@ The final stage covers learning poverty, a classic study of school effects, the 
 ## Ending Learning Poverty: What Will It Take?
 - id: iw21 · type: read · creator: World Bank · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/32553
 
 ### Introduction
 The World Bank defines learning poverty as being unable to read and understand a simple text by age 10, and finds it affects over half of children in low- and middle-income countries.

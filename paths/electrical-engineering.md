@@ -186,6 +186,7 @@ This stage builds theory: a free circuits textbook, Maxwell's equations, Feynman
 ## Fundamentals of Electrical Engineering I
 - id: ee5 · type: read · creator: Don H. Johnson, Rice University (OpenStax CNX) · length: about 30 hours
 - access: free | free online
+- link: https://open.umn.edu/opentextbooks/textbooks/fundamentals-of-electrical-engineering-1
 
 ### Introduction
 A free textbook linking circuits to signals and information: Kirchhoff's laws, impedance, frequency response and digital communication.
@@ -400,6 +401,7 @@ How switching converters change voltage efficiently, used in phone chargers, sol
 ## Global EV Outlook
 - id: ee12 · type: read · creator: International Energy Agency · year: annual · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/global-ev-outlook-2024
 
 ### Introduction
 The IEA's annual report on electric vehicle sales, batteries, charging and policy around the world.
@@ -631,6 +633,7 @@ Clear videos on feedback, PID controllers, stability and state-space control.
 ## Feedback Systems
 - id: ee19 · type: read · creator: Karl Johan Åström and Richard M. Murray · year: 2008 · length: about 40 hours
 - access: free | free online
+- link: https://fbswiki.org/wiki/index.php/Main_Page
 
 ### Introduction
 A free textbook on feedback and control for scientists and engineers, covering modelling, stability, frequency response and robustness.
@@ -659,6 +662,7 @@ A free textbook on feedback and control for scientists and engineers, covering m
 ## The Scientist and Engineer's Guide to Digital Signal Processing
 - id: ee20 · type: read · creator: Steven W. Smith · year: 1997 · length: about 30 hours
 - access: free | free online
+- link: https://www.dspguide.com/
 
 ### Introduction
 A free practical guide to sampling, digital filters, the fast Fourier transform and applications in audio and images.
@@ -731,6 +735,7 @@ Solar and wind vary with weather; grids add storage, flexible demand, stronger l
 ## Tracking SDG 7
 - id: ee22 · type: read · creator: IEA, IRENA, UN, World Bank and WHO · year: annual · length: about 3 hours
 - access: free | free online
+- link: https://www.iea.org/reports/tracking-sdg7-the-energy-progress-report-2025
 
 ### Introduction
 The annual report on access to electricity and clean cooking; hundreds of millions of people, mostly in sub-Saharan Africa, still lack electricity.

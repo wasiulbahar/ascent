@@ -242,6 +242,7 @@ A review showing that long-lived, wind-pollinated, widespread trees keep more ge
 ## Adaptation, migration or extirpation: climate change outcomes for tree populations
 - id: kli7 · type: read · creator: Sally Aitken and colleagues, *Evolutionary Applications* · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3352395
 
 ### Introduction
 A review asking whether tree populations can adapt in place or move fast enough to survive rapid climate change.
@@ -342,6 +343,7 @@ The classic textbook on selecting trees, building seed orchards, testing progeny
 ## NC State Cooperative Tree Improvement Program
 - id: kli10 · type: read · creator: North Carolina State University · year: 1956 · length: about 2 hours
 - access: free | free online
+- link: https://www.treeimprovement.org/
 
 ### Introduction
 A partnership of a university and forest companies that has bred loblolly pine for decades, raising growth through several breeding cycles.
@@ -498,6 +500,7 @@ The genome of the world's most widely planted hardwood, revealing genes for wood
 ## TreeGenes database
 - id: kli15 · type: read · creator: University of Connecticut (Jill Wegrzyn and colleagues) · length: about 3 hours
 - access: free | free online
+- link: https://treegenesdb.org/
 
 ### Introduction
 A free database of forest tree genomes, genetic markers and trait data for researchers and breeders.
@@ -526,6 +529,7 @@ A free database of forest tree genomes, genetic markers and trait data for resea
 ## Quantitative genetics and genomics converge to accelerate forest tree breeding
 - id: kli16 · type: read · creator: Dario Grattapaglia and colleagues, *Frontiers in Plant Science* · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2018.01693/full
 
 ### Introduction
 A review of how genomic selection can shorten the long breeding cycles of trees from decades to years.
@@ -570,6 +574,7 @@ This stage covers the global report on forest genetic resources, assisted migrat
 ## The State of the World's Forest Genetic Resources
 - id: kli17 · type: read · creator: FAO · year: 2014 · length: about 8 hours
 - access: free | free online
+- link: https://www.fao.org/forest-genetic-resources/assessments/first-report/en
 
 ### Introduction
 The first global report on how countries know, use and conserve the genetic diversity of their trees, and the gaps that remain.
@@ -626,6 +631,7 @@ A paper explaining the types of assisted migration, from moving seed a short way
 ## Seedlot Selection Tool
 - id: kli19 · type: read · creator: US Forest Service and Conservation Biology Institute · length: about 2 hours
 - access: free | free online
+- link: https://seedlotselectiontool.org/sst/
 
 ### Introduction
 A free online map tool that matches tree seed sources to planting sites by comparing their present and future climates.
@@ -654,6 +660,7 @@ A free online map tool that matches tree seed sources to planting sites by compa
 ## State of the World's Trees
 - id: kli20 · type: read · creator: Botanic Gardens Conservation International (BGCI) · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.bgci.org/wp/wp-content/uploads/2021/08/FINAL-GTAReportMedRes-1.pdf
 
 ### Introduction
 A global assessment finding that almost a third of the world's tree species are threatened with extinction.
@@ -698,6 +705,7 @@ The final stage covers the genetically engineered American chestnut, the genomic
 ## The Darling 58 transgenic American chestnut
 - id: kli21 · type: read · creator: William Powell and SUNY College of Environmental Science and Forestry, with free explainers · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.esf.edu/chestnut/documents/petition_executive_summary.pdf
 
 ### Introduction
 A chestnut given a wheat gene to resist blight was submitted to regulators, then found in 2023 to be a different line than reported, setting the project back.
@@ -754,6 +762,7 @@ A study finding that ash dieback tolerance is controlled by many genes, so breed
 ## Efficient CRISPR/Cas9-mediated targeted mutagenesis in *Populus* in the first generation
 - id: kli23 · type: read · creator: Di Fan and colleagues, *Scientific Reports* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.nature.com/articles/srep12217
 
 ### Introduction
 One of the first reports of gene editing in a tree, showing that CRISPR could change target genes in poplar within one generation.

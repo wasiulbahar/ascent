@@ -760,6 +760,7 @@ Reads musicals from the 1950s to today through their women characters, women per
 ## Broadway season statistics
 - id: mr23 · type: read · creator: The Broadway League · length: about 2 hours
 - access: free | free online
+- link: https://www.broadwayleague.com/research/statistics-broadway-nyc/
 
 ### Introduction
 Free yearly figures on Broadway attendance, ticket sales and numbers of new productions. Compare a recent season with one before the pandemic.

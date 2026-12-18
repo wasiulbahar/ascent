@@ -92,6 +92,7 @@ A short, readable guide to second language research that tests popular beliefs, 
 ## Polyglot: How I Learn Languages
 - id: qg2 · type: read · creator: Kató Lomb · year: 1970 · length: about 5 hours
 - access: free | free online
+- link: https://www.tesl-ej.org/books/lomb-2nd-Ed.pdf
 
 ### Introduction
 A Hungarian interpreter's memoir and advice, stressing interest, persistence and reading as the keys to learning many languages as an adult.
@@ -187,6 +188,7 @@ This stage covers Krashen's input hypothesis, the role of speaking and writing, 
 ## Principles and Practice in Second Language Acquisition
 - id: qg5 · type: read · creator: Stephen Krashen · year: 1982 · length: about 8 hours
 - access: free | free online
+- link: https://www.sdkrashen.com/content/books/principles_and_practice.pdf
 
 ### Introduction
 Krashen sets out five hypotheses, arguing that we acquire language by understanding messages slightly above our level.

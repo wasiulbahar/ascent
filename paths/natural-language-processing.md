@@ -120,6 +120,7 @@ A program that mimicked a therapist with simple patterns; people's trust in it a
 ## Natural Language Processing with Python
 - id: nl3 · type: read · creator: Steven Bird, Ewan Klein and Edward Loper · year: 2009 · length: about 25 hours
 - access: free | free online
+- link: https://www.nltk.org/book/
 
 ### Introduction
 The free NLTK book: tokenising, tagging, parsing and classifying text with Python.
@@ -243,6 +244,7 @@ A free book on search: indexes, tf-idf weighting, ranking and evaluation of sear
 ## Subword units for rare words
 - id: nl7 · type: read · creator: Rico Sennrich, Barry Haddow and Alexandra Birch · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1508.07909
 
 ### Introduction
 Byte-pair encoding splits words into frequent pieces, letting models handle rare and new words.
@@ -316,6 +318,7 @@ This stage covers word2vec, GloVe, bias in word vectors and contextual embedding
 ## Efficient estimation of word representations
 - id: nl9 · type: read · creator: Tomas Mikolov and colleagues · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1301.3781
 
 ### Introduction
 Word2vec learns vectors by predicting nearby words, so similar words end up close together.
@@ -344,6 +347,7 @@ Word2vec learns vectors by predicting nearby words, so similar words end up clos
 ## GloVe
 - id: nl10 · type: read · creator: Jeffrey Pennington, Richard Socher and Christopher Manning · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://aclanthology.org/D14-1162/
 
 ### Introduction
 Word vectors learned from global counts of how often words appear together.
@@ -372,6 +376,7 @@ Word vectors learned from global counts of how often words appear together.
 ## Man is to computer programmer as woman is to homemaker?
 - id: nl11 · type: read · creator: Tolga Bolukbasi and colleagues · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1607.06520
 
 ### Introduction
 Word vectors absorbed gender stereotypes from text; the authors proposed ways to reduce them.
@@ -400,6 +405,7 @@ Word vectors absorbed gender stereotypes from text; the authors proposed ways to
 ## BERT
 - id: nl12 · type: read · creator: Jacob Devlin and colleagues · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1810.04805
 
 ### Introduction
 A model pretrained by filling in hidden words, giving each word a vector that depends on its sentence.
@@ -472,6 +478,7 @@ Gates let a recurrent network remember information over long sequences, fixing t
 ## Sequence to sequence learning with neural networks
 - id: nl14 · type: read · creator: Ilya Sutskever, Oriol Vinyals and Quoc Le · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1409.3215
 
 ### Introduction
 One network reads a sentence and another writes its translation, learned end to end from examples.
@@ -500,6 +507,7 @@ One network reads a sentence and another writes its translation, learned end to 
 ## The Annotated Transformer
 - id: nl15 · type: read · creator: Harvard NLP · year: 2018 · length: about 6 hours
 - access: free | free online
+- link: https://nlp.seas.harvard.edu/annotated-transformer/
 
 ### Introduction
 The transformer paper rewritten as working code, line by line, so you can see how attention is computed.
@@ -528,6 +536,7 @@ The transformer paper rewritten as working code, line by line, so you can see ho
 ## Language models are few-shot learners
 - id: nl16 · type: read · creator: Tom Brown and colleagues · year: 2020 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2005.14165
 
 ### Introduction
 A very large language model could do new tasks from a few examples in its prompt, without retraining.
@@ -572,6 +581,7 @@ This stage covers an automatic translation score, a benchmark suite, a community
 ## BLEU
 - id: nl17 · type: read · creator: Kishore Papineni and colleagues · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://aclanthology.org/P02-1040/
 
 ### Introduction
 An automatic score comparing machine translations with human ones by overlapping word sequences, cheap but limited.
@@ -600,6 +610,7 @@ An automatic score comparing machine translations with human ones by overlapping
 ## GLUE benchmark
 - id: nl18 · type: read · creator: Alex Wang and colleagues · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1804.07461
 
 ### Introduction
 A set of language understanding tasks that models quickly surpassed, showing the limits of benchmarks.
@@ -656,6 +667,7 @@ A grassroots community building datasets and models for African languages, by Af
 ## Universal Dependencies
 - id: nl20 · type: read · creator: Universal Dependencies project · length: about 3 hours
 - access: free | free online
+- link: https://universaldependencies.org/
 
 ### Introduction
 Consistent grammar annotation for over 100 languages, used to train and compare parsers.
@@ -700,6 +712,7 @@ The final stage covers training models to follow instructions, documenting datas
 ## Training language models to follow instructions with human feedback
 - id: nl21 · type: read · creator: Long Ouyang and colleagues · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2203.02155
 
 ### Introduction
 Fine-tuning with human preference rankings made a smaller model preferred over a much larger one.
@@ -728,6 +741,7 @@ Fine-tuning with human preference rankings made a smaller model preferred over a
 ## Datasheets for Datasets
 - id: nl22 · type: read · creator: Timnit Gebru and colleagues · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1803.09010
 
 ### Introduction
 Every dataset should come with a sheet documenting its origins, contents, uses and limits.
@@ -756,6 +770,7 @@ Every dataset should come with a sheet documenting its origins, contents, uses a
 ## Survey of hallucination in natural language generation
 - id: nl23 · type: read · creator: Ziwei Ji and colleagues · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/2202.03629
 
 ### Introduction
 Why models produce fluent but false statements, how to measure it, and ways to reduce it.

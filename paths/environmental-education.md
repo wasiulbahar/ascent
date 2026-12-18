@@ -187,6 +187,7 @@ This stage covers the charter that set the field's goals, the first intergovernm
 ## The Belgrade Charter
 - id: xw5 · type: read · creator: UNESCO and UNEP International Environmental Education Workshop · year: 1975 · length: about 1 hour
 - access: free | free online
+- link: https://gdrc.org/uem/ee/belgrade.html
 
 ### Introduction
 Sets out goals for environmental education, from awareness and knowledge to attitudes, skills and taking part.
@@ -215,6 +216,7 @@ Sets out goals for environmental education, from awareness and knowledge to atti
 ## The Tbilisi Declaration
 - id: xw6 · type: read · creator: Intergovernmental Conference on Environmental Education · year: 1977 · length: about 2 hours
 - access: free | free online
+- link: https://gdrc.org/uem/ee/EE-Tbilisi_1977.pdf
 
 ### Introduction
 Agreed principles saying environmental education should be lifelong, cross-subject and focused on real problems.
@@ -243,6 +245,7 @@ Agreed principles saying environmental education should be lifelong, cross-subje
 ## Agenda 21, Chapter 36: Promoting education, public awareness and training
 - id: xw7 · type: read · creator: United Nations Conference on Environment and Development · year: 1992 · length: about 1 hour
 - access: free | free online
+- link: https://static.un.org/esa/dsd/agenda21/res_agenda21_36.shtml
 
 ### Introduction
 The Rio Earth Summit chapter that asked education to turn towards sustainable development, not only the environment.
@@ -471,6 +474,7 @@ Explains the Forest School approach, from its Scandinavian roots to regular chil
 ## Land as pedagogy: Nishnaabeg intelligence and rebellious transformation
 - id: xw14 · type: read · creator: Leanne Betasamosake Simpson, *Decolonization: Indigeneity, Education & Society* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://jps.library.utoronto.ca/index.php/des/article/view/22170
 
 ### Introduction
 A Nishnaabeg writer argues that the land itself is the teacher, and that Indigenous knowledge is learned through living relationships with it.
@@ -499,6 +503,7 @@ A Nishnaabeg writer argues that the land itself is the teacher, and that Indigen
 ## Eco-Schools
 - id: xw15 · type: read · creator: Foundation for Environmental Education · year: 1994 · length: about 2 hours
 - access: free | free online
+- link: https://www.ecoschools.global/
 
 ### Introduction
 A seven-step programme in which pupils lead an environmental review of their school and act on it, earning a Green Flag.
@@ -599,6 +604,7 @@ A review of education plans and curricula in about 50 countries, finding that en
 ## Getting Climate-Ready: A Guide for Schools on Climate Action
 - id: xw18 · type: read · creator: UNESCO · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://uncclearn.org/resources/library/getting-climate-ready-a-guide-for-schools-on-climate-action
 
 ### Introduction
 A whole-school guide covering teaching, school buildings, grounds and links with the local community.

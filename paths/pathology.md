@@ -64,6 +64,7 @@ Begin with what pathologists do, a free image library, the founder of organ path
 ## What is pathology?
 - id: pa1 · type: read · creator: The Royal College of Pathologists · length: about 2 hours
 - access: free | free online
+- link: https://rcpath.org/static/85f80bb8-cc8d-4822-8f6120b46188048d/what_is_pathology_booklet-final.pdf
 
 ### Introduction
 An introduction to pathology's specialties, from cellular pathology to microbiology, and how they help patients.
@@ -92,6 +93,7 @@ An introduction to pathology's specialties, from cellular pathology to microbiol
 ## WebPath
 - id: pa2 · type: read · creator: Edward C. Klatt, University of Utah · length: about 10 hours
 - access: free | free online
+- link: https://webpath.med.utah.edu/
 
 ### Introduction
 A free library of thousands of pathology images with tutorials and practice questions.
@@ -215,6 +217,7 @@ A concise video course and book covering cell injury, inflammation, neoplasia an
 ## Leeds Virtual Pathology
 - id: pa6 · type: read · creator: University of Leeds · length: about 10 hours
 - access: free | free online
+- link: https://www.virtualpathology.leeds.ac.uk/
 
 ### Introduction
 Whole slides scanned at high resolution so you can zoom through real tissue like using a microscope.
@@ -243,6 +246,7 @@ Whole slides scanned at high resolution so you can zoom through real tissue like
 ## Apoptosis
 - id: pa7 · type: read · creator: John Kerr, Andrew Wyllie and Alastair Currie, with free explainers · year: 1972 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2008650/
 
 ### Introduction
 A tidy, programmed form of cell death, unlike necrosis, which bursts cells and causes inflammation.
@@ -471,6 +475,7 @@ Fatty plaques build in artery walls over decades; when one ruptures, a clot can 
 ## Helicobacter pylori and ulcers
 - id: pa14 · type: read · creator: Nobel Prize materials · year: 1982 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/medicine/2005/press-release/
 
 ### Introduction
 Two doctors showed a bacterium causes most stomach ulcers, overturning the idea that stress was to blame.
@@ -571,6 +576,7 @@ This stage covers common lab tests, diagnosis during surgery, what autopsies sti
 ## Lab Tests Online
 - id: pa17 · type: read · creator: Lab Tests Online (UK and other editions) · length: about 4 hours
 - access: free | free online
+- link: https://labtestsonline.org.uk/
 
 ### Introduction
 Plain explanations of blood and other tests: what they measure, why they are ordered and what results mean.
@@ -727,6 +733,7 @@ Scanned slides let algorithms flag suspicious areas; the first AI tool for prost
 ## The Cancer Genome Atlas
 - id: pa22 · type: read · creator: US National Cancer Institute · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://www.cancer.gov/about-nci/organization/dcb/research-programs/past-programs/tcga
 
 ### Introduction
 A project that mapped the genetic changes in thousands of tumours across dozens of cancer types.
@@ -755,6 +762,7 @@ A project that mapped the genetic changes in thousands of tumours across dozens 
 ## Access to pathology worldwide
 - id: pa23 · type: read · creator: *The Lancet* Commission on diagnostics and free summaries · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC8494468/
 
 ### Introduction
 Many people live where there are too few pathologists or labs, so diseases go undiagnosed and untreated.

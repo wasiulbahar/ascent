@@ -213,6 +213,7 @@ Harvard's famous introduction, free to everyone: from Scratch to C, then Python,
 ## Automate the Boring Stuff with Python
 - id: cs6 · type: read · creator: Al Sweigart · year: 2015 (later editions) · length: about 25 hours
 - access: free-and-paid | free to read online from the author; the printed book is paid
+- link: https://automatetheboringstuff.com/
 
 ### Introduction
 A practical, friendly book that teaches Python by writing small programs that do useful things: renaming files, reading spreadsheets, filling in forms. Great for building confidence alongside CS50.
@@ -268,6 +269,7 @@ MIT's first course for students with little or no programming experience: comput
 ## Mathematics for Computer Science
 - id: cs8 · type: read · creator: Eric Lehman, F. Thomson Leighton and Albert R. Meyer · length: about 30 hours for selected chapters
 - access: free | free as a PDF from MIT OpenCourseWare
+- link: https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/
 
 ### Introduction
 The mathematics computer scientists use, free: proofs, induction, sets, graphs, counting and probability. Read the chapters on proofs, induction, graphs and counting.
@@ -332,6 +334,7 @@ The standard algorithms textbook, known by its authors' initials. Read the chapt
 ## Structure and Interpretation of Computer Programs
 - id: cs10 · type: read · creator: Harold Abelson and Gerald Jay Sussman · year: 2nd edition 1996 · length: about 40 hours for chapters 1 to 3
 - access: free-and-paid | free to read online from MIT Press; the printed book is paid
+- link: https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book-Z-H-1.html
 
 ### Introduction
 A legendary MIT textbook that teaches programming as a way of thinking: building abstractions with procedures and data, using the language Scheme. Demanding and deep; chapters 1 to 3 change how you see programs.
@@ -540,6 +543,7 @@ Four pillars of a computer science degree, each with a standard text or course. 
 ## Operating Systems: Three Easy Pieces
 - id: cs17 · type: read · creator: Remzi and Andrea Arpaci-Dusseau · length: about 40 hours
 - access: free-and-paid | free online from the authors; printed copies are paid
+- link: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ### Introduction
 A free, much-loved textbook built around three ideas: virtualisation (sharing one machine among many programs), concurrency (doing many things at once safely), and persistence (storing data reliably).

@@ -475,6 +475,7 @@ A long feature about skiers caught in an avalanche, woven with video, animated m
 ## Narrative Visualization: Telling Stories with Data
 - id: ts14 · type: read · creator: Edward Segel and Jeffrey Heer · year: 2010 · length: about 2 hours
 - access: free-and-paid | a free copy is on the authors' pages
+- link: https://homes.cs.washington.edu/~jheer/files/narrative.pdf
 
 ### Introduction
 A study of data stories in the news that sorts them into seven genres and contrasts author-driven and reader-driven stories.
@@ -532,6 +533,7 @@ Free tools for telling stories along a map or a timeline, using a simple spreads
 ## Firestorm
 - id: ts16 · type: read · creator: Jon Henley, *The Guardian* · year: 2013 · length: about 1 hour
 - access: free | free online
+- link: https://www.theguardian.com/world/interactive/2013/may/26/firestorm-bushfire-dunalley-holmes-family
 
 ### Introduction
 The story of a family who survived a bushfire in Tasmania by sheltering under a jetty, told in chapters of text, video, photos and sound.
@@ -632,6 +634,7 @@ A virtual reality film following a twelve-year-old Syrian girl through daily lif
 ## Transmedia Storytelling 101
 - id: ts19 · type: read · creator: Henry Jenkins (blog) · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://www.henryjenkins.org/blog/2007/03/transmedia_storytelling_101.html
 
 ### Introduction
 Jenkins defines transmedia storytelling as a story spread across several media, each adding something new, with *The Matrix* as an example.

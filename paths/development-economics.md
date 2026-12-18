@@ -400,6 +400,7 @@ Access to M-Pesa mobile money in Kenya lifted about 2% of households out of pove
 ## Women Empowerment and Economic Development
 - id: df12 · type: read · creator: Esther Duflo, *Journal of Economic Literature* · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://dspace.mit.edu/handle/1721.1/82663
 
 ### Introduction
 A review of whether growth empowers women and whether empowering women speeds development, finding that each helps but neither is automatic.
@@ -444,6 +445,7 @@ This stage covers the deworming study, a toolkit for randomised trials, uncondit
 ## Worms: Identifying Impacts on Education and Health in the Presence of Treatment Externalities
 - id: df13 · type: read · creator: Edward Miguel and Michael Kremer, *Econometrica* · year: 2004 · length: about 3 hours
 - access: free | free online
+- link: https://www.nber.org/papers/w8481
 
 ### Introduction
 A school deworming programme in Kenya cut absence sharply and also helped untreated children nearby, which earlier studies had missed.
@@ -472,6 +474,7 @@ A school deworming programme in Kenya cut absence sharply and also helped untrea
 ## Using Randomization in Development Economics Research: A Toolkit
 - id: df14 · type: read · creator: Esther Duflo, Rachel Glennerster and Michael Kremer · year: 2007 · length: about 4 hours
 - access: free | free online
+- link: https://www.nber.org/papers/t0333
 
 ### Introduction
 A practical guide to designing, running and analysing randomised trials in the field, including sample size and ethics.
@@ -528,6 +531,7 @@ An evaluation of GiveDirectly's no-strings cash grants in rural Kenya, finding g
 ## Instruments, Randomization, and Learning about Development
 - id: df16 · type: read · creator: Angus Deaton, *Journal of Economic Literature* · year: 2010 · length: about 3 hours
 - access: free | a free working paper version is available
+- link: https://www.princeton.edu/~deaton/downloads/Instruments%20Randomization%20and%20Learning%20About%20Development%202010.pdf
 
 ### Introduction
 A Nobel laureate argues that experiments are not a gold standard: they answer narrow questions unless guided by theory about why things work.
@@ -628,6 +632,7 @@ Amsden showed how South Korea industrialised by learning foreign technology, wit
 ## What Washington Means by Policy Reform
 - id: df19 · type: read · creator: John Williamson, Peterson Institute for International Economics · year: 1990 · length: about 2 hours
 - access: free | free online
+- link: https://www.piie.com/commentary/speeches-papers/what-washington-means-policy-reform
 
 ### Introduction
 The paper that listed ten widely agreed reforms, such as fiscal discipline and trade liberalisation, later called the Washington Consensus.
@@ -656,6 +661,7 @@ The paper that listed ten widely agreed reforms, such as fiscal discipline and t
 ## The Growth Report
 - id: df20 · type: read · creator: Commission on Growth and Development, chaired by Michael Spence · year: 2008 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/6507
 
 ### Introduction
 A commission studied 13 economies that grew over 7% a year for 25 years and found common features but no single recipe.
@@ -756,6 +762,7 @@ A Malawian-born economist challenges claims that African states cannot lead deve
 ## World Development Report 2010: Development and Climate Change
 - id: df23 · type: read · creator: World Bank · year: 2010 · length: about 10 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/e917b047-3a48-5688-9804-0466417304fd
 
 ### Introduction
 Argues that poor countries will suffer most from climate change and need help to adapt and to grow along low-carbon paths.

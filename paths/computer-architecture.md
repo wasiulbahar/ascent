@@ -216,6 +216,7 @@ A textbook that takes you from logic gates to building a complete processor in a
 ## The RISC-V instruction set
 - id: ca6 · type: read · creator: RISC-V International specifications and *The RISC-V Reader* · year: 2010 onwards · length: about 10 hours
 - access: free-and-paid | specifications are free
+- link: https://riscv.org/technical/specifications/
 
 ### Introduction
 An open, modular instruction set with a small base and optional extensions, now used in teaching, research and industry.
@@ -272,6 +273,7 @@ The standard undergraduate textbook on the hardware/software interface: instruct
 ## What Every Computer Scientist Should Know About Floating-Point Arithmetic
 - id: ca8 · type: read · creator: David Goldberg · year: 1991 · length: about 5 hours
 - access: free | free online
+- link: https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html
 
 ### Introduction
 How computers store real numbers approximately, why 0.1 + 0.2 isn't exactly 0.3, and how rounding errors arise.
@@ -373,6 +375,7 @@ Pipelines overlap instructions like an assembly line; hazards occur when instruc
 ## Branch prediction
 - id: ca11 · type: read · creator: Dan Luu · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://danluu.com/branch-prediction/
 
 ### Introduction
 Processors guess which way branches go to keep pipelines full; the post walks from simple to modern predictors.
@@ -445,6 +448,7 @@ This stage explains why memory matters most: cache experiments, the memory wall,
 ## Gallery of Processor Cache Effects
 - id: ca13 · type: read · creator: Igor Ostrovsky · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://igoro.com/archive/gallery-of-processor-cache-effects/
 
 ### Introduction
 Small experiments showing how cache lines, sizes and access patterns change program speed dramatically.
@@ -501,6 +505,7 @@ Warned that processor speed was growing far faster than memory speed, so memory 
 ## Latency numbers every programmer should know
 - id: ca15 · type: read · creator: Jeff Dean and Peter Norvig's lists and interactive versions · length: about 1 hour
 - access: free | free online
+- link: https://colin-scott.github.io/personal_website/research/interactive_latency.html
 
 ### Introduction
 Rough times for cache hits, memory reads, disk seeks and network round trips, spanning a billion-fold range.
@@ -601,6 +606,7 @@ The speed-up from parallel processors is limited by the part of the program that
 ## CUDA C++ Programming Guide
 - id: ca18 · type: read · creator: NVIDIA · length: about 15 hours
 - access: free | free online
+- link: https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html
 
 ### Introduction
 How GPUs run thousands of threads in groups, and how to organise memory so they stay busy.
@@ -657,6 +663,7 @@ Their Turing lecture argues that as general-purpose gains slow, domain-specific 
 ## In-Datacenter Performance Analysis of a Tensor Processing Unit
 - id: ca20 · type: read · creator: Norman Jouppi and colleagues, Google · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1704.04760
 
 ### Introduction
 Google's chip for neural network inference, built around a large matrix multiply unit, outperformed contemporary CPUs and GPUs on its tasks.

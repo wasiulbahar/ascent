@@ -217,6 +217,7 @@ Bachelier's doctoral thesis, examined by Poincaré, modelled Paris Bourse prices
 ## Stochastic Integral
 - id: jne6 · type: read · creator: Kiyosi Itô, *Proceedings of the Imperial Academy* · year: 1944 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.3792/pia/1195572786
 
 ### Introduction
 Itô's short paper defined integration against Brownian motion, the foundation of the calculus used to price options.
@@ -345,6 +346,7 @@ The paper that priced options on a binomial tree, where each step the price move
 ## Applications of Option-Pricing Theory: Twenty-Five Years Later
 - id: jne10 · type: read · creator: Robert Merton, Nobel lecture · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/1997/merton/lecture/
 
 ### Introduction
 Merton's Nobel lecture explains how option-pricing ideas spread to corporate debt, insurance, pensions and project decisions.
@@ -473,6 +475,7 @@ Harrison and Kreps showed that the absence of arbitrage is linked to a probabili
 ## Martingales and Stochastic Integrals in the Theory of Continuous Trading
 - id: jne14 · type: read · creator: J. Michael Harrison and Stanley Pliska, *Stochastic Processes and their Applications* · year: 1981 · length: about 4 hours
 - access: free | free online (open archive)
+- link: https://doi.org/10.1016/0304-4149(81)90026-0
 
 ### Introduction
 Harrison and Pliska gave the continuous-time theory of arbitrage pricing using stochastic integrals, and linked completeness to hedging.
@@ -529,6 +532,7 @@ Delbaen and Schachermayer proved the most general form of the link between no fr
 ## Arbitrage pricing in the classroom: risk-neutral valuation
 - id: jne16 · type: read · creator: Free university lecture notes, such as Columbia's IEOR notes by Martin Haugh · length: about 10 hours
 - access: free | free online
+- link: https://martin-haugh.github.io/files/FoundationsFE/MartingalePricing-Slides.pdf
 
 ### Introduction
 Free notes that walk through risk-neutral valuation step by step, from one-period models to continuous time.
@@ -657,6 +661,7 @@ Dupire showed how to build a local volatility model that exactly fits the market
 ## RiskMetrics Technical Document
 - id: jne20 · type: read · creator: J. P. Morgan and Reuters · year: 1996 · length: about 10 hours
 - access: free | free online
+- link: https://www.msci.com/research-and-insights/paper/1996-riskmetrics-technical-document
 
 ### Introduction
 The document that made value at risk a market standard, with methods and data for estimating how much a portfolio could lose.
@@ -701,6 +706,7 @@ The final stage covers market making in limit order books, rough volatility, hed
 ## High-Frequency Trading in a Limit Order Book
 - id: jne21 · type: read · creator: Marco Avellaneda and Sasha Stoikov, *Quantitative Finance* · year: 2008 · length: about 3 hours
 - access: free-and-paid | a free preprint is available
+- link: https://math.nyu.edu/~avellane/HighFrequencyTrading.pdf
 
 ### Introduction
 Avellaneda and Stoikov work out how a market maker should set buy and sell quotes to balance profit against inventory risk.
@@ -729,6 +735,7 @@ Avellaneda and Stoikov work out how a market maker should set buy and sell quote
 ## Volatility Is Rough
 - id: jne22 · type: read · creator: Jim Gatheral, Thibault Jaisson and Mathieu Rosenbaum, *Quantitative Finance* · year: 2018 · length: about 4 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/1410.3394
 
 ### Introduction
 Using high-frequency data, the authors show volatility moves far more roughly than Brownian motion, giving new models.
@@ -757,6 +764,7 @@ Using high-frequency data, the authors show volatility moves far more roughly th
 ## Deep Hedging
 - id: jne23 · type: read · creator: Hans Buehler, Lukas Gonon, Josef Teichmann and Ben Wood, *Quantitative Finance* · year: 2019 · length: about 4 hours
 - access: free-and-paid | a free preprint is available
+- link: https://arxiv.org/abs/1802.03042
 
 ### Introduction
 The authors train neural networks to hedge derivatives with trading costs and other real-world frictions that classic formulas ignore.

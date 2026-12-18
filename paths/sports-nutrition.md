@@ -188,6 +188,7 @@ This stage covers a free nutrition textbook, the classic glycogen study, the thr
 ## Human Nutrition
 - id: ry5 · type: read · creator: University of Hawai'i at Mānoa Food Science and Human Nutrition Program · year: 2018 · length: about 30 hours
 - access: free | free open textbook
+- link: https://pressbooks.oer.hawaii.edu/humannutrition/
 
 ### Introduction
 An open textbook on digestion, energy, carbohydrates, fats, proteins, vitamins, minerals and nutrition through life.
@@ -344,6 +345,7 @@ Guidelines that scale daily carbohydrate to training load, from about 3 to 12 gr
 ## A step towards personalized sports nutrition: carbohydrate intake during exercise
 - id: ry10 · type: read · creator: Asker Jeukendrup, *Sports Medicine* · year: 2014 · length: about 2 hours
 - access: free | open access
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4008807/
 
 ### Introduction
 A review advising up to about 90 grams of carbohydrate an hour in long events, using mixes of glucose and fructose.
@@ -444,6 +446,7 @@ This stage covers protein needs, a meta-analysis of protein supplements, the dan
 ## International Society of Sports Nutrition position stand: protein and exercise
 - id: ry13 · type: read · creator: Ralf Jäger and colleagues, *Journal of the International Society of Sports Nutrition* · year: 2017 · length: about 2 hours
 - access: free | open access
+- link: https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8
 
 ### Introduction
 A position stand advising most exercising people to eat about 1.4 to 2.0 grams of protein per kilogram of body weight a day.
@@ -472,6 +475,7 @@ A position stand advising most exercising people to eat about 1.4 to 2.0 grams o
 ## A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains
 - id: ry14 · type: read · creator: Robert Morton and colleagues, *British Journal of Sports Medicine* · year: 2018 · length: about 2 hours
 - access: free | open access
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/
 
 ### Introduction
 A meta-analysis finding that protein supplements add modestly to strength training gains, with little extra benefit beyond about 1.6 grams per kilogram a day.
@@ -600,6 +604,7 @@ A physiologist argues that “women are not small men” and explains how hormon
 ## Vegan diets: practical advice for athletes and exercisers
 - id: ry18 · type: read · creator: David Rogerson, *Journal of the International Society of Sports Nutrition* · year: 2017 · length: about 2 hours
 - access: free | open access
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5598028/
 
 ### Introduction
 A review on planning vegan diets for sport, with attention to energy, protein, vitamin B12, iron, calcium and omega-3 fats.
@@ -700,6 +705,7 @@ The final stage covers caffeine, dietary nitrate from beetroot, a gut microbe fo
 ## International Society of Sports Nutrition position stand: caffeine and exercise performance
 - id: ry21 · type: read · creator: Nanci Guest and colleagues, *Journal of the International Society of Sports Nutrition* · year: 2021 · length: about 2 hours
 - access: free | open access
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/
 
 ### Introduction
 A position stand finding that about 3 to 6 milligrams of caffeine per kilogram can improve many kinds of performance, though people respond differently.

@@ -120,6 +120,7 @@ The story of young women poisoned by radium paint in watch factories, whose figh
 ## International Organization for Medical Physics
 - id: mj3 · type: read · creator: International Organization for Medical Physics · length: about 2 hours
 - access: free | free online
+- link: https://www.iomp.org/organisation/
 
 ### Introduction
 The global body for medical physicists, with free pages on what the profession does, training and national societies.
@@ -242,6 +243,7 @@ The classic text on radiation beams, dose measurement and treatment planning use
 ## Radiation Oncology Physics: A Handbook for Teachers and Students
 - id: mj7 · type: read · creator: Ervin Podgorsak (editor), International Atomic Energy Agency · year: 2005 · length: about 40 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf
 
 ### Introduction
 A free handbook covering radiation interactions, dosimetry, machines and treatment planning for training worldwide.
@@ -314,6 +316,7 @@ This stage covers a free IAEA imaging handbook, the mathematics behind CT, the s
 ## Diagnostic Radiology Physics: A Handbook for Teachers and Students
 - id: mj9 · type: read · creator: International Atomic Energy Agency · year: 2014 · length: about 40 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf
 
 ### Introduction
 A free handbook on X-ray production, image quality, CT, mammography, fluoroscopy and patient dose.
@@ -598,6 +601,7 @@ Anger described a camera that turns gamma rays from a radioactive tracer into fl
 ## Nuclear Medicine Physics: A Handbook for Teachers and Students
 - id: mj18 · type: read · creator: International Atomic Energy Agency · year: 2014 · length: about 40 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/mtcd/publications/pdf/pub1617web-1294055.pdf
 
 ### Introduction
 A free handbook on radionuclides, gamma cameras, SPECT, PET, internal dosimetry and quality control.
@@ -626,6 +630,7 @@ A free handbook on radionuclides, gamma cameras, SPECT, PET, internal dosimetry 
 ## Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (GSR Part 3)
 - id: mj19 · type: read · creator: International Atomic Energy Agency and partner organisations · year: 2014 · length: about 10 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1578_web-57265295.pdf
 
 ### Introduction
 The global rules for protecting workers, patients and the public, built on justification, optimisation and dose limits.
@@ -654,6 +659,7 @@ The global rules for protecting workers, patients and the public, built on justi
 ## The Radiological Accident in Goiânia
 - id: mj20 · type: read · creator: International Atomic Energy Agency · year: 1988 · length: about 4 hours
 - access: free | free online
+- link: https://www-pub.iaea.org/MTCD/publications/PDF/Pub815fWeb.pdf
 
 ### Introduction
 The official report on a radiotherapy source taken from an abandoned clinic in Brazil and broken open, contaminating many people.

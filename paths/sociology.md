@@ -179,6 +179,7 @@ This stage gives you a complete free textbook, a short classic invitation to the
 ## Introduction to Sociology 3e
 - id: so5 · type: read · creator: OpenStax (Rice University) · year: 2021 · length: about 40 hours
 - access: free | free online and as a PDF from OpenStax
+- link: https://openstax.org/books/introduction-sociology-3e/pages/preface
 
 ### Introduction
 A complete introductory textbook, free. Read the chapters on sociological research, culture, socialisation, groups, deviance, stratification, race and ethnicity, and gender. Answer the review questions at the end of each chapter.

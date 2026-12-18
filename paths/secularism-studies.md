@@ -92,6 +92,7 @@ A sociologist interviews people in Denmark and Sweden, among the least religious
 ## The Principles of Secularism
 - id: xk2 · type: read · creator: George Jacob Holyoake · length: about 3 hours
 - access: free | free online
+- link: https://www.gutenberg.org/cache/epub/36797/pg36797-images.html
 
 ### Introduction
 The founder of the secularist movement explains secularism as concern for this life, not an attack on religion.
@@ -402,6 +403,7 @@ Indonesia's five founding principles, beginning with belief in one God, made nei
 ## The Shinto Directive
 - id: xk12 · type: read · creator: Allied occupation authorities in Japan, with free histories · year: 1945 · length: about 1 hour
 - access: free | free online
+- link: https://jahis.law.nagoya-u.ac.jp/scapindb/docs/scapin-448
 
 ### Introduction
 An order that ended state support for Shinto in Japan after the Second World War and separated religion from government.
@@ -574,6 +576,7 @@ This stage covers a university headscarf ban, crucifixes in classrooms, a ban on
 ## *Leyla Şahin v Turkey*
 - id: xk17 · type: read · creator: European Court of Human Rights, with free case summaries · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://hudoc.echr.coe.int/eng?i=001-70956
 
 ### Introduction
 The court upheld Istanbul University's ban on a medical student wearing an Islamic headscarf, citing Turkish secularism.
@@ -602,6 +605,7 @@ The court upheld Istanbul University's ban on a medical student wearing an Islam
 ## *Lautsi v Italy*
 - id: xk18 · type: read · creator: European Court of Human Rights, with free case summaries · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://hudoc.echr.coe.int/eng?i=001-104040
 
 ### Introduction
 A mother objected to crucifixes in state school classrooms; the court finally allowed them, leaving the matter to Italy.
@@ -630,6 +634,7 @@ A mother objected to crucifixes in state school classrooms; the court finally al
 ## *S.A.S. v France*
 - id: xk19 · type: read · creator: European Court of Human Rights, with free case summaries · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://hudoc.echr.coe.int/eng?i=001-145466
 
 ### Introduction
 The court upheld France's ban on covering the face in public, accepting the aim of “living together”.

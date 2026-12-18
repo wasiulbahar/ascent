@@ -630,6 +630,7 @@ Explains why many states copy the forms of good institutions without their funct
 ## Corruption Perceptions Index
 - id: pw19 · type: read · creator: Transparency International · year: 1995 · length: about 2 hours
 - access: free | free online
+- link: https://www.transparency.org/en/cpi/1995
 
 ### Introduction
 A yearly ranking of countries by how corrupt their public sector is perceived to be, built from expert and business surveys.
@@ -730,6 +731,7 @@ Argues that digital technology is replacing New Public Management with joined-up
 ## Government Design Principles
 - id: pw22 · type: read · creator: UK Government Digital Service · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://www.gov.uk/guidance/government-design-principles
 
 ### Introduction
 Short principles for building public services, beginning with “Start with user needs”, copied by digital teams in many countries.
@@ -758,6 +760,7 @@ Short principles for building public services, beginning with “Start with user
 ## United Nations E-Government Survey 2022
 - id: pw23 · type: read · creator: United Nations Department of Economic and Social Affairs · year: 2022 · length: about 6 hours
 - access: free | free online
+- link: https://desapublications.un.org/sites/default/files/publications/2022-09/Web%20version%20E-Government%202022.pdf
 
 ### Introduction
 Ranks all UN member states on online services, telecommunications and skills, with chapters on local e-government and digital inclusion.

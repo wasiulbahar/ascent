@@ -120,6 +120,7 @@ A global standard describing risk management as integrated, structured, inclusiv
 ## Human error: models and management
 - id: rk3 · type: read · creator: James Reason, *BMJ* · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770
 
 ### Introduction
 The Swiss cheese model: accidents happen when weaknesses in several layers of defence line up, so fix systems rather than only blaming people.
@@ -314,6 +315,7 @@ This stage covers enterprise risk frameworks, bank regulation, rare extreme even
 ## COSO Enterprise Risk Management framework
 - id: rk9 · type: read · creator: Committee of Sponsoring Organizations (summary) · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://www.coso.org/_files/ugd/3059fc_61ea5985b03c4293960642fdce408eaa.pdf
 
 ### Introduction
 Links risk to strategy and performance, so organisations consider risks when setting goals, not only afterwards.
@@ -342,6 +344,7 @@ Links risk to strategy and performance, so organisations consider risks when set
 ## The Basel framework
 - id: rk10 · type: read · creator: Bank for International Settlements · year: 1988 onwards · length: about 3 hours
 - access: free | free online
+- link: https://www.bis.org/basel_framework/index.htm
 
 ### Introduction
 International rules requiring banks to hold enough capital and liquidity to absorb losses, tightened after the 2008 crisis.
@@ -498,6 +501,7 @@ High reliability organisations, such as aircraft carriers, stay safe through pre
 ## Columbia Accident Investigation Board report
 - id: rk15 · type: read · creator: Columbia Accident Investigation Board · year: 2003 · length: about 6 hours
 - access: free | free online
+- link: https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf
 
 ### Introduction
 Foam damage destroyed the shuttle, but the board blamed NASA's culture, which had come to accept warning signs as normal.
@@ -654,6 +658,7 @@ Months before COVID-19, this report warned the world was not prepared for a fast
 ## NIST Cybersecurity Framework 2.0
 - id: rk20 · type: read · creator: US National Institute of Standards and Technology · year: 2024 · length: about 3 hours
 - access: free | free online
+- link: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
 
 ### Introduction
 Organises cyber risk into govern, identify, protect, detect, respond and recover, for organisations of any size.

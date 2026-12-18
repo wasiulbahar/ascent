@@ -92,6 +92,7 @@ Two Russian physicists explain polymers for general readers, from plastics and r
 ## The Macrogalleria
 - id: al2 · type: read · creator: Polymer Science Learning Center, University of Southern Mississippi · length: about 4 hours
 - access: free | free online
+- link: https://www.pslc.ws/macrog/index.htm
 
 ### Introduction
 A free teaching website that explains polymers through everyday objects, from shopping bags to bulletproof vests.
@@ -120,6 +121,7 @@ A free teaching website that explains polymers through everyday objects, from sh
 ## Foundations of polymer science: Wallace Carothers and the development of nylon
 - id: al3 · type: read · creator: American Chemical Society (National Historic Chemical Landmark) · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://www.acs.org/content/dam/acsorg/education/whatischemistry/landmarks/carotherspolymers/modern-polymer-science-wallace-h-carothers-historical-resource.pdf
 
 ### Introduction
 The story of Carothers's team at DuPont, who proved that polymers are long chains and made nylon.
@@ -148,6 +150,7 @@ The story of Carothers's team at DuPont, who proved that polymers are long chain
 ## Bakelizer
 - id: al4 · type: read · creator: American Chemical Society (National Historic Chemical Landmark) · year: 1993 · length: about 1 hour
 - access: free | free online
+- link: https://www.acs.org/education/whatischemistry/landmarks/bakelite.html
 
 ### Introduction
 The story of Leo Baekeland's reaction vessel and Bakelite, the first fully synthetic plastic.
@@ -186,6 +189,7 @@ This stage covers Staudinger's Nobel lecture, Carothers's theory of condensation
 ## Macromolecular chemistry
 - id: al5 · type: read · creator: Hermann Staudinger, Nobel lecture · year: 1953 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/uploads/2018/06/staudinger-lecture.pdf
 
 ### Introduction
 Staudinger's account of his long fight to show that polymers are giant molecules held together by ordinary bonds.
@@ -399,6 +403,7 @@ Australian chemists introduced RAFT, using sulfur compounds to pass growth betwe
 ## The discovery of polyacetylene film
 - id: al12 · type: read · creator: Hideki Shirakawa, Nobel lecture · year: 2000 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/2000/shirakawa/lecture/
 
 ### Introduction
 Shirakawa's account of how a mistake in the lab gave a silvery polyacetylene film that, once doped, conducts electricity.
@@ -471,6 +476,7 @@ The founding text on polymer statistics: molar mass distributions, solutions, ne
 ## Spatial configuration of macromolecular chains
 - id: al14 · type: read · creator: Paul Flory, Nobel lecture · year: 1974 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1974/flory/lecture/
 
 ### Introduction
 Flory's Nobel lecture on how a chain's shape in space follows from the rotations of its bonds.
@@ -571,6 +577,7 @@ This stage covers the fibre behind Kevlar, cellulose as a sustainable material, 
 ## Stephanie Kwolek and Kevlar
 - id: al17 · type: read · creator: Science History Institute, with free histories · year: 1965 · length: about 1 hour
 - access: free | free online
+- link: https://www.sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/
 
 ### Introduction
 Kwolek found that a cloudy polymer solution others would have thrown away could be spun into a fibre stronger than steel.
@@ -655,6 +662,7 @@ Shows that spiders spin silk from a liquid crystal solution at room temperature,
 ## Compendium of Polymer Terminology and Nomenclature (the Purple Book)
 - id: al20 · type: read · creator: International Union of Pure and Applied Chemistry · year: 2008 · length: about 6 hours
 - access: free | free online
+- link: https://iupac.qmul.ac.uk/bibliog/PurpleBook2008.pdf
 
 ### Introduction
 The international rules and definitions for naming polymers and describing their structures.
@@ -699,6 +707,7 @@ The final stage covers how much plastic has ever been made, a bacterium that eat
 ## Production, use, and fate of all plastics ever made
 - id: al21 · type: read · creator: Roland Geyer, Jenna Jambeck and Kara Lavender Law · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC5517107/
 
 ### Introduction
 Estimates that 8.3 billion tonnes of plastic had been made by 2015 and that most of the waste was landfilled or lost to nature.

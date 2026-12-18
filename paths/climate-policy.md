@@ -92,6 +92,7 @@ A documentary following Al Gore's slideshow on global warming, which brought cli
 ## Climate Action Tracker
 - id: qx2 · type: read · creator: Climate Analytics and NewClimate Institute · year: 2009 · length: about 3 hours
 - access: free | free online
+- link: https://climateactiontracker.org/
 
 ### Introduction
 An independent website that rates each major country's climate targets and policies against the Paris temperature goals.
@@ -186,6 +187,7 @@ This stage covers the 1992 Convention, the Kyoto Protocol, the yearly gap betwee
 ## The United Nations Framework Convention on Climate Change
 - id: qx5 · type: read · creator: United Nations · year: 1992 · length: about 3 hours
 - access: free | free online
+- link: https://unfccc.int/files/essential_background/background_publications_htmlpdf/application/pdf/conveng.pdf
 
 ### Introduction
 The founding climate treaty, which aims to prevent dangerous interference with the climate system and divides countries into groups.
@@ -214,6 +216,7 @@ The founding climate treaty, which aims to prevent dangerous interference with t
 ## The Kyoto Protocol
 - id: qx6 · type: read · creator: United Nations · year: 1997 · length: about 3 hours
 - access: free | free online
+- link: https://unfccc.int/cop4/kp/protintr.html
 
 ### Introduction
 The first treaty with binding emission targets, which applied only to industrialised countries and introduced carbon trading between them.
@@ -314,6 +317,7 @@ This stage covers what a carbon price should be, why carbon has been so hard to 
 ## Report of the High-Level Commission on Carbon Prices
 - id: qx9 · type: read · creator: Joseph Stiglitz and Nicholas Stern (chairs), Carbon Pricing Leadership Coalition · year: 2017 · length: about 4 hours
 - access: free | free online
+- link: https://academiccommons.columbia.edu/doi/10.7916/d8-w2nc-4103
 
 ### Introduction
 Leading economists conclude that carbon prices of at least US$40 to 80 a tonne by 2020 were needed to meet the Paris goals.
@@ -370,6 +374,7 @@ An economist explains why emissions kept rising despite climate deals, blaming c
 ## Emissions Trading Worldwide: Status Report
 - id: qx11 · type: read · creator: International Carbon Action Partnership (ICAP) · year: 2024 · length: about 4 hours
 - access: free | free online
+- link: https://icapcarbonaction.com/en/publications/emissions-trading-worldwide-2024-icap-status-report
 
 ### Introduction
 A yearly survey of carbon markets around the world, from the EU and California to China, Korea and new systems in Latin America.
@@ -442,6 +447,7 @@ This stage covers the first national climate law with carbon budgets, a tracker 
 ## The UK Climate Change Act
 - id: qx13 · type: read · creator: UK Parliament, with free guides from the Climate Change Committee · year: 2008 · length: about 3 hours
 - access: free | free online
+- link: https://www.legislation.gov.uk/ukpga/2008/27/contents/enacted
 
 ### Introduction
 The first law to set legally binding carbon budgets, with an independent committee to advise and report on progress.
@@ -470,6 +476,7 @@ The first law to set legally binding carbon budgets, with an independent committ
 ## Net Zero Tracker
 - id: qx14 · type: read · creator: Energy and Climate Intelligence Unit, Data-Driven EnviroLab, NewClimate Institute and Oxford Net Zero · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://zerotracker.net/
 
 ### Introduction
 A free database of net zero targets set by countries, regions, cities and large companies, rating how robust each pledge is.
@@ -526,6 +533,7 @@ A sociologist argues that people put off climate action because dangers feel dis
 ## China's Policies and Actions for Addressing Climate Change
 - id: qx16 · type: read · creator: State Council Information Office of China · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://english.www.gov.cn/archive/whitepaper/202110/27/content_WS617916abc6d0df57f98e3f3b.html
 
 ### Introduction
 A government white paper setting out China's aims to peak emissions before 2030 and reach carbon neutrality before 2060.
@@ -598,6 +606,7 @@ A political scientist argues that people will not accept policies that raise ene
 ## The Hartwell Paper
 - id: qx18 · type: read · creator: Gwyn Prins, Isabel Galiana, Christopher Green and colleagues · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://eprints.lse.ac.uk/27939/1/HartwellPaper_English_version.pdf
 
 ### Introduction
 Written after the Copenhagen summit, it argued that the Kyoto approach had failed and urged energy access, innovation and cutting soot and methane.
@@ -726,6 +735,7 @@ The IPCC's assessment of options to cut emissions, finding that global emissions
 ## First global stocktake: technical dialogue synthesis report
 - id: qx22 · type: read · creator: UNFCCC · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://unfccc.int/documents/631600
 
 ### Introduction
 The first five-yearly review under the Paris Agreement, finding the world off track and pointing to the action needed.

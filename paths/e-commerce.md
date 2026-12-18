@@ -148,6 +148,7 @@ A free index ranking countries on their readiness for online shopping, using int
 ## Rest of World
 - id: jq4 · type: read · creator: Rest of World (non-profit newsroom) · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://restofworld.org/
 
 ### Introduction
 A non-profit newsroom reporting on technology outside the West, including online marketplaces, delivery apps and live-stream selling.
@@ -570,6 +571,7 @@ This stage covers the UN model law that made electronic messages count, Europe's
 ## UNCITRAL Model Law on Electronic Commerce
 - id: jq17 · type: read · creator: UN Commission on International Trade Law · year: 1996 · length: about 3 hours
 - access: free | free online
+- link: https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_commerce
 
 ### Introduction
 A model law adopted in many countries saying that information should not be denied legal effect just because it is electronic.
@@ -626,6 +628,7 @@ European rules giving online shoppers clear information before buying and, in mo
 ## Recommendation on Consumer Protection in E-commerce
 - id: jq19 · type: read · creator: OECD · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0422
 
 ### Introduction
 Principles for governments on fair online business, clear information, secure payments, dispute resolution and protection on mobile devices.
@@ -698,6 +701,7 @@ The final stage covers a US competition case against Amazon, fake reviews on Yel
 ## *FTC v Amazon*
 - id: jq21 · type: read · creator: US Federal Trade Commission and 17 states, complaint · year: 2023 · length: about 4 hours
 - access: free | free online
+- link: https://ag.ny.gov/sites/default/files/court-filings/ftc-v.-amazon-complaint.pdf
 
 ### Introduction
 The complaint alleges Amazon kept monopoly power by punishing sellers who offered lower prices elsewhere and tying Prime eligibility to its delivery service.
@@ -754,6 +758,7 @@ Using reviews Yelp's filter flagged as suspicious, the authors found restaurants
 ## China's E-Commerce Law
 - id: jq23 · type: read · creator: National People's Congress of China, with free English translations · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.chinalawtranslate.com/p-r-c-e-commerce-law-2018/
 
 ### Introduction
 A national law setting duties for platforms and sellers, including registration, honest reviews and responsibility for infringing goods.

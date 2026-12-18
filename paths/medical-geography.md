@@ -89,6 +89,7 @@ The main textbook of the field, built around a triangle of population, habitat a
 ## An interactive web-based dashboard to track COVID-19 in real time
 - id: yi2 · type: read · creator: Ensheng Dong, Hongru Du and Lauren Gardner · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7159018
 
 ### Introduction
 A short open paper describing the free live map of COVID-19 cases built at Johns Hopkins University, which governments, journalists and the public used daily.
@@ -114,6 +115,7 @@ A short open paper describing the free live map of COVID-19 cases built at Johns
 ## Atlas of Health and Climate
 - id: yi3 · type: read · creator: World Health Organization and World Meteorological Organization · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://digitallibrary.un.org/record/3943860/files/wmo_1098_en.pdf
 
 ### Introduction
 A free atlas showing how climate and weather shape diseases such as malaria, dengue and meningitis, and how weather data can warn of outbreaks.
@@ -407,6 +409,7 @@ Health geographers use maps, code and statistics. This stage uses a free online 
 ## Geocomputation with R
 - id: yi13 · type: read · creator: Robin Lovelace, Jakub Nowosad and Jannes Muenchow · year: 2019 · length: about 30 hours
 - access: free-and-paid | a free online edition is available
+- link: https://r.geocompx.org/
 
 ### Introduction
 A free online book teaching how to handle, map and analyse geographic data with the R programming language, with exercises on real data.
@@ -432,6 +435,7 @@ A free online book teaching how to handle, map and analyse geographic data with 
 ## SaTScan and the spatial scan statistic
 - id: yi14 · type: read · creator: Martin Kulldorff · year: 1997 · length: about 4 hours (user guide and paper)
 - access: free | free software
+- link: https://surveillance.cancer.gov/satscan/
 
 ### Introduction
 Free software and the method behind it for finding unusual clusters of disease in space and time, used by health departments around the world.
@@ -486,6 +490,7 @@ A free series of courses teaching geographic information systems, map design and
 ## The Dartmouth Atlas of Health Care
 - id: yi16 · type: read · creator: Dartmouth Institute for Health Policy and Clinical Practice · length: about 3 hours
 - access: free | free online
+- link: https://www.dartmouthatlas.org/
 
 ### Introduction
 A free atlas showing that rates of surgery, hospital use and spending vary hugely between nearby regions, often because of local supply and habit rather than need.
@@ -530,6 +535,7 @@ Geography shapes how diseases spread and who can reach help. This stage reads a 
 ## The role of the airline transportation network in the prediction and predictability of global epidemics
 - id: yi17 · type: read · creator: Vittoria Colizza, Alain Barrat, Marc Barthélemy and Alessandro Vespignani · year: 2006 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1413717
 
 ### Introduction
 An open study modelling epidemic spread through the world's airline network, showing that the network's structure makes global spread more predictable.
@@ -555,6 +561,7 @@ An open study modelling epidemic spread through the world's airline network, sho
 ## Malaria Atlas Project
 - id: yi18 · type: read · creator: Malaria Atlas Project (Telethon Kids Institute and partners) · length: about 3 hours
 - access: free | free online
+- link: https://malariaatlas.org/about-map/
 
 ### Introduction
 A free set of maps and data on malaria risk, cases, bed nets and treatment across the world, built from thousands of surveys and statistical models.
@@ -583,6 +590,7 @@ A free set of maps and data on malaria risk, cases, bed nets and treatment acros
 ## Global maps of travel time to healthcare facilities
 - id: yi19 · type: read · creator: Daniel J. Weiss and colleagues · year: 2020 · length: about 1 hour
 - access: free | free online
+- link: https://www.nature.com/articles/s41591-020-1059-1
 
 ### Introduction
 An open study mapping how long it takes people everywhere to reach a health facility by car or on foot, showing large gaps for poor and rural people.
@@ -649,6 +657,7 @@ The final stage covers how climate change may spread mosquito-borne diseases, a 
 ## Global expansion and redistribution of *Aedes*-borne virus transmission risk with climate change
 - id: yi21 · type: read · creator: Sadie J. Ryan and colleagues · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6438455
 
 ### Introduction
 An open study projecting that warming will expose up to a billion more people to mosquitoes that carry dengue and Zika, especially in cooler regions.
@@ -699,6 +708,7 @@ A paper replacing distance in kilometres with an “effective distance” based 
 ## Neighborhoods, obesity, and diabetes: a randomized social experiment
 - id: yi23 · type: read · creator: Jens Ludwig and colleagues · year: 2011 · length: about 1 hour
 - access: free-and-paid | a free version is available
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3410541
 
 ### Introduction
 A study of families who were randomly offered help to move to lower-poverty neighbourhoods, finding lower rates of extreme obesity and diabetes years later.

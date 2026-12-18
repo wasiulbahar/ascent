@@ -273,6 +273,7 @@ Kaprow, who coined the word “happening”, explains how art moved from paintin
 ## Fluxus Manifesto
 - id: yj8 · type: read · creator: George Maciunas · year: 1963 · length: about 1 hour
 - access: free | free online
+- link: https://georgemaciunas.com/about/cv/manifesto-i/
 
 ### Introduction
 A one-page collage of dictionary definitions of “flux” with calls to make art living, playful and open to everyone.

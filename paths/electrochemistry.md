@@ -316,6 +316,7 @@ This stage covers polarography, a beginner's guide to cyclic voltammetry, the fi
 ## The trends of polarography
 - id: ej9 · type: read · creator: Jaroslav Heyrovský, Nobel lecture · year: 1959 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/chemistry/1959/heyrovsky/lecture/
 
 ### Introduction
 Heyrovský's Nobel lecture on polarography, which measures current at a dropping mercury electrode to find what is in a solution.
@@ -344,6 +345,7 @@ Heyrovský's Nobel lecture on polarography, which measures current at a dropping
 ## A practical beginner's guide to cyclic voltammetry
 - id: ej10 · type: read · creator: Noémie Elgrishi and colleagues · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.osti.gov/biblio/1408158
 
 ### Introduction
 An open-access guide to running and reading cyclic voltammograms, with common mistakes and how to avoid them.
@@ -628,6 +630,7 @@ How electrolysis of salt water makes chlorine and caustic soda, one of the large
 ## The Future of Hydrogen
 - id: ej19 · type: read · creator: International Energy Agency · year: 2019 · length: about 6 hours
 - access: free | free online
+- link: https://www.iea.org/reports/the-future-of-hydrogen
 
 ### Introduction
 A report on making hydrogen by electrolysis and other routes, its costs and where it could replace fossil fuels.
@@ -756,6 +759,7 @@ A review by a pioneer showing how different metals turn carbon dioxide into carb
 ## Batteries and Secure Energy Transitions
 - id: ej23 · type: read · creator: International Energy Agency · year: 2024 · length: about 5 hours
 - access: free | free online
+- link: https://www.iea.org/reports/batteries-and-secure-energy-transitions
 
 ### Introduction
 A report on how batteries for vehicles and the grid are growing, their costs, materials and role in reaching climate goals.

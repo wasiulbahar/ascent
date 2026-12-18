@@ -296,6 +296,7 @@ This stage studies how states cooperate: the UN Charter, a theory of cooperation
 ## Charter of the United Nations
 - id: ir9 · type: read · creator: United Nations · year: 1945 · length: about 3 hours
 - access: free | free on the UN website
+- link: https://www.un.org/en/about-us/un-charter/full-text
 
 ### Introduction
 The UN's founding treaty: its purposes, the ban on the use of force (Article 2(4)) except in self-defence or with Security Council approval, and the Security Council's powers, with five permanent members holding a veto.
@@ -346,6 +347,7 @@ Keohane argues that international institutions help self-interested states coope
 ## The Responsibility to Protect
 - id: ir11 · type: read · creator: International Commission on Intervention and State Sovereignty · year: 2001 · length: about 4 hours
 - access: free | free online
+- link: https://idrc-crdi.ca/sites/default/files/openebooks/960-7/index.html
 
 ### Introduction
 After the genocide in Rwanda and the Kosovo war, this report argued that sovereignty brings a responsibility to protect people from mass atrocities, and that the international community should act when a state fails to. UN members endorsed a version in 2005.
@@ -371,6 +373,7 @@ After the genocide in Rwanda and the Kosovo war, this report argued that soverei
 ## Understanding the WTO
 - id: ir12 · type: read · creator: World Trade Organization · year: updated regularly · length: about 4 hours
 - access: free | free on the WTO website
+- link: https://www.wto.org/english/thewto_e/whatis_e/tif_e/tif_e.htm
 
 ### Introduction
 A guide to the World Trade Organization, founded in 1995, which sets the rules of trade between its more than 160 members and settles their disputes, and to the debates about whether its rules are fair to poorer countries.
@@ -672,6 +675,7 @@ A former US secretary of state describes how Europe, the Islamic world, China an
 ## The Paris Agreement
 - id: ir22 · type: read · creator: United Nations Framework Convention on Climate Change · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://unfccc.int/files/essential_background/convention/application/pdf/english_paris_agreement.pdf
 
 ### Introduction
 The climate treaty in which almost every country agreed to keep warming well below 2 °C, aiming for 1.5 °C, through national pledges reviewed every five years. A test of whether cooperation can tackle global problems.

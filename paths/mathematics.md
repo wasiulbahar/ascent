@@ -333,6 +333,7 @@ One of the most-watched mathematics courses ever put online. Strang teaches with
 ## Calculus, Volumes 1 and 2
 - id: mt10 · type: read · creator: OpenStax (Rice University) · year: 2016 · length: about 60 hours
 - access: free | free online and as a PDF from OpenStax
+- link: https://openstax.org/details/books/calculus-volume-1
 
 ### Introduction
 A complete free calculus course: limits, derivatives, integrals and the fundamental theorem of calculus, then techniques of integration and infinite series. Work through every chapter's checkpoint exercises.

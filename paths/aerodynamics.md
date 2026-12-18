@@ -149,6 +149,7 @@ Disappointed by their 1901 glider, the Wrights built a small wind tunnel, tested
 ## How Things Fly
 - id: bj4 · type: read · creator: Smithsonian National Air and Space Museum · length: about 3 hours
 - access: free | free online
+- link: https://howthingsfly.si.edu/about-the-exhibit
 
 ### Introduction
 A free interactive guide to the four forces of flight, how control surfaces steer an aircraft, and how flight changes at high speed and in space.
@@ -475,6 +476,7 @@ A classic Caltech text on compressible flow: the speed of sound, shock waves, ex
 ## Equations, Tables, and Charts for Compressible Flow (NACA Report 1135)
 - id: bj14 · type: read · creator: Ames Research Staff, NACA · year: 1953 · length: about 5 hours
 - access: free | free online from NASA
+- link: https://www.nasa.gov/wp-content/uploads/2023/03/equations-tables-charts-compressibleflow-report-1135.pdf
 
 ### Introduction
 A free reference of formulas and tables for shocks, expansions and nozzle flows, used by generations of high-speed engineers.
@@ -705,6 +707,7 @@ The final stage looks ahead: aviation's warming effects, new aircraft shapes, th
 ## The contribution of global aviation to anthropogenic climate forcing for 2000 to 2018
 - id: bj21 · type: read · creator: David S. Lee and colleagues, *Atmospheric Environment* · year: 2021 · length: about 3 hours
 - access: free | open access
+- link: https://doi.org/10.1016/j.atmosenv.2020.117834
 
 ### Introduction
 This study found that contrail cirrus clouds make up a large part of aviation's warming effect, alongside carbon dioxide, which opens new aerodynamic and routing solutions.
@@ -761,6 +764,7 @@ NASA and Boeing flew scale models of a blended wing body, where the whole aircra
 ## CFD Vision 2030 Study
 - id: bj23 · type: read · creator: Jeffrey Slotnick and colleagues, NASA · year: 2014 · length: about 4 hours
 - access: free | free online from NASA
+- link: https://ntrs.nasa.gov/citations/20140003093
 
 ### Introduction
 A NASA study of what computational fluid dynamics must achieve by 2030, finding that predicting separated, turbulent flow remains the biggest gap.

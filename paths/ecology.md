@@ -174,6 +174,7 @@ This stage builds the science: a free ecology textbook, a famous book on how eco
 ## Biology 2e (ecology chapters)
 - id: ec5 · type: read · creator: OpenStax · year: 2018 · length: about 15 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/biology-2e/pages/preface
 
 ### Introduction
 A free textbook. Read the chapters on population and community ecology, ecosystems and conservation biology.
@@ -337,6 +338,7 @@ The global scientific assessment of nature, warning that around one million spec
 ## The IUCN Red List of Threatened Species
 - id: ec11 · type: read · creator: International Union for Conservation of Nature · year: 1964 onwards · length: about 3 hours
 - access: free | free online
+- link: https://iucn.org/resources/iucn-red-list-threatened-species
 
 ### Introduction
 The world's main record of species' extinction risk, ranking species from Least Concern to Extinct. Explore a few species you know.
@@ -573,6 +575,7 @@ A botanist and member of the Citizen Potawatomi Nation weaves Indigenous knowled
 ## Kunming–Montreal Global Biodiversity Framework
 - id: ec19 · type: read · creator: Convention on Biological Diversity · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.cbd.int/decisions/cop/15/4
 
 ### Introduction
 The 2022 global agreement on nature, including the “30 by 30” goal to protect 30% of land and sea by 2030, and commitments on Indigenous peoples' rights. Its delivery is uncertain.

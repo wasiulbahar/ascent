@@ -370,6 +370,7 @@ The growers' handbook on greenhouse structures, heating, watering, media and cro
 ## e-GRO grower alerts
 - id: qqu11 · type: read · creator: Electronic Grower Resources Online (university floriculture specialists) · length: about 4 hours
 - access: free | free online
+- link: https://e-gro.org/
 
 ### Introduction
 Short free alerts from university specialists on nutrient problems, pests and diseases in greenhouse flower crops, with photos.
@@ -527,6 +528,7 @@ The flame-like streaks on the most prized tulips of the 1630s were caused by a v
 ## Fairtrade Standard for Flowers and Plants
 - id: qqu16 · type: read · creator: Fairtrade International · length: about 3 hours
 - access: free | free online
+- link: https://www.fairtrade.net/content/dam/fairtrade/fairtrade-international/standards/hired-labour-/flowers-plants/Flowers%20and%20Plants%20Standard_EN.pdf
 
 ### Introduction
 A certification standard setting rules on wages, pesticide safety, protective clothing and workers' rights on flower farms.
@@ -571,6 +573,7 @@ This stage covers the carbon footprint of roses, an anthropologist's study of th
 ## Comparative study of cut roses for the British market produced in Kenya and the Netherlands
 - id: qqu17 · type: read · creator: Adrian Williams, Cranfield University · year: 2007 · length: about 2 hours
 - access: free | free online
+- link: https://filetransfer.itc.nl/pub/naivasha/PolicyNGO/Williams2007.pdf
 
 ### Introduction
 A study finding that Kenyan roses flown to Britain had a smaller carbon footprint than Dutch roses grown in heated greenhouses.

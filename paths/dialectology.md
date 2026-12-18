@@ -245,6 +245,7 @@ One trained fieldworker, Edmond Edmont, recorded the same questionnaire at more 
 ## Survey of English Dialects
 - id: oo7 · type: read · creator: Harold Orton and Eugen Dieth · year: 1950 · length: about 4 hours
 - access: free-and-paid | many recordings are free online
+- link: https://library.leeds.ac.uk/special-collections/collection/2574
 
 ### Introduction
 Fieldworkers interviewed older rural speakers in 313 English localities, recording traditional words and pronunciations.
@@ -501,6 +502,7 @@ A history of Arabic that explains the spoken dialects from Morocco to Iraq and t
 ## Linguistic Atlas of Japan
 - id: oo15 · type: read · creator: National Institute for Japanese Language and Linguistics (NINJAL) · year: 1966 · length: about 3 hours
 - access: free | free online
+- link: https://mmsrv.ninjal.ac.jp/laj_map/
 
 ### Introduction
 Six volumes of maps from 2,400 places in Japan, now free online, showing how words and grammar vary across the islands.
@@ -529,6 +531,7 @@ Six volumes of maps from 2,400 places in Japan, now free online, showing how wor
 ## Gabmap
 - id: oo16 · type: read · creator: John Nerbonne and colleagues, University of Groningen · year: 2011 · length: about 3 hours
 - access: free | free online
+- link: https://gabmap.let.rug.nl/?p=18
 
 ### Introduction
 Free web software for dialectometry, which measures overall distances between dialects and draws maps of dialect areas.
@@ -657,6 +660,7 @@ Exposes standard language ideology and accent discrimination in schools, courts,
 ## Our Dialects
 - id: oo20 · type: read · creator: Laurel MacKenzie, George Bailey and Danielle Turton · length: about 2 hours
 - access: free | free online
+- link: https://www.ourdialects.uk/about/
 
 ### Introduction
 A free website with maps of how people across the UK and Ireland say and name everyday things today, from survey data.
@@ -701,6 +705,7 @@ The final stage covers new words spreading on social media, mapping dialects wit
 ## Diffusion of lexical change in social media
 - id: oo21 · type: read · creator: Jacob Eisenstein, Brendan O'Connor, Noah Smith and Eric Xing, *PLOS ONE* · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4237389
 
 ### Introduction
 Tracked new words on Twitter and found they spread most between cities that are close and demographically similar.
@@ -729,6 +734,7 @@ Tracked new words on Twitter and found they spread most between cities that are 
 ## Mapping lexical dialect variation in British English using Twitter
 - id: oo22 · type: read · creator: Jack Grieve and colleagues, *Frontiers in Artificial Intelligence* · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.3389/frai.2019.00011
 
 ### Introduction
 Used millions of geotagged posts to map word choices across Britain, and compared the maps with traditional surveys.
@@ -757,6 +763,7 @@ Used millions of geotagged posts to map word choices across Britain, and compare
 ## The English Dialects App
 - id: oo23 · type: read · creator: Adrian Leemann, Marie-José Kolly and David Britain, *Ampersand* · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://doi.org/10.1016/j.amper.2017.11.001
 
 ### Introduction
 A smartphone app that guessed users' home towns and collected their recordings, building a crowdsourced dialect corpus.

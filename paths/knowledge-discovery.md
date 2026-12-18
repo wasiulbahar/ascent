@@ -64,6 +64,7 @@ Begin with the founding overview of knowledge discovery, two standard textbooks 
 ## From data mining to knowledge discovery in databases
 - id: xo1 · type: read · creator: Usama Fayyad, Gregory Piatetsky-Shapiro and Padhraic Smyth, *AI Magazine* · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://ojs.aaai.org/index.php/aimagazine/article/view/1230
 
 ### Introduction
 The classic overview that defines KDD as a whole process and data mining as one step within it.
@@ -242,6 +243,7 @@ A process model in six phases, from business understanding to deployment, still 
 ## Statistical modeling: the two cultures
 - id: xo7 · type: read · creator: Leo Breiman, *Statistical Science* · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://projecteuclid.org/journals/statistical-science/volume-16/issue-3/Statistical-Modeling--The-Two-Cultures-with-comments-and-a/10.1214/ss/1009213726.full
 
 ### Introduction
 Breiman contrasts modelling how data are generated with algorithmic prediction and urges statisticians to embrace both.
@@ -314,6 +316,7 @@ This stage covers the Apriori algorithm, pattern growth without candidates, dens
 ## Fast algorithms for mining association rules
 - id: xo9 · type: read · creator: Rakesh Agrawal and Ramakrishnan Srikant, VLDB · year: 1994 · length: about 2 hours
 - access: free | free online
+- link: https://vldb.org/conf/1994/P487.PDF
 
 ### Introduction
 The Apriori algorithm finds items often bought together by building larger itemsets only from frequent smaller ones.
@@ -370,6 +373,7 @@ FP-growth compresses data into a tree and finds frequent patterns without genera
 ## A density-based algorithm for discovering clusters in large spatial databases with noise
 - id: xo11 · type: read · creator: Martin Ester, Hans-Peter Kriegel, Jörg Sander and Xiaowei Xu, KDD · year: 1996 · length: about 2 hours
 - access: free | free online
+- link: https://cdn.aaai.org/KDD/1996/KDD96-037.pdf
 
 ### Introduction
 DBSCAN groups points in dense regions, finds clusters of any shape and marks lonely points as noise.
@@ -470,6 +474,7 @@ Swanson connected two medical literatures that never cited each other and propos
 ## Latent Dirichlet allocation
 - id: xo14 · type: read · creator: David Blei, Andrew Ng and Michael Jordan, *Journal of Machine Learning Research* · year: 2003 · length: about 4 hours
 - access: free | free online
+- link: https://jmlr.org/papers/v3/blei03a.html
 
 ### Introduction
 A model that treats each document as a mixture of topics and each topic as a mixture of words, used to explore large text collections.
@@ -526,6 +531,7 @@ YAGO combines facts from Wikipedia with the WordNet word hierarchy to build a la
 ## Knowledge vault: a web-scale approach to probabilistic knowledge fusion
 - id: xo16 · type: read · creator: Xin Luna Dong and colleagues, Google, KDD · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://research.google/pubs/knowledge-vault-a-web-scale-approach-to-probabilistic-knowledge-fusion/
 
 ### Introduction
 Google researchers combined facts extracted from the web with an existing knowledge base, giving each fact a probability of being true.
@@ -626,6 +632,7 @@ A search program watched pendulums and oscillators and found equations for conse
 ## Discovering governing equations from data by sparse identification of nonlinear dynamical systems
 - id: xo19 · type: read · creator: Steven Brunton, Joshua Proctor and J. Nathan Kutz, *PNAS* · year: 2016 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4839439/
 
 ### Introduction
 SINDy picks the fewest terms from a library of candidates that explain how a system changes, recovering equations such as the Lorenz system.
@@ -726,6 +733,7 @@ Sweeney shows how released records can be linked back to people and proposes tha
 ## Robust de-anonymization of large sparse datasets
 - id: xo22 · type: read · creator: Arvind Narayanan and Vitaly Shmatikov, IEEE Symposium on Security and Privacy · year: 2008 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/abs/cs/0610105
 
 ### Introduction
 The authors matched “anonymous” Netflix Prize ratings to public movie reviews and re-identified some users.

@@ -271,6 +271,7 @@ Black adapted option pricing to options on futures contracts, a formula still wi
 ## Report of the Expert Committee to Study the Impact of Futures Trading on Agricultural Commodity Prices
 - id: jqu8 · type: read · creator: Expert committee chaired by Abhijit Sen, Government of India · year: 2008 · length: about 4 hours
 - access: free | free online
+- link: https://www.iatp.org/sites/default/files/451_2_104148.pdf
 
 ### Introduction
 An Indian inquiry, set up when food prices rose, found no clear evidence that futures trading had driven up farm prices.
@@ -499,6 +500,7 @@ Found that gold miners' hedging was linked more to managers' own shareholdings a
 ## How Much Do Firms Hedge with Derivatives?
 - id: jqu15 · type: read · creator: Wayne Guay and S. P. Kothari, *Journal of Financial Economics* · year: 2003 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.mit.edu/~kothari/attach/GK%20Derivatives%20paper%20March%202001.pdf
 
 ### Introduction
 Found that the derivatives positions of typical non-financial firms are small compared with the risks the firms face.
@@ -699,6 +701,7 @@ The final stage covers the G20's reform pledge, whether central clearing reduces
 ## Leaders' Statement: The Pittsburgh Summit
 - id: jqu21 · type: read · creator: G20 leaders · year: 2009 · length: about 1 hour
 - access: free | free online
+- link: https://g20.utoronto.ca/2009/2009communique0925.html
 
 ### Introduction
 Committed that standardised over-the-counter derivatives should be traded on exchanges or platforms where appropriate, centrally cleared and reported.
@@ -727,6 +730,7 @@ Committed that standardised over-the-counter derivatives should be traded on exc
 ## Does a Central Clearing Counterparty Reduce Counterparty Risk?
 - id: jqu22 · type: read · creator: Darrell Duffie and Haoxiang Zhu, *Review of Asset Pricing Studies* · year: 2011 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.gsb.stanford.edu/faculty-research/working-papers/does-central-clearing-counterparty-reduce-counterparty-risk
 
 ### Introduction
 Shows that clearing one kind of derivative centrally can increase risk, because firms lose the benefit of netting across different kinds.
@@ -755,6 +759,7 @@ Shows that clearing one kind of derivative centrally can increase risk, because 
 ## Review of OTC Derivatives Market Reforms: Effectiveness and Broader Effects of the Reforms
 - id: jqu23 · type: read · creator: Financial Stability Board · year: 2017 · length: about 5 hours
 - access: free | free online
+- link: https://www.fsb.org/uploads/P290617-1.pdf
 
 ### Introduction
 Reviews how post-crisis reforms such as central clearing, margin rules and trade reporting have changed derivatives markets and their risks.

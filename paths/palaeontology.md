@@ -273,6 +273,7 @@ A short guide to how fossils form, how they are found and what they reveal about
 ## The International Chronostratigraphic Chart
 - id: pn8 · type: read · creator: International Commission on Stratigraphy · length: about 2 hours
 - access: free | free online
+- link: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf
 
 ### Introduction
 The official chart of geological time, from eons to ages, with dates set by radiometric dating.
@@ -630,6 +631,7 @@ Footprints in volcanic ash in Tanzania show that human relatives walked upright 
 ## Million-year-old mammoth DNA
 - id: pn19 · type: read · creator: Love Dalén's team and free summaries · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7116897/
 
 ### Introduction
 DNA from mammoth teeth over a million years old, preserved in Siberian permafrost, revealed a previously unknown lineage.

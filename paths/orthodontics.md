@@ -755,6 +755,7 @@ A review found little reliable evidence that lasers, vibration or other add-ons 
 ## Retention procedures for stabilising tooth position after treatment with orthodontic braces
 - id: jxe23 · type: read · creator: Simon Littlewood and colleagues, Cochrane · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://discovery.dundee.ac.uk/ws/files/11984158/Littlewood_et_al_2016_The_Cochrane_Library.pdf
 
 ### Introduction
 A review of retainers after braces, finding too little strong evidence to say which type keeps teeth straight best.

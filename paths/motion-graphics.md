@@ -140,6 +140,7 @@ A guide to the design side of motion: styleframes, storyboards, composition, col
 ## Motionographer
 - id: kn4 · type: read · creator: Justin Cone (founder) · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://motionographer.com/
 
 ### Introduction
 A free website about motion design, with new work, studio profiles, interviews and articles on the business. Read five features to see the range of the field.
@@ -294,6 +295,7 @@ This stage learns how good motion works: a company's free motion guidelines, a b
 ## IBM Design Language: Motion
 - id: kn9 · type: read · creator: IBM · length: about 2 hours
 - access: free | free online
+- link: https://www.ibm.com/design/language/animation/overview/
 
 ### Introduction
 IBM's free motion guidelines explain easing curves, durations and two styles of motion: productive motion that is quick and efficient, and expressive motion for special moments.
@@ -417,6 +419,7 @@ This stage practises with tools: a free procedural motion tool, a free library f
 ## Cavalry
 - id: kn13 · type: read · creator: Scene Group · year: 2020 · length: about 8 hours with practice
 - access: free | free version and tutorials online
+- link: https://cavalry.studio/en/
 
 ### Introduction
 A procedural 2D animation tool with a free version: instead of moving every shape by hand, you set rules and connect behaviours, so one change can update hundreds of elements.
@@ -442,6 +445,7 @@ A procedural 2D animation tool with a free version: instead of moving every shap
 ## Manim
 - id: kn14 · type: read · creator: Grant Sanderson and the Manim Community · length: about 10 hours with practice
 - access: free | free and open source
+- link: https://docs.manim.community/en/stable/
 
 ### Introduction
 A free Python library for precise explanatory animation, first written by the maker of the 3Blue1Brown maths videos. You describe shapes, equations and graphs in code, and Manim animates how they change.
@@ -470,6 +474,7 @@ A free Python library for precise explanatory animation, first written by the ma
 ## Lottie
 - id: kn15 · type: read · creator: Airbnb · year: 2017 · length: about 3 hours
 - access: free | free and open source
+- link: https://lottie.airbnb.tech/
 
 ### Introduction
 An open-source library that plays animations exported from After Effects as small JSON files in apps and websites, so designers' motion appears as designed without being rebuilt by hand.
@@ -495,6 +500,7 @@ An open-source library that plays animations exported from After Effects as smal
 ## The Nature of Code
 - id: kn16 · type: read · creator: Daniel Shiffman · year: 2012 · length: about 20 hours with practice
 - access: free | free online
+- link: https://natureofcode.com/
 
 ### Introduction
 A free book on simulating nature in code: vectors, forces, oscillation, particle systems and flocking, with examples in Processing and p5.js. A route into generative motion.
@@ -653,6 +659,7 @@ The final stage looks at motion graphics now: real-time visuals for concerts and
 ## TouchDesigner
 - id: kn21 · type: read · creator: Derivative · length: about 12 hours with practice
 - access: free | free non-commercial version and tutorials online
+- link: https://derivative.ca/download
 
 ### Introduction
 A node-based tool for real-time visuals used in concerts, installations and projection mapping. Its free version and tutorials let you build visuals that react to sound or movement.

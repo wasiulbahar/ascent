@@ -177,6 +177,7 @@ This stage teaches the building blocks: a free textbook on government, the measu
 ## Introduction to Political Science
 - id: po5 · type: read · creator: OpenStax (Mark Carl Rom, Masaki Hidaka and Rachel Bzostek Walker) · year: 2022 · length: about 20 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/introduction-political-science/pages/preface
 
 ### Introduction
 A free open textbook. Use it to learn the core vocabulary: power, authority, legitimacy, the state, constitutions, the separation of powers, federalism and public policy. Note which ideas are general and which are specific to one country.

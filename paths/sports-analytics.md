@@ -148,6 +148,7 @@ A free video series in which club analysts and academics teach how to work with 
 ## Sabermetrics Library
 - id: tk4 · type: read · creator: FanGraphs · length: about 6 hours
 - access: free | free online
+- link: https://library.fangraphs.com/
 
 ### Introduction
 A free guide to modern baseball statistics such as wins above replacement and weighted on-base average, with notes on their limits.
@@ -442,6 +443,7 @@ This stage covers free football event data, a model of scoring chances from play
 ## StatsBomb Open Data
 - id: tk13 · type: read · creator: StatsBomb · year: 2018 · length: about 10 hours
 - access: free | free online
+- link: https://github.com/statsbomb/open-data
 
 ### Introduction
 Free, detailed event data for many men's and women's football matches, used widely for learning and research.
@@ -626,6 +628,7 @@ A paper showing a hidden bias in the classic 1985 test of streak shooting, and t
 ## Cricsheet
 - id: tk19 · type: read · creator: Stephen Rushe · length: about 6 hours
 - access: free | free online data
+- link: https://cricsheet.org/downloads/
 
 ### Introduction
 Free ball-by-ball data for thousands of cricket matches, from Tests to the Indian Premier League, ready for analysis.
@@ -698,6 +701,7 @@ The final stage covers machine learning that values every action, the ethics of 
 ## Actions speak louder than goals: valuing player actions in soccer
 - id: tk21 · type: read · creator: Tom Decroos, Lotte Bransen, Jan Van Haaren and Jesse Davis, KDD conference · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://arxiv.org/pdf/1802.07127
 
 ### Introduction
 A machine-learning method that values every pass, dribble and tackle by how much it changes the chance of scoring or conceding.

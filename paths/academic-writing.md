@@ -91,6 +91,7 @@ Teaches academic writing as a conversation, with templates for summarising other
 ## Purdue Online Writing Lab
 - id: aw2 · type: read · creator: Purdue University · length: about 4 hours
 - access: free | free online
+- link: https://owl.purdue.edu/index.html
 
 ### Introduction
 The best-known free writing reference: guides to the writing process, grammar, research and citation styles.
@@ -119,6 +120,7 @@ The best-known free writing reference: guides to the writing process, grammar, r
 ## How to Read a Paper
 - id: aw3 · type: read · creator: Srinivasan Keshav · year: 2007 · length: about 1 hour
 - access: free | free online
+- link: https://www.cs.princeton.edu/courses/archive/fall10/cos597B/papers/howtoread-keshav.pdf
 
 ### Introduction
 A short guide to reading research papers in three passes: skim for the big picture, read for content, then work through the details.
@@ -242,6 +244,7 @@ A cognitive scientist explains why writing is hard: the “curse of knowledge”
 ## Politics and the English Language
 - id: aw7 · type: read · creator: George Orwell · year: 1946 · length: about 1 hour
 - access: free | free online
+- link: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/
 
 ### Introduction
 A famous essay against vague, pretentious prose, ending with six rules such as “Never use a long word where a short one will do.”
@@ -270,6 +273,7 @@ A famous essay against vague, pretentious prose, ending with six rules such as �
 ## Paragraphs and flow
 - id: aw8 · type: read · creator: UNC–Chapel Hill Writing Center handouts · length: about 3 hours
 - access: free | free online
+- link: https://writingcenter.unc.edu/tips-and-tools/paragraphs/
 
 ### Introduction
 How to build paragraphs around one idea, use topic sentences and transitions, and make a text flow from point to point.
@@ -342,6 +346,7 @@ A guide to turning a topic into a question and a question into an argument with 
 ## The Toulmin model of argument
 - id: aw10 · type: read · creator: Purdue OWL; Stephen Toulmin, *The Uses of Argument* · year: 1958 · length: about 3 hours
 - access: free-and-paid | OWL guide is free
+- link: https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html
 
 ### Introduction
 Toulmin breaks an argument into claim, grounds (evidence) and warrant (why the evidence supports the claim), plus qualifiers and rebuttals.
@@ -470,6 +475,7 @@ How to search academic databases with keywords and filters, follow citations for
 ## Citation styles
 - id: aw14 · type: read · creator: Purdue OWL guides to APA, MLA and Chicago · length: about 4 hours
 - access: free | free online
+- link: https://owl.purdue.edu/owl/research_and_citation/resources.html
 
 ### Introduction
 Different disciplines use different styles: APA in psychology and social sciences, MLA in literature, Chicago in history; reference managers such as Zotero help.
@@ -498,6 +504,7 @@ Different disciplines use different styles: APA in psychology and social science
 ## Paraphrasing and quoting
 - id: aw15 · type: read · creator: UNC Writing Center and Purdue OWL · length: about 3 hours
 - access: free | free online
+- link: https://writingcenter.unc.edu/tips-and-tools/quotations/
 
 ### Introduction
 A good paraphrase restates an idea in your own words and structure and still cites the source; quote only when the exact wording matters.

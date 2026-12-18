@@ -139,6 +139,7 @@ The memoir of a Jamaican nurse and businesswoman who, refused by the official nu
 ## State of the World's Nursing 2020
 - id: nr4 · type: read · creator: World Health Organization · year: 2020 · length: about 3 hours for the summary
 - access: free | free on the WHO website
+- link: https://www.who.int/china/publications-detail/9789240003279
 
 ### Introduction
 The first global report on nursing: about 28 million nurses, most of the health workforce, with severe shortages in parts of Africa, Asia and the Eastern Mediterranean, and recommendations for investment.
@@ -174,6 +175,7 @@ This stage teaches the foundations: two free open textbooks on nursing concepts 
 ## Fundamentals of Nursing
 - id: nr5 · type: read · creator: OpenStax · year: 2024 · length: about 30 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/fundamentals-nursing/pages/index
 
 ### Introduction
 A free open textbook on the foundations of nursing: the nursing process, communication, safety, infection control, vital signs, nutrition, mobility, comfort and the role of the nurse.
@@ -202,6 +204,7 @@ A free open textbook on the foundations of nursing: the nursing process, communi
 ## Clinical Nursing Skills
 - id: nr6 · type: read · creator: OpenStax · year: 2024 · length: about 20 hours for selected chapters
 - access: free | free online from OpenStax
+- link: https://openstax.org/books/clinical-nursing-skills/pages/index
 
 ### Introduction
 A free open textbook describing core clinical skills, such as safe moving of patients, wound care, medication safety and monitoring, explaining the reasons behind each. Skills themselves need supervised practice.
@@ -230,6 +233,7 @@ A free open textbook describing core clinical skills, such as safe moving of pat
 ## My 5 Moments for Hand Hygiene
 - id: nr7 · type: read · creator: World Health Organization · year: 2009 · length: about 1 hour
 - access: free | free on the WHO website
+- link: https://www.who.int/publications/m/item/five-moments-for-hand-hygiene
 
 ### Introduction
 The WHO's five moments when health workers must clean their hands: before touching a patient, before a clean or aseptic procedure, after risk of body-fluid exposure, after touching a patient, and after touching patient surroundings.
@@ -293,6 +297,7 @@ This stage covers care at every stage of life: midwifery around the world, care 
 ## State of the World's Midwifery 2021
 - id: nr9 · type: read · creator: UNFPA, WHO and the International Confederation of Midwives · year: 2021 · length: about 3 hours for the summary
 - access: free | free online
+- link: https://www.unfpa.org/sowmy
 
 ### Introduction
 A global report showing that fully staffed midwifery could prevent most maternal and newborn deaths and stillbirths, and that the world is short of about 900,000 midwives.
@@ -346,6 +351,7 @@ An approach used in many countries to assess and care for sick young children, c
 ## mhGAP Intervention Guide
 - id: nr11 · type: read · creator: World Health Organization · year: 2016 (version 2.0) · length: about 4 hours for selected modules
 - access: free | free on the WHO website
+- link: https://www.who.int/publications/i/item/9789241549790
 
 ### Introduction
 The WHO's guide for non-specialist health workers on recognising and managing common mental, neurological and substance-use conditions, such as depression, psychosis and self-harm, especially where specialists are scarce.
@@ -374,6 +380,7 @@ The WHO's guide for non-specialist health workers on recognising and managing co
 ## Palliative care fact sheet
 - id: nr12 · type: read · creator: World Health Organization · year: updated regularly · length: about 1 hour
 - access: free | free on the WHO website
+- link: https://www.who.int/news-room/fact-sheets/detail/palliative-care
 
 ### Introduction
 Palliative care relieves pain and other suffering for people with life-limiting illness and supports their families. The WHO estimates that only a small share of people who need it receive it.
@@ -443,6 +450,7 @@ A landmark report estimating that medical errors caused tens of thousands of dea
 ## Nurse staffing and education and hospital mortality in nine European countries
 - id: nr14 · type: read · creator: Linda H. Aiken and others (RN4CAST) · year: 2014 · length: about 2 hours
 - access: free-and-paid | the abstract and summaries are free; the full article may need a library
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4035380/
 
 ### Introduction
 A study of hundreds of hospitals finding that each extra patient per nurse raised the risk of death after surgery by about 7%, and that more nurses with degrees lowered it.
@@ -541,6 +549,7 @@ This stage reads what nursing is and stands for: the international code of ethic
 ## The ICN Code of Ethics for Nurses
 - id: nr17 · type: read · creator: International Council of Nurses · year: 2021 (revised) · length: about 2 hours
 - access: free | free on the ICN website
+- link: https://admin.icn.ch/sites/default/files/2023-06/ICN_Code-of-Ethics_EN_Web.pdf
 
 ### Introduction
 The global code of nursing ethics: nurses' responsibilities to people, to practice, to the profession and to global health, including respect for human rights, dignity and confidentiality.
@@ -682,6 +691,7 @@ A report on how nurses can help achieve health equity: working in communities an
 ## WHO Global Code of Practice on the International Recruitment of Health Personnel
 - id: nr22 · type: read · creator: World Health Organization · year: 2010 · length: about 2 hours
 - access: free | free on the WHO website
+- link: https://cdn.who.int/media/docs/default-source/health-workforce/migration-code/who_global_code_of_practice_en.pdf
 
 ### Introduction
 A global code asking rich countries not to actively recruit health workers, including nurses, from countries with severe shortages, while respecting health workers' right to migrate.
@@ -707,6 +717,7 @@ A global code asking rich countries not to actively recruit health workers, incl
 ## Global strategic directions for nursing and midwifery 2021–2025
 - id: nr23 · type: read · creator: World Health Organization · year: 2021 · length: about 2 hours
 - access: free | free on the WHO website
+- link: https://www.who.int/publications/i/item/9789240033863
 
 ### Introduction
 The WHO's strategy for strengthening nursing and midwifery worldwide in four areas: education, jobs, leadership and service delivery.

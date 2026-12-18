@@ -64,6 +64,7 @@ Begin with a modern book full of real examples, a free-to-audit course, a free o
 ## Regression and Other Stories
 - id: qgo1 · type: read · creator: Andrew Gelman, Jennifer Hill and Aki Vehtari · year: 2020 · length: about 40 hours
 - access: free-and-paid | a free PDF is available from the authors
+- link: https://users.aalto.fi/~ave/ROS.pdf
 
 ### Introduction
 A modern, story-driven textbook on regression with real examples, simulation and honest discussion of what models can and cannot tell us.
@@ -658,6 +659,7 @@ Koenker and Bassett showed how to model medians and other quantiles of an outcom
 ## Robust estimation of a location parameter
 - id: qgo20 · type: read · creator: Peter Huber, *Annals of Mathematical Statistics* · year: 1964 · length: about 3 hours
 - access: free | free online
+- link: https://projecteuclid.org/euclid.aoms/1177703732
 
 ### Introduction
 Huber founded robust statistics with estimators that stay reliable when a few data points are wild.
@@ -702,6 +704,7 @@ The final stage covers generalised additive models, multilevel regression, the d
 ## Generalized additive models
 - id: qgo21 · type: read · creator: Trevor Hastie and Robert Tibshirani, *Statistical Science* · year: 1986 · length: about 3 hours
 - access: free | free online
+- link: https://projecteuclid.org/euclid.ss/1177013604
 
 ### Introduction
 Hastie and Tibshirani replaced straight-line terms with smooth curves, letting the data show the shape of each relationship.
@@ -758,6 +761,7 @@ A practical book on regression for grouped data, such as pupils in schools, with
 ## To explain or to predict?
 - id: qgo23 · type: read · creator: Galit Shmueli, *Statistical Science* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://projecteuclid.org/euclid.ss/1294167961
 
 ### Introduction
 Shmueli shows that models built to explain causes and models built to predict well need different choices, and that confusing them causes errors.

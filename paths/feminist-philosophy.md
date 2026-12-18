@@ -64,6 +64,7 @@ Begin with a free encyclopedia overview, a sharp book on misogyny, a short talk 
 ## Topics in Feminism
 - id: fh1 · type: read · creator: Sally Haslanger, Nancy Tuana and Peg O'Connor, Stanford Encyclopedia of Philosophy · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/archives/fall2012/entries/feminism-topics/
 
 ### Introduction
 A free overview of the main questions of feminist philosophy, from what feminism is to debates about sex, gender and oppression.
@@ -375,6 +376,7 @@ A study of how girls learn to move hesitantly and take up less space, using the 
 ## Gender and Race: (What) Are They? (What) Do We Want Them to Be?
 - id: fh11 · type: read · creator: Sally Haslanger · year: 2000 · length: about 3 hours
 - access: free-and-paid | a free copy is on the author's website
+- link: https://web.mit.edu/~shaslang/www/papers/Ch7-HaslangerWIGR.pdf
 
 ### Introduction
 Defines gender and race as social positions of privilege and subordination, chosen for their usefulness in fighting injustice.
@@ -531,6 +533,7 @@ A psychologist argues that moral development studies ignored a voice of care and
 ## Feminist Ethics
 - id: fh16 · type: read · creator: Kathryn Norlock, Stanford Encyclopedia of Philosophy · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/feminism-ethics/
 
 ### Introduction
 A free overview of feminist approaches to ethics, including care ethics, debates about autonomy and criticisms of traditional moral theory.

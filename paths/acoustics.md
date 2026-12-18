@@ -121,6 +121,7 @@ A podcast telling the stories behind famous and everyday sounds, from film effec
 ## Acoustics and Vibration Animations
 - id: au3 · type: read · creator: Daniel A. Russell, Penn State · length: about 5 hours
 - access: free | free online
+- link: https://www.acs.psu.edu/drussell/demos.html
 
 ### Introduction
 Free animations showing longitudinal and transverse waves, standing waves, beats, Doppler shifts and vibrating plates.
@@ -401,6 +402,7 @@ Raman showed that the loaded drumheads of the tabla and mridangam give harmonic 
 ## Music Acoustics
 - id: au12 · type: read · creator: Joe Wolfe and colleagues, UNSW Sydney · length: about 10 hours
 - access: free | free online
+- link: https://newt.phys.unsw.edu.au/music/
 
 ### Introduction
 Free pages from a university lab explaining how flutes, clarinets, didgeridoos, violins and the voice work, with sound files and measurements.
@@ -630,6 +632,7 @@ Békésy's experiments showed how a travelling wave along the inner ear's membra
 ## World Report on Hearing
 - id: au19 · type: read · creator: World Health Organization · year: 2021 · length: about 6 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/9789240021570
 
 ### Introduction
 The first global report on hearing, warning that by 2050 nearly one in four people may live with some hearing loss.

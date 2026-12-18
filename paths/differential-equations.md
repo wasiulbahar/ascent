@@ -216,6 +216,7 @@ Lively lectures on first-order equations, oscillations, Laplace transforms, syst
 ## Notes on Diffy Qs
 - id: de6 · type: read · creator: Jiří Lebl · length: about 40 hours
 - access: free | free online
+- link: https://jirka.org/diffyqs/
 
 ### Introduction
 A free textbook covering first- and second-order equations, systems, Fourier series, PDEs and more.
@@ -244,6 +245,7 @@ A free textbook covering first- and second-order equations, systems, Fourier ser
 ## Paul's Online Math Notes
 - id: de7 · type: read · creator: Paul Dawkins, Lamar University · length: about 20 hours
 - access: free | free online
+- link: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
 
 ### Introduction
 Clear notes and worked examples on separable, linear and exact equations, and models such as mixing tanks and population growth.
@@ -317,6 +319,7 @@ This stage covers second-order equations and oscillations, Laplace transforms, l
 ## Oscillations, damping and resonance
 - id: de9 · type: read · creator: Lebl, chapter 2, and MIT 18.03 · length: about 8 hours
 - access: free | free online
+- link: https://jirka.org/diffyqs/
 
 ### Introduction
 Springs, pendulums and circuits oscillate; damping makes vibrations die out, and forcing near the natural frequency causes resonance.
@@ -374,6 +377,7 @@ The Laplace transform turns differential equations into algebra, making switched
 ## Systems and phase portraits
 - id: de11 · type: read · creator: Lebl, chapter 3 · length: about 10 hours
 - access: free | free online
+- link: https://jirka.org/diffyqs/
 
 ### Introduction
 Systems of linear equations are solved with eigenvalues; phase portraits show whether solutions spiral, settle or fly away.
@@ -604,6 +608,7 @@ Fourier series build any reasonable function from sines and cosines, the key to 
 ## The wave equation
 - id: de18 · type: read · creator: Lebl, chapter 4 · length: about 6 hours
 - access: free | free online
+- link: https://jirka.org/diffyqs/
 
 ### Introduction
 Describes vibrating strings, sound and light; solutions are waves travelling in both directions or standing waves.
@@ -660,6 +665,7 @@ A standard first textbook on the heat, wave and Laplace equations, Fourier metho
 ## The Navier–Stokes Millennium Problem
 - id: de20 · type: read · creator: Clay Mathematics Institute · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf
 
 ### Introduction
 Do the equations of fluid flow always have smooth solutions in three dimensions? Nobody knows, and the answer is worth $1 million.
@@ -704,6 +710,7 @@ The final stage covers numerical solvers, mathematical biology, climate models a
 ## Solving ODEs with SciPy
 - id: de21 · type: read · creator: SciPy documentation for solve_ivp · length: about 4 hours
 - access: free | free online
+- link: https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html
 
 ### Introduction
 Modern solvers use adaptive Runge–Kutta methods that change step size to keep errors small.

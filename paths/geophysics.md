@@ -120,6 +120,7 @@ The story of a French and Spanish expedition to the Andes in the 1730s to test w
 ## Swarm
 - id: gh3 · type: read · creator: European Space Agency · year: 2013 · length: about 2 hours
 - access: free | free online
+- link: https://www.esa.int/Swarm
 
 ### Introduction
 A trio of satellites that measure Earth's magnetic field from orbit, separating signals from the core, crust, oceans and space.
@@ -400,6 +401,7 @@ The first computer model of the core's flowing iron that produced a magnetic fie
 ## The World Magnetic Model
 - id: gh12 · type: read · creator: US NOAA and the British Geological Survey · length: about 2 hours
 - access: free | free online
+- link: https://www.ncei.noaa.gov/products/world-magnetic-model
 
 ### Introduction
 A free model of Earth's main magnetic field, updated every five years, used by smartphones, aircraft and navigation systems.

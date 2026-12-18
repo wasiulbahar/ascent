@@ -64,6 +64,7 @@ Begin with an essay on why complexity matters, the official statement of the P v
 ## Why Philosophers Should Care About Computational Complexity
 - id: td1 · type: read · creator: Scott Aaronson · year: 2011 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/1108.1791
 
 ### Introduction
 An essay arguing that the time a computation needs, not just whether it is possible, sheds light on knowledge, proof and the mind.
@@ -92,6 +93,7 @@ An essay arguing that the time a computation needs, not just whether it is possi
 ## The P versus NP problem
 - id: td2 · type: read · creator: Stephen Cook, Clay Mathematics Institute · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf
 
 ### Introduction
 The official description of one of the Millennium Prize Problems: is every problem whose answer can be checked quickly also quickly solvable?
@@ -698,6 +700,7 @@ The final stage covers a breakthrough on graph isomorphism, a barrier to proving
 ## Graph isomorphism in quasipolynomial time
 - id: td21 · type: read · creator: László Babai · year: 2015 · length: about 6 hours
 - access: free | free online (arXiv)
+- link: https://arxiv.org/abs/1512.03547
 
 ### Introduction
 Babai gives a much faster algorithm to test whether two networks are the same up to relabelling, a problem long thought to sit between easy and hard.

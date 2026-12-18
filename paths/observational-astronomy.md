@@ -149,6 +149,7 @@ A free guide to estimating the changing brightness of variable stars by eye and 
 ## The new world atlas of artificial night sky brightness
 - id: oi4 · type: read · creator: Fabio Falchi and colleagues, *Science Advances* · year: 2016 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://arxiv.org/pdf/1609.01041
 
 ### Introduction
 Satellite data and models showed that more than a third of humanity can no longer see the Milky Way from home.
@@ -471,6 +472,7 @@ A Bell Labs engineer's rotating antenna traced a steady hiss to the centre of th
 ## Essential Radio Astronomy
 - id: oi14 · type: read · creator: James Condon and Scott Ransom, National Radio Astronomy Observatory · year: 2016 · length: about 30 hours
 - access: free-and-paid | free online course version
+- link: https://www.cv.nrao.edu/~sransom/web/Chx1.html
 
 ### Introduction
 A course and textbook on radio telescopes, interferometers and the physical processes that make radio waves in space.
@@ -499,6 +501,7 @@ A course and textbook on radio telescopes, interferometers and the physical proc
 ## The Nobel Prize in Physics 1974
 - id: oi15 · type: read · creator: Nobel Prize outreach materials · year: 1974 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/1974/summary/
 
 ### Introduction
 Martin Ryle and Antony Hewish shared the first astronomy Nobel Prize, Ryle for aperture synthesis and Hewish for pulsars.
@@ -571,6 +574,7 @@ This stage covers the report on Hubble's flawed mirror, the first space astromet
 ## The Hubble Space Telescope Optical Systems Failure Report
 - id: oi17 · type: read · creator: NASA (Allen Report) · year: 1990 · length: about 4 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19910003124.pdf
 
 ### Introduction
 The investigation into why Hubble's mirror was the wrong shape, tracing the error to a badly assembled test instrument.
@@ -627,6 +631,7 @@ The first space mission to measure star positions precisely, giving parallax dis
 ## The Sloan Digital Sky Survey: technical summary
 - id: oi19 · type: read · creator: Donald York and colleagues, *The Astronomical Journal* · year: 2000 · length: about 4 hours
 - access: free | free online
+- link: https://arxiv.org/abs/astro-ph/0006396
 
 ### Introduction
 The design of a survey using a dedicated 2.5-metre telescope in New Mexico to image a quarter of the sky and take a million spectra.
@@ -699,6 +704,7 @@ The final stage covers a survey telescope that films the whole sky, a 39-metre o
 ## LSST: from science drivers to reference design and anticipated data products
 - id: oi21 · type: read · creator: Željko Ivezić and colleagues, *The Astrophysical Journal* · year: 2019 · length: about 5 hours
 - access: free | free online
+- link: https://iopscience.iop.org/article/10.3847/1538-4357/ab042c
 
 ### Introduction
 The design of the Vera C. Rubin Observatory in Chile, whose huge camera will photograph the whole southern sky every few nights.

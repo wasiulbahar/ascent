@@ -461,6 +461,7 @@ Rinderpest killed cattle across Africa, Asia and Europe for centuries. Vaccinati
 ## Rabies: Zero by 30
 - id: vt14 · type: read · creator: WHO, WOAH, FAO and the Global Alliance for Rabies Control · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/9789241513838
 
 ### Introduction
 Rabies kills tens of thousands of people a year, mostly in Asia and Africa, almost all from dog bites. Vaccinating dogs is the most effective way to stop it; the goal is zero dog-mediated human deaths by 2030.
@@ -489,6 +490,7 @@ Rabies kills tens of thousands of people a year, mostly in Asia and Africa, almo
 ## One Health
 - id: vt15 · type: read · creator: Quadripartite One Health Joint Plan of Action (FAO, UNEP, WHO, WOAH) · year: 2022 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240059139
 
 ### Introduction
 One Health recognises that human, animal and environmental health are linked. About 75% of emerging human diseases come from animals.

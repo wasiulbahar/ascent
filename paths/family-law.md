@@ -121,6 +121,7 @@ A film about a father and mother fighting for custody of their young son after t
 ## *Loving v Virginia*
 - id: fw3 · type: read · creator: US Supreme Court, with free case summaries · year: 1967 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-388/pdf/USREPORTS-388-1.pdf
 
 ### Introduction
 Mildred and Richard Loving were convicted for marrying across racial lines, and the court struck down bans on interracial marriage.
@@ -149,6 +150,7 @@ Mildred and Richard Loving were convicted for marrying across racial lines, and 
 ## Women, Business and the Law
 - id: fw4 · type: read · creator: World Bank · year: 2024 · length: about 4 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/handle/10986/41040
 
 ### Introduction
 A yearly World Bank report scoring the laws of about 190 economies on women's rights, including marriage, parenthood and inheritance.
@@ -187,6 +189,7 @@ This stage covers marriage equality in South Africa and the United States, India
 ## *Minister of Home Affairs v Fourie*
 - id: fw5 · type: read · creator: Constitutional Court of South Africa, with free case summaries · year: 2005 · length: about 2 hours
 - access: free | free online
+- link: https://collections.concourt.org.za/handle/20.500.12144/2229
 
 ### Introduction
 The court held that excluding same-sex couples from marriage was unconstitutional and gave Parliament a year to change the law.
@@ -215,6 +218,7 @@ The court held that excluding same-sex couples from marriage was unconstitutiona
 ## *Obergefell v Hodges*
 - id: fw6 · type: read · creator: US Supreme Court, with free case summaries · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/14-556
 
 ### Introduction
 The court held that the US Constitution guarantees same-sex couples the right to marry in every state.
@@ -243,6 +247,7 @@ The court held that the US Constitution guarantees same-sex couples the right to
 ## *Shayara Bano v Union of India*
 - id: fw7 · type: read · creator: Supreme Court of India, with free case summaries · year: 2017 · length: about 2 hours
 - access: free | free online
+- link: https://api.sci.gov.in/supremecourt/2016/6716/6716_2016_Judgement_22-Aug-2017.pdf
 
 ### Introduction
 India's Supreme Court struck down instant triple talaq, a form of divorce by which a husband ended a marriage at once.
@@ -271,6 +276,7 @@ India's Supreme Court struck down instant triple talaq, a form of divorce by whi
 ## *Oliari v Italy*
 - id: fw8 · type: read · creator: European Court of Human Rights, with free case summaries · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://mansfield.bailii.org/eu/cases/ECHR/2015/716.html
 
 ### Introduction
 Italy breached the right to family life by giving same-sex couples no legal recognition at all; Italy then created civil unions.
@@ -315,6 +321,7 @@ This stage covers equal sharing in England, prenuptial agreements, maintenance a
 ## *White v White*
 - id: fw9 · type: read · creator: UK House of Lords, with free case summaries · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/2000/54.html
 
 ### Introduction
 In a farming couple's divorce, the Lords held there should be no discrimination between earner and homemaker, measured against a yardstick of equality.
@@ -343,6 +350,7 @@ In a farming couple's divorce, the Lords held there should be no discrimination 
 ## *Radmacher v Granatino*
 - id: fw10 · type: read · creator: UK Supreme Court, with free case summaries · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://www.supremecourt.uk/cases/uksc-2009-0031
 
 ### Introduction
 A German heiress and French husband's prenuptial agreement was given decisive weight, because it was freely made and fair to uphold.
@@ -443,6 +451,7 @@ This stage covers a mature child's right to decide, the treaty on children taken
 ## *Gillick v West Norfolk and Wisbech Area Health Authority*
 - id: fw13 · type: read · creator: UK House of Lords, with free case summaries · year: 1985 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/uk/cases/UKHL/1985/7.html
 
 ### Introduction
 A mother challenged advice that doctors could give contraception to under-16s; the Lords held that mature children can consent to their own treatment.
@@ -471,6 +480,7 @@ A mother challenged advice that doctors could give contraception to under-16s; t
 ## The Hague Child Abduction Convention
 - id: fw14 · type: read · creator: Hague Conference on Private International Law · year: 1980 · length: about 3 hours
 - access: free | free online
+- link: https://www.hcch.net/en/instruments/conventions/full-text/?cid=24
 
 ### Introduction
 A treaty requiring the quick return of a child wrongfully taken from the country where they usually live, with few exceptions.
@@ -499,6 +509,7 @@ A treaty requiring the quick return of a child wrongfully taken from the country
 ## *Troxel v Granville*
 - id: fw15 · type: read · creator: US Supreme Court, with free case summaries · year: 2000 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supct/html/99-138.ZS.html
 
 ### Introduction
 A state law letting anyone seek visits with a child was used by grandparents; the court protected a fit parent's right to decide.
@@ -571,6 +582,7 @@ This stage covers a state's duty to stop domestic violence, Europe's treaty on v
 ## *Opuz v Turkey*
 - id: fw17 · type: read · creator: European Court of Human Rights, with free case summaries · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/eu/cases/ECHR/2009/870.html
 
 ### Introduction
 Turkey was held responsible for failing to protect a woman and her mother from repeated violence by her husband.
@@ -655,6 +667,7 @@ A surrogate mother refused to give up the baby; the court held the paid surrogac
 ## *Mennesson v France*
 - id: fw20 · type: read · creator: European Court of Human Rights, with free case summaries · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/eu/cases/ECHR/2014/664.html
 
 ### Introduction
 Twins born through surrogacy in California were refused French recognition of their parentage, which breached the children's right to identity.
@@ -727,6 +740,7 @@ A feminist legal scholar argues that family law should protect the relationship 
 ## Bargaining in the Shadow of the Law: The Case of Divorce
 - id: fw22 · type: read · creator: Robert Mnookin and Lewis Kornhauser, *Yale Law Journal* · year: 1979 · length: about 3 hours
 - access: free | free online
+- link: https://openyls.law.yale.edu/entities/publication/6455656c-0408-4c59-8176-89030d19c5a0
 
 ### Introduction
 Most divorcing couples settle privately, but the rules a court would apply shape what each side can get in negotiation.

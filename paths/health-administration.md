@@ -189,6 +189,7 @@ This stage covers the classic paper on quality, the building blocks of a health 
 ## Evaluating the quality of medical care
 - id: ug5 · type: read · creator: Avedis Donabedian, *Milbank Memorial Fund Quarterly* · year: 1966 · length: about 3 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2690293
 
 ### Introduction
 The classic paper that judges quality through structure, process and outcome.
@@ -217,6 +218,7 @@ The classic paper that judges quality through structure, process and outcome.
 ## Everybody's Business: Strengthening Health Systems to Improve Health Outcomes
 - id: ug6 · type: read · creator: World Health Organization · year: 2007 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/everybody-s-business----strengthening-health-systems-to-improve-health-outcomes
 
 ### Introduction
 A WHO framework describing six building blocks of a health system, from service delivery and workforce to financing and leadership.
@@ -317,6 +319,7 @@ This stage covers an inquiry into a hospital failure, a guide to improvement cyc
 ## Report of the Mid Staffordshire NHS Foundation Trust Public Inquiry
 - id: ug9 · type: read · creator: Robert Francis · year: 2013 · length: about 10 hours (summary)
 - access: free | free online
+- link: https://www.gov.uk/government/publications/report-of-the-mid-staffordshire-nhs-foundation-trust-public-inquiry
 
 ### Introduction
 An inquiry into poor care and many avoidable deaths at an English hospital, blaming a culture that put targets before patients.
@@ -373,6 +376,7 @@ The book behind the Model for Improvement, which tests small changes in Plan-Do-
 ## Safer Healthcare: Strategies for the Real World
 - id: ug11 · type: read · creator: Charles Vincent and René Amalberti · year: 2016 · length: about 8 hours
 - access: free | free online open access
+- link: https://link.springer.com/book/10.1007/978-3-319-25559-0
 
 ### Introduction
 An open-access book arguing that safety strategies must fit the real, often messy conditions of everyday care.
@@ -401,6 +405,7 @@ An open-access book arguing that safety strategies must fit the real, often mess
 ## Global Patient Safety Action Plan 2021–2030
 - id: ug12 · type: read · creator: World Health Organization · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://www.who.int/publications-detail-redirect/9789240032705
 
 ### Introduction
 A global plan with goals for making avoidable harm in health care a rare event, from policies to patient involvement.
@@ -529,6 +534,7 @@ A business case on an Indian hospital that cut the cost of heart surgery through
 ## Diagnosis-Related Groups in Europe
 - id: ug16 · type: read · creator: Reinhard Busse and colleagues, European Observatory on Health Systems and Policies · year: 2011 · length: about 10 hours
 - access: free | free online
+- link: https://eurohealthobservatory.who.int/publications/m/diagnosis-related-groups-in-europe
 
 ### Introduction
 A comparison of how European countries pay hospitals a set price for each type of case and what this does to efficiency and quality.
@@ -573,6 +579,7 @@ This stage covers a global workforce strategy, a handbook for health managers, c
 ## Global Strategy on Human Resources for Health: Workforce 2030
 - id: ug17 · type: read · creator: World Health Organization · year: 2016 · length: about 4 hours
 - access: free | free online
+- link: https://who.int/publications/i/item/9789241511131
 
 ### Introduction
 A strategy for training, paying and keeping enough health workers, especially where shortages are worst.
@@ -657,6 +664,7 @@ A plan by African health ministers in which communities helped manage clinics an
 ## Getting more for their dollar: a comparison of the NHS with California's Kaiser Permanente
 - id: ug20 · type: read · creator: Richard Feachem, Neelam Sekhri and Karen White, *BMJ* · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC64512
 
 ### Introduction
 A debated comparison suggesting an integrated insurer and provider gave better access at similar cost to a national health service.
@@ -729,6 +737,7 @@ A book arguing that cheaper, simpler models of care, from clinics to networks, c
 ## Delivering quality health services: a global imperative for universal health coverage
 - id: ug22 · type: read · creator: World Health Organization, OECD and World Bank · year: 2018 · length: about 5 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241513906
 
 ### Introduction
 A joint report showing that poor-quality care is common everywhere and that coverage without quality does not improve health.

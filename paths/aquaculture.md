@@ -149,6 +149,7 @@ A documentary warning that overfishing could empty the seas, which helped push r
 ## Fish and Overfishing
 - id: bk4 · type: read · creator: Hannah Ritchie and Max Roser, Our World in Data · length: about 2 hours
 - access: free | free online
+- link: https://ourworldindata.org/fish-and-overfishing
 
 ### Introduction
 Free interactive charts on wild catch, fish farming, stock status and seafood eaten in every country.
@@ -187,6 +188,7 @@ This stage covers the first model of maximum sustainable yield, the classic stud
 ## Some aspects of the dynamics of populations important to the management of the commercial marine fisheries
 - id: bk5 · type: read · creator: Milner B. Schaefer, *Inter-American Tropical Tuna Commission Bulletin* · year: 1954 · length: about 3 hours
 - access: free | free online
+- link: https://www.iattc.org/GetAttachment/62d510ee-13d0-40f2-847b-0fde415476b8/Vol-1-No-2-1954-SCHAEFER,-MILNER-B-_Some-aspects-of-the-dynamics-of-populations-important-to-the-management-of-the-commercial-marine-fisheries.pdf
 
 ### Introduction
 Schaefer's surplus-production model showed how a fished stock can give a maximum sustainable yield at about half its unfished size.
@@ -243,6 +245,7 @@ A founding text that models growth, recruitment and mortality to show how mesh s
 ## Computation and Interpretation of Biological Statistics of Fish Populations
 - id: bk7 · type: read · creator: William E. Ricker · year: 1975 · length: about 30 hours
 - access: free | free online
+- link: https://waves-vagues.dfo-mpo.gc.ca/Library/1485.pdf
 
 ### Introduction
 A free government handbook on estimating fish numbers, growth and death rates, home of the Ricker stock–recruitment curve.
@@ -399,6 +402,7 @@ Former rivals joined forces and found that well-managed fisheries were recoverin
 ## Global fishery prospects under contrasting management regimes
 - id: bk12 · type: read · creator: Christopher Costello and colleagues, *PNAS* · year: 2016 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4983844
 
 ### Introduction
 A forecast for over 4,700 fisheries finding that reform could raise both fish numbers and profits within about ten years.
@@ -471,6 +475,7 @@ A wide textbook on water quality, nutrition, breeding and disease, with chapters
 ## A 20-year retrospective review of global aquaculture
 - id: bk14 · type: read · creator: Rosamond Naylor and colleagues, *Nature* · year: 2021 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1038/s41586-021-03308-6
 
 ### Introduction
 Two decades after their warning about fish farms using wild fish, Naylor's team finds big gains in feed efficiency but new problems.
@@ -527,6 +532,7 @@ In this ancient system fish eat pests and weeds in flooded rice fields, while th
 ## The global status of seaweed production, trade and utilization
 - id: bk16 · type: read · creator: Food and Agriculture Organization (FAO) GLOBEFISH · year: 2018 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/3/ca1121en/ca1121en.pdf
 
 ### Introduction
 A report on the boom in seaweed farming, mostly in Asia, for food, gels, animal feed and new uses.
@@ -699,6 +705,7 @@ The final stage covers the global code for responsible fishing, guidelines for s
 ## Code of Conduct for Responsible Fisheries
 - id: bk21 · type: read · creator: Food and Agriculture Organization (FAO) · year: 1995 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/4/v9878e/V9878e00.htm
 
 ### Introduction
 A voluntary global code setting principles for fishing, aquaculture, trade and research, adopted by FAO members.
@@ -727,6 +734,7 @@ A voluntary global code setting principles for fishing, aquaculture, trade and r
 ## Voluntary Guidelines for Securing Sustainable Small-Scale Fisheries
 - id: bk22 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://www.fao.org/3/i4487e/I4487E.pdf
 
 ### Introduction
 The first global agreement focused on small-scale fishers, covering their tenure rights, women's roles, decent work and food security.
@@ -755,6 +763,7 @@ The first global agreement focused on small-scale fishers, covering their tenure
 ## Aquatic foods to nourish nations
 - id: bk23 · type: read · creator: Christopher Golden and colleagues, *Nature* (Blue Food Assessment) · year: 2021 · length: about 2 hours
 - access: free | free online (open access)
+- link: https://doi.org/10.1038/s41586-021-03917-1
 
 ### Introduction
 Part of the Blue Food Assessment, this study finds that more fish, shellfish and seaweed in diets could prevent many nutrient deficiencies.

@@ -64,6 +64,7 @@ Climate science begins with clear explanations. This stage gives you a scientist
 ## The Discovery of Global Warming
 - id: cs1 · type: read · creator: Spencer R. Weart · year: 2003 · length: about 8 hours
 - access: free-and-paid | a much-expanded version is free on the American Institute of Physics website
+- link: https://history.aip.org/climate/index.htm
 
 ### Introduction
 A historian tells how scientists, from Tyndall and Arrhenius to Keeling and modellers, came to understand global warming over more than a century.
@@ -92,6 +93,7 @@ A historian tells how scientists, from Tyndall and Arrhenius to Keeling and mode
 ## NASA Climate: Evidence, Causes, Effects
 - id: cs2 · type: read · creator: NASA · length: about 4 hours
 - access: free | free online
+- link: https://science.nasa.gov/climate-change/
 
 ### Introduction
 NASA's free site explaining the evidence for warming, its causes, and its effects, with live indicators of temperature, CO₂, sea ice and sea level.
@@ -205,6 +207,7 @@ A university textbook for non-scientists explaining blackbody radiation, the lay
 ## Earth's energy budget
 - id: cs6 · type: read · creator: NASA Earth Observatory · length: about 3 hours
 - access: free | free online
+- link: https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/
 
 ### Introduction
 Sunlight comes in; Earth radiates infrared back out. Greenhouse gases absorb some outgoing infrared, so the surface warms until the budget balances again.
@@ -358,6 +361,7 @@ The oceans have absorbed over 90% of the extra heat from global warming and abou
 ## El Niño and La Niña
 - id: cs11 · type: read · creator: NOAA Climate.gov ENSO blog · length: about 3 hours
 - access: free | free online
+- link: https://www.climate.gov/news-features/blogs/enso
 
 ### Introduction
 The El Niño–Southern Oscillation shifts heat across the Pacific every few years, changing weather worldwide and temporarily raising or lowering global temperatures.
@@ -455,6 +459,7 @@ A glaciologist explains how ice cores from Greenland record past temperatures an
 ## Milankovitch cycles and the ice ages
 - id: cs14 · type: read · creator: NASA Earth Observatory and Climate.gov · length: about 3 hours
 - access: free | free online
+- link: https://science.nasa.gov/earth/milankovitch-orbital-cycles-and-their-role-in-earths-climate/
 
 ### Introduction
 Slow changes in Earth's orbit and tilt pace the ice ages over tens of thousands of years, amplified by CO₂ and ice feedbacks. They cannot explain today's rapid warming.
@@ -636,6 +641,7 @@ Projections depend on scenarios of future emissions and society (Shared Socioeco
 ## Nobel Prize in Physics 2021
 - id: cs20 · type: read · creator: Nobel Prize outreach materials · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/physics/2021/popular-information/
 
 ### Introduction
 Syukuro Manabe and Klaus Hasselmann shared half the prize for modelling Earth's climate and showing human fingerprints in warming; Giorgio Parisi shared the other half for complex systems.
@@ -680,6 +686,7 @@ The final stage reaches the frontier: attributing extreme weather, tipping point
 ## World Weather Attribution
 - id: cs21 · type: read · creator: World Weather Attribution (Imperial College London and partners) · year: 2015 onwards · length: about 3 hours
 - access: free | free online
+- link: https://worldweatherattribution.org/
 
 ### Introduction
 Rapid studies that estimate how much climate change made a specific heatwave, flood or drought more likely or intense, often within weeks.

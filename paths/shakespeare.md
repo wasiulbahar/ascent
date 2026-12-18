@@ -187,6 +187,7 @@ This stage covers a tragedy of young love, a comedy of dreams, the Sonnets and a
 ## Romeo and Juliet
 - id: sh5 · type: read · creator: William Shakespeare · length: about 4 hours
 - access: free | free online
+- link: https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/
 
 ### Introduction
 Two young lovers from feuding families in Verona marry in secret, and a chain of chances leads to their deaths.
@@ -215,6 +216,7 @@ Two young lovers from feuding families in Verona marry in secret, and a chain of
 ## A Midsummer Night's Dream
 - id: sh6 · type: read · creator: William Shakespeare · length: about 3 hours
 - access: free | free online
+- link: https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/read/
 
 ### Introduction
 Lovers, fairies and amateur actors collide in a wood near Athens, where magic turns a weaver's head into a donkey's.
@@ -272,6 +274,7 @@ A sequence of 154 sonnets on love, time, beauty and death, addressed to a young 
 ## Richard III
 - id: sh8 · type: read · creator: William Shakespeare · length: about 4 hours
 - access: free | free online
+- link: https://www.folger.edu/explore/shakespeares-works/richard-iii/read/
 
 ### Introduction
 A charming, ruthless duke murders his way to the throne and falls at Bosworth, drawing the audience into his schemes.
@@ -316,6 +319,7 @@ This stage covers three great tragedies and the classic book that taught generat
 ## Othello
 - id: sh9 · type: read · creator: William Shakespeare · length: about 4 hours
 - access: free | free online
+- link: https://folgerdigitaltexts.org/html/Oth.html
 
 ### Introduction
 Iago poisons the mind of Othello, a Moorish general in Venice's service, against his wife Desdemona, using a handkerchief as false proof.
@@ -344,6 +348,7 @@ Iago poisons the mind of Othello, a Moorish general in Venice's service, against
 ## King Lear
 - id: sh10 · type: read · creator: William Shakespeare · length: about 5 hours
 - access: free | free online
+- link: https://www.folger.edu/explore/shakespeares-works/king-lear/read/
 
 ### Introduction
 An old king divides his kingdom among his daughters by their flattery, banishes the one who loves him and is driven mad on a stormy heath.
@@ -372,6 +377,7 @@ An old king divides his kingdom among his daughters by their flattery, banishes 
 ## Macbeth
 - id: sh11 · type: read · creator: William Shakespeare · length: about 3 hours
 - access: free | free online
+- link: https://www.folger.edu/explore/shakespeares-works/macbeth/read/
 
 ### Introduction
 Spurred by witches' prophecies and his wife, a Scottish nobleman murders the king and is destroyed by guilt and fear.
@@ -445,6 +451,7 @@ This stage covers a war play, a comedy of disguise, the late romance of magic an
 ## Henry V
 - id: sh13 · type: read · creator: William Shakespeare · length: about 4 hours
 - access: free | free online
+- link: https://www.folger.edu/explore/shakespeares-works/henry-v/read/
 
 ### Introduction
 The young king leads England to victory at Agincourt; the play both stirs patriotism and shows the cost of war.
@@ -473,6 +480,7 @@ The young king leads England to victory at Agincourt; the play both stirs patrio
 ## Twelfth Night
 - id: sh14 · type: read · creator: William Shakespeare · length: about 3 hours
 - access: free | free online
+- link: https://www.folger.edu/explore/shakespeares-works/twelfth-night/read/
 
 ### Introduction
 Shipwrecked in Illyria, Viola disguises herself as a young man and is caught in a tangle of love, while the steward Malvolio is cruelly tricked.
@@ -501,6 +509,7 @@ Shipwrecked in Illyria, Viola disguises herself as a young man and is caught in 
 ## The Tempest
 - id: sh15 · type: read · creator: William Shakespeare · length: about 3 hours
 - access: free | free online
+- link: https://www.folger.edu/explore/shakespeares-works/the-tempest/read/
 
 ### Introduction
 The magician Prospero rules an island with the spirit Ariel and the enslaved Caliban, then gives up his magic and forgives his enemies.

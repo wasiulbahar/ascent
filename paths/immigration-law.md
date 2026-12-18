@@ -150,6 +150,7 @@ One of the new nation's first laws, which used a dictation test to keep out non-
 ## *Nottebohm* (Liechtenstein v Guatemala)
 - id: if4 · type: read · creator: International Court of Justice, with free case summaries · year: 1955 · length: about 2 hours
 - access: free | free online
+- link: https://www.icj-cij.org/node/103133
 
 ### Introduction
 A German-born man who became a citizen of Liechtenstein could not be protected by it against Guatemala, because he lacked a genuine link.
@@ -346,6 +347,7 @@ UNHCR's guide to applying the refugee definition, used by officials and courts a
 ## The OAU Refugee Convention
 - id: if10 · type: read · creator: Organisation of African Unity · year: 1969 · length: about 2 hours
 - access: free | free online
+- link: https://www.au.int/en/treaties/oau-convention-governing-specific-aspects-refugee-problems-africa
 
 ### Introduction
 Africa's refugee treaty, which also protects people fleeing foreign aggression, occupation or events seriously disturbing public order.
@@ -402,6 +404,7 @@ A Latin American declaration widening refugee protection to people fleeing gener
 ## *Hirsi Jamaa v Italy*
 - id: if12 · type: read · creator: European Court of Human Rights (Grand Chamber), with free case summaries · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://hudoc.echr.coe.int/eng?i=001-109231
 
 ### Introduction
 Italy intercepted migrants at sea and returned them to Libya, and the Court held this breached the ban on torture and collective expulsion.
@@ -446,6 +449,7 @@ This stage covers school for undocumented children, deportation and torture, ind
 ## *Plyler v Doe*
 - id: if13 · type: read · creator: US Supreme Court, with free case summaries · year: 1982 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-457/pdf/USREPORTS-457-202.pdf
 
 ### Introduction
 Texas could not deny free public schooling to undocumented children, who were not responsible for their status.
@@ -502,6 +506,7 @@ The UK could not deport a Sikh activist to India where he faced a real risk of t
 ## *Zadvydas v Davis*
 - id: if15 · type: read · creator: US Supreme Court, with free case summaries · year: 2001 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/USREPORTS-533/pdf/USREPORTS-533-678.pdf
 
 ### Introduction
 Immigrants ordered removed cannot be detained indefinitely when no country will take them; six months is presumed reasonable.
@@ -530,6 +535,7 @@ Immigrants ordered removed cannot be detained indefinitely when no country will 
 ## *R (AAA) v Secretary of State for the Home Department*
 - id: if16 · type: read · creator: UK Supreme Court, with free case summaries · year: 2023 · length: about 3 hours
 - access: free | free online
+- link: https://caselaw.nationalarchives.gov.uk/uksc/2023/42
 
 ### Introduction
 The Court held that sending asylum seekers to Rwanda was unlawful because they risked being returned to persecution.
@@ -630,6 +636,7 @@ A Filipino domestic helper who had worked in Hong Kong for years was denied perm
 ## The EU Pact on Migration and Asylum
 - id: if19 · type: read · creator: European Union · year: 2024 · length: about 6 hours
 - access: free | free online
+- link: https://home-affairs.ec.europa.eu/policies/migration-and-asylum/pact-migration-and-asylum_en
 
 ### Introduction
 A package of EU laws on screening at borders, faster asylum procedures and solidarity between member states.
@@ -702,6 +709,7 @@ The final stage covers the merging of criminal and immigration law, immigration 
 ## The Crimmigration Crisis
 - id: if21 · type: read · creator: Juliet Stumpf, *American University Law Review* · year: 2006 · length: about 3 hours
 - access: free | free online
+- link: https://digitalcommons.wcl.american.edu/aulr/vol56/iss2/3/
 
 ### Introduction
 The article that named crimmigration: the merging of criminal law and immigration law, which turns migrants into outsiders.

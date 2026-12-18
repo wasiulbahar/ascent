@@ -93,6 +93,7 @@ Karl Benz's three-wheeled motor car, patented in 1886, and Bertha Benz's daring 
 ## How a Car Works
 - id: bg2 · type: read · creator: howacarworks.com · length: about 10 hours
 - access: free | free articles online
+- link: https://www.howacarworks.com
 
 ### Introduction
 Free illustrated articles on every system in a car: engine, cooling, fuel, clutch, gearbox, brakes, steering and suspension.
@@ -402,6 +403,7 @@ The standard reference on drag, lift, cooling airflow, wind noise and crosswind 
 ## Statistical analysis of the effectiveness of electronic stability control
 - id: bg12 · type: read · creator: US National Highway Traffic Safety Administration · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/810794
 
 ### Introduction
 NHTSA's study found electronic stability control sharply reduced single-vehicle crashes and rollovers, supporting rules making it mandatory.
@@ -502,6 +504,7 @@ Nils Bohlin's three-point belt holds the chest and hips with one hand movement. 
 ## Euro NCAP and Global NCAP crash tests
 - id: bg15 · type: read · creator: European New Car Assessment Programme and Global NCAP · length: about 4 hours
 - access: free | free online
+- link: https://www.euroncap.com/en/car-safety/the-ratings-explained
 
 ### Introduction
 Crash tests published as star ratings, from Euro NCAP since 1997 to Global NCAP's tests of cars sold in India, Latin America and Africa.
@@ -530,6 +533,7 @@ Crash tests published as star ratings, from Euro NCAP since 1997 to Global NCAP'
 ## Vulnerability of female drivers involved in motor vehicle crashes
 - id: bg16 · type: read · creator: Dipan Bose, Maria Segui-Gomez and Jeff Crandall, *American Journal of Public Health* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3222446
 
 ### Introduction
 This study found belted women had a higher risk of serious injury than belted men in comparable crashes, raising questions about crash dummies and design.
@@ -602,6 +606,7 @@ A textbook on electric motors, batteries, hybrid architectures, regenerative bra
 ## Battery University
 - id: bg18 · type: read · creator: Cadex Electronics (Isidor Buchmann) · length: about 8 hours
 - access: free | free online
+- link: https://batteryuniversity.com/
 
 ### Introduction
 Free articles on how lithium-ion and other batteries work, how they age, how to charge them, and why heat and deep discharge shorten their life.
@@ -658,6 +663,7 @@ The standard that defines six levels of driving automation, from 0 (no automatio
 ## Electric Vehicle Outlook
 - id: bg20 · type: read · creator: BloombergNEF · length: about 3 hours
 - access: free-and-paid | free public summary
+- link: https://about.bnef.com/insights/clean-transport/electric-vehicle-outlook/
 
 ### Introduction
 An annual forecast of electric car, bus and two-wheeler sales and battery prices worldwide, with a free public summary.
@@ -702,6 +708,7 @@ The final stage studies how independent testing exposed cheating, how investigat
 ## In-Use Emissions Testing of Light-Duty Diesel Vehicles in the United States
 - id: bg21 · type: read · creator: West Virginia University for the International Council on Clean Transportation · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://theicct.org/wp-content/uploads/2021/06/WVU_LDDV_in-use_ICCT_Report_Final_may2014.pdf
 
 ### Introduction
 Researchers measured diesel cars on real roads and found nitrogen oxide emissions far above legal limits, which led to the 2015 Volkswagen emissions scandal.
@@ -730,6 +737,7 @@ Researchers measured diesel cars on real roads and found nitrogen oxide emission
 ## Collision Between a Car Operating With Automated Vehicle Control Systems and a Tractor-Semitrailer Truck
 - id: bg22 · type: read · creator: US National Transportation Safety Board · year: 2017 · length: about 3 hours
 - access: free | free online
+- link: https://data.ntsb.gov/investigations/AccidentReports/Reports/HAR1702.pdf
 
 ### Introduction
 The investigation of a 2016 crash in Florida in which a car using a driver-assistance system hit a lorry. The NTSB faulted over-reliance and weak limits on where the system could be used.
@@ -758,6 +766,7 @@ The investigation of a 2016 crash in Florida in which a car using a driver-assis
 ## A global comparison of the life-cycle greenhouse gas emissions of combustion engine and electric passenger cars
 - id: bg23 · type: read · creator: Georg Bieker, International Council on Clean Transportation · year: 2021 · length: about 4 hours
 - access: free | free online
+- link: https://theicct.org/wp-content/uploads/2021/12/Global-LCA-passenger-cars-jul2021_0.pdf
 
 ### Introduction
 A study of cars in Europe, the United States, China and India, counting emissions from making, fuelling or charging, and driving them over their whole life.

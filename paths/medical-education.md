@@ -445,6 +445,7 @@ This stage covers the OSCE, programmatic assessment, entrustable professional ac
 ## Assessment of clinical competence using objective structured examination
 - id: gp13 · type: read · creator: Ronald Harden and colleagues, *BMJ* · year: 1975 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC1672423
 
 ### Introduction
 The paper describing the OSCE, in which students rotate through timed stations testing specific clinical skills.
@@ -529,6 +530,7 @@ A paper proposing that trainees be judged by which real tasks supervisors can tr
 ## CanMEDS 2015 Physician Competency Framework
 - id: gp16 · type: read · creator: Royal College of Physicians and Surgeons of Canada · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://canmeds.royalcollege.ca/en/framework
 
 ### Introduction
 A framework describing seven roles of a physician, including medical expert, communicator, collaborator and health advocate.
@@ -573,6 +575,7 @@ This stage covers WHO guidelines on scaling up training, a global directory of m
 ## Transforming and scaling up health professionals' education and training
 - id: gp17 · type: read · creator: World Health Organization · year: 2013 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/transforming-and-scaling-up-health-professionals%E2%80%99-education-and-training
 
 ### Introduction
 WHO guidelines on training more and better health workers, including community-based learning and faculty development.
@@ -757,6 +760,7 @@ A paper arguing that students learn values from the culture around them, which c
 ## Prevalence of depression and depressive symptoms among resident physicians
 - id: gp23 · type: read · creator: Douglas Mata and colleagues, *JAMA* · year: 2015 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4866499
 
 ### Introduction
 A review of studies from many countries finding that about 29 per cent of resident doctors had depression or depressive symptoms.

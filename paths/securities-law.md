@@ -186,6 +186,7 @@ This stage covers the two founding US laws, the test for an investment contract 
 ## The Securities Act of 1933
 - id: kb5 · type: read · creator: US Congress, with free SEC guides · year: 1933 · length: about 3 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/COMPS-1884/pdf/COMPS-1884.pdf
 
 ### Introduction
 The law requires companies selling new securities to register them and give investors a prospectus, with liability for false statements.
@@ -214,6 +215,7 @@ The law requires companies selling new securities to register them and give inve
 ## The Securities Exchange Act of 1934
 - id: kb6 · type: read · creator: US Congress, with free SEC guides · year: 1934 · length: about 3 hours
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/COMPS-1885/pdf/COMPS-1885.pdf
 
 ### Introduction
 The law created the SEC, required listed companies to report regularly and gave the anti-fraud rule used against insider trading.
@@ -242,6 +244,7 @@ The law created the SEC, required listed companies to report regularly and gave 
 ## *SEC v W. J. Howey Co*
 - id: kb7 · type: read · creator: US Supreme Court, with free case summaries · year: 1946 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/328/293
 
 ### Introduction
 Sales of orange grove strips with service contracts were investment contracts: money put into a common enterprise expecting profits from others' efforts.
@@ -315,6 +318,7 @@ This stage covers a mining discovery and the duty to disclose or abstain, a prin
 ## *SEC v Texas Gulf Sulphur Co*
 - id: kb9 · type: read · creator: US Court of Appeals for the Second Circuit, with free case summaries · year: 1968 · length: about 2 hours
 - access: free | free online
+- link: https://law.resource.org/pub/us/case/reporter/F2/401/401.F2d.833.296.30882_1.html
 
 ### Introduction
 Company insiders bought shares after a rich mineral find in Canada before it was announced; insiders must disclose such news or abstain from trading.
@@ -343,6 +347,7 @@ Company insiders bought shares after a rich mineral find in Canada before it was
 ## *Chiarella v United States*
 - id: kb10 · type: read · creator: US Supreme Court, with free case summaries · year: 1980 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/USREPORTS-445/USREPORTS-445-222/context
 
 ### Introduction
 A financial printer worked out takeover targets from documents and traded; the Court reversed his conviction because he owed no duty to the sellers.
@@ -371,6 +376,7 @@ A financial printer worked out takeover targets from documents and traded; the C
 ## *United States v O'Hagan*
 - id: kb11 · type: read · creator: US Supreme Court, with free case summaries · year: 1997 · length: about 2 hours
 - access: free | free online
+- link: https://www.govinfo.gov/app/details/USREPORTS-521/USREPORTS-521-642
 
 ### Introduction
 A lawyer traded on his firm's secret takeover work for a client; the Court upheld the misappropriation theory of insider trading.
@@ -399,6 +405,7 @@ A lawyer traded on his firm's secret takeover work for a client; the Court uphel
 ## *Basic Inc v Levinson*
 - id: kb12 · type: read · creator: US Supreme Court, with free case summaries · year: 1988 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supremecourt/text/485/224
 
 ### Introduction
 Merger talks can be material even before a deal is agreed, and investors may be presumed to rely on market prices that reflect public statements.
@@ -499,6 +506,7 @@ One set of rules across the EU banning insider dealing, unlawful disclosure of i
 ## China's Securities Law (2019 revision)
 - id: kb15 · type: read · creator: National People's Congress of China, with free English translations · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://subsites.chinadaily.com.cn/npc/2019-12/28/c_674672.htm
 
 ### Introduction
 A major revision moving share listings towards a registration system, raising penalties and allowing representative actions for investors.
@@ -699,6 +707,7 @@ The final stage covers US reform after the 2008 crisis, a court ruling on crypto
 ## The Dodd-Frank Wall Street Reform and Consumer Protection Act
 - id: kb21 · type: read · creator: US Congress, with free SEC guides · year: 2010 · length: about 4 hours (selected parts)
 - access: free | free online
+- link: https://www.govinfo.gov/content/pkg/PLAW-111publ203/html/PLAW-111publ203.htm
 
 ### Introduction
 A sweeping reform after the 2008 crisis that, among much else, created rewards for whistleblowers and gave shareholders a say on executive pay.
@@ -727,6 +736,7 @@ A sweeping reform after the 2008 crisis that, among much else, created rewards f
 ## *SEC v Ripple Labs*
 - id: kb22 · type: read · creator: US District Court for the Southern District of New York, with free case summaries · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://www.nysd.uscourts.gov/sites/default/files/2023-07/SEC%20vs%20Ripple%207-13-23.pdf
 
 ### Introduction
 The court held that sales of the XRP token to institutional buyers were investment contracts, but that anonymous sales on exchanges were not.

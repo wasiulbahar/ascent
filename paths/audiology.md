@@ -150,6 +150,7 @@ A short animation following sound from the outer ear through the middle ear to t
 ## Make Listening Safe
 - id: bb4 · type: read · creator: World Health Organization · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/making-listening-safe
 
 ### Introduction
 The World Health Organization's campaign on preventing hearing loss from loud music, headphones and noisy venues.
@@ -272,6 +273,7 @@ A standard introduction to the physics of sound, the anatomy of the ear and how 
 ## Adding insult to injury: cochlear nerve degeneration after noise
 - id: bb8 · type: read · creator: Sharon Kujawa and Charles Liberman, *Journal of Neuroscience* · year: 2009 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2812055/
 
 ### Introduction
 A study in mice found that noise can permanently damage nerve connections in the ear even when hearing tests return to normal.
@@ -372,6 +374,7 @@ An audiogram charts the quietest sounds a person can hear at different pitches, 
 ## Year 2019 position statement on early hearing detection
 - id: bb11 · type: read · creator: Joint Committee on Infant Hearing · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://doi.org/10.15142/fptk-b748
 
 ### Introduction
 Guidance that babies should have hearing screened by one month, diagnosed by three months and supported by six months.
@@ -573,6 +576,7 @@ This stage covers the global picture of hearing loss, noise at work, hearing car
 ## Deafness and hearing loss fact sheet
 - id: bb17 · type: read · creator: World Health Organization · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss
 
 ### Introduction
 Key facts on how many people have hearing loss, its main causes and how much of it could be prevented.
@@ -757,6 +761,7 @@ A study showing that chicks regrow inner ear hair cells after noise damage, open
 ## Hearing screening: considerations for implementation
 - id: bb23 · type: read · creator: World Health Organization · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789240032767
 
 ### Introduction
 Guidance on planning hearing screening across the life course, from newborns to schoolchildren and older adults.

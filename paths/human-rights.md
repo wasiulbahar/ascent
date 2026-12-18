@@ -64,6 +64,7 @@ Human rights hook people through texts and testimony. This stage gives you the U
 ## The Universal Declaration of Human Rights
 - id: hr1 · type: read · creator: United Nations General Assembly · year: 1948 · length: about 1 hour
 - access: free | free on the UN website, in hundreds of languages
+- link: https://www.un.org/en/about-us/universal-declaration-of-human-rights
 
 ### Introduction
 Thirty articles setting out the rights of every person: life, liberty, equality before the law, freedom from torture, freedom of thought and expression, education, work and an adequate standard of living. Read it all, in your own language if you can.
@@ -287,6 +288,7 @@ This stage looks at how rights are defended: the yearly reports of two leading r
 ## World Report
 - id: hr9 · type: read · creator: Human Rights Watch · year: yearly · length: about 4 hours
 - access: free | free on the HRW website
+- link: https://www.hrw.org/world-report/2026
 
 ### Introduction
 A yearly review of human rights in about 100 countries. Read the chapters on three countries on different continents and note the main abuses and responses.
@@ -528,6 +530,7 @@ This stage studies justice and protection: the treaty that created the Internati
 ## The Rome Statute of the International Criminal Court
 - id: hr17 · type: read · creator: United Nations Diplomatic Conference · year: 1998 (in force 2002) · length: about 3 hours for selected parts
 - access: free | free on the ICC website
+- link: https://www.icc-cpi.int/sites/default/files/Publications/Rome-Statute.pdf
 
 ### Introduction
 The treaty that created the first permanent international criminal court, to try individuals for genocide, crimes against humanity, war crimes and aggression when national courts are unable or unwilling.
@@ -553,6 +556,7 @@ The treaty that created the first permanent international criminal court, to try
 ## Truth and Reconciliation Commission of South Africa Report
 - id: hr18 · type: read · creator: Truth and Reconciliation Commission · year: 1998 · length: about 4 hours for selected parts
 - access: free | free online
+- link: https://justice.gov.za/trc/report/index.htm
 
 ### Introduction
 After apartheid, South Africa's commission, chaired by Archbishop Desmond Tutu, heard testimony from victims and offered amnesty to perpetrators who told the full truth about politically motivated crimes.
@@ -581,6 +585,7 @@ After apartheid, South Africa's commission, chaired by Archbishop Desmond Tutu, 
 ## The 1951 Refugee Convention
 - id: hr19 · type: read · creator: UNHCR · year: 1951 (Protocol 1967) · length: about 2 hours
 - access: free | free on the UNHCR website
+- link: https://digitallibrary.un.org/record/556508
 
 ### Introduction
 The treaty defining a refugee, someone outside their country with a well-founded fear of persecution, and the principle of non-refoulement: refugees must not be returned to danger.
@@ -647,6 +652,7 @@ The final stage reaches new frontiers: privacy in the digital age, the newly rec
 ## The right to privacy in the digital age
 - id: hr21 · type: read · creator: UN Office of the High Commissioner for Human Rights · year: 2021 · length: about 2 hours
 - access: free | free on the OHCHR website
+- link: https://digitallibrary.un.org/record/3946475
 
 ### Introduction
 A UN report on how surveillance, data collection and artificial intelligence threaten the right to privacy and other rights, and what states and companies should do.
@@ -672,6 +678,7 @@ A UN report on how surveillance, data collection and artificial intelligence thr
 ## The human right to a clean, healthy and sustainable environment
 - id: hr22 · type: read · creator: UN General Assembly (resolution 76/300) · year: 2022 · length: about 1 hour
 - access: free | free on the UN website
+- link: https://digitallibrary.un.org/record/3983329
 
 ### Introduction
 In July 2022 the General Assembly recognised the right to a clean, healthy and sustainable environment as a human right, after decades of campaigning by environmental and Indigenous groups.
@@ -697,6 +704,7 @@ In July 2022 the General Assembly recognised the right to a clean, healthy and s
 ## UN Guiding Principles on Business and Human Rights
 - id: hr23 · type: read · creator: United Nations (John Ruggie) · year: 2011 · length: about 2 hours
 - access: free | free on the OHCHR website
+- link: https://digitallibrary.un.org/record/720245
 
 ### Introduction
 Three pillars: states must protect against abuses by companies; companies must respect human rights; and victims must have access to remedy. The first global standard for business and human rights.

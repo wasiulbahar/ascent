@@ -149,6 +149,7 @@ The classic guide to dimensional modelling, with fact tables of events surrounde
 ## The rise of the data engineer
 - id: hv4 · type: read · creator: Maxime Beauchemin · year: 2017 · length: about 1 hour
 - access: free | free online
+- link: https://www.freecodecamp.org/news/the-rise-of-the-data-engineer-91be18f1e603
 
 ### Introduction
 An essay by the creator of Apache Airflow describing a new role between software engineering and analytics.
@@ -316,6 +317,7 @@ This stage covers Spark's resilient datasets, the Hadoop ecosystem, column-orien
 ## Resilient distributed datasets: a fault-tolerant abstraction for in-memory cluster computing
 - id: hv9 · type: read · creator: Matei Zaharia and colleagues · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia
 
 ### Introduction
 Introduces the abstraction behind Apache Spark, which keeps data in memory across a cluster and rebuilds lost parts from their lineage.
@@ -400,6 +402,7 @@ Argues that storing each column separately, and compressing it, makes analytical
 ## Dremel: interactive analysis of web-scale datasets
 - id: hv12 · type: read · creator: Sergey Melnik and colleagues, Google · year: 2010 · length: about 3 hours
 - access: free | free online
+- link: https://research.google/pubs/pub36632/
 
 ### Introduction
 Describes Google's system for running SQL-like queries over nested data in seconds, which inspired BigQuery and the Parquet format.
@@ -472,6 +475,7 @@ A long essay arguing that an ordered, append-only log can connect databases, cac
 ## The Dataflow Model
 - id: hv14 · type: read · creator: Tyler Akidau and colleagues, Google · year: 2015 · length: about 3 hours
 - access: free | free online
+- link: https://research.google/pubs/the-dataflow-model-a-practical-approach-to-balancing-correctness-latency-and-cost-in-massive-scale-unbounded-out-of-order-data-processing/
 
 ### Introduction
 Proposes one model for batch and streaming that separates what is computed, where in event time, when results appear and how they are refined.
@@ -528,6 +532,7 @@ A book on windows, watermarks and triggers, explaining how to get correct answer
 ## Apache Flink: stream and batch processing in a single engine
 - id: hv16 · type: read · creator: Paris Carbone and colleagues · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pure.tudelft.nl/portal/en/publications/apache-flink(df177547-a436-4bb0-a7e2-470b83025bb0).html
 
 ### Introduction
 Describes Flink, which treats batch jobs as bounded streams and keeps state consistent with lightweight snapshots.
@@ -572,6 +577,7 @@ This stage covers the data mesh, validating data for machine learning, the data 
 ## How to move beyond a monolithic data lake to a distributed data mesh
 - id: hv17 · type: read · creator: Zhamak Dehghani · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.martinfowler.com/articles/data-monolith-to-mesh.html
 
 ### Introduction
 Argues that business domains should own and publish their data as products, instead of one central team owning a giant lake.
@@ -600,6 +606,7 @@ Argues that business domains should own and publish their data as products, inst
 ## Data validation for machine learning
 - id: hv18 · type: read · creator: Eric Breck, Neoklis Polyzotis, Sudip Roy, Steven Whang and Martin Zinkevich · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://mlsys.org/Conferences/2019/doc/2019/167.pdf
 
 ### Introduction
 Describes how Google checks training and serving data against a schema to catch problems before they damage models.
@@ -656,6 +663,7 @@ A professional reference covering governance, architecture, quality, metadata, s
 ## Everyone wants to do the model work, not the data work: data cascades in high-stakes AI
 - id: hv20 · type: read · creator: Nithya Sambasivan and colleagues, Google · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://research.google/pubs/everyone-wants-to-do-the-model-work-not-the-data-work-data-cascades-in-high-stakes-ai/
 
 ### Introduction
 Interviews with AI practitioners in India, East and West Africa and the US show how neglected data work causes failures that surface much later.
@@ -728,6 +736,7 @@ Describes a warehouse built for the cloud that separates storage from compute so
 ## Lakehouse: a new generation of open platforms that unify data warehousing and advanced analytics
 - id: hv22 · type: read · creator: Michael Armbrust, Ali Ghodsi, Reynold Xin and Matei Zaharia · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://vldb.org/cidrdb/2021/lakehouse-a-new-generation-of-open-platforms-that-unify-data-warehousing-and-advanced-analytics.html
 
 ### Introduction
 Proposes running warehouse-style management and fast SQL directly on open files in cheap cloud storage.

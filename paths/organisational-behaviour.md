@@ -272,6 +272,7 @@ A meta-analysis finding that conscientiousness predicted job performance across 
 ## State of the Global Workplace
 - id: oe8 · type: read · creator: Gallup · length: about 3 hours
 - access: free | free online
+- link: https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx
 
 ### Introduction
 A yearly survey of employees in well over 100 countries, which finds that only about a quarter are engaged at work.
@@ -400,6 +401,7 @@ A real team is a small group with complementary skills, a common purpose and mut
 ## Crew resource management in aviation
 - id: oe12 · type: read · creator: NASA workshop reports and free US Federal Aviation Administration guidance · year: 1979 · length: about 3 hours
 - access: free | free online
+- link: https://ntrs.nasa.gov/citations/19800013796
 
 ### Introduction
 After crashes in which crews failed to challenge captains, airlines trained pilots to communicate, share workload and speak up.
@@ -444,6 +446,7 @@ This stage covers cultural dimensions across countries, layers of organisational
 ## Dimensionalizing Cultures: The Hofstede Model in Context
 - id: oe13 · type: read · creator: Geert Hofstede, *Online Readings in Psychology and Culture* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://scholarworks.gvsu.edu/orpc/vol2/iss1/8/
 
 ### Introduction
 Hofstede explains his six dimensions of national culture, such as power distance and individualism, and how they were found.
@@ -600,6 +603,7 @@ Simon argues that people in organisations decide with limited information and at
 ## Burn-out an occupational phenomenon
 - id: oe18 · type: read · creator: World Health Organization (ICD-11) · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
 
 ### Introduction
 The WHO defines burnout as a result of chronic workplace stress not successfully managed, with exhaustion, cynicism and reduced effectiveness.
@@ -656,6 +660,7 @@ Karasek showed that strain is highest when jobs combine high demands with little
 ## Management Standards for work-related stress
 - id: oe20 · type: read · creator: UK Health and Safety Executive · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://www.hse.gov.uk/stress/standards/overview.htm
 
 ### Introduction
 Practical standards covering six areas of work design that affect stress: demands, control, support, relationships, role and change.

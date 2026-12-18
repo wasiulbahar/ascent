@@ -121,6 +121,7 @@ Edison's first commercial central power station in Lower Manhattan, with coal-fi
 ## Electricity explained
 - id: qho3 · type: read · creator: US Energy Information Administration · length: about 3 hours
 - access: free | free online
+- link: https://www.eia.gov/energyexplained/electricity/
 
 ### Introduction
 A free, plain-language guide to how generators work, which sources make electricity, how it is delivered and how it is measured.
@@ -318,6 +319,7 @@ This stage covers the gas turbine and the combined cycle that pairs it with stea
 ## The Brayton cycle
 - id: qho9 · type: read · creator: NASA Glenn Research Center and free university notes · length: about 2 hours
 - access: free | free online
+- link: https://www.grc.nasa.gov/www/k-12/airplane/brayton.html
 
 ### Introduction
 A gas turbine compresses air, burns fuel in it and expands the hot gas through a turbine; the Brayton cycle describes this and shows why pressure ratio matters.
@@ -402,6 +404,7 @@ A practical handbook on gas turbine design, compressors, combustors, turbines, m
 ## Global Oil and Gas Plant Tracker
 - id: qho12 · type: read · creator: Global Energy Monitor · length: about 3 hours
 - access: free | free online
+- link: https://globalenergymonitor.org/projects/global-oil-gas-plant-tracker
 
 ### Introduction
 A free, open database of gas- and oil-fired power plants worldwide, showing their capacity, age, status and owners.
@@ -576,6 +579,7 @@ This stage compares low-carbon sources: an international study of generating cos
 ## Projected Costs of Generating Electricity
 - id: qho17 · type: read · creator: International Energy Agency and OECD Nuclear Energy Agency · year: 2020 · length: about 6 hours
 - access: free | free online
+- link: https://www.iea.org/reports/projected-costs-of-generating-electricity-2020
 
 ### Introduction
 A free study comparing the cost of electricity from new plants of every type in many countries, using the levelised cost of electricity.
@@ -604,6 +608,7 @@ A free study comparing the cost of electricity from new plants of every type in 
 ## Levelized Cost of Energy+
 - id: qho18 · type: read · creator: Lazard · length: about 2 hours
 - access: free | free online
+- link: https://www.lazard.com/research-insights/financial-advisory/levelized-cost-of-energyplus-lcoeplus/
 
 ### Introduction
 A free yearly analysis of the unsubsidised cost of new wind, solar, gas, coal and nuclear plants, tracking how fast renewable costs have fallen.
@@ -704,6 +709,7 @@ The final stage covers what happens when plants fail, how generation must change
 ## The February 2021 Cold Weather Outages in Texas and the South Central United States
 - id: qho21 · type: read · creator: Federal Energy Regulatory Commission and North American Electric Reliability Corporation · year: 2021 · length: about 6 hours
 - access: free | free online
+- link: https://www.nerc.com/globalassets/our-work/reports/event-reports/february_2021_cold_weather_report.pdf
 
 ### Introduction
 A free inquiry into Winter Storm Uri, when frozen equipment and gas supply failures took out generating plants of every type and millions lost power.
@@ -760,6 +766,7 @@ The climate assessment chapter on how electricity and other energy systems must 
 ## Electricity 2024: Analysis and forecast to 2026
 - id: qho23 · type: read · creator: International Energy Agency · year: 2024 · length: about 4 hours
 - access: free | free online
+- link: https://www.iea.org/reports/electricity-2024
 
 ### Introduction
 A free yearly report on global electricity demand, the generation mix, prices and emissions, with regional chapters for every continent.

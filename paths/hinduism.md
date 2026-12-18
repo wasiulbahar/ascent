@@ -89,6 +89,7 @@ A scholar's concise overview of Hindu traditions: texts, gods, practices, social
 ## Ramayana: retellings
 - id: hi2 · type: read · creator: R. K. Narayan, *The Ramayana*; A. K. Ramanujan's essay “Three Hundred Rāmāyaṇas” · year: 1972–1991 · length: about 8 hours
 - access: free-and-paid | Ramanujan's essay is widely available
+- link: https://publishing.cdlib.org/ucpressebooks/public/book/many-ramayanas-the-diversity-of-a-narrative-tradition-in-south-asia.html
 
 ### Introduction
 Narayan's short prose retelling of Rāma's story, and Ramanujan's essay showing there are hundreds of versions across Asia.
@@ -697,6 +698,7 @@ The final stage studies Hinduism in society: caste and its critics, 19th–20th-
 ## Caste and its critics
 - id: hi21 · type: read · creator: B. R. Ambedkar, *Annihilation of Caste*; Susan Bayly, *Caste, Society and Politics* · year: 1936–1999 · length: about 10 hours
 - access: free-and-paid | Ambedkar's text is free
+- link: https://ccnmtl.columbia.edu/projects/mmt/ambedkar/
 
 ### Introduction
 Ambedkar argued caste was rooted in religious texts and must be destroyed; historians debate how far colonial rule hardened caste. Caste discrimination continues despite being illegal.

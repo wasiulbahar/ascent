@@ -92,6 +92,7 @@ Mackie argues that there are no objective values, so ordinary moral claims are a
 ## Metaethics (Stanford Encyclopedia of Philosophy)
 - id: jgu2 · type: read · creator: Geoff Sayre-McCord · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://plato.stanford.edu/entries/metaethics/
 
 ### Introduction
 A free encyclopedia entry mapping the main questions of metaethics: meaning, metaphysics, knowledge and motivation.
@@ -401,6 +402,7 @@ Shafer-Landau argues that moral facts are real but not natural facts, and answer
 ## Philosophers on philosophy: the 2020 PhilPapers survey
 - id: jgu12 · type: read · creator: David Bourget and David J. Chalmers · year: 2023 · length: about 2 hours
 - access: free | free online
+- link: https://journals.publishing.umich.edu/phimp/article/id/2109/
 
 ### Introduction
 A survey of nearly 2,000 professional philosophers on major questions, including how many accept moral realism.
@@ -657,6 +659,7 @@ Wong defends a pluralistic relativism: more than one morality can be true, withi
 ## Ethical Relativity
 - id: jgu20 · type: read · creator: Edvard Westermarck · year: 1932 · length: about 8 hours
 - access: free-and-paid | free on the Internet Archive
+- link: https://www.gutenberg.net.au/ebooks16/1600581h.html
 
 ### Introduction
 A Finnish anthropologist who studied Morocco argues that moral judgements rest on emotions and have no objective validity.

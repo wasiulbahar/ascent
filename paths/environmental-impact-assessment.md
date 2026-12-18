@@ -148,6 +148,7 @@ A documentary about an Indian village family that refuses to leave as the Narmad
 ## Principles of Environmental Impact Assessment Best Practice
 - id: rs4 · type: read · creator: International Association for Impact Assessment and the UK Institute of Environmental Assessment · year: 1999 · length: about 1 hour
 - access: free | free online
+- link: https://iaia.org/best-practice-principles-of-eia/
 
 ### Introduction
 Short principles saying EIA should be purposive, rigorous, practical, participative, transparent and cost-effective.
@@ -214,6 +215,7 @@ The court held that agencies must genuinely consider environmental impacts under
 ## Council Directive 85/337/EEC on environmental impact assessment
 - id: rs6 · type: read · creator: Council of the European Communities · year: 1985 · length: about 2 hours
 - access: free | free online
+- link: https://eur-lex.europa.eu/eli/dir/1985/337/oj/eng
 
 ### Introduction
 Required member states to assess the effects of listed public and private projects before consent, later updated several times.
@@ -242,6 +244,7 @@ Required member states to assess the effects of listed public and private projec
 ## Convention on Environmental Impact Assessment in a Transboundary Context (Espoo Convention)
 - id: rs7 · type: read · creator: UN Economic Commission for Europe · year: 1991 · length: about 2 hours
 - access: free | free online
+- link: https://www.informea.org/en/treaties/espoo-convention/text
 
 ### Introduction
 Requires countries to assess and consult each other about projects likely to cause significant harm across borders.
@@ -270,6 +273,7 @@ Requires countries to assess and consult each other about projects likely to cau
 ## *Gabčíkovo–Nagymaros Project (Hungary/Slovakia)*
 - id: rs8 · type: read · creator: International Court of Justice, with free case summaries · year: 1997 · length: about 3 hours
 - access: free | free online
+- link: https://icj-cij.org/node/101335
 
 ### Introduction
 A dispute over a Danube dam scheme in which the court stressed new environmental norms and sustainable development.
@@ -314,6 +318,7 @@ This stage covers the Leopold matrix, a handbook of methods, a guide to cumulati
 ## A Procedure for Evaluating Environmental Impact (Circular 645)
 - id: rs9 · type: read · creator: Luna Leopold, Frank Clarke, Bruce Hanshaw and James Balsley, US Geological Survey · year: 1971 · length: about 2 hours
 - access: free | free online
+- link: https://pubs.usgs.gov/circ/1971/0645/report.pdf
 
 ### Introduction
 Introduced the Leopold matrix, scoring each project action against each environmental feature for size and importance.
@@ -370,6 +375,7 @@ A handbook with chapters on predicting impacts on air, noise, water, soils, ecol
 ## Cumulative Effects Assessment Practitioners Guide
 - id: rs11 · type: read · creator: George Hegmann and colleagues, for the Canadian Environmental Assessment Agency · year: 1999 · length: about 6 hours
 - access: free | free online
+- link: https://bac-lac.wayback.archive-it.org/web/20060205132531/http://dsp-psd.pwgsc.gc.ca/Collection/En106-44-1999E.pdf
 
 ### Introduction
 Explains how to assess the combined effects of a project with past, present and future projects in the same area.
@@ -442,6 +448,7 @@ This stage covers principles for social impact assessment, the lending standards
 ## International Principles for Social Impact Assessment
 - id: rs13 · type: read · creator: Frank Vanclay, *Impact Assessment and Project Appraisal* · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://iaia.org/best-practice-sia-principles
 
 ### Introduction
 Sets out values and principles for assessing how projects change people's lives, culture, health and livelihoods.
@@ -470,6 +477,7 @@ Sets out values and principles for assessing how projects change people's lives,
 ## Performance Standards on Environmental and Social Sustainability
 - id: rs14 · type: read · creator: International Finance Corporation · year: 2012 · length: about 6 hours
 - access: free | free online
+- link: https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards
 
 ### Introduction
 Eight standards that private projects funded by the IFC must meet, widely copied by other lenders.
@@ -498,6 +506,7 @@ Eight standards that private projects funded by the IFC must meet, widely copied
 ## The Equator Principles
 - id: rs15 · type: read · creator: Equator Principles Association of banks · year: 2003 · length: about 2 hours
 - access: free | free online
+- link: https://equator-principles.com/wp-content/uploads/2019/11/The-Equator-Principles-November-2019.pdf
 
 ### Introduction
 A voluntary framework in which banks agree to require environmental and social assessment before financing large projects.
@@ -598,6 +607,7 @@ Explains how to assess the environmental effects of plans, programmes and polici
 ## Environmental Assessment in a Changing World: Evaluating Practice to Improve Performance
 - id: rs18 · type: read · creator: Barry Sadler, for the Canadian Environmental Assessment Agency and IAIA · year: 1996 · length: about 8 hours
 - access: free | free online
+- link: https://www.iaia.org/pdf/EIA/EAE/EAE_10E.PDF
 
 ### Introduction
 The final report of a global study finding that EIA often came too late to change decisions and recommending reforms.
@@ -654,6 +664,7 @@ A review of EIA's spread to almost every country, its successes and its continui
 ## Environmental Impact Assessment Law of the People's Republic of China
 - id: rs20 · type: read · creator: National People's Congress of China, with free English translations · year: 2002 · length: about 2 hours
 - access: free | free online
+- link: https://www.cecc.gov/resources/legal-provisions/peoples-republic-of-china-environmental-impact-assessment-law-2003
 
 ### Introduction
 Requires EIA for both construction projects and government plans, and was strengthened by later amendments.
@@ -698,6 +709,7 @@ The final stage covers assessing the emissions from fossil fuel projects, standa
 ## *R (Finch) v Surrey County Council*
 - id: rs21 · type: read · creator: UK Supreme Court, with free case summaries · year: 2024 · length: about 2 hours
 - access: free | free online
+- link: https://supremecourt.uk/cases/uksc-2022-0064
 
 ### Introduction
 The court held that assessing a new oil well must include the greenhouse gases released when its oil is burned.
@@ -726,6 +738,7 @@ The court held that assessing a new oil well must include the greenhouse gases r
 ## Standard on Biodiversity Offsets
 - id: rs22 · type: read · creator: Business and Biodiversity Offsets Programme (BBOP) · year: 2012 · length: about 3 hours
 - access: free | free online
+- link: https://www.forest-trends.org/wp-content/uploads/bbop/bbop_standard_on_biodiversity_offsets_1_feb_2013-pdf.pdf
 
 ### Introduction
 Sets out how to compensate for unavoidable harm to nature, aiming for no net loss and preferably a net gain.
@@ -754,6 +767,7 @@ Sets out how to compensate for unavoidable harm to nature, aiming for no net los
 ## Impact Assessment Act
 - id: rs23 · type: read · creator: Parliament of Canada, with free guides from the Impact Assessment Agency · year: 2019 · length: about 3 hours
 - access: free | free online
+- link: https://laws-lois.justice.gc.ca/eng/acts/I-2.75/page-1.html
 
 ### Introduction
 Broadened Canada's assessments to include health, social, Indigenous and climate effects; in 2023 the Supreme Court found parts of it unconstitutional.

@@ -755,6 +755,7 @@ A London PR firm ran a campaign in South Africa for a business linked to the Gup
 ## Truth Tobacco Industry Documents
 - id: dj23 · type: read · creator: University of California, San Francisco Library · length: about 4 hours
 - access: free | free online
+- link: https://www.industrydocuments.ucsf.edu/tobacco/
 
 ### Introduction
 A free archive of millions of internal tobacco industry documents, released after lawsuits, showing how PR firms and companies spread doubt about smoking and health.

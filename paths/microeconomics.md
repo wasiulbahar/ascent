@@ -150,6 +150,7 @@ Interactive graphs of supply and demand, consumer choice and costs that you can 
 ## Principles of Microeconomics
 - id: mi4 · type: read · creator: OpenStax · length: about 40 hours
 - access: free | free online
+- link: https://openstax.org/details/books/principles-microeconomics-3e
 
 ### Introduction
 A free textbook covering markets, elasticity, consumers, firms, market structures, labour markets and public policy.
@@ -188,6 +189,7 @@ This stage covers supply, demand and elasticity, a classic of economic reasoning
 ## Supply, demand and elasticity
 - id: mi5 · type: read · creator: OpenStax *Principles of Microeconomics*, chapters 3–5 · length: about 10 hours
 - access: free | free online
+- link: https://openstax.org/details/books/principles-microeconomics-3e
 
 ### Introduction
 How prices balance supply and demand, and how strongly buyers and sellers respond to price changes.
@@ -272,6 +274,7 @@ A study of San Francisco found rent control helped existing tenants stay but led
 ## Natural experiments and the minimum wage
 - id: mi8 · type: read · creator: Nobel Prize 2021 popular information (Card, Angrist and Imbens) · year: 2021 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2021/popular-information/
 
 ### Introduction
 Card and Krueger compared fast-food restaurants on either side of a state border and found a minimum wage rise did not reduce employment.
@@ -372,6 +375,7 @@ A Nobel laureate's story of behavioural economics: people procrastinate, feel lo
 ## Costs and production
 - id: mi11 · type: read · creator: OpenStax *Principles of Microeconomics*, chapters 7–8 · length: about 8 hours
 - access: free | free online
+- link: https://openstax.org/books/principles-microeconomics-3e/pages/7-introduction-to-production-costs-and-industry-structure
 
 ### Introduction
 Fixed and variable costs, marginal cost, economies of scale, and how competitive firms decide how much to produce.
@@ -529,6 +533,7 @@ Game theory for everyday life, from the prisoner's dilemma and credible threats 
 ## Market power and regulation
 - id: mi16 · type: read · creator: Nobel Prize 2014 popular information (Jean Tirole) · year: 2014 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2014/popular-information/
 
 ### Introduction
 Tirole showed how to regulate powerful firms, including platforms that serve two groups at once, such as card networks and app stores.
@@ -601,6 +606,7 @@ When sellers know more than buyers, as with used cars, good products can be driv
 ## State and Trends of Carbon Pricing
 - id: mi18 · type: read · creator: World Bank · year: annual · length: about 3 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/e5f6e755-e6a6-4d2c-927a-23b5cc8a9b03
 
 ### Introduction
 Carbon taxes and emissions trading put a price on pollution, the externality idea Pigou described a century ago.
@@ -657,6 +663,7 @@ Hardin argued shared resources get overused; Elinor Ostrom later showed many com
 ## Auction theory
 - id: mi20 · type: read · creator: Nobel Prize 2020 popular information (Milgrom and Wilson) · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2020/popular-information/
 
 ### Introduction
 New auction formats designed by economists sell radio spectrum and other complex goods efficiently.
@@ -757,6 +764,7 @@ Arrow explained why health care markets differ from ordinary markets: uncertaint
 ## Field experiments against poverty
 - id: mi23 · type: read · creator: Nobel Prize 2019 popular information (Banerjee, Duflo and Kremer) · year: 2019 · length: about 2 hours
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2019/popular-information/
 
 ### Introduction
 Randomised field experiments test which policies, such as deworming or teaching at the right level, really help people out of poverty.

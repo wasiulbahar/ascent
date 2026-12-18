@@ -1,15 +1,15 @@
 // Ascent app: hash router and screens. Content comes from paths/*.md (parsed by content.js).
-import { parsePath, blankOk, parseGuide } from "./content.js?v=34";
-import { PATHS, DOMAINS } from "./paths.js?v=34";
-import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=34";
+import { parsePath, blankOk, parseGuide } from "./content.js?v=35";
+import { PATHS, DOMAINS } from "./paths.js?v=35";
+import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=35";
 // approved map edits (supabase/week7.sql) are applied on top of the published map for everyone
 hooks.changes = async () => { if (!sb) return []; const { data, error } = await sb.from("tax_changes").select("id,kind,target,payload,note").eq("status", "approved").order("id"); return error ? [] : data; };
-import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=34";
+import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=35";
 // Admin and reviewer screens load only when someone opens them (most visitors never do).
 let adminMod = null;
-const admin = () => adminMod ||= import("./admin.js?v=34").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
-import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=34";
-import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=34";
+const admin = () => adminMod ||= import("./admin.js?v=35").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
+import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=35";
+import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=35";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -55,10 +55,26 @@ function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; 
 const cache = new Map();
 async function getPath(slug) {
   if (!cache.has(slug)) {
-    cache.set(slug, fetch(`paths/${slug}.md?v=34`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath));
+    cache.set(slug, fetch(`paths/${slug}.md?v=35`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
+      .then(async p => { const ok = (await approvedSoon())[slug]?.book || {}; for (const w of p.works) if (!w.link && ok[w.id]) w.link = ok[w.id].url; return p; }));
   }
   return cache.get(slug);
 }
+// Free links an expert approved on the Review screen (week10.sql), live before the next release folds
+// them into the path files. One read per visit: {slug: {book: {workId: row}, alt: {stage: row}}}.
+let approvedP;
+const loadApproved = () => approvedP ||= (async () => {
+  const out = {}; if (!sb) return out;
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await sb.from("link_reviews").select("kind,path,ref,url,item").eq("decision", "approve").range(from, from + 999);
+    if (error || !data) break;
+    for (const r of data) if (/^https:\/\/\S+$/.test(r.url)) ((out[r.path] ||= {})[r.kind] ||= {})[r.ref] = r;
+    if (data.length < 1000) break;
+  }
+  return out;
+})().catch(() => ({}));
+// never hold a path page for long if the database is slow: show it without the expert-approved links
+const approvedSoon = () => Promise.race([loadApproved(), new Promise(r => setTimeout(() => r({}), 3000))]);
 
 // Facts marked [verify] never reach learners: a list item carrying one is left out, other markers are removed.
 const scrub = s => s.split("\n").filter(l => !(/^\s*-\s/.test(l) && /\[verify/.test(l))).join("\n").replace(/\s*\[verify(?::[^\]]*)?\]/g, "");
@@ -84,6 +100,90 @@ function linkPathNames(html, here) {
 // the work's direct link (free copy, video, course page…), opening in a new tab
 const OPEN = { watch: "Watch it now", listen: "Listen now", course: "Open the course", read: "Read it now" };
 const openBtn = (w, cls = "btn") => w.link ? `<a class="${cls} openlink" href="${esc(w.link)}" target="_blank" rel="noopener noreferrer">${ico(w.type)}${w.type === "read" && /hour/.test(w.length) ? "Read the free copy" : OPEN[w.type] || "Open it"}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>` : "";
+// YouTube videos and playlists play inside Ascent: the privacy-enhanced player, loaded only on a tap
+const ytEmbed = url => {
+  try {
+    const u = new URL(url), h = u.hostname.replace(/^(www|m)\./, ""), list = u.searchParams.get("list");
+    if (h !== "youtube.com" && h !== "youtu.be") return "";
+    const id = h === "youtu.be" ? u.pathname.slice(1) : u.pathname === "/watch" ? u.searchParams.get("v") : u.pathname.startsWith("/embed/") ? u.pathname.split("/")[2] : "";
+    if (/^[\w-]{11}$/.test(id || "")) return `https://www.youtube-nocookie.com/embed/${id}${list && /^[\w-]+$/.test(list) ? `?list=${list}` : ""}`;
+    if (list && /^[\w-]+$/.test(list)) return `https://www.youtube-nocookie.com/embed/videoseries?list=${list}`;
+  } catch { /* not a URL */ }
+  return "";
+};
+const ytPlayer = w => { const src = ytEmbed(w.link); return src ? `<div class="ytbox"><button type="button" class="ytplay" data-yt="${esc(src)}" aria-label="Play ${esc(w.title)} here"><span class="ytbtn" aria-hidden="true"></span><small>Plays here · nothing loads from YouTube until you press play</small></button></div>` : ""; };
+const ytOpen = w => `<a class="btn ghost small openlink" href="${esc(w.link)}" target="_blank" rel="noopener noreferrer">Open on YouTube<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;
+// on the work page: the player with its tick, or the usual open button
+const mediaHero = (slug, w) => {
+  if (!ytEmbed(w.link)) return openBtn(w);
+  const done = isDone(slug, w.id);
+  return `${ytPlayer(w)}<div class="row"><button class="btn ${done ? "ghost " : ""}small donebtn" type="button" data-done="${w.id}" aria-pressed="${done}">${ico("check")}${done ? DONE_VERB[w.type] : "I've watched it"}</button>${ytOpen(w)}</div>`;
+};
+
+// reading plans: a long reading (6 hours or more) split into sittings, kept in this browser
+const PLANS = "ascent-plans";
+const plans = () => { try { return JSON.parse(localStorage.getItem(PLANS) || "{}"); } catch { return {}; } };
+const hoursOf = len => { const m = String(len || "").match(/(\d+(?:\.\d+)?)(?:\s*(?:to|–|-)\s*(\d+(?:\.\d+)?))?\s*hours?/i); return m ? +(m[2] || m[1]) : 0; };
+let lastSit = ""; // the sitting just ticked: its two questions show once
+function planCard(slug, w) {
+  const h = hoursOf(w.length); if (w.type !== "read" || h < 6) return "";
+  const n = Math.min(12, Math.max(2, Math.round(h / 5))), key = `${slug}:${w.id}`, got = new Set(plans()[key] || []);
+  const cur = [...Array(n).keys()].find(i => !got.has(i)), each = Math.max(1, Math.round(h / n));
+  const at = i => Math.round((i / n) * 100);
+  return `<section class="plan"><p class="label">Your reading plan</p>${bar(got.size, n)}<small class="muted">${got.size} of ${n} sittings done · about ${each} hour${each > 1 ? "s" : ""} each</small>
+    <div class="planlist">${[...Array(n).keys()].map(i => `<button type="button" class="sit${got.has(i) ? " done" : ""}${i === cur ? " now" : ""}" data-sit="${i}" data-sitwork="${w.id}" aria-pressed="${got.has(i)}">
+      <span class="tk">${got.has(i) ? ico("check") : ""}</span><span><b>Sitting ${i + 1}</b><small>${i === 0 ? "From the start" : `From about ${at(i)}% of the way in`} to ${i === n - 1 ? "the end" : `about ${at(i + 1)}%`}${i === cur ? " · then 2 quick questions" : ""}</small></span></button>
+      ${lastSit === `${key}:${i}` && got.has(i) ? `<div class="sitq"><b>Two quick questions, just for you</b><ol><li>In a sentence or two, what happened or was argued in this part?</li><li>What do you expect, or want answered, next?</li></ol></div>` : ""}`).join("")}</div>
+    ${cur === undefined ? `<p class="muted">Every sitting done. Mark it as read below.</p>` : ""}</section>`;
+}
+
+// a free option for each stage that has paid works (data/alts.json, from tools/build_alts.mjs)
+let altsP;
+const loadAlts = () => altsP ||= Promise.all([fetch("data/alts.json").then(r => r.ok ? r.json() : {}).catch(() => ({})), approvedSoon()]).then(([alts, ok]) => {
+  for (const [slug, v] of Object.entries(ok)) for (const [stage, r] of Object.entries(v.alt || {}))
+    if (!alts[slug]?.[stage] && r.item?.title) (alts[slug] ||= {})[stage] = { ...r.item, url: r.url };
+  return alts;
+});
+const FREE_OPEN = { watch: "Watch it free", listen: "Listen free", course: "Open the free course", read: "Read it free" };
+async function freeBox(slug, w) {
+  if (w.access.key !== "paid") return "";
+  const a = (await loadAlts())[slug]?.[w.stage.num]; if (!a) return "";
+  const v = { link: a.url, title: a.title };
+  return `<div class="freebox"><b>Can't get this one? Free option for this stage</b><span class="ft">${esc(a.title)}</span><small>${esc([VERB[a.type], a.creator, a.length].filter(Boolean).join(" · "))}</small>
+    ${ytEmbed(a.url) ? ytPlayer(v) : ""}<a class="btn soft small openlink" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${ico(a.type)}${FREE_OPEN[a.type] || "Open it free"}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>`;
+}
+async function stageFree(slug, s) {
+  const a = (await loadAlts())[slug]?.[s.num];
+  return a && s.works.some(w => w.access.key === "paid") ? `<div class="status free"><b>This stage can be done free.</b> Its paid works have a free option: <a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}<span aria-hidden="true"> ↗</span></a></div>` : "";
+}
+
+// latest research: recent free-to-read articles from OpenAlex in the path's research field
+// (data/research.json: slug -> OpenAlex subfield id, chosen offline), kept for a month in this browser
+const RS = "ascent-research2:";
+let researchMap;
+const loadResearch = () => researchMap ||= fetch("data/research.json").then(r => r.ok ? r.json() : {}).catch(() => ({}));
+async function mountResearch(el) {
+  const slug = el.dataset.research, q = el.dataset.q; let items = null;
+  const sf = (await loadResearch())[slug]; if (!sf) return;
+  try { const c = JSON.parse(localStorage.getItem(RS + slug) || "null"); if (c && Date.now() - c.t < 30 * 864e5) items = c.items; } catch { /* storage blocked */ }
+  if (!items) {
+    const from = new Date(Date.now() - 730 * 864e5).toISOString().slice(0, 10);
+    const get = async search => {
+      const r = await fetch(`https://api.openalex.org/works?${search ? `search=${encodeURIComponent(q)}&` : "sort=cited_by_count:desc&"}filter=primary_topic.subfield.id:${sf},is_oa:true,type:article|review,from_publication_date:${from},primary_location.source.is_core:true,cited_by_count:>2&per_page=6&select=title,publication_date,primary_location,open_access`);
+      if (!r.ok) throw new Error(r.status);
+      return (await r.json()).results.map(x => ({ t: String(x.title || "").replace(/<[^>]+>/g, ""), d: x.publication_date, s: x.primary_location?.source?.display_name || "", u: x.open_access?.oa_url || "" }))
+        .filter(x => x.t && /^https:\/\/\S+$/.test(x.u)).slice(0, 3);
+    };
+    try {
+      items = await get(true); if (items.length < 3) items = await get(false);
+      try { localStorage.setItem(RS + slug, JSON.stringify({ t: Date.now(), items })); } catch { /* storage blocked */ }
+    } catch { items = []; }
+  }
+  if (!el.isConnected || !items.length) return;
+  const month = d => { const t = new Date(d); return isNaN(t) ? "" : t.toLocaleDateString("en", { month: "short", year: "numeric" }); };
+  el.innerHTML = `<p class="label">Latest research</p><p class="muted">Recent, free-to-read articles in this field, picked automatically from OpenAlex. An extra for the curious: research papers can be hard going.</p>
+    <div class="rlist">${items.map(x => `<a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.t)}</b><small><span class="ftag">Free</span>${esc([x.s, month(x.d)].filter(Boolean).join(" · "))}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></small></a>`).join("")}</div>`;
+}
 const accessBadge = a => ACCESS[a.key] ? `<span class="acc ${ACCESS[a.key][0]}">${ACCESS[a.key][1]}</span>` : "";
 const stageColor = s => STAGE_COLORS[s.index % STAGE_COLORS.length];
 const doneCount = (slug, works) => works.filter(w => isDone(slug, w.id)).length;
@@ -310,7 +410,7 @@ const legend = () => `<div class="legend" aria-label="What the dots mean">
   <span>${sdot("draft")}<b>Draft</b> · usable, not yet checked</span><span>${sdot("soon")}<b>Coming soon</b> · no path yet</span></div>`;
 // data/index.json (tools/build_index.mjs): every path's stages, works and free-work count
 let ixP = null;
-const loadIx = () => ixP ||= fetch("data/index.json?v=34").then(r => r.json()).catch(() => ({}));
+const loadIx = () => ixP ||= fetch("data/index.json?v=35").then(r => r.json()).catch(() => ({}));
 const freeLine = (ix, slug) => ix[slug] ? `${ix[slug].s.length} stages · ${ix[slug].f} of ${ix[slug].w.length} works free` : "6 stages";
 const touched = () => { const s = new Set(); for (const k of [...progress.done, ...progress.best.keys(), ...progress.skips]) s.add(k.split(":")[0]); return s; };
 async function liveStats() {
@@ -514,9 +614,9 @@ let guideIndex = null;
 const LEVEL_TEXT = { beginner: "Start here", intermediate: "Next", advanced: "Go deeper" };
 async function mountGuide(id) {
   const box = $("#guidesec"); if (!box) return;
-  guideIndex ||= await fetch("guides/index.json?v=34").then(r => r.json()).catch(() => ({}));
+  guideIndex ||= await fetch("guides/index.json?v=35").then(r => r.json()).catch(() => ({}));
   if (!guideIndex[id]) return box.remove();
-  const g = parseGuide(await fetch(`guides/${id}.md?v=34`).then(r => r.text()));
+  const g = parseGuide(await fetch(`guides/${id}.md?v=35`).then(r => r.text()));
   box.innerHTML = `<h2>Starter guide <span class="pill draft">Draft</span></h2>
     <div class="txt">${md(g.intro)}</div>
     <ol class="guideworks">${g.works.map(w => `<li><span class="chip">${esc(LEVEL_TEXT[w.level] || w.level)}</span> <b>${inline(w.title)}</b>${accessBadge({ key: w.access })}<br><small class="muted">${esc([w.creator, w.year].filter(Boolean).join(" · "))}</small><br>${inline(w.why)}</li>`).join("")}</ol>
@@ -674,7 +774,7 @@ const centuryText = c => c === -1e9 ? "Before 3000 BCE" : c < -500 ? `${ordinal(
 function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function exploreData() {
   const [t, p] = await Promise.all([loadTax(), loadPoi()]);
-  ex.ww ||= await fetch("data/poi/when-where.json?v=34").then(r => r.json()).catch(() => ({}));
+  ex.ww ||= await fetch("data/poi/when-where.json?v=35").then(r => r.json()).catch(() => ({}));
   let items = ex.field ? poisUnder(t, p, ex.field) : p.items;
   if (ex.type) items = items.filter(i => i.ty === ex.type);
   return { t, p, items: items.map(i => ({ i, w: ex.ww[i.id] })).filter(x => x.w) };
@@ -1050,6 +1150,7 @@ async function pathView(slug) {
     ${goals ? fold(goals.title, md(goals.body), "goals") : ""}
     ${rest.map(s => fold(s.title, md(s.body, { linkPaths: s.kind === "branches", here: slug }))).join("")}
     </section>
+    <section class="research" data-research="${slug}" data-q="${esc(p.title)}"></section>
     ${related.length ? `<section><p class="label">If you like ${esc(p.title)}</p><div class="grid">${related.map(m => pathCard(m, share(m) ? "A closely related subject" : `Also in ${esc(DOMAINS.find(a => a.slug === meta.doms[0])?.short || "this area")}`)).join("")}</div></section>` : ""}
   </div>`;
 }
@@ -1077,7 +1178,7 @@ async function stageView(slug, num) {
   return `<div class="stack">
     <div class="crumbs"><a href="#/">Home</a>›<a href="#/path/${slug}">${esc(p.title)}</a>›<span>Stage ${s.num}</span></div>
     <div class="hero" style="${C(color)}"><span class="row" style="justify-content:space-between;align-items:center"><small style="font-weight:700">Stage ${s.num} · Level: ${esc(s.level || "")} · ${d} of ${s.works.length} done</small>${chip(st)}</span><h1>${esc(s.name)}</h1><p>${inline(s.intent || "")}</p>${bar(d, s.works.length)}</div>
-    ${stageBox(slug, p, s, st)}
+    ${stageBox(slug, p, s, st)}${await stageFree(slug, s)}
     ${s.intro ? `<div class="txt">${md(s.intro)}</div>` : ""}
     <section><p class="label">Works in this stage</p><div class="worklist">${s.works.map(w => `<a class="work${isDone(slug, w.id) ? " isdone" : ""}" href="#/path/${slug}/work/${w.id}">
       <span class="ic" style="${C(color)}">${ico(w.type)}</span><span><b>${esc(w.title)}${accessBadge(w.access)}</b><span>${esc([VERB[w.type], w.creator, w.length].filter(Boolean).join(" · "))}</span></span>
@@ -1134,12 +1235,14 @@ async function workView(slug, id) {
   const color = stageColor(s);
   return `<div class="stack lesson">
     <div class="crumbs"><a href="#/path/${slug}">${esc(p.title)}</a>›<a href="#/path/${slug}/stage/${s.num}">Stage ${s.num}</a></div>
-    <div class="hero" style="${C(color)}"><span class="blob">${ico(w.type)}</span><small style="font-weight:700">${esc(facts)}</small><h1>${esc(w.title)}${accessBadge(w.access)}</h1>${openBtn(w)}${await poiLinksForWork(w)}</div>
+    <div class="hero" style="${C(color)}"><span class="blob">${ico(w.type)}</span><small style="font-weight:700">${esc(facts)}</small><h1>${esc(w.title)}${accessBadge(w.access)}</h1>${mediaHero(slug, w)}${await poiLinksForWork(w)}</div>
+    ${await freeBox(slug, w)}
     ${statuses(slug, p)[s.index].state === "locked" ? `<div class="status lock"><b>This work is in a locked stage.</b> You can explore it, but Stage ${s.num} opens properly once Stage ${s.num - 1} is passed.</div>` : ""}
     <ol class="steps" aria-label="Lesson steps">${steps.map((st, k) => {
       const href = st.id === "story" ? "" : `#/path/${slug}/work/${w.id}/${st.id}`, cur = st === nextStep;
       const inner = `<span class="node-c${st.done ? " done" : ""}${cur ? " cur" : ""}" style="${st.done || cur ? C(color) : ""}">${ico(st.done ? "check" : st.icon)}</span><span class="st-t"><b>${esc(st.title)}</b><small>${esc(st.sub)}</small>${cur ? `<span class="go-pill">${k === 0 ? "Start" : "Next"}</span>` : ""}</span>`;
       return `<li class="step s${k % 2}${st.optional ? " opt" : ""}">${st.id === "story" ? `<button type="button" data-story="${w.id}">${inner}</button>` : `<a href="${href}">${inner}</a>`}</li>`; }).join("")}</ol>
+    ${/^reading current research/i.test(w.title) ? `<section class="research" data-research="${slug}" data-q="${esc(p.title)}"></section>` : ""}
     ${next ? `<a class="nextwork" href="#/path/${slug}/work/${next.id}"><small>Next work</small><b>${esc(next.title)}</b>${ico("chev")}</a>` : ""}
     <button class="linkbtn" type="button" data-report="${w.id}">Report a problem with this work</button>
   </div>`;
@@ -1158,8 +1261,9 @@ async function stepView(slug, id, step) {
   if (step === "quiz") return `<div class="stack steppage">${head}<div class="quizrun" data-quizrun="${w.id}"></div></div>`;
   if (step === "get") {
     const done = isDone(slug, w.id);
-    return `<div class="stack steppage">${head}<p class="kick" style="color:var(--${color}-ink)">${esc(steps[k].title)}</p><h1>${esc(w.title)}</h1>${openBtn(w, "btn wide")}
+    return `<div class="stack steppage">${head}<p class="kick" style="color:var(--${color}-ink)">${esc(steps[k].title)}</p><h1>${esc(w.title)}</h1>${ytEmbed(w.link) ? ytPlayer(w) + ytOpen(w) : openBtn(w, "btn wide")}
       <div class="getcard">${[["Length", esc(w.length)], ["Edition", w.edition && inline(w.edition)], ["Where to get it", w.access.note && `${accessBadge(w.access)} ${inline(w.access.note)}`], ["Note", w.note && inline(w.note)]].filter(([, v]) => v).map(([t, v]) => `<div><small>${t}</small><p>${v}</p></div>`).join("")}</div>
+      ${await freeBox(slug, w)}${planCard(slug, w)}
       <p class="muted">Take your time with it. Come back and tick it off when you've finished.</p>
       <button class="btn wide ${done ? "ghost " : ""}donebtn" type="button" data-done="${w.id}" aria-pressed="${done}">${done ? ico("check") + DONE_VERB[w.type] : `I've finished it: mark as ${DONE_VERB[w.type].toLowerCase()}`}</button>
       ${foot}</div>`;
@@ -1687,6 +1791,7 @@ async function route({ keepScroll = false } = {}) {
   else if (keepScroll) window.scrollTo(0, y);
   if (/\/work\/[\w-]+\/quiz$/.test(hash)) mountQuizRun(m[1]);
   if (/^#\/path\/[\w-]+$/.test(hash)) fillTrust(m[1]);
+  document.querySelectorAll("#view [data-research]").forEach(mountResearch);
   if (/\/placement$/.test(hash)) mountPlacement(m[1]);
   if (/\/mastery$/.test(hash)) mountMastery(m[1]);
   if (/^#\/path\/[\w-]+\/(stage\/\d+|mastery)$/.test(hash)) mountEssays(m[1]);
@@ -1738,6 +1843,18 @@ document.addEventListener("mouseover", prefetch, { passive: true });
 document.addEventListener("click", async e => {
   const t = e.target.closest("button, a, [data-close]"); if (!t) return;
   const d = t.dataset, slug = (location.hash.match(/#\/path\/([\w-]+)/) || [])[1];
+  if (t.classList.contains("ytplay")) {
+    const f = document.createElement("iframe");
+    f.src = d.yt + (d.yt.includes("?") ? "&" : "?") + "autoplay=1"; f.title = t.getAttribute("aria-label");
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true; f.referrerPolicy = "strict-origin-when-cross-origin";
+    t.replaceWith(f); return;
+  }
+  if (d.sit !== undefined && d.sitwork) {
+    const all = plans(), key = `${slug}:${d.sitwork}`, got = new Set(all[key] || []), i = +d.sit;
+    got.has(i) ? got.delete(i) : got.add(i); lastSit = got.has(i) ? `${key}:${i}` : "";
+    all[key] = [...got]; try { localStorage.setItem(PLANS, JSON.stringify(all)); } catch { /* storage blocked */ }
+    await refresh(); return;
+  }
   if (t.classList.contains("skip")) { e.preventDefault(); $("#view").focus(); return; }
   if (t.id === "signout") { await signOut(); toast("Signed out"); location.hash = "#/"; return; }
   if ("welcomedone" in d) { try { localStorage.setItem("ascent-welcomed", "1"); } catch { /* storage blocked */ } }

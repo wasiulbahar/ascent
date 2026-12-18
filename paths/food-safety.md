@@ -121,6 +121,7 @@ A novel about immigrant workers in Chicago's meatpacking plants whose descriptio
 ## Five Keys to Safer Food
 - id: fz3 · type: read · creator: World Health Organization · year: 2006 · length: about 1 hour
 - access: free | free online
+- link: https://www.who.int/publications/i/item/9789241594639
 
 ### Introduction
 A one-page guide translated into many languages: keep clean, separate raw and cooked, cook thoroughly, keep food at safe temperatures, and use safe water and raw materials.
@@ -149,6 +150,7 @@ A one-page guide translated into many languages: keep clean, separate raw and co
 ## INFOSAN: International Food Safety Authorities Network
 - id: fz4 · type: read · creator: FAO and World Health Organization · year: 2004 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/groups/international-food-safety-authorities-network-infosan
 
 ### Introduction
 A global network that lets national food safety authorities share urgent warnings when unsafe food crosses borders.
@@ -216,6 +218,7 @@ A chemist named the London traders who coloured, diluted and poisoned food and d
 ## Elliott Review into the Integrity and Assurance of Food Supply Networks
 - id: fz6 · type: read · creator: Chris Elliott, UK government · year: 2014 · length: about 4 hours
 - access: free | free online
+- link: https://www.gov.uk/government/publications/elliott-review-into-the-integrity-and-assurance-of-food-supply-networks-final-report
 
 ### Introduction
 After horsemeat was found in products labelled as beef, this review set out how to prevent and detect food crime.
@@ -344,6 +347,7 @@ A readable textbook covering microbes, natural toxins, chemical residues, allerg
 ## Bad Bug Book
 - id: fz10 · type: read · creator: US Food and Drug Administration · year: 2012 · length: about 8 hours
 - access: free | free online
+- link: https://www.fda.gov/food/foodborne-pathogens/bad-bug-book-second-edition
 
 ### Introduction
 A free handbook describing foodborne bacteria, viruses, parasites and natural toxins, with symptoms, sources and outbreaks.
@@ -400,6 +404,7 @@ About 100,000 young turkeys died in England after eating mouldy groundnut feed, 
 ## Food safety risk analysis: a guide for national food safety authorities
 - id: fz12 · type: read · creator: FAO and World Health Organization · year: 2006 · length: about 4 hours
 - access: free | free online
+- link: https://www.fao.org/4/a0822e/a0822e00.htm
 
 ### Introduction
 A guide to the three parts of risk analysis, risk assessment, risk management and risk communication, for countries building food systems.
@@ -528,6 +533,7 @@ A review of the 1981 mass poisoning in Spain, when industrial rapeseed oil was s
 ## GenomeTrakr
 - id: fz16 · type: read · creator: US Food and Drug Administration and partner laboratories · year: 2012 · length: about 2 hours
 - access: free | free online
+- link: https://www.fda.gov/food/whole-genome-sequencing-wgs-program/genometrakr-network
 
 ### Introduction
 A network of laboratories worldwide that sequence whole genomes of foodborne pathogens and share them openly to link cases to sources.
@@ -572,6 +578,7 @@ This stage covers the expert committees that judge additives and pesticides, the
 ## Joint FAO/WHO Expert Committee on Food Additives (JECFA)
 - id: fz17 · type: read · creator: FAO and World Health Organization · year: 1956 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/groups/joint-fao-who-expert-committee-on-food-additives-(jecfa)
 
 ### Introduction
 An international scientific committee that evaluates additives, contaminants and veterinary drug residues and sets acceptable daily intakes.
@@ -600,6 +607,7 @@ An international scientific committee that evaluates additives, contaminants and
 ## Joint FAO/WHO Meeting on Pesticide Residues (JMPR)
 - id: fz18 · type: read · creator: FAO and World Health Organization · year: 1963 · length: about 2 hours
 - access: free | free online
+- link: https://www.who.int/groups/joint-fao-who-meeting-on-pesticide-residues-(jmpr)
 
 ### Introduction
 An expert meeting that reviews pesticide residues in food and recommends the maximum limits used in international standards.
@@ -628,6 +636,7 @@ An expert meeting that reviews pesticide residues in food and recommends the max
 ## Global burden of aflatoxin-induced hepatocellular carcinoma: a risk assessment
 - id: fz19 · type: read · creator: Yan Liu and Felicia Wu, *Environmental Health Perspectives* · year: 2010 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC2898859
 
 ### Introduction
 A risk assessment estimating that aflatoxin in maize and groundnuts causes tens of thousands of liver cancers a year, mostly in Africa and Asia.
@@ -700,6 +709,7 @@ The final stage covers food safety in poorer countries, antibiotic use in farm a
 ## The Safe Food Imperative
 - id: fz21 · type: read · creator: Steven Jaffee and colleagues, World Bank · year: 2019 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.worldbank.org/entities/publication/83a34062-c6c8-5edf-857c-62a643c16bb8
 
 ### Introduction
 A report arguing that unsafe food costs low- and middle-income countries over a hundred billion dollars a year and that investment pays.
@@ -728,6 +738,7 @@ A report arguing that unsafe food costs low- and middle-income countries over a 
 ## Global trends in antimicrobial use in food animals
 - id: fz22 · type: read · creator: Thomas Van Boeckel and colleagues, *PNAS* · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4426470
 
 ### Introduction
 A global map of antibiotic use in livestock projecting a large rise by 2030 as meat production grows in middle-income countries.
@@ -756,6 +767,7 @@ A global map of antibiotic use in livestock projecting a large rise by 2030 as m
 ## Climate change: unpacking the burden on food safety
 - id: fz23 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/handle/20.500.14283/cb8667en
 
 ### Introduction
 A report on how warming may change foodborne pathogens, algal toxins in seafood, mycotoxins in crops and chemical contaminants.

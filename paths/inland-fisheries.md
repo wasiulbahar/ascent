@@ -92,6 +92,7 @@ A Dutch biologist studies Lake Victoria's many cichlid fishes as an introduced p
 ## Review of the state of world fishery resources: inland fisheries
 - id: zk2 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2018 · length: about 6 hours
 - access: free | free online
+- link: https://openknowledge.fao.org/items/2fa43d02-6859-4883-8f74-f5ea5cdaf166
 
 ### Introduction
 A free review of inland catches by country and basin, showing that most come from Asia and Africa and many are poorly recorded.
@@ -270,6 +271,7 @@ Survey data show the collapse of many of Lake Victoria's unique cichlids as the 
 ## Values of inland fisheries in the Mekong River Basin
 - id: zk8 · type: read · creator: Eric Baran, Teemu Jantunen and Chiew Kieok Chong, WorldFish · year: 2007 · length: about 3 hours
 - access: free | free online
+- link: https://digitalarchive.worldfishcenter.org/handle/20.500.12348/1671
 
 ### Introduction
 A free study estimating that the Mekong basin's inland catch is worth billions of dollars a year and feeds millions of people.
@@ -342,6 +344,7 @@ A standard text on how fish populations in rivers and lakes respond to fishing a
 ## Global hidden harvest of freshwater fish revealed by household surveys
 - id: zk10 · type: read · creator: Etienne Fluet-Chouinard, Simon Funge-Smith and Peter McIntyre, *PNAS* · year: 2018 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6055202
 
 ### Introduction
 Surveys of what households eat suggest the world's inland catch is about 65% larger than official statistics show.
@@ -470,6 +473,7 @@ Rivers' natural patterns of high and low flows, timing and change shape their li
 ## Trading-off fish biodiversity, food security, and hydropower in the Mekong River Basin
 - id: zk14 · type: read · creator: Guy Ziv and colleagues, *PNAS* · year: 2012 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3326487
 
 ### Introduction
 Modelling showed that building dozens of planned dams on Mekong tributaries could cut fish biomass by about half.
@@ -526,6 +530,7 @@ A global map found that only about a third of the world's longest rivers still f
 ## Fish passes: design, dimensions and monitoring
 - id: zk16 · type: read · creator: FAO and the German Association for Water Resources and Land Improvement (DVWK) · year: 2002 · length: about 8 hours
 - access: free | free online
+- link: https://www.fao.org/4/y4454e/y4454e00.htm
 
 ### Introduction
 A free design guide to ladders, bypass channels and other structures that help fish move past dams and weirs.
@@ -598,6 +603,7 @@ Villages protected deep pools in the river as no-fishing zones, and villagers re
 ## Rome Declaration: Ten Steps to Responsible Inland Fisheries
 - id: zk18 · type: read · creator: Food and Agriculture Organization (FAO) · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://openknowledge.fao.org/items/3ef9e174-f751-4e00-bf66-72251720219f
 
 ### Introduction
 A free statement from a global conference setting out ten steps, from better catch data to fair water planning, for inland fisheries.
@@ -726,6 +732,7 @@ A review of twelve emerging threats to freshwater life, from climate change and 
 ## Opinion: Governing the recreational dimension of global fisheries
 - id: zk22 · type: read · creator: Robert Arlinghaus and colleagues, *PNAS* · year: 2019 · length: about 1 hour
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6431172
 
 ### Introduction
 Hundreds of millions of people fish for fun, often in fresh water, yet recreational catches are rarely counted or managed.
@@ -754,6 +761,7 @@ Hundreds of millions of people fish for fun, often in fresh water, yet recreatio
 ## Bending the curve of global freshwater biodiversity loss: an emergency recovery plan
 - id: zk23 · type: read · creator: David Tickner and colleagues, *BioScience* · year: 2020 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC7138689
 
 ### Introduction
 A six-point plan to reverse freshwater losses, including natural flows, cleaner water, protected habitats and reconnected rivers.

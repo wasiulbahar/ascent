@@ -655,6 +655,7 @@ Keanu Reeves interviews directors and cinematographers about the switch from pho
 ## Timeline of Historical Film Colors
 - id: ln20 · type: read · creator: Barbara Flueckiger and the University of Zurich · year: 2012 · length: about 4 hours
 - access: free | free online
+- link: https://filmcolors.org/
 
 ### Introduction
 A free online database with hundreds of colour film processes, from hand colouring and tinting to Technicolor and Agfacolor, with images and sources.
@@ -699,6 +700,7 @@ The final stage covers the standard behind ultra-high-definition colour, a film 
 ## Recommendation ITU-R BT.2020
 - id: ln21 · type: read · creator: International Telecommunication Union · year: 2012 · length: about 2 hours, with free explainers
 - access: free | free online
+- link: https://www.itu.int/rec/R-REC-BT.2020/en
 
 ### Introduction
 The international standard for ultra-high-definition television, setting resolution, frame rates and a much wider range of colours than older HD.

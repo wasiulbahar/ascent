@@ -149,6 +149,7 @@ Stiglitz's Nobel lecture explains how taking imperfect information seriously ove
 ## Contract theory
 - id: qxe4 · type: read · creator: Nobel Prize 2016 popular information (Hart and Holmström) · year: 2016 · length: about 1 hour
 - access: free | free online
+- link: https://www.nobelprize.org/prizes/economic-sciences/2016/popular-information/
 
 ### Introduction
 A short, illustrated explanation of how contracts deal with hidden effort and things no contract can foresee, from bonuses to ownership.
@@ -343,6 +344,7 @@ When insurers cannot tell high risks from low risks, they offer a menu of polici
 ## Selection in Insurance Markets: Theory and Empirics in Pictures
 - id: qxe10 · type: read · creator: Liran Einav and Amy Finkelstein, *Journal of Economic Perspectives* · year: 2011 · length: about 2 hours
 - access: free | free online
+- link: https://pmc.ncbi.nlm.nih.gov/articles/PMC3248809
 
 ### Introduction
 Uses simple supply and demand pictures to show how adverse and advantageous selection change prices, coverage and welfare in insurance.
@@ -371,6 +373,7 @@ Uses simple supply and demand pictures to show how adverse and advantageous sele
 ## Observing Unobservables: Identifying Information Asymmetries with a Consumer Credit Field Experiment
 - id: qxe11 · type: read · creator: Dean Karlan and Jonathan Zinman, *Econometrica* · year: 2009 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://ageconsearch.umn.edu/record/28482/files/dp050911.pdf
 
 ### Introduction
 A lender in South Africa randomly varied interest rates to separate hidden risk from hidden effort, and found clear signs of moral hazard.
@@ -527,6 +530,7 @@ A standard graduate textbook on designing contracts when an agent has hidden inf
 ## Rotten Apples: An Investigation of the Prevalence and Predictors of Teacher Cheating
 - id: qxe16 · type: read · creator: Brian Jacob and Steven Levitt, *Quarterly Journal of Economics* · year: 2003 · length: about 2 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w9413
 
 ### Introduction
 Jacob and Levitt detected teachers cheating on pupils' test scores in Chicago, showing how high-stakes rewards create hidden actions.
@@ -627,6 +631,7 @@ When Los Angeles made restaurants display hygiene grades in their windows, hygie
 ## Bayesian Persuasion
 - id: qxe19 · type: read · creator: Emir Kamenica and Matthew Gentzkow, *American Economic Review* · year: 2011 · length: about 3 hours
 - access: free-and-paid | a free working paper version is available
+- link: https://www.nber.org/papers/w15540
 
 ### Introduction
 Shows how a sender, such as a prosecutor, can choose what evidence to gather and reveal in order to change a judge's decisions.

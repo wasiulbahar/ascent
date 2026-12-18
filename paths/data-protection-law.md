@@ -150,6 +150,7 @@ An argument that privacy law should regulate the design of apps and devices, not
 ## Handbook on European data protection law
 - id: dp4 · type: read · creator: EU Agency for Fundamental Rights and Council of Europe · year: 2018 · length: about 12 hours
 - access: free | free online
+- link: https://fra.europa.eu/en/publication/2018/handbook-european-data-protection-law-2018-edition
 
 ### Introduction
 A free guide to European data protection law, covering principles, rights, enforcement and key cases from both European courts.
@@ -188,6 +189,7 @@ This stage covers the OECD principles, the first binding treaty, a German judgme
 ## The OECD Privacy Guidelines
 - id: dp5 · type: read · creator: Organisation for Economic Co-operation and Development · year: 1980 · length: about 2 hours
 - access: free | free online
+- link: https://legalinstruments.oecd.org/public/doc/114/114.en.pdf
 
 ### Introduction
 Eight principles, such as purpose specification and accountability, that became the basis of data protection laws around the world.
@@ -372,6 +374,7 @@ A Spanish man asked Google to remove links to old newspaper notices about his de
 ## Guidelines on consent under the GDPR
 - id: dp11 · type: read · creator: European Data Protection Board · year: 2020 · length: about 3 hours
 - access: free | free online
+- link: https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en
 
 ### Introduction
 Official guidance that valid consent must be freely given, specific, informed and unambiguous, so cookie walls and pre-ticked boxes fail.
@@ -444,6 +447,7 @@ This stage covers the case that ended Safe Harbour, location data in the United 
 ## *Maximillian Schrems v Data Protection Commissioner* (Schrems I)
 - id: dp13 · type: read · creator: Court of Justice of the EU, with free case summaries · year: 2015 · length: about 2 hours
 - access: free | free online
+- link: https://www.bailii.org/eu/cases/EUECJ/2015/C36214.html
 
 ### Introduction
 An Austrian law student challenged Facebook's data transfers after the Snowden revelations, and the Court struck down the Safe Harbour scheme.
@@ -472,6 +476,7 @@ An Austrian law student challenged Facebook's data transfers after the Snowden r
 ## *Carpenter v United States*
 - id: dp14 · type: read · creator: US Supreme Court, with free case summaries · year: 2018 · length: about 2 hours
 - access: free | free online
+- link: https://www.law.cornell.edu/supct/pdf/16-402.pdf
 
 ### Introduction
 Police obtained months of a suspect's phone location records without a warrant, and the Court held that a warrant is generally needed.
@@ -600,6 +605,7 @@ A state law giving consumers rights to know, delete and stop the sale of their p
 ## China's Personal Information Protection Law
 - id: dp18 · type: read · creator: National People's Congress of China, with free English translations · year: 2021 · length: about 3 hours
 - access: free | free online
+- link: https://digichina.stanford.edu/work/translation-personal-information-protection-law-of-the-peoples-republic-of-china-effective-nov-1-2021/
 
 ### Introduction
 China's main data law, with consent rules similar to the GDPR, strict limits on exporting data and broad access for the state.
@@ -656,6 +662,7 @@ A broad data law inspired by the GDPR, enforced by Brazil's National Data Protec
 ## The African Union Convention on Cyber Security and Personal Data Protection
 - id: dp20 · type: read · creator: African Union (the Malabo Convention) · year: 2014 · length: about 3 hours
 - access: free | free online
+- link: https://au.int/sites/default/files/treaties/29560-sl-AFRICAN_UNION_CONVENTION_ON_CYBER_SECURITY_AND_PERSONAL_DATA_PROTECTION.pdf
 
 ### Introduction
 A continental treaty adopted in Malabo setting data protection and cyber security rules for African states, in force from 2023.

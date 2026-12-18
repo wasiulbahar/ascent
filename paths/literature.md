@@ -93,6 +93,7 @@ After the Trojan War, Odysseus takes ten years to sail home, past the Cyclops, t
 ## The Arabian Nights (selections)
 - id: l2 · type: read · creator: Anonymous, translated by Husain Haddawy · year: collected over centuries; Haddawy's translation 1990 · length: about 8 hours
 - access: free-and-paid | Richard Burton's 19th-century translation is free online; Haddawy's is paid
+- link: https://www.gutenberg.org/cache/epub/51252/pg51252-images.html
 
 ### Introduction
 To stop a king killing a new wife every morning, Shahrazad tells him a story each night and leaves it unfinished at dawn. Her tales, gathered over centuries from Persian, Arabic and Indian sources, contain stories within stories, and have been retold across the world.
