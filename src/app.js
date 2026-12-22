@@ -1,20 +1,21 @@
 // Ascent app: hash router and screens. Content comes from paths/*.md (parsed by content.js).
-import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=37";
-import { PATHS, DOMAINS } from "./paths.js?v=37";
-import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=37";
+import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=38";
+import { PATHS, DOMAINS } from "./paths.js?v=38";
+import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=38";
 // approved map edits (supabase/week7.sql) are applied on top of the published map for everyone
 hooks.changes = async () => { if (!sb) return []; const { data, error } = await sb.from("tax_changes").select("id,kind,target,payload,note").eq("status", "approved").order("id"); return error ? [] : data; };
-import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=37";
+import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=38";
 // Admin and reviewer screens load only when someone opens them (most visitors never do).
 let adminMod = null;
-const admin = () => adminMod ||= import("./admin.js?v=37").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
-import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=37";
-import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=37";
+const admin = () => adminMod ||= import("./admin.js?v=38").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
+import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=38";
+import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=38";
+import { ridge } from "./ridge.js?v=38";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const C = c => `background:var(--${c});color:var(--${c}-ink)`;
-const STAGE_COLORS = ["mint", "lilac", "peach", "sky", "butter", "rose"];
+const STAGE_COLORS = ["mint", "butter", "peach", "rose", "lilac", "sky"]; // colour is height: the same order as the mountain's bands
 const ACCESS = { free: ["free", "Free"], "free-and-paid": ["mixed", "Free + paid"], paid: ["paid", "Paid"] };
 const VERB = { read: "Read", listen: "Listen", watch: "Watch", course: "Course" };
 const GET_TITLE = { read: "Read it", listen: "Listen to it", watch: "Watch it", course: "Take the course" };
@@ -55,7 +56,7 @@ function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; 
 const cache = new Map();
 async function getPath(slug) {
   if (!cache.has(slug)) {
-    cache.set(slug, fetch(`paths/${slug}.md?v=37`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
+    cache.set(slug, fetch(`paths/${slug}.md?v=38`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
       .then(async p => { const ok = (await approvedSoon())[slug]?.book || {}; for (const w of p.works) if (!w.link && ok[w.id]) w.link = ok[w.id].url; return p; }));
   }
   return cache.get(slug);
@@ -187,12 +188,14 @@ async function mountResearch(el) {
 const accessBadge = a => ACCESS[a.key] ? `<span class="acc ${ACCESS[a.key][0]}">${ACCESS[a.key][1]}</span>` : "";
 const stageColor = s => STAGE_COLORS[s.index % STAGE_COLORS.length];
 const doneCount = (slug, works) => works.filter(w => isDone(slug, w.id)).length;
-const nextWork = (slug, p) => p.works.find(w => !isDone(slug, w.id));
+// the next lesson: in the stage you're on, so a stage passed by placement or skipped isn't asked for again
+const nextWork = (slug, p) => {
+  const todo = p.works.filter(w => !isDone(slug, w.id)), sts = todo.length ? statuses(slug, p) : [], state = w => sts[w.stage.index].state;
+  return todo.find(w => ["open", "failed"].includes(state(w))) || todo.find(w => state(w) !== "passed") || todo[0];
+};
 const bar = (n, total) => `<div class="bar"><i style="width:${total ? (n / total) * 100 : 0}%"></i></div>`;
 const accOf = slug => ({ isDone: id => isDone(slug, id), best: id => best(slug, id), isSkipped: n => isSkipped(slug, n) });
 const statuses = (slug, p) => pathStatuses(p, accOf(slug));
-const CHIP = { passed: ["ok", "Passed"], notfinished: ["warn", "Not finished"], failed: ["warn", "Not finished yet"], locked: ["lock", "Locked"], open: ["", ""] };
-const chip = st => CHIP[st.state][1] ? `<span class="chip ${CHIP[st.state][0]}">${CHIP[st.state][1]}</span>` : "";
 const pct = x => `${Math.round(x * 100)}%`;
 
 // --- screens -----------------------------------------------------------------
@@ -410,7 +413,7 @@ const legend = () => `<div class="legend" aria-label="What the dots mean">
   <span>${sdot("draft")}<b>Draft</b> · usable, not yet checked</span><span>${sdot("soon")}<b>Coming soon</b> · no path yet</span></div>`;
 // data/index.json (tools/build_index.mjs): every path's stages, works and free-work count
 let ixP = null;
-const loadIx = () => ixP ||= fetch("data/index.json?v=37").then(r => r.json()).catch(() => ({}));
+const loadIx = () => ixP ||= fetch("data/index.json?v=38").then(r => r.json()).catch(() => ({}));
 const freeLine = (ix, slug) => ix[slug] ? `${ix[slug].s.length} stages · ${ix[slug].f} of ${ix[slug].w.length} works free` : "6 stages";
 const touched = () => { const s = new Set(); for (const k of [...progress.done, ...progress.best.keys(), ...progress.skips]) s.add(k.split(":")[0]); return s; };
 async function liveStats() {
@@ -614,9 +617,9 @@ let guideIndex = null;
 const LEVEL_TEXT = { beginner: "Start here", intermediate: "Next", advanced: "Go deeper" };
 async function mountGuide(id) {
   const box = $("#guidesec"); if (!box) return;
-  guideIndex ||= await fetch("guides/index.json?v=37").then(r => r.json()).catch(() => ({}));
+  guideIndex ||= await fetch("guides/index.json?v=38").then(r => r.json()).catch(() => ({}));
   if (!guideIndex[id]) return box.remove();
-  const g = parseGuide(await fetch(`guides/${id}.md?v=37`).then(r => r.text()));
+  const g = parseGuide(await fetch(`guides/${id}.md?v=38`).then(r => r.text()));
   box.innerHTML = `<h2>Starter guide <span class="pill draft">Draft</span></h2>
     <div class="txt">${md(g.intro)}</div>
     <ol class="guideworks">${g.works.map(w => `<li><span class="chip">${esc(LEVEL_TEXT[w.level] || w.level)}</span> <b>${inline(w.title)}</b>${accessBadge({ key: w.access })}<br><small class="muted">${esc([w.creator, w.year].filter(Boolean).join(" · "))}</small><br>${inline(w.why)}</li>`).join("")}</ol>
@@ -774,7 +777,7 @@ const centuryText = c => c === -1e9 ? "Before 3000 BCE" : c < -500 ? `${ordinal(
 function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function exploreData() {
   const [t, p] = await Promise.all([loadTax(), loadPoi()]);
-  ex.ww ||= await fetch("data/poi/when-where.json?v=37").then(r => r.json()).catch(() => ({}));
+  ex.ww ||= await fetch("data/poi/when-where.json?v=38").then(r => r.json()).catch(() => ({}));
   let items = ex.field ? poisUnder(t, p, ex.field) : p.items;
   if (ex.type) items = items.filter(i => i.ty === ex.type);
   return { t, p, items: items.map(i => ({ i, w: ex.ww[i.id] })).filter(x => x.w) };
@@ -1111,7 +1114,57 @@ function filterDom() {
   for (const c of cards) { const ok = (!q || c.dataset.title.includes(q)) && (dom.f !== "ready" || c.dataset.st === "ready") && (dom.f !== "free" || c.dataset.free === "1"); c.hidden = !ok; shown += ok; }
   $("#domnone").hidden = !!shown;
 }
-async function pathView(slug) {
+// Where the climber is: the first stage still to pass, then any stage they skipped, else the last one.
+function hereStage(sts) {
+  for (const want of [["open", "failed"], ["notfinished"]]) { const i = sts.findIndex(s => want.includes(s.state)); if (i >= 0) return i; }
+  return sts.length - 1;
+}
+// The one main button of a path: warm-up, next lesson, a quiz to take or retry, then the mastery check.
+function nextStep(slug, p, sts) {
+  if (!doneCount(slug, p.works) && !visited().has(slug + ":warmup") && sts[0].state === "open") return { href: "start", label: "Take the first step", sub: "Two minutes, free" };
+  const s = p.stages[hereStage(sts)], w = s.works.find(w => !isDone(slug, w.id));
+  if (sts[s.index].state === "passed") { const m = mastery(slug, p); return m.passed ? { href: "certificate", label: "See your certificate", sub: "You've reached the top" } : { href: "mastery", label: "Take the mastery check", sub: "Every stage is finished" }; }
+  if (w) return { href: `work/${w.id}`, label: "Continue", sub: w.title };
+  const low = w => { const b = best(slug, w.id); return w.quiz.length && (!b || b.score / b.total < PASS_MARK); }, q = s.works.find(low) || s.works[0];
+  return { href: `work/${q.id}/quiz`, label: best(slug, q.id) ? "Try the quiz again" : "Take the quiz", sub: q.title };
+}
+const COST = { free: ["Free", "free"], "free-and-paid": ["Partly free", "free"], paid: ["Buy or borrow", ""] };
+// One stage's lessons, shown under its name in the stage list.
+async function stagePanel(slug, i) {
+  const p = await getPath(slug), s = p.stages[i], sts = statuses(slug, p), st = sts[i];
+  const side = parseBranches(p).filter(b => b.after === s.num);
+  const place = sts[0].state !== "passed" ? `<a href="#/path/${slug}/placement">` : "";
+  return `<p>${inline(s.intent || "")}</p>
+    ${st.state === "locked" ? `<p class="muted">This opens when you finish stage ${s.num - 1}. You can look ahead now${place ? `, or ${place}take the placement test</a> to skip ahead` : ""}.</p>` : st.state !== "open" ? stageBox(slug, p, s, st) : ""}
+    <ul class="lessons">${s.works.map(w => { const d = isDone(slug, w.id), c = COST[w.access.key];
+      return `<li><a href="#/path/${slug}/work/${w.id}"><b>${esc(w.title)}</b><span class="s">${esc([VERB[w.type], w.length].filter(Boolean).join(", "))}</span><span class="st ${d ? "done" : c?.[1] || ""}">${d ? `${ico("check")}Done` : c?.[0] || ""}</span></a></li>`; }).join("")}</ul>
+    ${await stageFree(slug, s)}
+    ${st.state === "open" && doneCount(slug, p.works) ? stageBox(slug, p, s, st) : ""}
+    <div class="folds">${s.intro ? fold(slug, "About this stage", md(s.intro)) : ""}${s.extras.map(x => fold(slug, x.title, md(x.body) + (/^Scholar challenge/i.test(x.title) ? `<div class="stack essaybox" data-essay="stage-${s.num}"></div>` : ""))).join("")}
+    ${side.length ? fold(slug, "Side branches from here", `<ul>${side.map(b => `<li><b>${linkPathNames(esc(b.name), slug)}</b>: ${inline(b.works)}</li>`).join("")}</ul>`) : ""}</div>`;
+}
+// Open another stage in place; tapping the open one closes it. The address changes so Back and sharing work.
+async function openStage(slug, num) {
+  const box = $("#stagepanel"), row = $(`.srow[data-open="${num}"]`), li = row.closest("li"), seq = routeSeq;
+  if (li.contains(box)) { box.hidden = !box.hidden; row.setAttribute("aria-expanded", !box.hidden); return; }
+  const html = await stagePanel(slug, num - 1); if (seq !== routeSeq) return;
+  box.innerHTML = html; box.hidden = false; li.append(box);
+  document.querySelectorAll(".srow[data-open]").forEach(a => a.setAttribute("aria-expanded", a === row));
+  history.replaceState(null, "", `#/path/${slug}/stage/${num}`); lastRoute = location.hash; if (navStack.length) navStack[navStack.length - 1].hash = lastRoute;
+  mountEssays(slug); row.focus({ preventScroll: true }); showPanel();
+}
+// keep the opened stage's name in view: the list moves when another stage closes, and on a phone it sits below the mountain
+const showPanel = () => { const a = $(".srow[aria-expanded='true']"), y = a?.getBoundingClientRect().top; if (y < 0 || y > innerHeight * .6) a.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
+function mountMountain() {
+  const el = $("#mountain"); if (!el) return;
+  const { slug } = el.dataset, here = +el.dataset.here, done = [...el.dataset.done].map(Number), h = el.clientHeight, m = ridge(slug, { w: el.clientWidth, h, top: 44, done, here });
+  el.innerHTML = m.svg + m.stops.map(([x, y], i) => `<a class="stop${done[i] ? " done" : i === here ? " here" : ""}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px" href="#/path/${slug}/stage/${i + 1}" data-open="${i + 1}" tabindex="-1">${done[i] ? ico("check") : i + 1}</a>`).join("");
+}
+let mtW = innerWidth;
+addEventListener("resize", () => { if (innerWidth !== mtW) { mtW = innerWidth; mountMountain(); } });
+// the long reading lives in closed dropdowns, so the mountain and the start button come first
+const fold = (slug, title, html, cls = "") => html ? `<details class="section fold ${cls}" data-fold="${esc(title)}"${foldOpen.get(slug)?.has(title) ? " open" : ""}><summary><h2>${esc(title)}</h2>${ico("chev", "i chev")}</summary><div class="txt">${html}</div></details>` : "";
+async function pathView(slug, num) {
   const meta = PATHS.find(p => p.slug === slug); if (!meta) return notFound();
   const [p, t] = await Promise.all([getPath(slug), loadTax().catch(() => null), loadStatus()]);
   // related: paths on the same subject, then on a neighbouring one (same parent), then the same area; ready ones first
@@ -1123,33 +1176,27 @@ async function pathView(slug) {
   const about = sections.find(s => s.kind === "about"), goals = sections.find(s => s.kind === "goals");
   const prereq = sections.find(s => /^Before you start/i.test(s.title)); // science paths: what you need, before the climb
   const rest = sections.filter(s => s !== about && s !== goals && s !== prereq);
-  const n = doneCount(slug, p.works), nx = nextWork(slug, p), sts = statuses(slug, p), fresh = !n && !visited().has(slug + ":warmup");
+  const n = doneCount(slug, p.works), sts = statuses(slug, p), here = hereStage(sts), open = p.stages[num - 1] ? num - 1 : here, step = nextStep(slug, p, sts);
   const ab = splitAbout(about?.body || ""), go = splitGoals(goals?.body);
-  // the long reading lives in closed dropdowns, so the stages and the start button come first
-  const fold = (title, html, cls = "") => html ? `<details class="section fold ${cls}" data-fold="${esc(title)}"${foldOpen.get(slug)?.has(title) ? " open" : ""}><summary><h2>${esc(title)}</h2>${ico("chev", "i chev")}</summary><div class="txt">${html}</div></details>` : "";
   return `<div class="stack">
     <div class="crumbs"><a href="#/atlas">Explore</a>›${(a => a ? `<a href="#/area/${a.slug}">${esc(a.title)}</a>›` : "")(DOMAINS.find(a => a.slug === meta.doms[0]))}<span>${esc(p.title)}</span></div>
-    <div style="display:grid;gap:12px"><h1>${esc(p.title)}</h1>
-      <div class="pills"><span class="pill draft" id="trust">Draft · not yet endorsed</span><span class="pill">${n} of ${p.works.length} works done</span><span class="pill">${p.stages.length} stages</span></div>
-      <div class="row"><a class="btn" href="#/path/${slug}/${fresh ? "start" : `work/${(nx || p.works[0]).id}`}">${ico("play")}${fresh ? "Take the first step" : nx ? `Continue: ${esc(nx.title)}` : "Review the path"}</a><a class="btn ghost" href="#/path/${slug}/map">${ico("tree")}Open the map</a>${sts[0]?.state !== "passed" ? `<a class="btn ghost" href="#/path/${slug}/placement">${ico("quiz")}Already know some? Take the placement test</a>` : ""}</div>
-      ${n || touched().size ? "" : `<div class="howto" style="${C("lilac")}"><b>How a path works</b><span>${p.stages.length} stages, from beginner to expert, with about 4 works in each. You begin with a two-minute warm-up. After that, every work is a lesson that ends in a quick quiz. Score 70% across a stage to open the next one. Already know the basics? The placement test lets you skip ahead.</span></div>`}</div>
+    <div class="pathtop"><div>
+      <h1>${esc(p.title)}</h1><p class="muted">Six stages, from curious to expert. ${n ? `${n} of ${p.works.length} lessons done.` : sts[here].state === "passed" ? "You've reached the top." : here ? `You're on stage ${here + 1}.` : "Start at the bottom."}</p>
+      <div class="gorow"><a class="btn" href="#/path/${slug}/${step.href}">${step.label}</a><span class="muted">${esc(step.sub)}</span></div>
+      ${step.href === "start" ? `<p class="muted small">Already know some of this? <a href="#/path/${slug}/placement">Take the placement test</a></p>` : ""}
+      <div class="mountain" id="mountain" data-slug="${slug}" data-done="${sts.map(s => +(s.state === "passed")).join("")}" data-here="${sts[here].state === "passed" ? 6 : here}" aria-hidden="true"></div></div>
+      <ol class="stagelist" aria-label="Stages">${await (async panel => p.stages.map(s => { const st = sts[s.index].state, on = s.index === open, note = s.index === here && st !== "passed" ? "You're here" : { passed: "Finished", notfinished: "Not finished" }[st];
+        return `<li><h2><a class="srow" href="#/path/${slug}/stage/${s.num}" data-open="${s.num}" data-state="${st}" aria-expanded="${on}"><span class="n" style="${C(stageColor(s))}">${st === "passed" ? ico("check") : s.num}</span><span><span class="sr-only">Stage ${s.num}: </span><b>${esc(s.name)}</b>${note ? `<span class="s">${note}</span>` : ""}</span>${ico("chev", "i chev")}</a></h2>${on ? `<div class="stagebody" id="stagepanel">${panel}</div>` : ""}</li>`; }).join(""))(await stagePanel(slug, open))}
+        ${(m => `<li><a class="srow mastery-card" href="#/path/${slug}/${m.passed ? "certificate" : "mastery"}"><span class="n">${ico("trophy")}</span><span><b>Mastery check</b><span class="s">${m.passed ? "Certificate earned" : m.ready ? "Ready for you" : `After all ${p.stages.length} stages`}</span></span>${ico("chev", "i chev")}</a></li>`)(mastery(slug, p))}</ol></div>
     ${go.skills.length ? `<section class="outcomes" aria-labelledby="outcomes-h"><h2 id="outcomes-h">By the end, you'll be able to</h2><ul>${go.skills.map(s => `<li>${inline(s)}</li>`).join("")}</ul></section>` : ""}
-    <section><p class="label">Stages</p>
-      <div class="stages">${p.stages.map(s => { const st = sts[s.index];
-        return `<a class="card stage-card${st.state === "locked" ? " locked" : ""}" href="#/path/${slug}/stage/${s.num}" style="${C(stageColor(s))}">
-        <span class="row" style="justify-content:space-between;align-items:center"><small><span class="stepno" aria-hidden="true">${s.num}</span>Stage ${s.num} of ${p.stages.length} · ${esc(s.level || "")}</small>${chip(st)}</span>
-        <div style="display:grid;gap:6px"><h3>${esc(s.name)}</h3><small>${inline(s.intent || "")}</small><div class="dots">${s.works.map(w => `<i class="${isDone(slug, w.id) ? "on" : ""}"></i>`).join("")}</div></div></a>`; }).join("")}</div>
-      ${(m => `<a class="card mastery-card${m.ready ? "" : " locked"}" href="#/path/${slug}/${m.passed ? "certificate" : "mastery"}" style="${C(meta.color)}">
-        <span class="row" style="justify-content:space-between;align-items:center"><small>Final · Mastery</small>${m.passed ? '<span class="chip ok">Earned</span>' : ""}</span>
-        <div style="display:grid;gap:6px"><h3>${ico("trophy")} Mastery check</h3><small>${m.passed ? "Certificate earned: see it" : m.ready ? `Ready: take the grand quiz (${pct(MASTERY_MARK)} to pass)` : `Pass all ${p.stages.length} stages to unlock: ${m.left} to go`}</small></div></a>`)(mastery(slug, p))}
-    </section>
+    <p class="muted small" id="trust">No expert has checked this path yet. The lessons, links and quizzes all work.</p>
     <section class="folds"><p class="label">About this path</p>
-    ${fold(about ? about.title : "About", md([p.lede, p.note, ab.text].filter(Boolean).join("\n\n")), /!\[/.test(ab.text) ? "about with-img" : "about")}
-    ${fold("Did you know?", ab.trivia && md(ab.trivia), "trivia")}
-    ${fold("Timeline", ab.timeline && md(ab.timeline), "timeline")}
-    ${prereq ? fold(prereq.title, md(prereq.body), "prereq") : ""}
-    ${go.rest ? fold("How this path is measured", md(go.rest), "goals") : ""}
-    ${rest.map(s => fold(s.title, md(s.body, { linkPaths: s.kind === "branches", here: slug }))).join("")}
+    ${fold(slug, about ? about.title : "About", md([p.lede, p.note, ab.text].filter(Boolean).join("\n\n")), /!\[/.test(ab.text) ? "about with-img" : "about")}
+    ${fold(slug, "Did you know?", ab.trivia && md(ab.trivia), "trivia")}
+    ${fold(slug, "Timeline", ab.timeline && md(ab.timeline), "timeline")}
+    ${prereq ? fold(slug, prereq.title, md(prereq.body), "prereq") : ""}
+    ${go.rest ? fold(slug, "How this path is measured", md(go.rest), "goals") : ""}
+    ${rest.map(s => fold(slug, s.title, md(s.body, { linkPaths: s.kind === "branches", here: slug }))).join("")}
     </section>
     <section class="research" data-research="${slug}" data-q="${esc(p.title)}"></section>
     ${related.length ? `<section><p class="label">If you like ${esc(p.title)}</p><div class="grid">${related.map(m => pathCard(m, share(m) ? "A closely related subject" : `Also in ${esc(DOMAINS.find(a => a.slug === meta.doms[0])?.short || "this area")}`)).join("")}</div></section>` : ""}
@@ -1159,7 +1206,7 @@ async function pathView(slug) {
 const foldOpen = new Map();
 document.addEventListener("toggle", e => {
   const f = e.target; if (!f.matches?.("details.fold")) return;
-  const slug = (location.hash.match(/^#\/path\/([\w-]+)$/) || [])[1]; if (!slug) return;
+  const slug = (location.hash.match(/^#\/path\/([\w-]+)(?:\/stage\/\d+|\/map)?$/) || [])[1]; if (!slug) return;
   const set = foldOpen.get(slug) || new Set(); f.open ? set.add(f.dataset.fold) : set.delete(f.dataset.fold); foldOpen.set(slug, set);
 }, true);
 // split a path's "About" section into its prose, its trivia list and its timeline
@@ -1175,7 +1222,7 @@ function splitAbout(body) {
 
 // --- the warm-up: a path's first two minutes, a short story and one question (data/warmups.json) ---
 let warmP = null;
-const loadWarm = () => warmP ||= fetch("data/warmups.json?v=37").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
+const loadWarm = () => warmP ||= fetch("data/warmups.json?v=38").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
 async function warmView(slug) {
   if (!PATHS.some(m => m.slug === slug)) return notFound();
   const [p, all] = await Promise.all([getPath(slug), loadWarm()]), w = all[slug]; if (!w) return notFound();
@@ -1198,29 +1245,11 @@ async function warmQuestion(slug) {
   box.querySelector("[data-opt]")?.focus({ preventScroll: true });
 }
 
-async function stageView(slug, num) {
-  const p = await getPath(slug); const s = p.stages[num - 1]; if (!s) return notFound();
-  const color = stageColor(s), d = doneCount(slug, s.works), st = statuses(slug, p)[s.index];
-  return `<div class="stack">
-    <div class="crumbs"><a href="#/">Home</a>›<a href="#/path/${slug}">${esc(p.title)}</a>›<span>Stage ${s.num}</span></div>
-    <div class="hero" style="${C(color)}"><span class="row" style="justify-content:space-between;align-items:center"><small style="font-weight:700">Stage ${s.num} · Level: ${esc(s.level || "")} · ${d} of ${s.works.length} done</small>${chip(st)}</span><h1>${esc(s.name)}</h1><p>${inline(s.intent || "")}</p>${bar(d, s.works.length)}</div>
-    ${stageBox(slug, p, s, st)}${await stageFree(slug, s)}
-    ${s.intro ? `<div class="txt">${md(s.intro)}</div>` : ""}
-    <section><p class="label">Works in this stage</p><div class="worklist">${s.works.map(w => `<a class="work${isDone(slug, w.id) ? " isdone" : ""}" href="#/path/${slug}/work/${w.id}">
-      <span class="ic" style="${C(color)}">${ico(w.type)}</span><span><b>${esc(w.title)}${accessBadge(w.access)}</b><span>${esc([VERB[w.type], w.creator, w.length].filter(Boolean).join(" · "))}</span></span>
-      ${isDone(slug, w.id) ? `<span class="tick" title="${DONE_VERB[w.type]}">${ico("check")}</span>` : ico("chev")}</a>`).join("")}</div></section>
-    ${s.extras.map(x => `<section class="layer"><span class="tag" style="${C(color)}">${esc(x.title)}</span><div class="txt">${md(x.body)}</div>${/^Scholar challenge/i.test(x.title) ? `<div class="stack essaybox" data-essay="stage-${s.num}"></div>` : ""}</section>`).join("")}
-    <a class="btn ghost" href="#/path/${slug}/map" style="justify-self:start">${ico("tree")}See it on the map</a>
-  </div>`;
-}
-
 // What the learner needs to know about passing this stage, and the continue-anyway choice.
 const confirming = new Set();
 function stageBox(slug, p, s, st) {
   const quizLine = st.quizzes ? `Quizzes taken: ${st.taken} of ${st.quizzes} · score so far ${st.taken ? pct(st.pct) : "–"} · pass mark ${pct(PASS_MARK)}` : "This stage has no quizzes: tick every work to pass it.";
-  const prev = p.stages[s.index - 1];
-  if (st.state === "passed") return `<div class="status ok"><b>Stage passed${st.quizzes ? ` with ${pct(st.pct)}` : ""}.</b> ${p.stages[s.index + 1] ? `Stage ${s.num + 1} is open.` : "You've finished the path's stages."}</div>`;
-  if (st.state === "locked") return `<div class="status lock"><b>Locked.</b> Finish Stage ${prev.num} first, or choose to continue anyway on its page. You can still look around.</div>`;
+  if (st.state === "passed") return `<div class="status ok"><b>Stage finished${st.taken ? ` with ${pct(st.pct)}` : ""}.</b> ${p.stages[s.index + 1] ? `Stage ${s.num + 1} is open.` : "You've finished the path's stages."}</div>`;
   if (st.state === "notfinished") return `<div class="status warn"><b>Not finished.</b> You continued past this stage without passing it. Come back and raise your quiz score to ${pct(PASS_MARK)} to complete it. ${quizLine}.</div>`;
   if (st.state === "failed") {
     const weak = s.works.filter(w => w.quiz.length && best(slug, w.id) && best(slug, w.id).score / best(slug, w.id).total < PASS_MARK);
@@ -1231,7 +1260,7 @@ function stageBox(slug, p, s, st) {
            <span class="row"><button class="btn small" type="button" data-skip="${s.num}" data-confirm="1">Yes, continue anyway</button><button class="btn small ghost" type="button" data-skip="${s.num}" data-confirm="0">Stay and retry</button></span>`
         : `<span class="row"><button class="btn small ghost" type="button" data-skip="${s.num}">Continue anyway</button></span>`) : ""}</div>`;
   }
-  return `<div class="status"><b>To pass this stage:</b> score ${pct(PASS_MARK)} or more across its quizzes. ${quizLine}</div>`;
+  return `<p class="muted small">${st.quizzes ? `To finish this stage, score ${pct(PASS_MARK)} or more across its quizzes. ${st.taken} of ${st.quizzes} taken${st.taken ? `, ${pct(st.pct)} so far` : ""}.` : quizLine}</p>`;
 }
 
 // --- a work is a short lesson: a path of steps, each on its own screen ----------------
@@ -1300,8 +1329,7 @@ async function stepView(slug, id, step) {
     <div class="txt">${md(layerOf(w, name).body)}</div>${foot()}</div>`;
 }
 
-// --- the map: depth gauge, stages, works, side branches and bridges ---------------
-const mapOpen = new Map(); // slug -> Set of open stage numbers
+// --- side branches: extra topics that leave the path after a given stage ---------------
 function parseBranches(p) {
   const sec = p.blocks.find(b => b.type === "section" && /side branches/i.test(b.title));
   if (!sec) return [];
@@ -1310,45 +1338,6 @@ function parseBranches(p) {
     return { name, after: +(after.match(/\d+/)?.[0] || 0), works };
   });
 }
-function parseBridges(p) {
-  const sec = p.blocks.find(b => b.type === "section" && /bridges/i.test(b.title));
-  if (!sec) return [];
-  return sec.body.split("\n").map(l => l.match(/^- \*\*(.+?):\*\*\s*(.*)$/)).filter(Boolean).map(m => ({ name: m[1], text: m[2] }));
-}
-async function mapView(slug) {
-  const p = await getPath(slug), meta = PATHS.find(x => x.slug === slug);
-  const branches = parseBranches(p), bridges = parseBridges(p);
-  const nx = nextWork(slug, p), here = nx ? nx.stage.index : p.stages.length - 1;
-  if (!mapOpen.has(slug)) mapOpen.set(slug, new Set([here + 1]));
-  const open = mapOpen.get(slug), n = doneCount(slug, p.works), sts = statuses(slug, p);
-  return `<div class="stack">
-    <div class="crumbs"><a href="#/">Home</a>›<a href="#/path/${slug}">${esc(p.title)}</a>›<span>Map</span></div>
-    <div><h1>Your map</h1><p class="muted">How deep you've gone, what's left, and the side roads you can take.</p></div>
-    <div class="mapgrid">
-      <aside class="stack" style="gap:14px">
-        <div class="gauge"><p class="label" style="margin:0">How deep you are</p><h2>${esc(p.stages[here].level || "")}</h2>
-          <div class="levels">${p.stages.map((s, i) => `<i class="${i < here ? "on" : i === here ? "here" : ""}"></i>`).join("")}</div>
-          <div class="lvlnames">${p.stages.map(s => `<span>${esc(s.level || "")}</span>`).join("")}</div>
-          <div class="mstats"><div style="${C("mint")}"><b>${n}</b><span>works done</span></div><div style="${C("lilac")}"><b>${p.works.length - n}</b><span>left on the path</span></div><div style="${C("peach")}"><b>${branches.length}</b><span>side branches</span></div></div>
-        </div>
-        <div class="legend"><span><i style="background:var(--mint-ink)"></i>Done</span><span><i style="background:var(--lilac-ink)"></i>You are here</span><span><i class="dash"></i>Side branch</span></div>
-        <div class="row"><button class="btn small ghost" type="button" data-expand="all">Expand all</button><button class="btn small ghost" type="button" data-expand="none">Collapse all</button></div>
-      </aside>
-      <ul class="tree" aria-label="Path map"><li><span class="node root" style="${C(meta.color)}"><span class="ni">${ico(meta.icon)}</span><span><b>${esc(p.title)}</b><small>${p.stages.length} stages · ${p.works.length} works</small></span></span>
-        <ul>${p.stages.map(s => { const ex = open.has(s.num), d = doneCount(slug, s.works), st = sts[s.index];
-          const side = branches.filter(b => b.after === s.num);
-          return `<li><button class="node${st.state === "locked" ? " lockd" : ""}" type="button" style="${C(stageColor(s))}" data-toggle="${s.num}" aria-expanded="${ex}">
-            <span class="ni">${ico(st.state === "passed" ? "check" : st.state === "locked" ? "lock" : "spark")}</span><span><b>Stage ${s.num}: ${esc(s.name)}</b><small>${CHIP[st.state][1] ? CHIP[st.state][1] + " · " : ""}${d} of ${s.works.length} done · ${esc(s.level || "")}${side.length ? ` · ${side.length} side branch${side.length > 1 ? "es" : ""}` : ""}</small></span>${ico("chev", "i chev")}</button>
-            ${ex ? `<ul>${s.works.map(w => { const dn = isDone(slug, w.id), at = w === nx;
-              return `<li><a class="node wn${dn ? " done" : ""}${at ? " here" : ""}" href="#/path/${slug}/work/${w.id}"><span class="ni" style="${C(stageColor(s))}">${ico(dn ? "check" : w.type)}</span><span><b>${esc(w.title)}</b><small>${esc([w.creator, w.length].filter(Boolean).join(" · "))}${at ? " · you are here" : ""}</small></span></a></li>`; }).join("")}
-              ${side.map(b => `<li class="br"><span class="node branch" style="color:var(--${stageColor(s)}-ink)"><span class="ni" style="${C(stageColor(s))}">${ico("branch")}</span><span><b>${linkPathNames(esc(b.name), slug)}</b><small>Side branch · ${inline(b.works)}</small></span></span></li>`).join("")}</ul>` : ""}</li>`; }).join("")}
-          ${bridges.length ? `<li class="br"><span class="node branch" style="color:var(--muted)"><span class="ni">${ico("link")}</span><span><b>Bridges to other subjects</b><small>Where this path connects</small></span></span>
-            <ul>${bridges.map(b => `<li class="br"><span class="node branch" style="color:var(--sky-ink)"><span class="ni" style="${C("sky")}">${ico("link")}</span><span><b>${linkPathNames(esc(b.name), slug)}</b><small>${inline(b.text)}</small></span></span></li>`).join("")}</ul></li>` : ""}
-        </ul></li></ul>
-    </div>
-  </div>`;
-}
-
 // --- quiz: one question at a time, check, then a feedback bar ---------------------------
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 async function mountQuizRun(slug) {
@@ -1750,8 +1739,8 @@ const ROUTES = [
   [/^#\/poi\/([\w-]+)$/, m => poiView(m[1]), "atlas"],
   [/^#\/path\/([\w-]+)$/, m => pathView(m[1]), "home"],
   [/^#\/path\/([\w-]+)\/start$/, m => warmView(m[1]), "home"],
-  [/^#\/path\/([\w-]+)\/map$/, m => mapView(m[1]), "home"],
-  [/^#\/path\/([\w-]+)\/stage\/(\d+)$/, m => stageView(m[1], +m[2]), "home"],
+  [/^#\/path\/([\w-]+)\/map$/, m => pathView(m[1]), "home"],
+  [/^#\/path\/([\w-]+)\/stage\/(\d+)$/, m => pathView(m[1], +m[2]), "home"],
   [/^#\/path\/([\w-]+)\/work\/([\w-]+)$/, m => workView(m[1], m[2]), "home"],
   [/^#\/path\/([\w-]+)\/work\/([\w-]+)\/(get|understand|analyse|quiz|scholar)$/, m => stepView(m[1], m[2], m[3]), "home"],
   [/^#\/path\/([\w-]+)\/placement$/, m => placementView(m[1]), "home"],
@@ -1813,16 +1802,17 @@ async function route({ keepScroll = false } = {}) {
   clearTimeout(slow);
   if (mySeq !== routeSeq) return; // a newer page was asked for while this one loaded: don't overwrite it
   document.body.classList.remove("loading");
+  const shown = lastRoute;
   view.innerHTML = html;
   if (hash !== lastRoute) { view.classList.remove("enter"); void view.offsetWidth; view.classList.add("enter"); window.scrollTo(0, restoreY || 0); lastRoute = hash;
     if (restoreY) setTimeout(() => { if (lastRoute === hash && Math.abs(scrollY - restoreY) > 4) window.scrollTo(0, restoreY); }, 350); } // again once late content has loaded
   else if (keepScroll) window.scrollTo(0, y);
   if (/\/work\/[\w-]+\/quiz$/.test(hash)) mountQuizRun(m[1]);
-  if (/^#\/path\/[\w-]+$/.test(hash)) fillTrust(m[1]);
+  if ($("#mountain")) { mountMountain(); fillTrust(m[1]); if (m[2] && hash !== shown && !restoreY) showPanel(); }
   document.querySelectorAll("#view [data-research]").forEach(mountResearch);
   if (/\/placement$/.test(hash)) mountPlacement(m[1]);
   if (/\/mastery$/.test(hash)) mountMastery(m[1]);
-  if (/^#\/path\/[\w-]+\/(stage\/\d+|mastery)$/.test(hash)) mountEssays(m[1]);
+  if (/^#\/path\/[\w-]+\/(stage\/\d+|mastery)$/.test(hash) || $("#mountain")) mountEssays(m[1]);
   if (/^#\/field\//.test(hash)) { mountPoiSection(m[1]); mountGuide(m[1]); }
   if (/^#\/poi\//.test(hash)) pageTour("poi");
   if (/^#\/explore/.test(hash)) setTimeout(() => lastRoute === hash && pageTour(ex.view === "map" ? "map" : "timeline"), ex.view === "map" ? 900 : 0);
@@ -1872,6 +1862,7 @@ document.addEventListener("click", async e => {
   const t = e.target.closest("button, a, [data-close]"); if (!t) return;
   const d = t.dataset, slug = (location.hash.match(/#\/path\/([\w-]+)/) || [])[1];
   if ("warmq" in d) return warmQuestion(slug);
+  if (d.open && !e.ctrlKey && !e.metaKey && !e.shiftKey) { e.preventDefault(); return openStage(slug, +d.open); }
   if (t.classList.contains("ytplay")) {
     const f = document.createElement("iframe");
     f.src = d.yt + (d.yt.includes("?") ? "&" : "?") + "autoplay=1"; f.title = t.getAttribute("aria-label");
@@ -1962,8 +1953,6 @@ document.addEventListener("click", async e => {
   if (d.story) { openStory(slug, d.story); return; }
   if (d.step) { const n = story.n + +d.step; if (n >= 0 && n < story.cards.length) { story.n = n; drawStory(+d.step); } return; }
   if ("close" in d) { closeLayer(); return; }
-  if (d.toggle) { const set = mapOpen.get(slug); set.has(+d.toggle) ? set.delete(+d.toggle) : set.add(+d.toggle); refresh(); return; }
-  if (d.expand) { const p = await getPath(slug); mapOpen.set(slug, new Set(d.expand === "all" ? p.stages.map(s => s.num) : [])); refresh(); return; }
 });
 document.addEventListener("keydown", e => {
   if (e.key === "Escape" && pt.key) { endPageTour(); return; }
