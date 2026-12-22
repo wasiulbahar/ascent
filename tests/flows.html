@@ -20,8 +20,8 @@
 <ol id="out"></ol>
 <iframe id="app" title="App under test"></iframe>
 <script type="module">
-import { parsePath } from "../src/content.js?v=38";
-import { PATHS } from "../src/paths.js?v=38";
+import { parsePath } from "../src/content.js?v=39";
+import { PATHS } from "../src/paths.js?v=39";
 
 const frame = document.getElementById("app"), out = document.getElementById("out");
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -173,14 +173,14 @@ const TESTS = {
     await go("#/field/biological-sciences");
     await until(() => $("a[href='#/path/biology']"), "Biology's field page links its path");
     await go("#/area/natural-sciences");
-    await until(() => $("a.card[href='#/path/physics']") && $("a.card[href='#/path/biology']"), "both natural-science paths on the domain page");
+    await until(() => $("a.prow[href='#/path/physics']") && $("a.prow[href='#/path/biology']"), "both natural-science paths on the domain page");
     await go("#/");
-    ok($$("a.topic[href^='#/area/']").length === 17, "17 topics on the home page");
+    ok($$("a.topic[href^='#/area/']").length === 17, "17 areas on the home page");
     await go("#/area/natural-sciences");
     (await until(() => $("[data-dfilt='az']"), "the A-Z filter")).click();
-    const ts = $$("#dompaths a.card").map(a => a.dataset.title); ok(ts.join() === [...ts].sort((a, b) => a.localeCompare(b)).join(), "A-Z sorts the paths");
+    const ts = $$("#dompaths a.prow").map(a => a.dataset.title); ok(ts.length > 2 && ts.join() === [...ts].sort((a, b) => a.localeCompare(b)).join(), "A-Z sorts the paths");
     const dq = $("#domq"); dq.value = "physics"; dq.dispatchEvent(new Event("input", { bubbles: true }));
-    ok(!$("#dompaths a.card[href='#/path/physics']").hidden && $("#dompaths a.card[href='#/path/biology']").hidden, "the filter box narrows the list");
+    ok(!$("#dompaths a.prow[href='#/path/physics']").hidden && $("#dompaths a.prow[href='#/path/biology']").hidden, "the filter box narrows the list");
     await go("#/path/physics");
     await until(() => $$(".label").some(l => /^If you like/.test(l.textContent)), "related paths on the path page");
   },
@@ -309,7 +309,7 @@ const TESTS = {
     localStorage.removeItem("ascent-review");
     const loaded = new Promise(r => frame.addEventListener("load", r, { once: true })); frame.contentWindow.location.reload(); await loaded;
     await go("#/");
-    await until(() => $("a.hero[href='#/practice']"), "the review card on the home page");
+    await until(() => $("a.nextwork[href='#/practice']"), "the review card on the home page");
     await go("#/practice");
     (await until(() => $("[data-practicestart]"), "the start button")).click();
     const res = await answerAll(await getPath("physics"), () => true, "[data-practice]");
@@ -383,6 +383,19 @@ const TESTS = {
     await until(() => frame.contentWindow.location.hash.includes("/work/"), "the lesson");
     frame.contentWindow.history.back();
     await until(() => $(".srow[aria-expanded='true']")?.dataset.open === "4", "stage 4 again after Back");
+  },
+  async "three tabs, the person icon, and old links still open"() {
+    await fresh("#/");
+    await until(() => $$("#tabs a").map(x => x.textContent).join() === "Home,Explore,Progress", "the tabs are Home, Explore, Progress");
+    const at = async (h, h1, tab) => { await go(h); await until(() => $("h1")?.textContent === h1, `${h1} at ${h}`);
+      const on = [...$$("#tabs a, #me")].filter(x => x.getAttribute("aria-current")).map(x => x.id || x.textContent).join();
+      ok(on === tab, `${h} should mark ${tab}, not ${on}`); };
+    await at("#/progress", "Your progress", "Progress"); await at("#/collection", "Your progress", "Progress");
+    await at("#/atlas", "Explore", "Explore"); await at("#/settings", "Account and settings", "me"); await at("#/signin", "Sign in", "me");
+    await go("#/"); $("#me").click(); await until(() => $("h1")?.textContent === "Account and settings", "the person icon opens account and settings");
+    ok($("#view a[href='#/signin']"), "sign-in is behind the person icon");
+    await go("#/"); await until(() => $(".climbcard .peak svg"), "mountains on the path cards");
+    ok(!/\bDraft\b|Free \+ paid|\bworks (done|free)\b/.test($("#view").textContent), "old wording on the home page");
   },
 };
 

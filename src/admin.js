@@ -1,8 +1,8 @@
 // Admin dashboard, reviewer portal and "Report a problem". The database's row-level security decides
 // what each person can read or change; these screens only show what it allows.
-import { sb, auth, isStaff, isReviewer } from "./auth.js?v=38";
-import { PATHS } from "./paths.js?v=38";
-import { loadTax, loadPoi, search, nameOf, resetTax } from "./taxonomy.js?v=38";
+import { sb, auth, isStaff, isReviewer } from "./auth.js?v=39";
+import { PATHS } from "./paths.js?v=39";
+import { loadTax, loadPoi, search, nameOf, resetTax } from "./taxonomy.js?v=39";
 
 let H; // helpers handed over by app.js: esc, C, ico, inline, getPath, toast, refresh
 export const useHelpers = h => (H = h);
@@ -103,7 +103,7 @@ const ADMIN = {
     const active = new Set([...prog.filter(r => r.done_at >= since), ...att.filter(r => r.created_at >= since)].map(r => r.user_id)).size;
     const passRate = att.length ? Math.round(att.filter(a => a.passed).length / att.length * 100) + "% passed" : "none yet";
     const tile = (n, l, c) => `<div class="tile" style="${H.C(c)}"><b>${n}</b><span>${l}</span></div>`;
-    return `<div class="tiles">${tile(ppl.length, "people signed up", "lilac")}${tile(active, "active in the last 7 days", "mint")}${tile(prog.length, "works ticked off", "sky")}${tile(att.length, `quizzes taken · ${passRate}`, "butter")}${tile(flags.filter(f => f.status === "open").length, "open reports", "rose")}</div>
+    return `<div class="tiles">${tile(ppl.length, "people signed up", "lilac")}${tile(active, "active in the last 7 days", "mint")}${tile(prog.length, "lessons ticked off", "sky")}${tile(att.length, `quizzes taken · ${passRate}`, "butter")}${tile(flags.filter(f => f.status === "open").length, "open reports", "rose")}</div>
       <p class="muted">Roles: ${ROLES.map(r => `${ppl.filter(p => p.role === r).length} ${r}${ppl.filter(p => p.role === r).length === 1 ? "" : "s"}`).join(" · ")}</p>`;
   },
 
@@ -116,7 +116,7 @@ const ADMIN = {
       const endorsed = new Set(mine.filter(e => e.decision === "endorse" && !e.work_id && e.version === v).map(e => e.reviewer_id)).size;
       const notes = mine.filter(e => e.decision !== "endorse").length;
       const assigned = asg.filter(a => a.path === m.slug);
-      return `<section class="section"><div class="row" style="justify-content:space-between;align-items:baseline"><h2>${H.esc(m.title)}</h2><span class="muted">Version ${v} · ${p.works.length} works · ${p.works.reduce((n, w) => n + verifyCount(w), 0)} facts to check</span></div>
+      return `<section class="section"><div class="row" style="justify-content:space-between;align-items:baseline"><h2>${H.esc(m.title)}</h2><span class="muted">Version ${v} · ${p.works.length} lessons · ${p.works.reduce((n, w) => n + verifyCount(w), 0)} facts to check</span></div>
         <div class="row" style="align-items:center"><label class="muted" for="st-${m.slug}">Status</label>
           <select id="st-${m.slug}" data-pathstatus="${m.slug}">${Object.entries(STATUS_TEXT).map(([k, l]) => `<option value="${k}" ${k === status ? "selected" : ""}>${l}</option>`).join("")}</select>
           <span class="chip ok">${endorsed} endorsement${endorsed === 1 ? "" : "s"} on this version</span><span class="chip">${notes} suggestion${notes === 1 ? "" : "s"} and flags</span></div>
@@ -176,7 +176,7 @@ const ADMIN = {
       const landed = takers.map(u => { let n = 1; while (pl.some(a => a.user_id === u && a.passed && a.work_id === `placement-s${n}`)) n++; return n; });
       const landCounts = [...new Set(landed)].sort((a, b) => a - b).map(n => `${n > p.stages.length ? "placed out of every stage" : `Stage ${n}`} (${landed.filter(x => x === n).length})`);
       return `<section class="section"><h2>${H.esc(m.title)}</h2><p class="muted">${started} ${started === 1 ? "person has" : "people have"} started.</p>
-        <p class="label" style="margin:0">How far people get (ticked at least one work in the stage)</p>
+        <p class="label" style="margin:0">How far people get (ticked at least one lesson in the stage)</p>
         <div class="bars">${p.stages.map((s, i) => `<div class="hbar"><span>Stage ${s.num}</span><div class="track"><i style="width:${(reached[i] / started) * 100}%"></i></div><em>${reached[i]}</em></div>`).join("")}</div>
         ${fails.length ? `<p class="label" style="margin:0">Quizzes failed most often</p><ul>${fails.map(f => `<li>${H.esc(f.w.title)}: ${f.n} of ${f.t} attempts failed</li>`).join("")}</ul>` : ""}
         ${takers.length ? `<p class="muted">Placement test: ${takers.length} ${takers.length === 1 ? "person" : "people"} took it. Where they started: ${landCounts.join(", ")}.</p>` : ""}
@@ -226,12 +226,12 @@ const ADMIN = {
 };
 
 // --- link checks: free links the automatic check couldn't confirm (week10.sql) -------------
-let lcP; const loadLC = () => lcP ||= fetch("data/link_candidates.json?v=38").then(r => r.ok ? r.json() : {}).catch(() => ({}));
+let lcP; const loadLC = () => lcP ||= fetch("data/link_candidates.json?v=39").then(r => r.ok ? r.json() : {}).catch(() => ({}));
 let LC = { slug: "", list: [] }; // the candidates on the open review page, for the click handler
 const LR_DEC = { approve: ["ok", "Approved"], reject: ["warn", "Rejected"] };
 function linkBox(c, i, decided, ppl) {
   const d = decided.find(x => x.kind === c.k && x.ref === String(c.r) && x.url === c.u);
-  const what = c.k === "alt" ? `Free option for this stage: <b>${H.esc(c.t || "untitled")}</b>${[c.ty, c.c, c.l].filter(Boolean).map(x => " · " + H.esc(x)).join("")}` : "Free copy of this work";
+  const what = c.k === "alt" ? `Free option for this stage: <b>${H.esc(c.t || "untitled")}</b>${[c.ty, c.c, c.l].filter(Boolean).map(x => " · " + H.esc(x)).join("")}` : "Free copy of this lesson";
   return `<div class="linkcheck${d ? " " + d.decision : ""}"><small>${what}</small>
     <a href="${H.esc(c.u)}" target="_blank" rel="noopener noreferrer">${H.esc(c.u)}<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
     <small class="muted">Needs a person to check: ${H.esc(c.w)}${c.n ? ` (${H.esc(c.n)})` : ""}</small>
@@ -252,7 +252,7 @@ export async function reviewView(slug) {
       const lc = await loadLC(), done = await sb.from("link_reviews").select("path").then(r => r.data || []);
       const cards = await Promise.all(mine.map(async s => { const m = PATHS.find(x => x.slug === s); if (!m) return ""; const p = await H.getPath(s);
         const open = (lc[s]?.length || 0) - done.filter(x => x.path === s).length;
-        return `<a class="card" href="#/review/${s}" style="${H.C(m.color)}">${H.ico(m.icon)}<div style="display:grid;gap:6px"><h2>${H.esc(m.title)}</h2><small>Version ${p.fm.version || 1} · ${p.works.length} works</small>${open > 0 ? `<span class="chip warn">${open} link${open > 1 ? "s" : ""} to check</span>` : ""}</div></a>`; }));
+        return `<a class="card" href="#/review/${s}">${H.ico(m.icon)}<div style="display:grid;gap:6px"><h2>${H.esc(m.title)}</h2><small>Version ${p.fm.version || 1} · ${p.works.length} lessons</small>${open > 0 ? `<span class="chip warn">${open} link${open > 1 ? "s" : ""} to check</span>` : ""}</div></a>`; }));
       return `<div class="stack"><h1>Review</h1><p class="muted">Each review takes about 10 minutes a stage. You check a ready draft; you never write a path from scratch.</p>${nameNote}<div class="grid">${cards.join("")}</div>${await essaysPanel().catch(() => "")}</div>`;
     }
     if (!mine.includes(slug)) return `<div class="stack"><h1>Review</h1><p class="notice">This path isn't assigned to you.</p></div>`;
@@ -268,8 +268,8 @@ export async function reviewView(slug) {
     const boxes = (k, r) => LC.list.map((c, i) => c.k === k && String(c.r) === String(r) ? linkBox(c, i, decided, ppl) : "").join("");
     return `<div class="stack review">
       <div class="crumbs"><a href="#/review">Review</a>›<span>${H.esc(m.title)}</span></div>
-      <div class="hero" style="${H.C(m.color)}"><small style="font-weight:700">Version ${v} · ${p.works.length} works</small><h1>${H.esc(m.title)}</h1>
-        <p>Read each work's layers in the lesson, then record your view below. Facts marked for checking are listed so you can confirm or correct them.</p></div>
+      <div class="hero"><small style="font-weight:700">Version ${v} · ${p.works.length} lessons</small><h1>${H.esc(m.title)}</h1>
+        <p>Read each lesson, then record your view below. Facts marked for checking are listed so you can confirm or correct them.</p></div>
       ${nameNote}
       ${lrMissing ? `<div class="status warn"><b>Link checks aren't set up yet.</b> Run <code>supabase/week10.sql</code> in the Supabase SQL editor, then refresh this page.<small>${H.esc(lr.error.message)}</small></div>` : ""}
       ${LC.list.length && !lrMissing ? `<p class="notice">${LC.list.length} free link${LC.list.length > 1 ? "s" : ""} on this path need${LC.list.length > 1 ? "" : "s"} a person to check. Open each one: approve it if it is the right work, free, and from an official source (not a pirate copy or a paywall). Approved links appear to learners straight away.</p>` : ""}

@@ -1,8 +1,9 @@
 // The path page's mountain: one function, no images. The slug decides the shape, so every path has its own.
-// Six bands, one per stage, pale until that stage is finished (done[i]); the trail is solid up to stop `here` (6 = summit). `top` is the space above the summit, in the same units as h.
+// Six bands, one per stage, pale until that stage is finished (done[i]); the trail is solid up to stop `here` (6 = summit, -1 = not started). `top` is the space above the summit, in the same units as h.
 // Returns the picture and the six stops on the trail, one per stage. No words go on the mountain.
+let made = 0; // several mountains can share a page, so each needs its own ids
 export function ridge(slug, { w, h, top, done, here }) {
-  let s = 2166136261; for (const c of slug) s = Math.imul(s ^ c.charCodeAt(0), 16777619);
+  const id = `rg${made++}`; let s = 2166136261; for (const c of slug) s = Math.imul(s ^ c.charCodeAt(0), 16777619);
   const r = () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   for (let i = 0; i < 7; i++) r();
   const H = h - top, px = w * (.42 + r() * .16), N = 5, kl = .8 + r() * .55, kr = .8 + r() * .55;
@@ -22,9 +23,9 @@ export function ridge(slug, { w, h, top, done, here }) {
   const trail = "M" + Array.from({ length: 73 }, (_, i) => at(i / 72).map(v => v.toFixed(1))).join("L");
   const hill = (x, y, s) => `<path d="M${x - w * s},${h}Q${x - w * s * .3},${y} ${x},${y}Q${x + w * s * .3},${y} ${x + w * s},${h}Z" fill="var(--far)"/>`, tall = r() > .5;
   return { stops: Array.from({ length: 6 }, (_, i) => at((i + .42) / 6)), svg: `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true">
-    <defs><clipPath id="rg-m"><path d="${shape}"/></clipPath><clipPath id="rg-f"><rect x="-20" y="${at(here > 5 ? 1 : (here + .42) / 6)[1]}" width="${w + 40}" height="${h + 10}"/></clipPath></defs>
+    <defs><clipPath id="${id}m"><path d="${shape}"/></clipPath><clipPath id="${id}f"><rect x="-20" y="${at(here > 5 ? 1 : (here + .42) / 6)[1]}" width="${w + 40}" height="${h + 10}"/></clipPath></defs>
     ${hill(w * .14, top + H * (tall ? .42 : .6), .3)}${hill(w * .87, top + H * (tall ? .6 : .42), .3)}
-    <g clip-path="url(#rg-m)">${bands}</g>
-    <g fill="none" stroke="var(--ink)" stroke-linecap="round"><path d="${trail}" stroke-opacity=".5" stroke-width="2.6" stroke-dasharray=".1 8"/><path d="${trail}" stroke-width="3.2" clip-path="url(#rg-f)"/></g>
+    <g clip-path="url(#${id}m)">${bands}</g>
+    <g fill="none" stroke="var(--ink)" stroke-linecap="round"><path d="${trail}" stroke-opacity=".5" stroke-width="2.6" stroke-dasharray=".1 8"/><path d="${trail}" stroke-width="3.2" clip-path="url(#${id}f)"/></g>
     <path d="M${px},${top + 2}v-34l20,8l-20,8" fill="var(--lilac-ink)" stroke="var(--lilac-ink)" stroke-width="2" stroke-linejoin="round"/></svg>` };
 }
