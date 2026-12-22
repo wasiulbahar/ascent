@@ -628,3 +628,14 @@ body.loading::after{content:"Loading…";position:fixed;left:50%;top:45%;transfo
 .linkcheck.approve{border-style:solid;border-color:var(--mint-ink)}
 .linkcheck.reject{opacity:.7}
 .section>.linkcheck{margin-bottom:10px}
+/* what you'll be able to do, at the top of a path */
+.outcomes{display:grid;gap:10px;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.outcomes h2{margin:0;font-size:17px}
+.outcomes ul{margin:0;padding:0;list-style:none;display:grid;gap:8px 20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.outcomes li{position:relative;padding-left:24px;min-width:0}
+.outcomes li::before{content:"✓";position:absolute;left:2px;color:var(--mint-ink);font-weight:700}
+
+/* warm-up: the first two minutes of a path */
+.warmtxt{font-size:21px;line-height:1.6}
+#warm h1:focus{outline:0}
+a.linkbtn{justify-self:center}

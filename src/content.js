@@ -15,6 +15,14 @@ const sectionKind = t =>
   /side branches|bridges/i.test(t) ? "branches" :
   /review checklist/i.test(t) ? "internal" : "other";
 
+// Hours in a length such as "about 30 minutes" or "episodes of about 20 to 30 minutes" (one sitting); null if it gives none.
+export const hoursOf = len => { const m = String(len).match(/([\d.]+)(?: to ([\d.]+))?\s*(hour|minute)/i); return m ? +(m[2] || m[1]) / (/^m/i.test(m[3]) ? 60 : 1) : null; };
+// A beginner's first lesson should cost nothing and fit in an evening: the shortest free one in stage 1 goes first.
+function lightestFirst(works) {
+  const best = works.filter(w => w.access.key === "free" && hoursOf(w.length) !== null).sort((a, b) => hoursOf(a.length) - hoursOf(b.length))[0];
+  if (best) { works.splice(works.indexOf(best), 1); works.unshift(best); }
+}
+
 export function parsePath(src) {
   src = src.replace(/\r\n/g, "\n");
   const fm = {};
@@ -32,8 +40,20 @@ export function parsePath(src) {
     const [t, ...b] = c.split("\n");
     path.blocks.push({ type: "section", title: t.trim(), kind: sectionKind(t), body: b.join("\n").trim() });
   }
+  if (path.stages[0]) lightestFirst(path.stages[0].works);
   path.works = path.stages.flatMap(s => s.works);
   return path;
+}
+
+// "What you will be able to do": the skills (shown at the top of a path) and everything else in that
+// section (the standard aimed for, the certificate, how stages work), which stays in a dropdown.
+export function splitGoals(body = "") {
+  const isSkill = l => /^- /.test(l) && !/^- \*\*For the Mastery/i.test(l);
+  const lines = body.split("\n");
+  return {
+    skills: lines.filter(isSkill).map(l => l.slice(2).trim()),
+    rest: lines.filter(l => !isSkill(l)).join("\n").replace(/\s*You will be able to:\s*/i, "\n\n").trim(),
+  };
 }
 
 function parseStage(c, index) {

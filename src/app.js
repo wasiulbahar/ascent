@@ -1,15 +1,15 @@
 // Ascent app: hash router and screens. Content comes from paths/*.md (parsed by content.js).
-import { parsePath, blankOk, parseGuide } from "./content.js?v=35";
-import { PATHS, DOMAINS } from "./paths.js?v=35";
-import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=35";
+import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=37";
+import { PATHS, DOMAINS } from "./paths.js?v=37";
+import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=37";
 // approved map edits (supabase/week7.sql) are applied on top of the published map for everyone
 hooks.changes = async () => { if (!sb) return []; const { data, error } = await sb.from("tax_changes").select("id,kind,target,payload,note").eq("status", "approved").order("id"); return error ? [] : data; };
-import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=35";
+import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=37";
 // Admin and reviewer screens load only when someone opens them (most visitors never do).
 let adminMod = null;
-const admin = () => adminMod ||= import("./admin.js?v=35").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
-import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=35";
-import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=35";
+const admin = () => adminMod ||= import("./admin.js?v=37").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
+import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=37";
+import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=37";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -55,7 +55,7 @@ function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; 
 const cache = new Map();
 async function getPath(slug) {
   if (!cache.has(slug)) {
-    cache.set(slug, fetch(`paths/${slug}.md?v=35`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
+    cache.set(slug, fetch(`paths/${slug}.md?v=37`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
       .then(async p => { const ok = (await approvedSoon())[slug]?.book || {}; for (const w of p.works) if (!w.link && ok[w.id]) w.link = ok[w.id].url; return p; }));
   }
   return cache.get(slug);
@@ -115,9 +115,9 @@ const ytPlayer = w => { const src = ytEmbed(w.link); return src ? `<div class="y
 const ytOpen = w => `<a class="btn ghost small openlink" href="${esc(w.link)}" target="_blank" rel="noopener noreferrer">Open on YouTube<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;
 // on the work page: the player with its tick, or the usual open button
 const mediaHero = (slug, w) => {
-  if (!ytEmbed(w.link)) return openBtn(w);
+  if (!ytEmbed(w.link)) return openBtn(w, "btn ghost"); // the lesson steps below hold the main action
   const done = isDone(slug, w.id);
-  return `${ytPlayer(w)}<div class="row"><button class="btn ${done ? "ghost " : ""}small donebtn" type="button" data-done="${w.id}" aria-pressed="${done}">${ico("check")}${done ? DONE_VERB[w.type] : "I've watched it"}</button>${ytOpen(w)}</div>`;
+  return `${ytPlayer(w)}<div class="row"><button class="btn ghost small donebtn" type="button" data-done="${w.id}" aria-pressed="${done}">${ico("check")}${done ? DONE_VERB[w.type] : "I've watched it"}</button>${ytOpen(w)}</div>`;
 };
 
 // reading plans: a long reading (6 hours or more) split into sittings, kept in this browser
@@ -200,17 +200,17 @@ const POPULAR = ["psychology", "programming", "history", "personal-finance", "as
 const FIRST = ["psychology", "astronomy", "philosophy"];
 const pathCard = (m, sub) => `<a class="card" href="#/path/${m.slug}" style="${C(m.color)}">${ico(m.icon)}<div style="display:grid;gap:6px"><h2>${esc(m.title)}</h2>${stTag(m.slug)}<small>${sub}</small></div></a>`;
 async function homeView() {
-  const begun = PATHS.filter(m => [...progress.done].some(k => k.startsWith(m.slug + ":")));
+  const seen = visited(), begun = PATHS.filter(m => seen.has(m.slug + ":warmup") || [...progress.done].some(k => k.startsWith(m.slug + ":")));
   const [paths] = await Promise.all([Promise.all(begun.map(async m => ({ ...m, data: await getPath(m.slug).catch(() => null) }))), loadStatus()]);
-  const started = paths.filter(p => p.data && doneCount(p.slug, p.data.works) > 0 && nextWork(p.slug, p.data));
+  const started = paths.filter(p => p.data && nextWork(p.slug, p.data)).sort((a, b) => !!doneCount(b.slug, b.data.works) - !!doneCount(a.slug, a.data.works));
   const cont = started[0];
   const nx = cont && nextWork(cont.slug, cont.data);
   const picks = prefs() ? picksFor(prefs()) : FIRST.map(x => PATHS.find(p => p.slug === x)).filter(Boolean);
   const topic = a => { const k = PATHS.filter(p => p.doms.includes(a.slug)).length;
     return `<a class="topic" href="#/area/${a.slug}" style="${C(a.color)}">${ico(a.icon)}<span><b>${esc(a.short)}</b><small>${k ? `${k} path${k > 1 ? "s" : ""}` : "Coming soon"}</small></span></a>`; };
   return `<div class="stack">
-    <div style="display:grid;gap:6px">${cont ? `<p class="muted" style="font-weight:700">Welcome back</p><h1>Ready for your next work?</h1>`
-      : `<h1>What do you want to learn?</h1><p class="lede">Pick a subject and Ascent guides you through it, one short step at a time.</p>
+    <div style="display:grid;gap:6px">${cont ? `<p class="muted" style="font-weight:700">Welcome back</p><h1>Ready for your next lesson?</h1>`
+      : `<h1>What do you want to learn?</h1><p class="lede">Pick a subject. Your first step takes two minutes and costs nothing.</p>
          <button class="linkbtn" type="button" data-welcome>New here? How Ascent works in 30 seconds</button>`}</div>
     ${xpState().total ? todayCard() : ""}
     ${await (async () => { const n = await rvDueCount().catch(() => 0); return n ? `<a class="hero continue" href="#/practice" style="${C("mint")}"><small style="font-weight:700">Daily review</small><h2>${n} question${n > 1 ? "s" : ""} ready</h2><span>About ${Math.max(1, Math.round(n * 0.4))} minute${n > 2 ? "s" : ""}, from works you've finished</span></a>` : ""; })()}
@@ -219,7 +219,7 @@ async function homeView() {
     ${cont ? `<a class="hero continue" href="#/path/${cont.slug}/work/${nx.id}" style="${C(stageColor(nx.stage))}">
       <small style="font-weight:700">${esc(cont.title)} · Stage ${nx.stage.num}: ${esc(nx.stage.name)}</small><h2>${esc(nx.title)}</h2>
       <span>${esc([VERB[nx.type], nx.creator, nx.length].filter(Boolean).join(" · "))}</span><span class="btn" style="justify-self:start">${ico("play")}Continue</span></a>` : ""}
-    <section><p class="label">${prefs() ? "Picked for you" : "Good first paths"}</p><div class="grid">${picks.map(m => pathCard(m, "Start with Stage 1: works anyone can enjoy")).join("")}</div></section>
+    <section><p class="label">${prefs() ? "Picked for you" : "Good first paths"}</p><div class="grid">${picks.map(m => pathCard(m, "First step: two minutes, free")).join("")}</div></section>
     <section><p class="label">Browse by topic</p>
       <div class="topics">${DOMAINS.slice(0, 6).map(topic).join("")}</div>
       <details class="more"><summary>Show all ${DOMAINS.length} topics</summary><div class="topics">${DOMAINS.slice(6).map(topic).join("")}</div></details>
@@ -410,7 +410,7 @@ const legend = () => `<div class="legend" aria-label="What the dots mean">
   <span>${sdot("draft")}<b>Draft</b> · usable, not yet checked</span><span>${sdot("soon")}<b>Coming soon</b> · no path yet</span></div>`;
 // data/index.json (tools/build_index.mjs): every path's stages, works and free-work count
 let ixP = null;
-const loadIx = () => ixP ||= fetch("data/index.json?v=35").then(r => r.json()).catch(() => ({}));
+const loadIx = () => ixP ||= fetch("data/index.json?v=37").then(r => r.json()).catch(() => ({}));
 const freeLine = (ix, slug) => ix[slug] ? `${ix[slug].s.length} stages · ${ix[slug].f} of ${ix[slug].w.length} works free` : "6 stages";
 const touched = () => { const s = new Set(); for (const k of [...progress.done, ...progress.best.keys(), ...progress.skips]) s.add(k.split(":")[0]); return s; };
 async function liveStats() {
@@ -614,9 +614,9 @@ let guideIndex = null;
 const LEVEL_TEXT = { beginner: "Start here", intermediate: "Next", advanced: "Go deeper" };
 async function mountGuide(id) {
   const box = $("#guidesec"); if (!box) return;
-  guideIndex ||= await fetch("guides/index.json?v=35").then(r => r.json()).catch(() => ({}));
+  guideIndex ||= await fetch("guides/index.json?v=37").then(r => r.json()).catch(() => ({}));
   if (!guideIndex[id]) return box.remove();
-  const g = parseGuide(await fetch(`guides/${id}.md?v=35`).then(r => r.text()));
+  const g = parseGuide(await fetch(`guides/${id}.md?v=37`).then(r => r.text()));
   box.innerHTML = `<h2>Starter guide <span class="pill draft">Draft</span></h2>
     <div class="txt">${md(g.intro)}</div>
     <ol class="guideworks">${g.works.map(w => `<li><span class="chip">${esc(LEVEL_TEXT[w.level] || w.level)}</span> <b>${inline(w.title)}</b>${accessBadge({ key: w.access })}<br><small class="muted">${esc([w.creator, w.year].filter(Boolean).join(" · "))}</small><br>${inline(w.why)}</li>`).join("")}</ol>
@@ -774,7 +774,7 @@ const centuryText = c => c === -1e9 ? "Before 3000 BCE" : c < -500 ? `${ordinal(
 function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function exploreData() {
   const [t, p] = await Promise.all([loadTax(), loadPoi()]);
-  ex.ww ||= await fetch("data/poi/when-where.json?v=35").then(r => r.json()).catch(() => ({}));
+  ex.ww ||= await fetch("data/poi/when-where.json?v=37").then(r => r.json()).catch(() => ({}));
   let items = ex.field ? poisUnder(t, p, ex.field) : p.items;
   if (ex.type) items = items.filter(i => i.ty === ex.type);
   return { t, p, items: items.map(i => ({ i, w: ex.ww[i.id] })).filter(x => x.w) };
@@ -1123,16 +1123,17 @@ async function pathView(slug) {
   const about = sections.find(s => s.kind === "about"), goals = sections.find(s => s.kind === "goals");
   const prereq = sections.find(s => /^Before you start/i.test(s.title)); // science paths: what you need, before the climb
   const rest = sections.filter(s => s !== about && s !== goals && s !== prereq);
-  const n = doneCount(slug, p.works), nx = nextWork(slug, p), sts = statuses(slug, p);
-  const ab = splitAbout(about?.body || "");
+  const n = doneCount(slug, p.works), nx = nextWork(slug, p), sts = statuses(slug, p), fresh = !n && !visited().has(slug + ":warmup");
+  const ab = splitAbout(about?.body || ""), go = splitGoals(goals?.body);
   // the long reading lives in closed dropdowns, so the stages and the start button come first
   const fold = (title, html, cls = "") => html ? `<details class="section fold ${cls}" data-fold="${esc(title)}"${foldOpen.get(slug)?.has(title) ? " open" : ""}><summary><h2>${esc(title)}</h2>${ico("chev", "i chev")}</summary><div class="txt">${html}</div></details>` : "";
   return `<div class="stack">
     <div class="crumbs"><a href="#/atlas">Explore</a>›${(a => a ? `<a href="#/area/${a.slug}">${esc(a.title)}</a>›` : "")(DOMAINS.find(a => a.slug === meta.doms[0]))}<span>${esc(p.title)}</span></div>
     <div style="display:grid;gap:12px"><h1>${esc(p.title)}</h1>
       <div class="pills"><span class="pill draft" id="trust">Draft · not yet endorsed</span><span class="pill">${n} of ${p.works.length} works done</span><span class="pill">${p.stages.length} stages</span></div>
-      <div class="row"><a class="btn" href="#/path/${slug}/work/${(nx || p.works[0]).id}">${ico("play")}${n ? (nx ? `Continue: ${esc(nx.title)}` : "Review the path") : "Start the path"}</a><a class="btn ghost" href="#/path/${slug}/map">${ico("tree")}Open the map</a>${sts[0]?.state !== "passed" ? `<a class="btn ghost" href="#/path/${slug}/placement">${ico("quiz")}Already know some? Take the placement test</a>` : ""}</div>
-      ${n || touched().size ? "" : `<div class="howto" style="${C("lilac")}"><b>How a path works</b><span>${p.stages.length} stages, from beginner to expert, with about 4 works in each. Every work is a short lesson that ends in a quick quiz. Score 70% across a stage to open the next one. Already know the basics? The placement test lets you skip ahead.</span></div>`}</div>
+      <div class="row"><a class="btn" href="#/path/${slug}/${fresh ? "start" : `work/${(nx || p.works[0]).id}`}">${ico("play")}${fresh ? "Take the first step" : nx ? `Continue: ${esc(nx.title)}` : "Review the path"}</a><a class="btn ghost" href="#/path/${slug}/map">${ico("tree")}Open the map</a>${sts[0]?.state !== "passed" ? `<a class="btn ghost" href="#/path/${slug}/placement">${ico("quiz")}Already know some? Take the placement test</a>` : ""}</div>
+      ${n || touched().size ? "" : `<div class="howto" style="${C("lilac")}"><b>How a path works</b><span>${p.stages.length} stages, from beginner to expert, with about 4 works in each. You begin with a two-minute warm-up. After that, every work is a lesson that ends in a quick quiz. Score 70% across a stage to open the next one. Already know the basics? The placement test lets you skip ahead.</span></div>`}</div>
+    ${go.skills.length ? `<section class="outcomes" aria-labelledby="outcomes-h"><h2 id="outcomes-h">By the end, you'll be able to</h2><ul>${go.skills.map(s => `<li>${inline(s)}</li>`).join("")}</ul></section>` : ""}
     <section><p class="label">Stages</p>
       <div class="stages">${p.stages.map(s => { const st = sts[s.index];
         return `<a class="card stage-card${st.state === "locked" ? " locked" : ""}" href="#/path/${slug}/stage/${s.num}" style="${C(stageColor(s))}">
@@ -1147,7 +1148,7 @@ async function pathView(slug) {
     ${fold("Did you know?", ab.trivia && md(ab.trivia), "trivia")}
     ${fold("Timeline", ab.timeline && md(ab.timeline), "timeline")}
     ${prereq ? fold(prereq.title, md(prereq.body), "prereq") : ""}
-    ${goals ? fold(goals.title, md(goals.body), "goals") : ""}
+    ${go.rest ? fold("How this path is measured", md(go.rest), "goals") : ""}
     ${rest.map(s => fold(s.title, md(s.body, { linkPaths: s.kind === "branches", here: slug }))).join("")}
     </section>
     <section class="research" data-research="${slug}" data-q="${esc(p.title)}"></section>
@@ -1170,6 +1171,31 @@ function splitAbout(body) {
     out[cur].push(l);
   }
   return { text: out.text.join("\n").trim(), trivia: out.trivia.join("\n").trim(), timeline: out.timeline.join("\n").trim() };
+}
+
+// --- the warm-up: a path's first two minutes, a short story and one question (data/warmups.json) ---
+let warmP = null;
+const loadWarm = () => warmP ||= fetch("data/warmups.json?v=37").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
+async function warmView(slug) {
+  if (!PATHS.some(m => m.slug === slug)) return notFound();
+  const [p, all] = await Promise.all([getPath(slug), loadWarm()]), w = all[slug]; if (!w) return notFound();
+  return `<div class="stack steppage"><div class="stephead"><a class="close" href="#/path/${slug}" aria-label="Back to ${esc(p.title)}">${ico("x")}</a>
+      <div class="stepbar"><i class="on" style="background:var(--mint-ink)"></i><i id="warm2"></i></div></div>
+    <div class="stack" id="warm"><h1>${esc(w.h)}</h1><p class="lede warmtxt">${esc(w.s)}</p><button class="btn wide" type="button" data-warmq>Try a question</button></div></div>`;
+}
+async function warmQuestion(slug) {
+  const p = await getPath(slug), w = (await loadWarm())[slug], box = $("#warm"); if (!box) return;
+  $("#warm2").style.background = "var(--mint-ink)";
+  const quiz = [{ kind: "mc", q: w.q, opts: w.o.map((text, k) => ({ text, ok: !k })), why: "" }];
+  runQuiz(box, { slug, p, w: { quiz, stage: p.stages[0] }, noRecord: true, onDone: async () => {
+    markVisited(`${slug}:warmup`);
+    const nx = nextWork(slug, p) || p.works[0], free = { free: ", free", "free-and-paid": ", partly free" }[nx.access.key] || "", alt = await freeBox(slug, nx);
+    box.innerHTML = `<div class="qresult" style="${C("mint")}"><span class="medal small">${ico("check")}</span><h1>You've started ${esc(p.title)}</h1>
+        <p>Next: <b>${esc(nx.title)}</b>${/[?!.]$/.test(nx.title) ? "" : "."} ${esc(VERB[nx.type])}${nx.length ? `, ${esc(nx.length)}` : ""}${free}.</p></div>
+      <a class="btn wide" href="#/path/${slug}/work/${nx.id}">Go to your first lesson</a>${alt}<a class="linkbtn" href="#/path/${slug}">See the whole path</a>`;
+    box.querySelector("h1").tabIndex = -1; box.querySelector("h1").focus();
+  } });
+  box.querySelector("[data-opt]")?.focus({ preventScroll: true });
 }
 
 async function stageView(slug, num) {
@@ -1256,21 +1282,22 @@ async function stepView(slug, id, step) {
   const back = `#/path/${slug}/work/${w.id}`, color = stageColor(w.stage);
   const head = `<div class="stephead"><a class="close" href="${back}" aria-label="Back to the lesson">${ico("x")}</a>
     <div class="stepbar">${steps.map((x, j) => `<i class="${j <= k ? "on" : ""}" style="${j <= k ? `background:var(--${color}-ink)` : ""}"></i>`).join("")}</div></div>`;
-  const foot = (after ? `<a class="btn wide" href="#/path/${slug}/work/${w.id}/${after.id}">Continue: ${esc(after.title)}</a>` : `<a class="btn wide" href="${back}">Back to the lesson</a>`)
+  const foot = (cls = "btn wide") => (after ? `<a class="${cls}" href="#/path/${slug}/work/${w.id}/${after.id}">Continue: ${esc(after.title)}</a>` : `<a class="${cls}" href="${back}">Back to the lesson</a>`)
     + `<button class="linkbtn" type="button" data-report="${w.id}">Report a problem</button>`;
   if (step === "quiz") return `<div class="stack steppage">${head}<div class="quizrun" data-quizrun="${w.id}"></div></div>`;
   if (step === "get") {
-    const done = isDone(slug, w.id);
-    return `<div class="stack steppage">${head}<p class="kick" style="color:var(--${color}-ink)">${esc(steps[k].title)}</p><h1>${esc(w.title)}</h1>${ytEmbed(w.link) ? ytPlayer(w) + ytOpen(w) : openBtn(w, "btn wide")}
+    const done = isDone(slug, w.id), yt = ytEmbed(w.link);
+    const main = done ? "next" : w.link && !yt ? "open" : "done", cls = k => k === main ? "btn wide" : "btn wide ghost"; // one main button at a time
+    return `<div class="stack steppage">${head}<p class="kick" style="color:var(--${color}-ink)">${esc(steps[k].title)}</p><h1>${esc(w.title)}</h1>${yt ? ytPlayer(w) + ytOpen(w) : openBtn(w, cls("open"))}
       <div class="getcard">${[["Length", esc(w.length)], ["Edition", w.edition && inline(w.edition)], ["Where to get it", w.access.note && `${accessBadge(w.access)} ${inline(w.access.note)}`], ["Note", w.note && inline(w.note)]].filter(([, v]) => v).map(([t, v]) => `<div><small>${t}</small><p>${v}</p></div>`).join("")}</div>
       ${await freeBox(slug, w)}${planCard(slug, w)}
       <p class="muted">Take your time with it. Come back and tick it off when you've finished.</p>
-      <button class="btn wide ${done ? "ghost " : ""}donebtn" type="button" data-done="${w.id}" aria-pressed="${done}">${done ? ico("check") + DONE_VERB[w.type] : `I've finished it: mark as ${DONE_VERB[w.type].toLowerCase()}`}</button>
-      ${foot}</div>`;
+      <button class="${cls("done")} donebtn" type="button" data-done="${w.id}" aria-pressed="${done}">${done ? ico("check") + DONE_VERB[w.type] : `I've finished it: mark as ${DONE_VERB[w.type].toLowerCase()}`}</button>
+      ${foot(done ? "btn wide" : "linkbtn")}</div>`;
   }
   const name = { understand: "Understand", analyse: "Analyse", scholar: "Scholar" }[step];
   return `<div class="stack steppage">${head}<p class="kick" style="color:var(--${color}-ink)">${esc(steps[k].title)}</p><h1>${esc(w.title)}</h1>
-    <div class="txt">${md(layerOf(w, name).body)}</div>${foot}</div>`;
+    <div class="txt">${md(layerOf(w, name).body)}</div>${foot()}</div>`;
 }
 
 // --- the map: depth gauge, stages, works, side branches and bridges ---------------
@@ -1334,8 +1361,8 @@ function runQuiz(box, ctx) {
   let i = 0, right = 0, combo = 0;
   const show = () => {
     const q = qs[i], opts = q.kind === "mc" ? shuffle(q.opts) : []; // options are written correct-first, so shuffle them
-    box.innerHTML = `<div class="qprog"><i style="width:${(i / qs.length) * 100}%;background:var(--${color}-ink)"></i></div>
-      <div class="qcard"><span class="kind">${q.kind === "mc" ? "Choose the answer" : "Fill in the blank"} · ${i + 1} of ${qs.length}</span>${q.from ? `<span class="from">About: ${esc(q.from)}</span>` : ""}
+    box.innerHTML = `${qs.length > 1 ? `<div class="qprog"><i style="width:${(i / qs.length) * 100}%;background:var(--${color}-ink)"></i></div>` : ""}
+      <div class="qcard"><span class="kind">${q.kind === "mc" ? "Choose the answer" : "Fill in the blank"}${qs.length > 1 ? ` · ${i + 1} of ${qs.length}` : ""}</span>${q.from ? `<span class="from">About: ${esc(q.from)}</span>` : ""}
         <h2 class="qt">${q.kind === "mc" ? inline(q.q) : inline(q.q).replace(/_{3,}|<strong>_<\/strong>|<em>_<\/em>/, '<input type="text" id="blank" aria-label="Your answer" autocomplete="off" spellcheck="false">')}</h2>
         ${q.kind === "mc" ? `<div class="opts">${opts.map((o, k) => `<button type="button" data-opt="${k}">${inline(o.text)}</button>`).join("")}</div>` : ""}</div>
       <div class="qfoot"><button class="btn wide" type="button" data-check disabled>Check</button></div>`;
@@ -1354,7 +1381,7 @@ function runQuiz(box, ctx) {
       if (inp) { inp.disabled = true; inp.classList.add(ok ? "right" : "wrong"); }
       if (!ok) box.querySelector(".qcard").classList.add("shake");
       box.querySelector(".qfoot").outerHTML = `<div class="qfoot fb ${ok ? "ok" : "no"}"><div><b>${ok ? PRAISE[Math.floor(Math.random() * PRAISE.length)] : "Not quite."}</b>${ok && combo >= 3 ? ` <span class="combo">${ico("flame")}${combo} in a row</span>` : ""} ${ok ? "" : `The answer is “${shown}”. `}${inline(q.why)}</div>
-        <button class="btn wide" type="button" data-nextq>${i + 1 < qs.length ? "Continue" : "See your result"}</button></div>`;
+        <button class="btn wide" type="button" data-nextq>${i + 1 < qs.length || qs.length === 1 ? "Continue" : "See your result"}</button></div>`;
       const nx = box.querySelector("[data-nextq]"); nx.focus();
       nx.addEventListener("click", () => { i++; i < qs.length ? show() : finish(); });
     });
@@ -1595,8 +1622,8 @@ const storyCard = () => {
   const { w, n, cards, slug } = story, c = cards[n], done = isDone(slug, w.id);
   return `<div class="story"><div class="tapzones${c.last ? " backonly" : ""}">${n ? `<button type="button" data-step="-1" aria-label="Previous card"></button>` : "<span></span>"}${c.last ? "" : `<button type="button" data-step="1" aria-label="Next card"></button>`}</div>
       <span class="kicker">${esc(c.kicker)}</span>${c.title ? `<h2>${esc(c.title)}</h2>` : ""}<div class="storytxt">${c.html}</div></div>
-    ${c.last ? `<div class="row" style="flex-direction:column">${w.quiz.length ? `<a class="btn" href="#/path/${slug}/work/${w.id}/quiz">Take the quiz</a>` : ""}
-        <a class="btn ghost" href="#/path/${slug}/work/${w.id}/get">${esc(GET_TITLE[w.type] || "Get it")}: where to find it</a>
+    ${c.last ? `<div class="row" style="flex-direction:column"><a class="btn${w.link ? " ghost" : ""}" href="#/path/${slug}/work/${w.id}/get">${esc(GET_TITLE[w.type] || "Get it")}: where to find it</a>
+        ${w.quiz.length ? `<a class="btn ghost" href="#/path/${slug}/work/${w.id}/quiz">Take the quiz</a>` : ""}
         <button class="btn ghost donebtn" type="button" data-done="${w.id}" aria-pressed="${done}">${done ? ico("check") + DONE_VERB[w.type] : `Mark as ${DONE_VERB[w.type].toLowerCase()}`}</button>
         ${cards.length > 1 ? `<button class="linkbtn" type="button" data-step="-1">← Back to the previous card</button>` : ""}</div>`
       : `<p class="hint">Tap the right side, or press →, to continue. Tap the left side, or press ←, to go back</p>`}`;
@@ -1722,6 +1749,7 @@ const ROUTES = [
   [/^#\/field\/([\w-]+)$/, m => fieldView(m[1]), "atlas"],
   [/^#\/poi\/([\w-]+)$/, m => poiView(m[1]), "atlas"],
   [/^#\/path\/([\w-]+)$/, m => pathView(m[1]), "home"],
+  [/^#\/path\/([\w-]+)\/start$/, m => warmView(m[1]), "home"],
   [/^#\/path\/([\w-]+)\/map$/, m => mapView(m[1]), "home"],
   [/^#\/path\/([\w-]+)\/stage\/(\d+)$/, m => stageView(m[1], +m[2]), "home"],
   [/^#\/path\/([\w-]+)\/work\/([\w-]+)$/, m => workView(m[1], m[2]), "home"],
@@ -1843,6 +1871,7 @@ document.addEventListener("mouseover", prefetch, { passive: true });
 document.addEventListener("click", async e => {
   const t = e.target.closest("button, a, [data-close]"); if (!t) return;
   const d = t.dataset, slug = (location.hash.match(/#\/path\/([\w-]+)/) || [])[1];
+  if ("warmq" in d) return warmQuestion(slug);
   if (t.classList.contains("ytplay")) {
     const f = document.createElement("iframe");
     f.src = d.yt + (d.yt.includes("?") ? "&" : "?") + "autoplay=1"; f.title = t.getAttribute("aria-label");

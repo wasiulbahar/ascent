@@ -20,8 +20,8 @@
 <ol id="out"></ol>
 <iframe id="app" title="App under test"></iframe>
 <script type="module">
-import { parsePath } from "../src/content.js?v=35";
-import { PATHS } from "../src/paths.js?v=35";
+import { parsePath } from "../src/content.js?v=37";
+import { PATHS } from "../src/paths.js?v=37";
 
 const frame = document.getElementById("app"), out = document.getElementById("out");
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -344,6 +344,30 @@ const TESTS = {
       if (strip($$("[data-opt]")[0].innerHTML) === strip(first.opts.find(o => o.ok).text)) firstIsCorrect++;
     }
     ok(firstIsCorrect < 4, "the right answer came first every time");
+  },
+  async "every path has a warm-up and can be started free"() {
+    const get = async f => (await fetch(`../data/${f}.json`, { cache: "no-store" })).json(), warm = await get("warmups"), alts = await get("alts");
+    for (const m of PATHS) {
+      const w = warm[m.slug], p = await getPath(m.slug);
+      ok(w?.h && w.s && w.q && w.o?.length === 3 && new Set(w.o).size === 3, `${m.slug}: warm-up missing or incomplete`);
+      ok(p.works[0].access.key !== "paid" || alts[m.slug]?.[1], `${m.slug}: paid first lesson with no free option`);
+    }
+  },
+  async "the warm-up runs from the path page to the first lesson, even after a wrong answer"() {
+    await fresh("#/path/art-history");
+    (await until(() => $("a[href='#/path/art-history/start']"), "Take the first step")).click();
+    (await until(() => $("[data-warmq]"), "the warm-up story")).click();
+    const w = (await (await fetch("../data/warmups.json")).json())["art-history"];
+    (await until(() => $$("[data-opt]").find(b => b.textContent === w.o[1]), "the question")).click();
+    $("[data-check]").click();
+    (await until(() => $("[data-nextq]"), "Continue")).click();
+    await until(() => /You've started/.test($("#warm h1")?.textContent || ""), "You've started");
+    ok($("#warm .freebox a"), "a paid first lesson should offer the free option");
+    ok(!stored("ascent-progress").length, "the warm-up must not tick a lesson");
+    $("#warm a.btn.wide").click();
+    await until(() => frame.contentWindow.location.hash.includes("/work/"), "the first lesson");
+    await go("#/path/art-history");
+    await until(() => /^Continue:/.test($("main .btn")?.textContent.trim() || ""), "the path to say Continue");
   },
   async "the map expands a stage to show its works"() {
     await fresh("#/path/history/map");

@@ -2,7 +2,7 @@
 // description) and sitemap.xml. Each page sends people straight on to the path in the app.
 // Run after adding or changing paths.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { parsePath } from "../src/content.js";
+import { parsePath, splitGoals } from "../src/content.js";
 import { PATHS } from "../src/paths.js";
 
 const BASE = "https://wasiulbahar.com/ascent/";
@@ -15,6 +15,7 @@ for (const m of PATHS) {
   const p = parsePath(readFileSync(new URL(`../paths/${m.slug}.md`, import.meta.url), "utf8"));
   const title = `${m.title}: a guided learning path | Ascent`;
   const desc = plain(p.lede).slice(0, 200);
+  const skills = splitGoals(p.blocks.find(b => b.kind === "goals")?.body).skills.map(plain);
   const url = `${BASE}p/${m.slug}.html`, app = `../#/path/${m.slug}`;
   writeFileSync(new URL(`../p/${m.slug}.html`, import.meta.url), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -25,7 +26,7 @@ for (const m of PATHS) {
 <meta property="og:url" content="${url}"><meta property="og:image" content="${BASE}icons/share-card.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta http-equiv="refresh" content="0;url=${app}"><script>location.replace("${app}")</script>
-</head><body><h1>${esc(m.title)}</h1><p>${esc(desc)}</p><p><a href="${app}">Open the path in Ascent</a></p></body></html>
+</head><body><h1>${esc(m.title)}</h1><p>${esc(desc)}</p><h2>By the end, you'll be able to</h2><ul>${skills.map(s => `<li>${esc(s)}</li>`).join("")}</ul><p><a href="${app}">Open the path in Ascent</a></p></body></html>
 `);
   urls.push(url);
 }
