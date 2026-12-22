@@ -1,16 +1,16 @@
 // Ascent app: hash router and screens. Content comes from paths/*.md (parsed by content.js).
-import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=39";
-import { PATHS, DOMAINS } from "./paths.js?v=39";
-import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=39";
+import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=40";
+import { PATHS, DOMAINS } from "./paths.js?v=40";
+import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=40";
 // approved map edits (supabase/week7.sql) are applied on top of the published map for everyone
 hooks.changes = async () => { if (!sb) return []; const { data, error } = await sb.from("tax_changes").select("id,kind,target,payload,note").eq("status", "approved").order("id"); return error ? [] : data; };
-import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=39";
+import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=40";
 // Admin and reviewer screens load only when someone opens them (most visitors never do).
 let adminMod = null;
-const admin = () => adminMod ||= import("./admin.js?v=39").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
-import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=39";
-import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=39";
-import { ridge } from "./ridge.js?v=39";
+const admin = () => adminMod ||= import("./admin.js?v=40").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
+import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=40";
+import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=40";
+import { ridge } from "./ridge.js?v=40";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -57,7 +57,7 @@ function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; 
 const cache = new Map();
 async function getPath(slug) {
   if (!cache.has(slug)) {
-    cache.set(slug, fetch(`paths/${slug}.md?v=39`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
+    cache.set(slug, fetch(`paths/${slug}.md?v=40`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
       .then(async p => { const ok = (await approvedSoon())[slug]?.book || {}; for (const w of p.works) if (!w.link && ok[w.id]) w.link = ok[w.id].url; return p; }));
   }
   return cache.get(slug);
@@ -200,38 +200,32 @@ const statuses = (slug, p) => pathStatuses(p, accOf(slug));
 const pct = x => `${Math.round(x * 100)}%`;
 
 // --- screens -----------------------------------------------------------------
-const POPULAR = ["psychology", "programming", "history", "personal-finance", "astronomy", "philosophy"];
-const FIRST = ["psychology", "astronomy", "philosophy"];
+// the six subjects a newcomer sees first, each with one line on why
+const POPULAR = { psychology: "Why you think what you think", astronomy: "From the night sky to black holes", philosophy: "The big questions, argued well",
+  programming: "Make a computer do what you want", history: "How the world got here", "personal-finance": "Manage your own money" };
 // a path's mountain, small: pale until its stages are finished
 const peak = (slug, p) => { const sts = p ? statuses(slug, p) : [], here = p ? hereStage(sts) : -1;
   return `<span class="peak">${ridge(slug, { w: 320, h: 190, top: 38, done: sts.map(s => s.state === "passed"), here: sts[here]?.state === "passed" ? 6 : here }).svg}</span>`; };
-const pathCard = (m, sub, p) => `<a class="card climbcard" href="#/path/${m.slug}">${peak(m.slug, p)}<h2>${esc(m.title)}</h2>${stTag(m.slug)}<small>${sub}</small></a>`;
+const pathCard = (m, sub, p) => `<a class="card climbcard" href="#/path/${m.slug}">${peak(m.slug, p)}<h2>${ico(m.icon)}${esc(m.title)}</h2>${stTag(m.slug)}<small>${sub}</small></a>`;
 async function homeView() {
   const seen = visited(), begun = PATHS.filter(m => seen.has(m.slug + ":warmup") || [...progress.done].some(k => k.startsWith(m.slug + ":")));
   const [paths] = await Promise.all([Promise.all(begun.map(async m => ({ ...m, data: await getPath(m.slug).catch(() => null) }))), loadStatus()]);
   const started = paths.filter(p => p.data && nextWork(p.slug, p.data)).sort((a, b) => !!doneCount(b.slug, b.data.works) - !!doneCount(a.slug, a.data.works));
   const cont = started[0];
   const nx = cont && nextWork(cont.slug, cont.data);
-  const picks = prefs() ? picksFor(prefs()) : FIRST.map(x => PATHS.find(p => p.slug === x)).filter(Boolean);
-  const topic = a => { const k = PATHS.filter(p => p.doms.includes(a.slug)).length;
-    return `<a class="topic" href="#/area/${a.slug}">${ico(a.icon)}<span><b>${esc(a.short)}</b><small>${k ? `${k} path${k > 1 ? "s" : ""}` : "No path yet"}</small></span></a>`; };
+  const going = new Set(begun.map(m => m.slug)), mine = !!prefs()?.areas?.length;
+  const picks = (mine ? picksFor(prefs(), 6 + begun.length) : Object.keys(POPULAR).map(x => PATHS.find(p => p.slug === x)).filter(Boolean)).filter(m => !going.has(m.slug)).slice(0, 6);
   return `<div class="stack">
     <div style="display:grid;gap:6px">${cont ? `<h1>Ready for your next lesson?</h1>`
-      : `<h1>What do you want to learn?</h1><p class="lede">Pick a subject. Your first step takes two minutes and costs nothing.</p>
-         <button class="linkbtn" type="button" data-welcome>New here? How Ascent works in 30 seconds</button>`}</div>
+      : `<h1>What do you want to learn?</h1><p class="lede">Pick a subject. Your first step takes two minutes and costs nothing.</p>`}</div>
     ${cont ? `<section class="nextup">${peak(cont.slug, cont.data)}<div class="do"><p class="muted">${esc(cont.title)}, stage ${nx.stage.num} of ${cont.data.stages.length}. ${doneCount(cont.slug, cont.data.works)} of ${cont.data.works.length} lessons done.</p>
       <h2>${esc(nx.title)}</h2><p>${esc([VERB[nx.type], nx.length].filter(Boolean).join(", "))}. ${{ free: "Free.", "free-and-paid": "Partly free.", paid: "Buy it, or borrow it from a library." }[nx.access.key] || ""}</p>
       <a class="btn" href="#/path/${cont.slug}/work/${nx.id}">Continue</a></div></section>` : ""}
     ${xpState().total ? todayCard() : ""}
     ${await (async () => { const n = await rvDueCount().catch(() => 0); return n ? `<a class="nextwork" href="#/practice"><small>Daily review</small><b>${n} question${n > 1 ? "s" : ""} ready</b><small>About ${Math.max(1, Math.round(n * 0.4))} minute${n > 2 ? "s" : ""}, from lessons you've finished</small>${ico("chev")}</a>` : ""; })()}
-    <form id="homesearch" role="search" class="row" style="flex-wrap:nowrap"><input type="search" id="homeq" class="bigsearch" placeholder="Try psychology, black holes, Darwin…" aria-label="Search everything" autocomplete="off"><button class="btn" type="submit" aria-label="Search">${ico("search")}</button></form>
-    ${cont ? "" : `<div class="picks popular" aria-label="Popular subjects">${POPULAR.map(x => PATHS.find(p => p.slug === x)).filter(Boolean).map(m => `<a class="pick" href="#/path/${m.slug}">${ico(m.icon)}${esc(m.title)}</a>`).join("")}</div>`}
-    <section><p class="label">${prefs() ? "Picked for you" : "Good first paths"}</p><div class="grid">${picks.map(m => pathCard(m, "First step: two minutes, free")).join("")}</div></section>
-    <section><p class="label">Browse by area</p>
-      <div class="topics">${DOMAINS.slice(0, 6).map(topic).join("")}</div>
-      <details class="more"><summary>Show all ${DOMAINS.length} areas</summary><div class="topics">${DOMAINS.slice(6).map(topic).join("")}</div></details>
-    </section>
-    <a class="btn ghost" href="#/atlas" style="justify-self:start">See all subjects</a>
+    <form id="homesearch" role="search"><input type="search" id="homeq" class="bigsearch" placeholder="Search ${PATHS.length} subjects" aria-label="Search ${PATHS.length} subjects" autocomplete="off"><button type="submit" aria-label="Search">${ico("search")}</button></form>
+    <section>${cont || mine ? `<h2>${cont ? "Start another climb" : "Picked for you"}</h2>` : ""}<div class="grid">${picks.map(m => pathCard(m, POPULAR[m.slug] || esc(DOMAINS.find(a => m.doms.includes(a.slug)).short))).join("")}</div></section>
+    <div class="row"><a class="btn ghost" href="#/atlas">See all subjects</a>${cont ? "" : `<button class="btn ghost" type="button" data-welcome>How Ascent works</button>`}</div>
     ${!auth.user && sb ? `<p class="muted small"><a href="#/signin">Sign in</a> to save your progress on every device. No password needed.</p>` : ""}
     ${footer()}
   </div>`;
@@ -394,7 +388,7 @@ function tourCard() {
 // --- map of knowledge: 17 domains, their fields as a graph, and cross-cutting collections ---
 // Data and rules: src/taxonomy.js. A field with several homes appears under each of them,
 // but it is one entity with one page (#/field/<id>).
-const atlas = { open: new Set(), q: "", view: "domains", live: {}, t: null, ready: false, soon: false, lit: new Map() };
+const atlas = { open: new Set(), q: "", view: "domains", tree: "", live: {}, t: null, ready: false, soon: false, lit: new Map() };
 const domSlug = id => id.replace(/^d:/, "");
 // Paths with any progress. Only these are fetched for lists: fetching all ~800 path files was 24 MB.
 // Review status of each path, from path_status (set in Admin › Paths): shown as a coloured dot.
@@ -415,7 +409,7 @@ const stCounts = ps => ["ready", "checking"].map(k => [k, ps.filter(p => stOf(p.
 const legend = () => anyChecked() ? `<div class="legend" aria-label="What the dots mean"><span>${sdot("ready")}<b>Checked by experts</b></span><span>${sdot("checking")}<b>Being checked</b>: you can use it now</span></div>` : "";
 // data/index.json (tools/build_index.mjs): every path's stages, works and free-work count
 let ixP = null;
-const loadIx = () => ixP ||= fetch("data/index.json?v=39").then(r => r.json()).catch(() => ({}));
+const loadIx = () => ixP ||= fetch("data/index.json?v=40").then(r => r.json()).catch(() => ({}));
 const freeLine = (ix, slug) => ix[slug] ? `${ix[slug].f} of ${ix[slug].w.length} lessons free` : "6 stages";
 const touched = () => { const s = new Set(); for (const k of [...progress.done, ...progress.best.keys(), ...progress.skips]) s.add(k.split(":")[0]); return s; };
 async function liveStats() {
@@ -441,40 +435,32 @@ const treeFilters = () => `<div class="row seg" role="group" aria-label="Which s
   ${(anyChecked() ? [["all", "All paths", !atlas.ready], ["ready", "Checked by experts", atlas.ready]] : []).map(([v, l, on]) => `<button type="button" class="btn small ${on ? "" : "ghost"}" data-tfilt="${v}" aria-pressed="${on}">${l}</button>`).join("")}
   <button type="button" class="btn small ${atlas.soon ? "" : "ghost"}" data-tfilt="soon" aria-pressed="${atlas.soon}">Show subjects without a path yet</button></div>`;
 async function atlasView() {
-  const [t, p] = await Promise.all([loadTax(), loadPoi().catch(() => null), liveStats(), loadStatus()]); atlas.t = t; atlas.p = p; atlas.lit = litCounts(t);
+  const [t, p] = await Promise.all([loadTax(), loadPoi().catch(() => null), searchData(), liveStats(), loadStatus()]); atlas.t = t;
   const E = Object.values(t.entities), fields = E.filter(e => ["discipline", "subdiscipline", "specialisation"].includes(e.t)).length;
   const L = Object.values(atlas.live), passed = L.reduce((n, x) => n + x.passed, 0);
   return `<div class="stack">
-    <div style="display:grid;gap:8px"><h1>Explore</h1><p class="lede">Every subject, sorted by area. Open an area to see its paths.</p></div>
-    ${touched().size ? "" : `<p class="muted">New here? <a href="#/">Pick a first path</a> instead.</p>`}
-    ${legend()}
-    <div class="row atlasbar"><input type="search" id="atlasq" placeholder="Find a subject, such as genetics" aria-label="Find a subject" value="${esc(atlas.q)}" autocomplete="off"></div>
-    ${treeFilters()}
-    <div class="row seg" role="group" aria-label="Group by">${[["domains", "By area"], ["collections", "Across areas"]].map(([v, l]) => `<button type="button" class="linkbtn${atlas.view === v ? " on" : ""}" data-atlasview="${v}" aria-pressed="${atlas.view === v}">${l}</button>`).join("")}</div>
+    <div style="display:grid;gap:8px">${atlas.view === "domains" ? `<h1>Explore</h1><p class="lede">Every subject, sorted by area. Open one to see its paths.</p>` : `<h1>Ideas shared across areas</h1><p class="lede">Methods, questions and themes that many subjects have in common.</p>`}</div>
+    <input type="search" id="atlasq" class="bigsearch" placeholder="Search ${PATHS.length} subjects" aria-label="Search ${PATHS.length} subjects" value="${esc(atlas.q)}" autocomplete="off">
     <div id="atlasbody">${atlasBody()}</div>
-    <section><p class="label">More ways to explore</p><div class="row"><a class="btn ghost" href="#/explore?view=timeline">${ico("chart")}Timeline</a><a class="btn ghost" href="#/explore?view=map">${ico("globe")}World map</a></div></section>
+    <section><p class="label">More ways to explore</p><div class="row"><a class="btn ghost" href="#/explore?view=timeline">${ico("chart")}Timeline</a><a class="btn ghost" href="#/explore?view=map">${ico("globe")}World map</a><button type="button" class="btn ghost" data-atlasview="${atlas.view === "domains" ? "collections" : "domains"}">${ico("layers")}${atlas.view === "domains" ? "Ideas shared across areas" : "Back to the areas"}</button></div></section>
     <details class="more"><summary>Numbers</summary>
       <div class="stats">${[["Areas", t.domains.length], ["Subjects", fields], ["Methods and shared ideas", E.length - fields], ["Points of interest", p ? p.items.length.toLocaleString("en") : "–"], ["Paths", PATHS.length], ["Paths you've started", L.filter(x => x.started).length], ["Stages you've passed", passed]]
         .map(([k, v]) => `<div class="stat"><small>${k}</small><b>${v}</b></div>`).join("")}</div>
       <p class="muted small">Subject list: the Universal Academic Knowledge Base, version 1.1 (draft, 21 November 2026).</p></details>
   </div>`;
 }
+// Explore: the six broadest areas as mountains, the rest behind one tap. Searching here is the same search as everywhere else.
+const TOP_AREAS = ["natural-sciences", "social-and-behavioural-sciences", "humanities-and-historical-studies", "computer-information-and-data-sciences", "economics-business-finance-and-management", "medical-health-and-care-sciences"];
+const areaCard = D => { const ps = PATHS.filter(p => p.doms.includes(D.slug));
+  return `<a class="card climbcard" href="#/area/${D.slug}"><span class="peak">${ridge(D.slug, { w: 320, h: 150, top: 10, done: [], here: -1, bare: true }).svg}</span><h2>${esc(D.short)}</h2><small>${stCounts(ps)}${ps.length} path${ps.length > 1 ? "s" : ""}</small></a>`; };
 function atlasBody() {
-  const t = atlas.t, q = atlas.q.trim();
-  if (q) {
-    const ids = search(t, q);
-    return ids.length ? `<p class="label">${ids.length === 40 ? "First 40 matches" : `${ids.length} match${ids.length > 1 ? "es" : ""}`}</p><ul class="results">${ids.map(id => { const e = t.entities[id], r = routes(t, id)[0], k = atlas.lit.get(id) || 0;
-      return `<li><a href="#/field/${id}"><b>${markQ(e.n, q)}</b><small>${r.length > 1 ? r.slice(0, -1).map(x => esc(nameOf(t, x))).join(" › ") + " › " : ""}${esc(nameOf(t, id))} · ${k ? `${k} path${k > 1 ? "s" : ""}` : "no path yet"}</small></a></li>`; }).join("")}</ul>`
-      + poiResults(q) : poiResults(q) || `<p class="muted">Nothing matches “${esc(q)}” yet. Try a broader word.</p>`;
-  }
+  const t = atlas.t;
+  if (atlas.q.trim()) return `<div class="stack">${searchResults(atlas.q)}</div>`;
   if (atlas.view === "collections") return `<ul class="tree atlas">${t.collections.map(c => { const ex = atlas.open.has(c.id);
-    return `<li><button class="node" type="button" data-atlas="${c.id}" aria-expanded="${ex}"><span class="ni">${ico("layers")}</span><span><b>${esc(c.n)}</b><small>${c.members.length} items</small></span>${ico("chev", "i chev")}</button>
+    return `<li><button class="node" type="button" data-atlas="${c.id}" aria-expanded="${ex}"><span class="ni">${ico("layers")}</span><span><b>${esc(c.n)}</b><small>${c.members.length} subjects</small></span>${ico("chev", "i chev")}</button>
       ${ex ? `<div class="subs">${c.members.map(m => `<a href="#/field/${m}">${esc(nameOf(t, m))}</a>`).join("")}</div>` : ""}</li>`; }).join("")}</ul>`;
-  return `<ul class="tree atlas">${DOMAINS.map(D => { const id = "d:" + D.slug, ex = atlas.open.has(id), ds = children(atlas.t, id).filter(showsField), ps = PATHS.filter(p => p.doms.includes(D.slug));
-    if (!atlas.soon && !atlas.lit.get(id)) return "";
-    return `<li><button class="node" type="button" data-atlas="${id}" aria-expanded="${ex}"><span class="ni">${ico(D.icon)}</span>
-      <span><b>${esc(D.title)}</b><small>${ps.length ? `${stCounts(ps)}${ps.length} path${ps.length > 1 ? "s" : ""}` : "No path yet"}</small></span>${ico("chev", "i chev")}</button>
-      ${ex ? `<ul>${ds.map(f => fieldRow(f)).join("") || `<li class="muted">No paths here yet.</li>`}<li><a class="linkbtn" href="#/area/${D.slug}">See all of ${esc(D.short)}</a></li></ul>` : ""}</li>`; }).join("")}</ul>`;
+  const top = TOP_AREAS.map(s => DOMAINS.find(D => D.slug === s)), rest = DOMAINS.filter(D => !top.includes(D));
+  return `<div class="grid">${top.map(areaCard).join("")}</div><details class="more"><summary>Show the other ${rest.length} areas</summary><div class="grid">${rest.map(areaCard).join("")}</div></details>`;
 }
 // a subject row: first the paths you can start (cards with a Start button), then its topics as a plain list
 const pathRow = slug => { const L = atlas.live[slug]; if (!L) return "";
@@ -491,8 +477,6 @@ function fieldRow(id) {
       ${kids.length > N ? `<button class="linkbtn" type="button" data-atlas="${id}" aria-expanded="${ex}">${ex ? "Show fewer" : `Show all ${kids.length}`}</button>` : ""}` : ""}
   </div></li>`;
 }
-const poiResults = q => { const r = atlas.p ? searchPoi(atlas.p, q) : []; return r.length ? `<p class="label" style="margin-top:14px">Points of interest</p><ul class="results">${r.map(it =>
-  `<li><a href="#/poi/${it.id}"><b>${markQ(it.n, q)}</b><small>${esc(POI_LABEL[it.ty] || it.ty)} · studied in ${it.h.slice(0, 2).map(h => esc(nameOf(atlas.t, h))).join(", ")}</small></a></li>`).join("")}</ul>` : ""; };
 const markQ = (s, q) => { const i = s.toLowerCase().indexOf(q.toLowerCase()); return i < 0 ? esc(s) : esc(s.slice(0, i)) + `<mark>${esc(s.slice(i, i + q.length))}</mark>` + esc(s.slice(i + q.length)); };
 
 // --- one field: where it sits (every home), its branches, collections, paths and source ----
@@ -513,7 +497,7 @@ async function fieldView(id) {
       <ul class="homes">${rs.map(r => `<li>${r.map(link).join(" › ")}</li>`).join("")}</ul></section>
     ${kids.length ? `<section class="section"><h2>Inside this subject (${kids.length})</h2><div class="subs">${kids.map(k => { const n = (t.downs[k] || []).length; return `<a href="#/field/${k}">${esc(nameOf(t, k))}${n ? ` <i>${n}</i>` : ""}</a>`; }).join("")}</div></section>` : ""}
     ${cols.length ? `<section class="section"><h2>Also part of</h2><div class="subs">${cols.map(c => `<span>${esc(c.n)}</span>`).join("")}</div></section>` : ""}
-    ${(cv => cv.length ? `<section class="section"><h2>Covered in</h2><p class="muted">Path stages that teach ${esc(e.n)}.</p><ul class="results">${cv.map(({ x, s, via }) => `<li><a href="#/path/${x.m.slug}/stage/${s.num}"><b>${esc(x.m.title)}, stage ${s.num}: ${esc(s.name)}</b>${via ? `<small>Through ${esc(nameOf(t, via))}</small>` : ""}</a></li>`).join("")}</ul></section>` : "")(coveredIn(await searchData(), id))}
+    ${(cv => cv.length ? `<section class="section"><h2>Covered in</h2><p class="muted">Path stages that teach ${esc(e.n)}.</p>${shortList(cv.map(({ x, s, via }) => `<li><a href="#/path/${x.m.slug}/stage/${s.num}"><b>${esc(x.m.title)}, stage ${s.num}: ${esc(s.name)}</b>${via ? `<small>Through ${esc(nameOf(t, via))}</small>` : ""}</a></li>`))}</section>` : "")(coveredIn(await searchData(), id))}
     <section class="section" id="guidesec"></section>
     <section class="section" id="poisec"><p class="muted">Loading points of interest…</p></section>
     ${(c => c.codes.length ? `<section class="section"><h2>Classification codes</h2>
@@ -618,9 +602,9 @@ let guideIndex = null;
 const LEVEL_TEXT = { beginner: "Start here", intermediate: "Next", advanced: "Go deeper" };
 async function mountGuide(id) {
   const box = $("#guidesec"); if (!box) return;
-  guideIndex ||= await fetch("guides/index.json?v=39").then(r => r.json()).catch(() => ({}));
+  guideIndex ||= await fetch("guides/index.json?v=40").then(r => r.json()).catch(() => ({}));
   if (!guideIndex[id]) return box.remove();
-  const g = parseGuide(await fetch(`guides/${id}.md?v=39`).then(r => r.text()));
+  const g = parseGuide(await fetch(`guides/${id}.md?v=40`).then(r => r.text()));
   box.innerHTML = `<h2>Starter guide</h2>
     <div class="txt">${md(g.intro)}</div>
     <ol class="guideworks">${g.works.map(w => `<li><span class="chip">${esc(LEVEL_TEXT[w.level] || w.level)}</span> <b>${inline(w.title)}</b>${accessBadge({ key: w.access })}<br><small class="muted">${esc([w.creator, w.year].filter(Boolean).join(" · "))}</small><br>${inline(w.why)}</li>`).join("")}</ol>
@@ -704,21 +688,32 @@ async function searchData() {
     works: ix[m.slug].w.map(([id, title, creator, num]) => ({ id, title, creator, stage: { num } })) } }));
   return srch.data = { t, p, paths };
 }
+// a list that starts short; the rest opens in place
+const shortList = (items, n = 5) => { const ul = x => `<ul class="results">${x.join("")}</ul>`;
+  return ul(items.slice(0, n)) + (items.length > n ? `<details class="more"><summary>Show ${items.length - n} more</summary>${ul(items.slice(n))}</details>` : ""); };
 function searchResults(q) {
   const D = srch.data; q = q.trim(); const l = q.toLowerCase();
   if (l.length < 2) return `<p class="muted">Type at least two letters. You can search paths, lessons, authors, subjects, people, events and ideas.</p>`;
   const has = s => (s || "").toLowerCase().includes(l);
-  const paths = D.paths.filter(x => has(x.m.title));
-  const works = D.paths.flatMap(x => x.p.works.filter(w => has(w.title) || has(w.creator)).map(w => ({ x, w }))).slice(0, 25);
+  // whole subjects first: a title that matches, best match on top, then subjects with the most lessons about it
+  const word = new RegExp(`(^|[^\\p{L}])${l.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "iu");
+  const rank = s => { const n = s.toLowerCase(); return n === l ? 0 : n.startsWith(l) ? 1 : word.test(n) ? 2 : 3; };
+  const byRank = name => (a, b) => rank(name(a)) - rank(name(b));
+  const paths = D.paths.filter(x => has(x.m.title)).sort(byRank(x => x.m.title));
+  const works = D.paths.flatMap(x => x.p.works.filter(w => has(w.title) || has(w.creator)).map(w => ({ x, w }))).sort(byRank(o => has(o.w.title) ? o.w.title : o.w.creator)).slice(0, 25);
   const stages = D.paths.flatMap(x => x.p.stages.filter(s => has(s.name)).map(s => ({ x, s }))).slice(0, 10);
+  const near = l.length < 3 ? [] : D.paths.filter(x => !paths.includes(x)).map(x => ({ x, k: x.p.works.filter(w => word.test(w.title) || word.test(w.creator || "")).length + x.p.stages.filter(s => word.test(s.name)).length }))
+    .filter(o => o.k).sort((a, b) => b.k - a.k).slice(0, Math.max(0, 5 - paths.length));
   const fields = search(D.t, q, 20), pois = D.p ? searchPoi(D.p, q, 25) : [];
-  const group = (title, items) => items.length ? `<section><p class="label">${title} (${items.length})</p><ul class="results">${items.join("")}</ul></section>` : "";
-  const out = group("Paths", paths.map(x => `<li><a href="#/path/${x.m.slug}"><b>${markQ(x.m.title, q)}</b><small>${x.p.stages.length} stages, ${x.p.works.length} lessons</small></a></li>`))
-    + group("Lessons", works.map(({ x, w }) => `<li><a href="#/path/${x.m.slug}/work/${w.id}"><b>${markQ(w.title, q)}</b><small>${w.creator ? markQ(w.creator, q) + " · " : ""}${esc(x.m.title)}, Stage ${w.stage.num}</small></a></li>`))
-    + group("Stages", stages.map(({ x, s }) => `<li><a href="#/path/${x.m.slug}/stage/${s.num}"><b>${markQ(s.name, q)}</b><small>${esc(x.m.title)}, Stage ${s.num}</small></a></li>`))
-    + group("Subjects", fields.map(id => { const e = D.t.entities[id], r = routes(D.t, id)[0];
-        return `<li><a href="#/field/${id}"><b>${markQ(e.n, q)}</b><small>${r.length > 1 ? r.slice(0, -1).map(x => esc(nameOf(D.t, x))).join(" › ") : ""}</small></a></li>`; }))
-    + group("People, events, works and ideas", pois.map(it => `<li><a href="#/poi/${it.id}"><b>${markQ(it.n, q)}</b><small>${esc(POI_LABEL[it.ty] || it.ty)} · studied in ${it.h.slice(0, 2).map(h => esc(nameOf(D.t, h))).join(", ")}</small></a></li>`));
+  const group = (title, items, n) => items.length ? `<section><h2>${title}</h2>${shortList(items, n)}</section>` : "";
+  const lessons = n => `${n} lesson${n > 1 ? "s" : ""}`;
+  const out = group("Paths", [...paths.map(x => `<li><a href="#/path/${x.m.slug}"><b>${markQ(x.m.title, q)}</b><small>${x.p.stages.length} stages, ${lessons(x.p.works.length)}</small></a></li>`),
+      ...near.map(({ x, k }) => `<li><a href="#/path/${x.m.slug}"><b>${esc(x.m.title)}</b><small>${k} match${k > 1 ? "es" : ""} inside this path</small></a></li>`)])
+    + group("Subject pages", fields.map(id => { const e = D.t.entities[id], r = routes(D.t, id)[0];
+        return `<li><a href="#/field/${id}"><b>${markQ(e.n, q)}</b><small>${r.length > 1 ? r.slice(0, -1).map(x => esc(nameOf(D.t, x))).join(" › ") : "What it covers and where it sits"}</small></a></li>`; }), 3)
+    + group("Lessons", works.map(({ x, w }) => `<li><a href="#/path/${x.m.slug}/work/${w.id}"><b>${markQ(w.title, q)}</b><small>${w.creator ? markQ(w.creator, q) + ", in " : ""}${esc(x.m.title)}, stage ${w.stage.num}</small></a></li>`))
+    + group("People, events and ideas", pois.map(it => `<li><a href="#/poi/${it.id}"><b>${markQ(it.n, q)}</b><small>${esc(POI_LABEL[it.ty] || it.ty)}, studied in ${it.h.slice(0, 2).map(h => esc(nameOf(D.t, h))).join(", ")}</small></a></li>`))
+    + group("Stages", stages.map(({ x, s }) => `<li><a href="#/path/${x.m.slug}/stage/${s.num}"><b>${markQ(s.name, q)}</b><small>${esc(x.m.title)}, stage ${s.num}</small></a></li>`), 3);
   return out || `<p class="muted">Nothing matches “${esc(q)}”. Try a shorter or different word.</p>`;
 }
 async function searchView(q = "") {
@@ -778,7 +773,7 @@ const centuryText = c => c === -1e9 ? "Before 3000 BCE" : c < -500 ? `${ordinal(
 function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function exploreData() {
   const [t, p] = await Promise.all([loadTax(), loadPoi()]);
-  ex.ww ||= await fetch("data/poi/when-where.json?v=39").then(r => r.json()).catch(() => ({}));
+  ex.ww ||= await fetch("data/poi/when-where.json?v=40").then(r => r.json()).catch(() => ({}));
   let items = ex.field ? poisUnder(t, p, ex.field) : p.items;
   if (ex.type) items = items.filter(i => i.ty === ex.type);
   return { t, p, items: items.map(i => ({ i, w: ex.ww[i.id] })).filter(x => x.w) };
@@ -1089,32 +1084,38 @@ async function domainView(slug) {
   const [t, ix] = await Promise.all([loadTax(), loadIx(), liveStats(), loadStatus()]); atlas.t = t; atlas.lit = litCounts(t);
   const ps = PATHS.filter(p => p.doms.includes(slug)), ds = children(t, "d:" + slug).filter(showsField), T = touched();
   const free = m => ix[m.slug] ? ix[m.slug].f / ix[m.slug].w.length : 0;
-  const start = ps.slice().sort((a, b) => ST_RANK[stOf(a.slug)] - ST_RANK[stOf(b.slug)] || free(b) - free(a)).slice(0, 3);
-  dom.f = "all";
+  const first = AREA_FIRST[slug] || [], at = m => first.includes(m.slug) ? first.indexOf(m.slug) : first.length;
+  const start = ps.slice().sort((a, b) => ST_RANK[stOf(a.slug)] - ST_RANK[stOf(b.slug)] || at(a) - at(b)).slice(0, 6); // src/paths.js lists an area's broadest subjects first
+  ps.sort((a, b) => a.title.localeCompare(b.title));
+  if (atlas.tree !== slug) atlas.tree = "";
+  Object.assign(dom, { f: "all", all: false });
   const cards = await Promise.all(ps.map(async (m, i) => { const p = T.has(m.slug) ? await getPath(m.slug).catch(() => null) : null, n = p ? doneCount(m.slug, p.works) : 0, tot = p?.works.length || 0;
-    return `<a class="prow" href="#/path/${m.slug}" data-i="${i}" data-st="${stOf(m.slug)}" data-free="${free(m) >= 0.6 ? 1 : 0}" data-title="${esc(m.title.toLowerCase())}"><span class="ni">${ico(m.icon)}</span><span class="pt"><b>${esc(m.title)}</b><small>${stTag(m.slug)} ${p ? `${n} of ${tot} lessons done` : freeLine(ix, m.slug)}</small></span>${ico("chev")}</a>`; }));
+    return `<a class="prow" href="#/path/${m.slug}"${i < DOM_N ? "" : " hidden"} data-st="${stOf(m.slug)}" data-free="${free(m) >= 0.6 ? 1 : 0}" data-title="${esc(m.title.toLowerCase())}"><span class="ni">${ico(m.icon)}</span><span class="pt"><b>${esc(m.title)}</b><small>${stTag(m.slug)} ${p ? `${n} of ${tot} lessons done` : freeLine(ix, m.slug)}</small></span>${ico("chev")}</a>`; }));
   return `<div class="stack">
     <div class="crumbs"><a href="#/atlas">Explore</a>›<span>${esc(D.title)}</span></div>
     <div class="hero"><h1>${esc(D.title)}</h1><p class="lede">${esc(D.blurb)}. ${ps.length} path${ps.length === 1 ? "" : "s"}.</p></div>
-    ${ps.length ? `<section><p class="label">Start here</p><div class="grid">${start.map(m => pathCard(m, freeLine(ix, m.slug))).join("")}</div></section>
-    <section><p class="label">All paths in ${esc(D.short)}</p>
-      <div class="row seg" role="group" aria-label="Filter paths">${[["all", "All"], ...(anyChecked() ? [["ready", "Checked by experts"]] : []), ["free", "Mostly free"], ["az", "A to Z"]].map(([v, l], i) => `<button type="button" class="btn small ${i ? "ghost" : ""}" data-dfilt="${v}" aria-pressed="${!i}">${l}</button>`).join("")}</div>
-      <input type="search" id="domq" placeholder="Filter these paths…" aria-label="Filter these paths" autocomplete="off" style="margin:10px 0">
-      <div class="prows" id="dompaths">${cards.join("")}</div><p class="muted" id="domnone" hidden>No paths match. Try “All”.</p></section>`
+    ${ps.length ? `<section><h2>Good places to start</h2><div class="grid">${start.map(m => pathCard(m, freeLine(ix, m.slug))).join("")}</div></section>
+    <section class="allpaths"><h2>All ${ps.length} paths, A to Z</h2>
+      <input type="search" id="domq" class="bigsearch" placeholder="Search ${esc(D.short.toLowerCase())}" aria-label="Search ${esc(D.short.toLowerCase())}" autocomplete="off">
+      <div class="row seg" role="group" aria-label="Which paths to show">${[["all", "All"], ...(anyChecked() ? [["ready", "Checked by experts"]] : []), ["free", "Mostly free"]].map(([v, l], i) => `<button type="button" class="btn small ${i ? "ghost" : ""}" data-dfilt="${v}" aria-pressed="${!i}">${l}</button>`).join("")}</div>
+      <div class="prows" id="dompaths">${cards.join("")}</div><p class="muted" id="domnone" hidden>No paths match. Try a shorter word, or “All”.</p>
+      <button class="btn ghost" type="button" id="dommore" data-domall${ps.length > DOM_N ? "" : " hidden"}>Show all ${ps.length} paths</button></section>`
       : `<p class="soon">No paths in this area yet. You can still look through its subjects below.</p>`}
-    <section><p class="label">What's in this area</p><p class="muted small">Each subject shows the paths you can start, then what is inside it.</p>${treeFilters()}<ul class="tree atlas">${ds.map(f => fieldRow(f)).join("") || `<li class="muted">No paths here yet.</li>`}</ul></section>
+    <details class="more" id="areatree"${atlas.tree ? " open" : ""}><summary>See how this area fits together</summary><p class="muted small">Each subject shows the paths you can start, then what is inside it.</p>${treeFilters()}<ul class="tree atlas">${ds.map(f => fieldRow(f)).join("") || `<li class="muted">No paths here yet.</li>`}</ul></details>
     ${legend()}
   </div>`;
 }
-// topic page filters: hide and sort the path cards in place
-const dom = { f: "all" };
+// area page: the A to Z list shows DOM_N paths until someone searches or asks for them all
+const DOM_N = 20, dom = { f: "all", all: false };
+const AREA_FIRST = { "languages-literature-and-linguistic-studies": ["literature", "poetry", "creative-writing", "linguistics", "shakespeare", "mythology"] };
 function filterDom() {
   const box = $("#dompaths"); if (!box) return;
-  const q = ($("#domq")?.value || "").trim().toLowerCase(), cards = [...box.children];
-  cards.sort((a, b) => dom.f === "az" ? a.dataset.title.localeCompare(b.dataset.title) : a.dataset.i - b.dataset.i).forEach(c => box.append(c));
-  let shown = 0;
-  for (const c of cards) { const ok = (!q || c.dataset.title.includes(q)) && (dom.f !== "ready" || c.dataset.st === "ready") && (dom.f !== "free" || c.dataset.free === "1"); c.hidden = !ok; shown += ok; }
-  $("#domnone").hidden = !!shown;
+  const q = ($("#domq")?.value || "").trim().toLowerCase();
+  const fits = [...box.children].filter(c => { c.hidden = true; return (!q || c.dataset.title.includes(q)) && (dom.f !== "ready" || c.dataset.st === "ready") && (dom.f !== "free" || c.dataset.free === "1"); });
+  const show = q || dom.all ? fits : fits.slice(0, DOM_N);
+  show.forEach(c => c.hidden = false);
+  $("#domnone").hidden = !!fits.length;
+  const more = $("#dommore"); more.hidden = show.length === fits.length; more.textContent = `Show all ${fits.length} paths`;
 }
 // Where the climber is: the first stage still to pass, then any stage they skipped, else the last one.
 function hereStage(sts) {
@@ -1224,7 +1225,7 @@ function splitAbout(body) {
 
 // --- the warm-up: a path's first two minutes, a short story and one question (data/warmups.json) ---
 let warmP = null;
-const loadWarm = () => warmP ||= fetch("data/warmups.json?v=39").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
+const loadWarm = () => warmP ||= fetch("data/warmups.json?v=40").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
 async function warmView(slug) {
   if (!PATHS.some(m => m.slug === slug)) return notFound();
   const [p, all] = await Promise.all([getPath(slug), loadWarm()]), w = all[slug]; if (!w) return notFound();
@@ -1910,6 +1911,7 @@ document.addEventListener("click", async e => {
   if ("poimore" in d) { poiv.n += 60; redrawPoi(); return; }
   if (d.tfilt) { if (d.tfilt === "soon") atlas.soon = !atlas.soon; else atlas.ready = d.tfilt === "ready"; await refresh(); $(`[data-tfilt="${d.tfilt}"]`)?.focus(); return; }
   if (d.dfilt) { dom.f = d.dfilt; t.parentElement.querySelectorAll("[data-dfilt]").forEach(b => { const on = b === t; b.classList.toggle("ghost", !on); b.setAttribute("aria-pressed", on); }); filterDom(); return; }
+  if ("domall" in d) { dom.all = true; const from = [...$("#dompaths").children].filter(c => !c.hidden).length; filterDom(); [...$("#dompaths").children].filter(c => !c.hidden)[from]?.focus(); return; }
   if (d.atlasview) { atlas.view = d.atlasview; atlas.open.clear(); refresh(); return; }
   if ("certimg" in d || "certshare" in d) {
     const card = $("[data-cert]"), cv = certCanvas(card), file = `ascent-${card.dataset.cert}-certificate.png`;
@@ -1959,6 +1961,7 @@ document.addEventListener("keydown", e => {
   if ($("#layer .full") && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { const k = e.key === "ArrowRight" ? 1 : -1; ($(`[data-step="${k}"]`) || $(`[data-tstep="${k}"]`))?.click(); }
 });
 
+document.addEventListener("toggle", e => { if (e.target.id === "areatree") atlas.tree = e.target.open ? location.hash.split("/")[2] : ""; }, true);
 document.addEventListener("input", e => {
   if (e.target.id === "domq") filterDom();
   if (e.target.id === "atlasq") { atlas.q = e.target.value; $("#atlasbody").innerHTML = atlasBody(); }

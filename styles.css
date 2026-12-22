@@ -60,7 +60,7 @@ small{font-size:14.5px}mark{background:none;color:inherit;text-decoration:underl
 
 .card h2,.card h3{font-size:20px}.card:hover h2,.card:hover h3{text-decoration:underline;text-underline-offset:4px}
 /* a path card: its mountain stands on the page, and the line under it is the ground */
-.card.climbcard{border:0;padding:0;align-content:end}.climbcard .peak{border-bottom:3px solid var(--line);margin-bottom:4px}
+.card.climbcard{border:0;padding:0;align-content:end}.climbcard h2 svg.i{width:22px;height:22px;margin-right:8px;vertical-align:-4px}.climbcard .peak{border-bottom:3px solid var(--line);margin-bottom:4px}
 .peak svg{display:block;width:100%;height:auto}
 .hero{display:grid;gap:12px}.hero>.btn{justify-self:start}.hero[style]{border-radius:18px;padding:22px} /* only a stage colour makes it a panel */
 .bar{height:8px;border-radius:999px;background:var(--line);overflow:hidden}
@@ -398,7 +398,6 @@ nav.tabs a[aria-current="page"]{background:var(--lilac);color:var(--lilac-ink)}
 .stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
 .stat{border-top:3px solid var(--line);padding:10px 0;display:grid;gap:2px}
 .stat small{font-size:14.5px;font-weight:700;color:var(--muted)}.stat b{font-size:20px}
-.atlasbar{align-items:center}.atlasbar input{flex:1;min-width:200px}
 .atlas .disc{display:grid;gap:6px;padding:6px 0;max-width:640px}
 .atlas .disc small{font-size:14.5px;font-weight:700;color:var(--muted)}
 .atlas .disc.soon>b{color:var(--muted)}
@@ -421,7 +420,7 @@ nav.tabs a[aria-current="page"]{background:var(--lilac);color:var(--lilac-ink)}
 .also{font-size:14.5px;font-weight:700;color:var(--muted)}
 .results{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.results li{border-bottom:1px solid var(--line)}
 .results a{display:grid;gap:2px;padding:12px 0;color:var(--ink);text-decoration:none}
-.results a:hover{text-decoration:underline;text-underline-offset:4px}.results b{font:600 18px/1.3 var(--display)}.results small{color:var(--muted);font-size:14.5px}
+.results a:hover b{text-decoration:underline;text-underline-offset:4px}.results b{font:600 18px/1.3 var(--display)}.results small{color:var(--muted);font-size:14.5px}
 .homes{margin:0;padding-left:20px;display:grid;gap:6px}
 .seg{gap:8px}
 .codes{margin:0;padding-left:20px;display:grid;gap:6px}.codes small{color:var(--muted)}
@@ -431,7 +430,11 @@ nav.tabs a[aria-current="page"]{background:var(--lilac);color:var(--lilac-ink)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 input[type="search"].bigsearch{flex:1;min-width:0;font:inherit;height:56px;padding:0 22px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);width:100%}
 input[type="search"].bigsearch:focus{outline:0;border-color:var(--lilac-ink)}
-#homesearch .btn{flex:none;width:56px;height:56px;padding:0}#homesearch{max-width:640px}
+#homesearch{position:relative;max-width:640px}#homesearch button{position:absolute;left:6px;top:6px;width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--ink);display:grid;place-items:center}#homesearch input[type="search"].bigsearch{padding-left:54px}
+input[type="search"].bigsearch{max-width:640px}
+.row:not(.seg):has(>.btn.ghost){column-gap:24px}
+.allpaths{display:grid;gap:14px}.allpaths .btn{justify-self:start}
+section>h2+*,section>h2+.results{margin-top:12px}.section>h2+*{margin-top:0}.allpaths>h2+*{margin-top:0}
 .poilinks{font-weight:700}.poilinks a{color:inherit}
 .essaybox{margin-top:12px}.essay{max-height:420px;overflow:auto}
 .guideworks{margin:0;padding-left:22px;display:grid;gap:12px}.guideworks .chip{font-size:14.5px}
@@ -536,12 +539,8 @@ details.fold>.txt{padding:0 0 22px}
 .legend{display:grid;gap:4px;font-size:14.5px}
 .legend>span{display:flex;align-items:center;gap:2px}
 .subs a.soonl{color:var(--muted)}
-.topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 28px}
-.topic{display:flex;gap:12px;align-items:center;min-height:64px;border-top:1px solid var(--line);padding:8px 0;text-decoration:none;color:inherit}
-.topic svg.i{width:24px;height:24px;color:var(--lilac-ink)}.topic span{display:grid}.topic b{font:600 18px/1.25 var(--display)}.topic small{font-size:14.5px;color:var(--muted)}.topic:hover b{text-decoration:underline;text-underline-offset:4px}
-details.more>summary{cursor:pointer;font-weight:700;color:var(--muted);padding:10px 0;list-style:none}
-details.more>summary::before{content:"+ "}details.more[open]>summary::before{content:"− "}
-.popular .pick{text-decoration:none}
+details.more>summary{cursor:pointer;font-weight:700;color:var(--lilac-ink);padding:10px 0;list-style:none;text-decoration:underline;text-underline-offset:4px}details.more>.grid{margin-top:20px}
+details.more>summary::-webkit-details-marker{display:none}
 .seg .linkbtn.on{color:var(--ink);text-decoration:none}
 .small{font-size:14.5px}
 /* Explore subject rows: paths as cards with a Start button, topics as a plain list */

@@ -1,8 +1,8 @@
 // The path page's mountain: one function, no images. The slug decides the shape, so every path has its own.
 // Six bands, one per stage, pale until that stage is finished (done[i]); the trail is solid up to stop `here` (6 = summit, -1 = not started). `top` is the space above the summit, in the same units as h.
-// Returns the picture and the six stops on the trail, one per stage. No words go on the mountain.
+// Returns the picture and the six stops on the trail, one per stage. No words go on the mountain. `bare` leaves out the trail and flag.
 let made = 0; // several mountains can share a page, so each needs its own ids
-export function ridge(slug, { w, h, top, done, here }) {
+export function ridge(slug, { w, h, top, done, here, bare }) {
   const id = `rg${made++}`; let s = 2166136261; for (const c of slug) s = Math.imul(s ^ c.charCodeAt(0), 16777619);
   const r = () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   for (let i = 0; i < 7; i++) r();
@@ -26,6 +26,6 @@ export function ridge(slug, { w, h, top, done, here }) {
     <defs><clipPath id="${id}m"><path d="${shape}"/></clipPath><clipPath id="${id}f"><rect x="-20" y="${at(here > 5 ? 1 : (here + .42) / 6)[1]}" width="${w + 40}" height="${h + 10}"/></clipPath></defs>
     ${hill(w * .14, top + H * (tall ? .42 : .6), .3)}${hill(w * .87, top + H * (tall ? .6 : .42), .3)}
     <g clip-path="url(#${id}m)">${bands}</g>
-    <g fill="none" stroke="var(--ink)" stroke-linecap="round"><path d="${trail}" stroke-opacity=".5" stroke-width="2.6" stroke-dasharray=".1 8"/><path d="${trail}" stroke-width="3.2" clip-path="url(#${id}f)"/></g>
-    <path d="M${px},${top + 2}v-34l20,8l-20,8" fill="var(--lilac-ink)" stroke="var(--lilac-ink)" stroke-width="2" stroke-linejoin="round"/></svg>` };
+    ${bare ? "" : `<g fill="none" stroke="var(--ink)" stroke-linecap="round"><path d="${trail}" stroke-opacity=".5" stroke-width="2.6" stroke-dasharray=".1 8"/><path d="${trail}" stroke-width="3.2" clip-path="url(#${id}f)"/></g>
+    <path d="M${px},${top + 2}v-34l20,8l-20,8" fill="var(--lilac-ink)" stroke="var(--lilac-ink)" stroke-width="2" stroke-linejoin="round"/>`}</svg>` };
 }
