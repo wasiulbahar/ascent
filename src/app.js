@@ -1,16 +1,16 @@
 // Ascent app: hash router and screens. Content comes from paths/*.md (parsed by content.js).
-import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=40";
-import { PATHS, DOMAINS } from "./paths.js?v=40";
-import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=40";
+import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=41";
+import { PATHS, DOMAINS } from "./paths.js?v=41";
+import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=41";
 // approved map edits (supabase/week7.sql) are applied on top of the published map for everyone
 hooks.changes = async () => { if (!sb) return []; const { data, error } = await sb.from("tax_changes").select("id,kind,target,payload,note").eq("status", "approved").order("id"); return error ? [] : data; };
-import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=40";
+import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=41";
 // Admin and reviewer screens load only when someone opens them (most visitors never do).
 let adminMod = null;
-const admin = () => adminMod ||= import("./admin.js?v=40").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
-import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=40";
-import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=40";
-import { ridge } from "./ridge.js?v=40";
+const admin = () => adminMod ||= import("./admin.js?v=41").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
+import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=41";
+import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=41";
+import { ridge, climb } from "./ridge.js?v=41";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -57,7 +57,7 @@ function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; 
 const cache = new Map();
 async function getPath(slug) {
   if (!cache.has(slug)) {
-    cache.set(slug, fetch(`paths/${slug}.md?v=40`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
+    cache.set(slug, fetch(`paths/${slug}.md?v=41`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
       .then(async p => { const ok = (await approvedSoon())[slug]?.book || {}; for (const w of p.works) if (!w.link && ok[w.id]) w.link = ok[w.id].url; return p; }));
   }
   return cache.get(slug);
@@ -203,9 +203,21 @@ const pct = x => `${Math.round(x * 100)}%`;
 // the six subjects a newcomer sees first, each with one line on why
 const POPULAR = { psychology: "Why you think what you think", astronomy: "From the night sky to black holes", philosophy: "The big questions, argued well",
   programming: "Make a computer do what you want", history: "How the world got here", "personal-finance": "Manage your own money" };
-// a path's mountain, small: pale until its stages are finished
-const peak = (slug, p) => { const sts = p ? statuses(slug, p) : [], here = p ? hereStage(sts) : -1;
-  return `<span class="peak">${ridge(slug, { w: 320, h: 190, top: 38, done: sts.map(s => s.state === "passed"), here: sts[here]?.state === "passed" ? 6 : here }).svg}</span>`; };
+// how far up a path you are: each stage's share done (1 = finished) and the climber's place on the trail. `without` leaves one lesson out, to show where you were before it
+function climbOf(slug, p, without) {
+  if (!p) return { fill: [], t: 0 };
+  const a = accOf(slug), sts = pathStatuses(p, without ? { ...a, isDone: id => id !== without && a.isDone(id), best: id => id === without ? null : a.best(id) } : a), here = hereStage(sts);
+  const fill = p.stages.map((s, i) => sts[i].state === "passed" ? 1 // every lesson ticked but the quizzes not passed: nearly there
+    : Math.min(.9, Math.max(s.works.filter(w => w.id !== without && isDone(slug, w.id)).length, !i && visited().has(slug + ":warmup") ? .5 : 0) / s.works.length));
+  return { fill, here, sts, t: sts[here].state === "passed" ? 1 : (here + fill[here]) / 6 };
+}
+const peak = (slug, p) => `<span class="peak">${ridge(slug, { w: 320, h: 190, top: 38, ...climbOf(slug, p) }).svg}</span>`;
+// puts the mountain into a finish screen and plays the climb
+function showClimb(box, slug, from, to) {
+  const el = box.querySelector("[data-climb]"), rg = ridge(slug, { w: 400, h: 270, top: 44, ...from, marker: true });
+  el.innerHTML = rg.svg; climb(el, rg, from, to);
+  const h = box.querySelector("h1"); h.tabIndex = -1; h.focus({ preventScroll: true });
+}
 const pathCard = (m, sub, p) => `<a class="card climbcard" href="#/path/${m.slug}">${peak(m.slug, p)}<h2>${ico(m.icon)}${esc(m.title)}</h2>${stTag(m.slug)}<small>${sub}</small></a>`;
 async function homeView() {
   const seen = visited(), begun = PATHS.filter(m => seen.has(m.slug + ":warmup") || [...progress.done].some(k => k.startsWith(m.slug + ":")));
@@ -221,7 +233,6 @@ async function homeView() {
     ${cont ? `<section class="nextup">${peak(cont.slug, cont.data)}<div class="do"><p class="muted">${esc(cont.title)}, stage ${nx.stage.num} of ${cont.data.stages.length}. ${doneCount(cont.slug, cont.data.works)} of ${cont.data.works.length} lessons done.</p>
       <h2>${esc(nx.title)}</h2><p>${esc([VERB[nx.type], nx.length].filter(Boolean).join(", "))}. ${{ free: "Free.", "free-and-paid": "Partly free.", paid: "Buy it, or borrow it from a library." }[nx.access.key] || ""}</p>
       <a class="btn" href="#/path/${cont.slug}/work/${nx.id}">Continue</a></div></section>` : ""}
-    ${xpState().total ? todayCard() : ""}
     ${await (async () => { const n = await rvDueCount().catch(() => 0); return n ? `<a class="nextwork" href="#/practice"><small>Daily review</small><b>${n} question${n > 1 ? "s" : ""} ready</b><small>About ${Math.max(1, Math.round(n * 0.4))} minute${n > 2 ? "s" : ""}, from lessons you've finished</small>${ico("chev")}</a>` : ""; })()}
     <form id="homesearch" role="search"><input type="search" id="homeq" class="bigsearch" placeholder="Search ${PATHS.length} subjects" aria-label="Search ${PATHS.length} subjects" autocomplete="off"><button type="submit" aria-label="Search">${ico("search")}</button></form>
     <section>${cont || mine ? `<h2>${cont ? "Start another climb" : "Picked for you"}</h2>` : ""}<div class="grid">${picks.map(m => pathCard(m, POPULAR[m.slug] || esc(DOMAINS.find(a => m.doms.includes(a.slug)).short))).join("")}</div></section>
@@ -244,16 +255,12 @@ function streakOf(s = xpState()) {
   return n;
 }
 function addXp(n) {
-  const s = xpState(), k = dayKey(), before = s.days[k] || 0;
-  s.total += n; s.days[k] = before + n;
+  const s = xpState(), k = dayKey();
+  s.total += n; s.days[k] = (s.days[k] || 0) + n;
   try { localStorage.setItem(XP_KEY, JSON.stringify(s)); } catch { /* storage blocked */ }
-  floatXp(n); renderStreak();
-  if (before < DAY_GOAL && s.days[k] >= DAY_GOAL) setTimeout(() => toast(`Daily goal reached! Your streak: ${streakOf(s)} day${streakOf(s) > 1 ? "s" : ""}`), 700);
+  renderStreak();
 }
-function floatXp(n) {
-  const f = document.createElement("span"); f.className = "xpfloat"; f.textContent = `+${n} XP`; f.setAttribute("aria-hidden", "true");
-  document.body.appendChild(f); setTimeout(() => f.remove(), 1300);
-}
+const xpLine = n => { const s = xpState(), k = streakOf(s); return `<p class="muted">+${n} XP. ${k} day${k > 1 ? "s" : ""} in a row.${(s.days[dayKey()] || 0) >= DAY_GOAL ? " Daily goal reached." : ""}</p>`; };
 function renderStreak() {
   const el = $("#streak"); if (!el) return;
   const s = xpState(), n = streakOf(s), today = s.days[dayKey()] || 0;
@@ -262,13 +269,11 @@ function renderStreak() {
   el.classList.toggle("lit", today >= DAY_GOAL);
 }
 function todayCard() {
-  const s = xpState(), today = s.days[dayKey()] || 0, n = streakOf(s), p = Math.min(1, today / DAY_GOAL);
+  const s = xpState(), today = s.days[dayKey()] || 0, n = streakOf(s);
   const week = Array.from({ length: 7 }, (_, k) => { const d = new Date(); d.setDate(d.getDate() - 6 + k); return { l: "SMTWTFS"[d.getDay()], on: (s.days[dayKey(d)] || 0) > 0, now: k === 6 }; });
-  return `<a class="today" href="#/practice">
-    <span class="ring" style="--p:${p}"><b>${today}</b><small>/ ${DAY_GOAL} XP</small></span>
-    <span style="display:grid;gap:6px"><b class="tday-h">${today >= DAY_GOAL ? "Daily goal done!" : today ? "Keep going today" : "Start today's goal"}</b>
-      <span class="row" style="gap:6px;align-items:center">${ico("flame")}<b>${n}-day streak</b><span class="muted">${s.total.toLocaleString("en")} XP in all</span></span>
-      <span class="week">${week.map(w => `<i class="${w.on ? "on" : ""}${w.now ? " now" : ""}" title="${w.on ? "Learned" : "No learning"}">${w.l}</i>`).join("")}</span></span></a>`;
+  return `<section class="today"><h2>${n} day${n === 1 ? "" : "s"} in a row</h2>
+    <span class="week">${week.map(w => `<i class="${w.on ? "on" : ""}${w.now ? " now" : ""}" title="${w.on ? "Learned" : "No learning"}">${w.l}</i>`).join("")}</span>
+    <p class="muted">${today >= DAY_GOAL ? `${today} XP today, goal reached.` : `${today} of ${DAY_GOAL} XP today.`} ${s.total.toLocaleString("en")} XP in all.</p></section>`;
 }
 const PRAISE = ["Right!", "Nice!", "Great!", "Spot on!", "Excellent!", "You got it!"];
 
@@ -295,7 +300,7 @@ function welcomeView() {
         .map(([i, t, s, d], k) => `<li class="step s${k % 2}"><span class="wl-fake"><span class="node-c${d ? " done" : ""}${k === 2 ? " cur" : ""}" style="${d || k === 2 ? C("mint") : ""}">${ico(d ? "check" : i)}</span><span class="st-t"><b>${t}</b><small>${s}</small>${k === 2 ? '<span class="go-pill">Next</span>' : ""}</span></span></li>`).join("")}</ol></section>
 
     <section><p class="label">Keep going every day</p><div class="grid">
-      ${tile("flame", "Streaks and XP", "Earn XP for every right answer and finished lesson. Learn a little each day to grow your streak.", "#/")}
+      ${tile("flame", "Streaks and XP", "Earn XP for every right answer and finished lesson. Learn a little each day to grow your streak.", "#/progress")}
       ${tile("pulse", "Daily review", "A few questions from lessons you've finished, timed so you remember them for good.", "#/practice")}
       ${tile("quiz", "Know some already?", "Take a path's placement test to skip the stages you already know.", "#/")}
     </div></section>
@@ -409,7 +414,7 @@ const stCounts = ps => ["ready", "checking"].map(k => [k, ps.filter(p => stOf(p.
 const legend = () => anyChecked() ? `<div class="legend" aria-label="What the dots mean"><span>${sdot("ready")}<b>Checked by experts</b></span><span>${sdot("checking")}<b>Being checked</b>: you can use it now</span></div>` : "";
 // data/index.json (tools/build_index.mjs): every path's stages, works and free-work count
 let ixP = null;
-const loadIx = () => ixP ||= fetch("data/index.json?v=40").then(r => r.json()).catch(() => ({}));
+const loadIx = () => ixP ||= fetch("data/index.json?v=41").then(r => r.json()).catch(() => ({}));
 const freeLine = (ix, slug) => ix[slug] ? `${ix[slug].f} of ${ix[slug].w.length} lessons free` : "6 stages";
 const touched = () => { const s = new Set(); for (const k of [...progress.done, ...progress.best.keys(), ...progress.skips]) s.add(k.split(":")[0]); return s; };
 async function liveStats() {
@@ -452,7 +457,7 @@ async function atlasView() {
 // Explore: the six broadest areas as mountains, the rest behind one tap. Searching here is the same search as everywhere else.
 const TOP_AREAS = ["natural-sciences", "social-and-behavioural-sciences", "humanities-and-historical-studies", "computer-information-and-data-sciences", "economics-business-finance-and-management", "medical-health-and-care-sciences"];
 const areaCard = D => { const ps = PATHS.filter(p => p.doms.includes(D.slug));
-  return `<a class="card climbcard" href="#/area/${D.slug}"><span class="peak">${ridge(D.slug, { w: 320, h: 150, top: 10, done: [], here: -1, bare: true }).svg}</span><h2>${esc(D.short)}</h2><small>${stCounts(ps)}${ps.length} path${ps.length > 1 ? "s" : ""}</small></a>`; };
+  return `<a class="card climbcard" href="#/area/${D.slug}"><span class="peak">${ridge(D.slug, { w: 320, h: 150, top: 10, bare: true }).svg}</span><h2>${esc(D.short)}</h2><small>${stCounts(ps)}${ps.length} path${ps.length > 1 ? "s" : ""}</small></a>`; };
 function atlasBody() {
   const t = atlas.t;
   if (atlas.q.trim()) return `<div class="stack">${searchResults(atlas.q)}</div>`;
@@ -602,9 +607,9 @@ let guideIndex = null;
 const LEVEL_TEXT = { beginner: "Start here", intermediate: "Next", advanced: "Go deeper" };
 async function mountGuide(id) {
   const box = $("#guidesec"); if (!box) return;
-  guideIndex ||= await fetch("guides/index.json?v=40").then(r => r.json()).catch(() => ({}));
+  guideIndex ||= await fetch("guides/index.json?v=41").then(r => r.json()).catch(() => ({}));
   if (!guideIndex[id]) return box.remove();
-  const g = parseGuide(await fetch(`guides/${id}.md?v=40`).then(r => r.text()));
+  const g = parseGuide(await fetch(`guides/${id}.md?v=41`).then(r => r.text()));
   box.innerHTML = `<h2>Starter guide</h2>
     <div class="txt">${md(g.intro)}</div>
     <ol class="guideworks">${g.works.map(w => `<li><span class="chip">${esc(LEVEL_TEXT[w.level] || w.level)}</span> <b>${inline(w.title)}</b>${accessBadge({ key: w.access })}<br><small class="muted">${esc([w.creator, w.year].filter(Boolean).join(" · "))}</small><br>${inline(w.why)}</li>`).join("")}</ol>
@@ -773,7 +778,7 @@ const centuryText = c => c === -1e9 ? "Before 3000 BCE" : c < -500 ? `${ordinal(
 function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function exploreData() {
   const [t, p] = await Promise.all([loadTax(), loadPoi()]);
-  ex.ww ||= await fetch("data/poi/when-where.json?v=40").then(r => r.json()).catch(() => ({}));
+  ex.ww ||= await fetch("data/poi/when-where.json?v=41").then(r => r.json()).catch(() => ({}));
   let items = ex.field ? poisUnder(t, p, ex.field) : p.items;
   if (ex.type) items = items.filter(i => i.ty === ex.type);
   return { t, p, items: items.map(i => ({ i, w: ex.ww[i.id] })).filter(x => x.w) };
@@ -1160,7 +1165,7 @@ async function openStage(slug, num) {
 const showPanel = () => { const a = $(".srow[aria-expanded='true']"), y = a?.getBoundingClientRect().top; if (y < 0 || y > innerHeight * .6) a.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
 function mountMountain() {
   const el = $("#mountain"); if (!el) return;
-  const { slug } = el.dataset, here = +el.dataset.here, done = [...el.dataset.done].map(Number), h = el.clientHeight, m = ridge(slug, { w: el.clientWidth, h, top: 44, done, here });
+  const { slug } = el.dataset, { fill, t, here, sts } = JSON.parse(el.dataset.climb), done = sts.map(s => s === "passed"), h = el.clientHeight, m = ridge(slug, { w: el.clientWidth, h, top: 44, fill, t });
   el.innerHTML = m.svg + m.stops.map(([x, y], i) => `<a class="stop${done[i] ? " done" : i === here ? " here" : ""}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px" href="#/path/${slug}/stage/${i + 1}" data-open="${i + 1}" tabindex="-1">${done[i] ? ico("check") : i + 1}</a>`).join("");
 }
 let mtW = innerWidth;
@@ -1187,7 +1192,7 @@ async function pathView(slug, num) {
       <h1>${esc(p.title)}</h1><p class="muted">Six stages, from curious to expert. ${n ? `${n} of ${p.works.length} lessons done.` : sts[here].state === "passed" ? "You've reached the top." : here ? `You're on stage ${here + 1}.` : "Start at the bottom."}</p>
       <div class="gorow"><a class="btn" href="#/path/${slug}/${step.href}">${step.label}</a><span class="muted">${esc(step.sub)}</span></div>
       ${step.href === "start" ? `<p class="muted small">Already know some of this? <a href="#/path/${slug}/placement">Take the placement test</a></p>` : ""}
-      <div class="mountain" id="mountain" data-slug="${slug}" data-done="${sts.map(s => +(s.state === "passed")).join("")}" data-here="${sts[here].state === "passed" ? 6 : here}" aria-hidden="true"></div></div>
+      <div class="mountain" id="mountain" data-slug="${slug}" data-climb="${esc(JSON.stringify({ ...climbOf(slug, p), sts: sts.map(s => s.state) }))}" aria-hidden="true"></div></div>
       <ol class="stagelist" aria-label="Stages">${await (async panel => p.stages.map(s => { const st = sts[s.index].state, on = s.index === open, note = s.index === here && st !== "passed" ? "You're here" : { passed: "Finished", notfinished: "Not finished" }[st];
         return `<li><h2><a class="srow" href="#/path/${slug}/stage/${s.num}" data-open="${s.num}" data-state="${st}" aria-expanded="${on}"><span class="n" style="${C(stageColor(s))}">${st === "passed" ? ico("check") : s.num}</span><span><span class="sr-only">Stage ${s.num}: </span><b>${esc(s.name)}</b>${note ? `<span class="s">${note}</span>` : ""}</span>${ico("chev", "i chev")}</a></h2>${on ? `<div class="stagebody" id="stagepanel">${panel}</div>` : ""}</li>`; }).join(""))(await stagePanel(slug, open))}
         ${(m => `<li><a class="srow mastery-card" href="#/path/${slug}/${m.passed ? "certificate" : "mastery"}"><span class="n">${ico("trophy")}</span><span><b>Mastery check</b><span class="s">${m.passed ? "Certificate earned" : m.ready ? "Ready for you" : `After all ${p.stages.length} stages`}</span></span>${ico("chev", "i chev")}</a></li>`)(mastery(slug, p))}</ol></div>
@@ -1225,7 +1230,7 @@ function splitAbout(body) {
 
 // --- the warm-up: a path's first two minutes, a short story and one question (data/warmups.json) ---
 let warmP = null;
-const loadWarm = () => warmP ||= fetch("data/warmups.json?v=40").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
+const loadWarm = () => warmP ||= fetch("data/warmups.json?v=41").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
 async function warmView(slug) {
   if (!PATHS.some(m => m.slug === slug)) return notFound();
   const [p, all] = await Promise.all([getPath(slug), loadWarm()]), w = all[slug]; if (!w) return notFound();
@@ -1238,12 +1243,12 @@ async function warmQuestion(slug) {
   $("#warm2").style.background = "var(--mint-ink)";
   const quiz = [{ kind: "mc", q: w.q, opts: w.o.map((text, k) => ({ text, ok: !k })), why: "" }];
   runQuiz(box, { slug, p, w: { quiz, stage: p.stages[0] }, noRecord: true, onDone: async () => {
-    markVisited(`${slug}:warmup`);
+    const from = climbOf(slug, p); markVisited(`${slug}:warmup`);
     const nx = nextWork(slug, p) || p.works[0], free = { free: ", free", "free-and-paid": ", partly free" }[nx.access.key] || "", alt = await freeBox(slug, nx);
-    box.innerHTML = `<div class="qresult pass"><span class="medal small">${ico("check")}</span><h1>You've started ${esc(p.title)}</h1>
+    box.innerHTML = `<div class="qresult finish"><div class="peak" data-climb></div><h1>You've started ${esc(p.title)}</h1>
         <p>Next: <b>${esc(nx.title)}</b>${/[?!.]$/.test(nx.title) ? "" : "."} ${esc(VERB[nx.type])}${nx.length ? `, ${esc(nx.length)}` : ""}${free}.</p></div>
       <a class="btn wide" href="#/path/${slug}/work/${nx.id}">Go to your first lesson</a>${alt}<a class="linkbtn" href="#/path/${slug}">See the whole path</a>`;
-    box.querySelector("h1").tabIndex = -1; box.querySelector("h1").focus();
+    showClimb(box, slug, from, climbOf(slug, p));
   } });
   box.querySelector("[data-opt]")?.focus({ preventScroll: true });
 }
@@ -1380,7 +1385,7 @@ function runQuiz(box, ctx) {
   };
   const finish = async () => {
     if (ctx.noRecord) return ctx.onDone(right / qs.length >= PASS_MARK, right);
-    const before = statuses(slug, p)[w.stage.index].state;
+    const before = climbOf(slug, p), old = best(slug, w.id), again = !!old && old.score / old.total >= PASS_MARK; // passed before: nothing new to climb
     box.innerHTML = `<div class="qprog"><i style="width:100%;background:var(--${color}-ink)"></i></div><p class="status">Saving your result…</p>`;
     let pass;
     try { pass = await recordAttempt(slug, w.id, right, qs.length, ctx.mark); }
@@ -1388,17 +1393,17 @@ function runQuiz(box, ctx) {
     if (pass) addXp(XP.pass);
     if (ctx.onDone) return ctx.onDone(pass, right);
     if (pass && !isDone(slug, w.id)) await setDone(slug, w.id, true).catch(() => {});
-    const after = statuses(slug, p)[w.stage.index], i2 = p.works.indexOf(w), nextW = p.works[i2 + 1];
-    box.innerHTML = `<div class="qresult ${pass ? "pass" : "fail"}" style="${pass ? C(color) : ""}">
-      <span class="medal small">${ico(pass ? "check" : "quiz")}</span>
-      <h1>${right} of ${qs.length}</h1><p>${pass ? "Passed, and ticked off. Well done." : `Not passed yet. The pass mark is ${pct(PASS_MARK)}.`}</p>
-      <div class="stats"><span><small>XP earned</small><b>+${right * XP.right + (pass ? XP.pass : 0)}</b></span><span><small>Accuracy</small><b>${pct(right / qs.length)}</b></span><span><small>Streak</small><b>${streakOf()} day${streakOf() === 1 ? "" : "s"}</b></span></div></div>
-      <div class="stack" style="gap:10px">
-        ${pass ? (nextW ? `<a class="btn wide" href="#/path/${slug}/work/${nextW.id}">Next lesson: ${esc(nextW.title)}</a>` : "") : `<button class="btn wide" type="button" data-retryquiz>Try again</button>`}
-        ${!pass && after.state === "failed" ? `<a class="btn wide ghost" href="#/path/${slug}/stage/${w.stage.num}">See your options for this stage</a>` : ""}
+    const after = climbOf(slug, p), k = w.stage.index, stage = after.fill[k] === 1 && before.fill[k] < 1, score = `${right} of ${qs.length} right.`, xp = right * XP.right + (pass ? XP.pass : 0);
+    if (stage || pass) {
+      box.innerHTML = finishHtml(slug, p, w, { stage, score, xp, again });
+      return showClimb(box, slug, again || before.fill[k] === 1 ? before : climbOf(slug, p, w.id), after);
+    }
+    box.innerHTML = `<div class="qresult fail"><span class="medal small">${ico("quiz")}</span>
+      <h1>${right} of ${qs.length}</h1><p>Not passed yet. The pass mark is ${pct(PASS_MARK)}.</p>${xp ? xpLine(xp) : ""}</div>
+      <div class="stack" style="gap:10px"><button class="btn wide" type="button" data-retryquiz>Try again</button>
+        ${after.sts[k].state === "failed" ? `<a class="btn wide ghost" href="#/path/${slug}/stage/${w.stage.num}">See your options for this stage</a>` : ""}
         <a class="btn wide ghost" href="#/path/${slug}/work/${w.id}">Back to the lesson</a></div>`;
     box.querySelector("[data-retryquiz]")?.addEventListener("click", () => runQuiz(box, ctx));
-    if (after.state === "passed" && before !== "passed") celebrate(slug, p, w.stage, after);
   };
   show();
 }
@@ -1429,7 +1434,7 @@ async function placementView(slug) {
 async function mountPlacement(slug) {
   const root = $("[data-placement]"); if (!root) return;
   const p = await getPath(slug);
-  const startAt = Math.max(0, statuses(slug, p).findIndex(st => st.state !== "passed"));
+  const from = climbOf(slug, p), startAt = Math.max(0, statuses(slug, p).findIndex(st => st.state !== "passed"));
   const runStage = i => {
     const s = p.stages[i], qs = placementSample(s);
     if (!qs.length) return result(i);
@@ -1439,11 +1444,11 @@ async function mountPlacement(slug) {
   };
   const result = n => {
     const s = p.stages[n];
-    root.innerHTML = `<div class="qresult${n ? " pass" : ""}" style="${n ? C(stageColor(p.stages[n - 1])) : ""}">
-      <span class="medal small">${ico(n ? "check" : "quiz")}</span>
+    root.innerHTML = `<div class="qresult finish"><div class="peak" data-climb></div>
       <h1>${s ? `Start at Stage ${s.num}` : "All stages passed"}</h1>
       <p>${n ? `You placed out of ${n === 1 ? "Stage 1" : `Stages 1 to ${n}`}.` : "Stage 1 is the right place to begin."} ${s ? `Stage ${s.num}, ${esc(s.name)}, is waiting for you.` : "You can still open any lesson you like."}</p></div>
       <div class="stack" style="gap:10px">${s ? `<a class="btn wide" href="#/path/${slug}/stage/${s.num}">Go to Stage ${s.num}</a>` : ""}<a class="btn wide ghost" href="#/path/${slug}">Back to the path</a></div>`;
+    showClimb(root, slug, from, climbOf(slug, p));
   };
   if (startAt >= p.stages.length) return result(p.stages.length);
   root.querySelector("[data-placestart]")?.addEventListener("click", () => runStage(startAt));
@@ -1535,15 +1540,16 @@ function certCanvas(card) {
   return cv;
 }
 
-// --- celebration when a stage is passed ---------------------------------------------
-function celebrate(slug, p, s, st) {
-  const nx = p.stages[s.index + 1]; addXp(XP.stage);
-  $("#layer").innerHTML = `<div class="scrim"></div><div class="full celebrate enter" style="${C(stageColor(s))}" role="dialog" aria-modal="true" aria-label="Stage passed"><canvas id="confetti"></canvas>
-    <div class="medal">${ico("check")}</div><small style="font-weight:700">Badge earned</small><h1>You finished stage ${s.num}</h1>
-    <p>${st.quizzes ? `You scored ${pct(st.pct)} across the stage's quizzes.` : "You finished every lesson in this stage."}${nx ? ` Stage ${nx.num}, ${esc(nx.name)}, is now open.` : " That was the last stage."}</p>
-    <div style="display:grid;gap:10px;width:100%">${nx ? `<a class="btn" href="#/path/${slug}/stage/${nx.num}" data-close>Go to Stage ${nx.num}</a>` : ""}<a class="btn ghost" href="#/progress" data-close>See your progress</a><button class="btn ghost" type="button" data-close>Keep reading</button></div>
-  </div>`;
-  confetti();
+// --- the finish screen: after a lesson, or the lesson that finishes its stage -----------
+function finishHtml(slug, p, w, { stage, score, xp, again }) {
+  if (stage) { addXp(XP.stage); xp += XP.stage; }
+  const { here, t } = climbOf(slug, p), up = p.stages[here], nx = nextWork(slug, p), n = doneCount(slug, p.works);
+  const go = t === 1 ? (m => [m ? "certificate" : "mastery", m ? "See your certificate" : "Take the mastery check"])(mastery(slug, p).passed) : stage ? [`stage/${up.num}`, `See stage ${up.num}`] : nx ? [`work/${nx.id}`, `Next: ${nx.title}`] : null;
+  return `<div class="qresult finish"><div class="peak" data-climb></div>
+      <h1>${stage ? `You finished stage ${w.stage.num}` : again ? "Passed again" : t === 1 ? "You're at the top" : "One lesson higher"}</h1>
+      <p>${score} ${stage ? (t === 1 ? "That was the last one. You're at the top." : `Next is ${esc(up.name)}.`) : `${n} of ${p.works.length} lessons done.`}</p>${xpLine(xp)}</div>
+    <div class="stack finishgo">${go ? `<a class="btn wide" href="#/path/${slug}/${go[0]}">${esc(go[1])}</a>` : ""}<a class="btn ${go ? "ghost" : "wide"}" href="#/path/${slug}">See your mountain</a>
+      <a class="btn ghost" href="#/">Stop here for today</a></div>`;
 }
 function confetti() {
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -1562,17 +1568,23 @@ function confetti() {
 
 // --- collection: badges and collected works across all paths ------------------------
 async function collectionView() {
-  const T = touched(), all = await Promise.all(PATHS.filter(m => T.has(m.slug)).map(async m => ({ ...m, p: await getPath(m.slug).catch(() => null) })));
+  const T = touched(); for (const k of visited()) if (k.endsWith(":warmup")) T.add(k.split(":")[0]);
+  const all = await Promise.all(PATHS.filter(m => T.has(m.slug)).map(async m => ({ ...m, p: await getPath(m.slug).catch(() => null) })));
   const rows = all.filter(x => x.p).map(x => ({ ...x, sts: statuses(x.slug, x.p) }));
-  const passedCount = rows.reduce((a, r) => a + r.sts.filter(s => s.state === "passed").length, 0);
+  rows.sort((a, b) => doneCount(b.slug, b.p.works) - doneCount(a.slug, a.p.works));
   const worksDone = rows.reduce((a, r) => a + doneCount(r.slug, r.p.works), 0);
+  const cards = rows.map(r => { const c = climbOf(r.slug, r.p), n = doneCount(r.slug, r.p.works); return pathCard(r, `${n ? `${n} of ${r.p.works.length} lessons, ` : ""}${c.t === 1 ? "every stage finished" : `stage ${c.here + 1} of ${r.p.stages.length}`}`.replace(/^./, x => x.toUpperCase()), r.p); });
+  const range = x => `<div class="grid">${x.join("")}</div>`;
   const unfinished = rows.flatMap(r => r.p.stages.filter((s, i) => r.sts[i].state === "notfinished").map(s => ({ r, s })));
   const anyQuiz = rows.some(r => r.p.works.some(w => best(r.slug, w.id)?.score / best(r.slug, w.id)?.total >= PASS_MARK));
   return `<div class="stack">
-    <div><h1>Your progress</h1><p class="muted">${passedCount} stage badge${passedCount === 1 ? "" : "s"}, ${worksDone} lesson${worksDone === 1 ? "" : "s"} done</p></div>
+    <div style="display:grid;gap:6px"><h1>Your progress</h1><p class="lede">${rows.length ? `${rows.length} mountain${rows.length > 1 ? "s" : ""} started, ${worksDone} lesson${worksDone === 1 ? "" : "s"} done.` : "Nothing climbed yet. Finish one lesson and your first mountain appears here in colour."}</p></div>
+    ${rows.length ? `<section>${range(cards.slice(0, 12))}${cards.length > 12 ? `<details class="more"><summary>Show ${cards.length - 12} more</summary>${range(cards.slice(12))}</details>` : ""}</section>`
+      : `<div class="peak" style="max-width:460px">${ridge("your-first", { w: 460, h: 240, top: 20, bare: true }).svg}</div><div><a class="btn" href="#/">Pick a subject</a></div>`}
+    ${xpState().total ? todayCard() : ""}
     ${!auth.user && sb ? `<p class="notice">You're not signed in, so your progress is saved in this browser only. <a href="#/signin">Sign in</a> to keep it on every device.</p>` : ""}
     ${unfinished.length ? `<div class="status warn"><b>Not finished.</b> You continued past ${unfinished.length === 1 ? "this stage" : "these stages"}: ${unfinished.map(({ r, s }) => `<a href="#/path/${r.slug}/stage/${s.num}">${esc(r.title)}, Stage ${s.num}</a>`).join(", ")}. Pass ${unfinished.length === 1 ? "it" : "them"} to complete the badge${unfinished.length === 1 ? "" : "s"}.</div>` : ""}
-    <section><p class="label">Special badges</p><div class="badges">
+    ${rows.length ? `<details class="more"><summary>Badges and finished lessons</summary><div class="stack"><section><p class="label">Special badges</p><div class="badges">
       <div class="bdg${prefs() ? "" : " off"}"><div class="m">${ico("globe")}</div>Explorer: took the tour</div>
       <div class="bdg${anyQuiz ? "" : " off"}"><div class="m">${ico("spark")}</div>First quiz passed</div>
       ${rows.map(r => { const all3 = r.sts.every(s => s.state === "passed"); return `<div class="bdg${all3 ? "" : " off"}"><div class="m">${ico(r.icon)}</div>${esc(r.title)}: every stage passed</div>`; }).join("")}
@@ -1583,7 +1595,7 @@ async function collectionView() {
       <div class="badges">${r.p.stages.map((s, i) => { const st = r.sts[i].state; return `<a class="bdg ${st === "passed" ? "" : st === "notfinished" ? "warn" : "off"}" href="#/path/${r.slug}/stage/${s.num}"><div class="m" style="${C(stageColor(s))}">${ico(st === "passed" ? "check" : "spark")}</div>${esc(s.name)}${st === "notfinished" ? "<small>Not finished</small>" : ""}</a>`; }).join("")}</div>
       <p class="label" style="margin:0">Lessons done: ${doneCount(r.slug, r.p.works)} of ${r.p.works.length}</p>
       <div class="stamps">${r.p.works.map(w => isDone(r.slug, w.id) ? `<a class="stamp" href="#/path/${r.slug}/work/${w.id}" style="${C(stageColor(w.stage))}" title="${esc(w.title)}">${ico(w.type)}</a>` : `<span class="stamp off" title="${esc(w.title)}"></span>`).join("")}</div>
-    </section>`).join("")}
+    </section>`).join("")}</div></details>` : ""}
   </div>`;
 }
 
@@ -1652,25 +1664,7 @@ function swapSlot(slot, html, dir) {
   slot.classList.remove("in-next", "in-prev"); void slot.offsetWidth;
   slot.classList.add(dir > 0 ? "in-next" : "in-prev");
 }
-const closeLayer = () => { clearInterval(upnext.timer); $("#layer").innerHTML = ""; };
-
-// --- up next: offered after a work is ticked off ----------------------------------
-const upnext = { timer: null };
-async function offerNext(slug) {
-  const p = await getPath(slug), nx = nextWork(slug, p);
-  if (!nx) { toast(`You've ticked off every lesson in ${p.title}.`); return; }
-  let sec = 5;
-  const draw = () => {
-    $("#layer").innerHTML = `<div class="scrim" data-close></div><div class="sheet enter" role="dialog" aria-modal="true" aria-label="Up next"><div class="grab"></div>
-      <div class="row" style="align-items:center;flex-wrap:nowrap"><svg class="countdown" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="24" stroke="var(--line)"/><circle cx="28" cy="28" r="24" stroke="var(--lilac-ink)" stroke-dasharray="${150.8 * sec / 5} 150.8" transform="rotate(-90 28 28)"/><text x="28" y="34" text-anchor="middle">${sec}</text></svg>
-        <div><small class="muted" style="font-weight:700">Up next</small><h2>${esc(nx.title)}</h2><span class="muted">${esc([nx.creator, nx.length].filter(Boolean).join(" · "))}</span></div></div>
-      <a class="btn" href="#/path/${slug}/work/${nx.id}" data-close>${ico("play")}Start now</a><button class="btn ghost" type="button" data-close>Not now</button></div>`;
-    $("#layer .sheet").classList.toggle("enter", sec === 5);
-  };
-  draw();
-  // ponytail: autoplay-style countdown the learner can always cancel; tune the 5 s after the pilot
-  upnext.timer = setInterval(() => { if (!$("#layer .sheet")) return clearInterval(upnext.timer); if (--sec <= 0) { clearInterval(upnext.timer); closeLayer(); location.hash = `#/path/${slug}/work/${nx.id}`; } else draw(); }, 1000);
-}
+const closeLayer = () => { $("#layer").innerHTML = ""; };
 
 // --- sign-in and account ------------------------------------------------------------
 function signinView() {
@@ -1929,15 +1923,13 @@ document.addEventListener("click", async e => {
     await signOut(); toast("Your account has been deleted"); location.hash = "#/"; return;
   }
   if (d.done) {
-    const was = isDone(slug, d.done);
+    const was = isDone(slug, d.done), p = await getPath(slug), w = p.works.find(x => x.id === d.done);
     try { await setDone(slug, d.done, !was); } catch (err) { toast(`Couldn't save: ${err.message}`); return; }
     if ($("#layer .full")) closeLayer();
     await refresh();
     if (was) { toast("Unticked"); return; }
     addXp(XP.done);
-    // a work with a quiz isn't over yet: the lesson continues; otherwise offer the next work
-    const w = (await getPath(slug)).works.find(x => x.id === d.done);
-    w.quiz.length ? toast(`${DONE_VERB[w.type]}: ticked off. The quiz is next.`) : offerNext(slug);
+    toast(`${DONE_VERB[w.type]}: ticked off. The quiz is next.`); // every lesson has one: passing it moves the mountain
     return;
   }
   if (d.skip) {

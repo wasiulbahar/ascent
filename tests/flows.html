@@ -20,8 +20,8 @@
 <ol id="out"></ol>
 <iframe id="app" title="App under test"></iframe>
 <script type="module">
-import { parsePath } from "../src/content.js?v=40";
-import { PATHS } from "../src/paths.js?v=40";
+import { parsePath } from "../src/content.js?v=41";
+import { PATHS } from "../src/paths.js?v=41";
 
 const frame = document.getElementById("app"), out = document.getElementById("out");
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -99,6 +99,26 @@ const TESTS = {
     const res = await answerAll(await getPath("history"), () => true);
     ok(/4 of 4/.test(res), `result was "${res}"`);
     await until(() => stored("ascent-progress").includes("history:h1"), "the work to be ticked");
+  },
+  async "finishing something shows on the mountain, and Progress is a range"() {
+    const p = await getPath("history"), s1 = p.stages[0].works;
+    await fresh("#/progress");
+    await until(() => /Nothing climbed yet/.test($("#view").textContent) && $("#view .peak svg"), "the empty Progress page");
+    const dotY = () => +$(".finish [data-marker]").getAttribute("cy");
+    for (const w of s1) {
+      await go(`#/path/history/work/${w.id}/quiz`); await answerAll(p, () => true);
+      const y0 = dotY(), last = w === s1[s1.length - 1];
+      ok($(".finish h1").textContent === (last ? "You finished stage 1" : "One lesson higher"), `after ${w.id}: ${$(".finish h1").textContent}`);
+      ok(!$("#layer").children.length && !$(".xpfloat"), "nothing pops up over it");
+      if (w === s1[0]) await until(() => dotY() < y0 - 2, "the dot to climb");
+    }
+    ok($(".finishgo .btn").getAttribute("href") === "#/path/history/stage/2", "the main button leads to stage 2");
+    await go(`#/path/history/work/${s1[0].id}/quiz`); await answerAll(p, () => true);
+    ok($(".finish h1").textContent === "Passed again", "a second pass isn't a second finish");
+    await go("#/progress");
+    const card = await until(() => $(".climbcard[href='#/path/history']"), "the History mountain");
+    ok(card.textContent.includes(`${s1.length} of ${p.works.length} lessons, stage 2 of 6`), card.textContent);
+    ok($$(".bdg").length && !$("details.more").open, "badges are kept, folded away");
   },
   async "failing a stage, then continue anyway, opens the next stage as Not finished"() {
     await fresh();
