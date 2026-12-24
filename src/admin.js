@@ -1,8 +1,8 @@
 // Admin dashboard, reviewer portal and "Report a problem". The database's row-level security decides
 // what each person can read or change; these screens only show what it allows.
-import { sb, auth, isStaff, isReviewer } from "./auth.js?v=41";
-import { PATHS } from "./paths.js?v=41";
-import { loadTax, loadPoi, search, nameOf, resetTax } from "./taxonomy.js?v=41";
+import { sb, auth, isStaff, isReviewer } from "./auth.js?v=42";
+import { PATHS } from "./paths.js?v=42";
+import { loadTax, loadPoi, search, nameOf, resetTax } from "./taxonomy.js?v=42";
 
 let H; // helpers handed over by app.js: esc, C, ico, inline, getPath, toast, refresh
 export const useHelpers = h => (H = h);
@@ -226,7 +226,7 @@ const ADMIN = {
 };
 
 // --- link checks: free links the automatic check couldn't confirm (week10.sql) -------------
-let lcP; const loadLC = () => lcP ||= fetch("data/link_candidates.json?v=41").then(r => r.ok ? r.json() : {}).catch(() => ({}));
+let lcP; const loadLC = () => lcP ||= fetch("data/link_candidates.json?v=42").then(r => r.ok ? r.json() : {}).catch(() => ({}));
 let LC = { slug: "", list: [] }; // the candidates on the open review page, for the click handler
 const LR_DEC = { approve: ["ok", "Approved"], reject: ["warn", "Rejected"] };
 function linkBox(c, i, decided, ppl) {
@@ -252,7 +252,7 @@ export async function reviewView(slug) {
       const lc = await loadLC(), done = await sb.from("link_reviews").select("path").then(r => r.data || []);
       const cards = await Promise.all(mine.map(async s => { const m = PATHS.find(x => x.slug === s); if (!m) return ""; const p = await H.getPath(s);
         const open = (lc[s]?.length || 0) - done.filter(x => x.path === s).length;
-        return `<a class="card" href="#/review/${s}">${H.ico(m.icon)}<div style="display:grid;gap:6px"><h2>${H.esc(m.title)}</h2><small>Version ${p.fm.version || 1} · ${p.works.length} lessons</small>${open > 0 ? `<span class="chip warn">${open} link${open > 1 ? "s" : ""} to check</span>` : ""}</div></a>`; }));
+        return `<a class="card" href="#/review/${s}" style="${H.C(m.color)}">${H.ico(m.icon)}<div style="display:grid;gap:6px"><h2>${H.esc(m.title)}</h2><small>Version ${p.fm.version || 1} · ${p.works.length} lessons</small>${open > 0 ? `<span class="chip warn">${open} link${open > 1 ? "s" : ""} to check</span>` : ""}</div></a>`; }));
       return `<div class="stack"><h1>Review</h1><p class="muted">Each review takes about 10 minutes a stage. You check a ready draft; you never write a path from scratch.</p>${nameNote}<div class="grid">${cards.join("")}</div>${await essaysPanel().catch(() => "")}</div>`;
     }
     if (!mine.includes(slug)) return `<div class="stack"><h1>Review</h1><p class="notice">This path isn't assigned to you.</p></div>`;
@@ -268,7 +268,7 @@ export async function reviewView(slug) {
     const boxes = (k, r) => LC.list.map((c, i) => c.k === k && String(c.r) === String(r) ? linkBox(c, i, decided, ppl) : "").join("");
     return `<div class="stack review">
       <div class="crumbs"><a href="#/review">Review</a>›<span>${H.esc(m.title)}</span></div>
-      <div class="hero"><small style="font-weight:700">Version ${v} · ${p.works.length} lessons</small><h1>${H.esc(m.title)}</h1>
+      <div class="hero" style="${H.C(m.color)}"><small style="font-weight:700">Version ${v} · ${p.works.length} lessons</small><h1>${H.esc(m.title)}</h1>
         <p>Read each lesson, then record your view below. Facts marked for checking are listed so you can confirm or correct them.</p></div>
       ${nameNote}
       ${lrMissing ? `<div class="status warn"><b>Link checks aren't set up yet.</b> Run <code>supabase/week10.sql</code> in the Supabase SQL editor, then refresh this page.<small>${H.esc(lr.error.message)}</small></div>` : ""}

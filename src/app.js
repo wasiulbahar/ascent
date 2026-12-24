@@ -1,21 +1,20 @@
 // Ascent app: hash router and screens. Content comes from paths/*.md (parsed by content.js).
-import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=41";
-import { PATHS, DOMAINS } from "./paths.js?v=41";
-import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=41";
+import { parsePath, blankOk, parseGuide, splitGoals } from "./content.js?v=42";
+import { PATHS, DOMAINS } from "./paths.js?v=42";
+import { loadTax, children, routes, search, nameOf, pathsFor, TYPE_LABEL, codesFor, MAP_TYPE, loadPoi, poisUnder, searchPoi, poiDetail, POI_LABEL, hooks } from "./taxonomy.js?v=42";
 // approved map edits (supabase/week7.sql) are applied on top of the published map for everyone
 hooks.changes = async () => { if (!sb) return []; const { data, error } = await sb.from("tax_changes").select("id,kind,target,payload,note").eq("status", "approved").order("id"); return error ? [] : data; };
-import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=41";
+import { sb, auth, initAuth, sendLink, signOut, loadProfile, isStaff, isReviewer } from "./auth.js?v=42";
 // Admin and reviewer screens load only when someone opens them (most visitors never do).
 let adminMod = null;
-const admin = () => adminMod ||= import("./admin.js?v=41").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
-import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=41";
-import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=41";
-import { ridge, climb } from "./ridge.js?v=41";
+const admin = () => adminMod ||= import("./admin.js?v=42").then(m => { m.useHelpers({ esc, C, ico, inline, getPath, toast, refresh: () => refresh() }); return m; });
+import { progress, loadProgress, isDone, setDone, best, isSkipped, recordAttempt, skipStage } from "./progress.js?v=42";
+import { pathStatuses, PASS_MARK, placementId, MASTERY_MARK, masteryId, masteryState } from "./status.js?v=42";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const C = c => `background:var(--${c});color:var(--${c}-ink)`;
-const STAGE_COLORS = ["mint", "butter", "peach", "rose", "lilac", "sky"]; // colour is height: the same order as the mountain's bands
+const STAGE_COLORS = ["mint", "butter", "peach", "rose", "lilac", "sky"]; // one colour per stage, the same in the stage bar and the stage list
 const ACCESS = { free: ["free", "Free"], "free-and-paid": ["mixed", "Partly free"], paid: ["paid", "Buy or borrow"] };
 const VERB = { read: "Read", listen: "Listen", watch: "Watch", course: "Course" };
 const GET_TITLE = { read: "Read it", listen: "Listen to it", watch: "Watch it", course: "Take the course" };
@@ -30,7 +29,7 @@ const IC = {
   listen: '<path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/>',
   watch: '<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M10 9l4 2-4 2z"/>',
   course: '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
-  chev: '<path d="M9 6l6 6-6 6"/>', mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+  chev: '<path d="M9 6l6 6-6 6"/>', logo: '<path d="M3 20l6-8 4 4 8-11"/>', mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
   check: '<path d="M5 12l5 5L20 7"/>', play: '<path d="M7 4v16l13-8z"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
   tree: '<circle cx="12" cy="4.5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="12" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7v9.5M12 12H5v4.5M12 12h7v4.5"/>',
   link: '<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>',
@@ -48,7 +47,6 @@ const IC = {
   trophy: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/>',
   lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
 };
-const LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3.5 27.5 14.2 6.2a2 2 0 0 1 3.6 0L28.5 27.5a1.4 1.4 0 0 1-1.3 2H4.8a1.4 1.4 0 0 1-1.3-2Z" fill="var(--lilac-ink)"/><path d="M12.6 29.5c0-4.2 8-4 8-8.2 0-3.7-5.7-3.5-5.7-7 0-1.9 1.1-2.8 1.1-4.6" fill="none" stroke="var(--bg)" stroke-width="2.5" stroke-linecap="round"/></svg>'; // also in index.html and tools/make_icons.py
 const ico = (k, cls = "i") => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${IC[k] || IC.read}</svg>`;
 
 function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => (t.hidden = true), 2600); }
@@ -57,7 +55,7 @@ function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; 
 const cache = new Map();
 async function getPath(slug) {
   if (!cache.has(slug)) {
-    cache.set(slug, fetch(`paths/${slug}.md?v=41`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
+    cache.set(slug, fetch(`paths/${slug}.md?v=42`).then(r => { if (!r.ok) throw new Error("This path could not be loaded."); return r.text(); }).then(parsePath)
       .then(async p => { const ok = (await approvedSoon())[slug]?.book || {}; for (const w of p.works) if (!w.link && ok[w.id]) w.link = ok[w.id].url; return p; }));
   }
   return cache.get(slug);
@@ -200,25 +198,24 @@ const statuses = (slug, p) => pathStatuses(p, accOf(slug));
 const pct = x => `${Math.round(x * 100)}%`;
 
 // --- screens -----------------------------------------------------------------
-// the six subjects a newcomer sees first, each with one line on why
-const POPULAR = { psychology: "Why you think what you think", astronomy: "From the night sky to black holes", philosophy: "The big questions, argued well",
-  programming: "Make a computer do what you want", history: "How the world got here", "personal-finance": "Manage your own money" };
-// how far up a path you are: each stage's share done (1 = finished) and the climber's place on the trail. `without` leaves one lesson out, to show where you were before it
-function climbOf(slug, p, without) {
-  if (!p) return { fill: [], t: 0 };
+const POPULAR = ["psychology", "programming", "history", "personal-finance", "astronomy", "philosophy"];
+const FIRST = ["psychology", "astronomy", "philosophy"];
+// how far along a path you are: each stage's share done (1 = finished). `without` leaves one lesson out, to show where you were before it
+function progressOf(slug, p, without) {
   const a = accOf(slug), sts = pathStatuses(p, without ? { ...a, isDone: id => id !== without && a.isDone(id), best: id => id === without ? null : a.best(id) } : a), here = hereStage(sts);
   const fill = p.stages.map((s, i) => sts[i].state === "passed" ? 1 // every lesson ticked but the quizzes not passed: nearly there
     : Math.min(.9, Math.max(s.works.filter(w => w.id !== without && isDone(slug, w.id)).length, !i && visited().has(slug + ":warmup") ? .5 : 0) / s.works.length));
-  return { fill, here, sts, t: sts[here].state === "passed" ? 1 : (here + fill[here]) / 6 };
+  return { fill, here, sts, all: sts[here].state === "passed" };
 }
-const peak = (slug, p) => `<span class="peak">${ridge(slug, { w: 320, h: 190, top: 38, ...climbOf(slug, p) }).svg}</span>`;
-// puts the mountain into a finish screen and plays the climb
-function showClimb(box, slug, from, to) {
-  const el = box.querySelector("[data-climb]"), rg = ridge(slug, { w: 400, h: 270, top: 44, ...from, marker: true });
-  el.innerHTML = rg.svg; climb(el, rg, from, to);
+// the stage bar: six short bars, one per stage. The words beside it always say the same thing, so it is hidden from screen readers
+const stageBar = (fill, big) => `<span class="sbar${big ? " big" : ""}" aria-hidden="true">${fill.map((f, i) => `<span><i style="width:${Math.round(f * 100)}%;background:var(--c${i + 1})"></i>${big ? `<b>${i + 1}</b>` : ""}</span>`).join("")}</span>`;
+// fills the bar on a finish screen from where you were to where you are now
+function showGain(box, from, to) {
+  const el = box.querySelector("[data-bar]"); el.innerHTML = stageBar(from.fill, true); void el.offsetWidth;
   const h = box.querySelector("h1"); h.tabIndex = -1; h.focus({ preventScroll: true });
+  setTimeout(() => el.querySelectorAll("i").forEach((x, i) => x.style.width = `${Math.round(to.fill[i] * 100)}%`), 250);
 }
-const pathCard = (m, sub, p) => `<a class="card climbcard" href="#/path/${m.slug}">${peak(m.slug, p)}<h2>${ico(m.icon)}${esc(m.title)}</h2>${stTag(m.slug)}<small>${sub}</small></a>`;
+const pathCard = (m, sub) => `<a class="card" href="#/path/${m.slug}" style="${C(m.color)}">${ico(m.icon)}<div style="display:grid;gap:6px"><h2>${esc(m.title)}</h2>${stTag(m.slug)}<small>${sub}</small></div></a>`;
 async function homeView() {
   const seen = visited(), begun = PATHS.filter(m => seen.has(m.slug + ":warmup") || [...progress.done].some(k => k.startsWith(m.slug + ":")));
   const [paths] = await Promise.all([Promise.all(begun.map(async m => ({ ...m, data: await getPath(m.slug).catch(() => null) }))), loadStatus()]);
@@ -226,17 +223,27 @@ async function homeView() {
   const cont = started[0];
   const nx = cont && nextWork(cont.slug, cont.data);
   const going = new Set(begun.map(m => m.slug)), mine = !!prefs()?.areas?.length;
-  const picks = (mine ? picksFor(prefs(), 6 + begun.length) : Object.keys(POPULAR).map(x => PATHS.find(p => p.slug === x)).filter(Boolean)).filter(m => !going.has(m.slug)).slice(0, 6);
+  const picks = (mine ? picksFor(prefs(), 3 + begun.length) : [...FIRST, ...POPULAR.filter(x => !FIRST.includes(x))].map(x => PATHS.find(p => p.slug === x)).filter(Boolean)).filter(m => !going.has(m.slug)).slice(0, 3);
+  const topic = a => { const k = PATHS.filter(p => p.doms.includes(a.slug)).length;
+    return `<a class="topic" href="#/area/${a.slug}" style="${C(a.color)}">${ico(a.icon)}<span><b>${esc(a.short)}</b><small>${k ? `${k} path${k > 1 ? "s" : ""}` : "No path yet"}</small></span></a>`; };
   return `<div class="stack">
-    <div style="display:grid;gap:6px">${cont ? `<h1>Ready for your next lesson?</h1>`
-      : `<h1>What do you want to learn?</h1><p class="lede">Pick a subject. Your first step takes two minutes and costs nothing.</p>`}</div>
-    ${cont ? `<section class="nextup">${peak(cont.slug, cont.data)}<div class="do"><p class="muted">${esc(cont.title)}, stage ${nx.stage.num} of ${cont.data.stages.length}. ${doneCount(cont.slug, cont.data.works)} of ${cont.data.works.length} lessons done.</p>
-      <h2>${esc(nx.title)}</h2><p>${esc([VERB[nx.type], nx.length].filter(Boolean).join(", "))}. ${{ free: "Free.", "free-and-paid": "Partly free.", paid: "Buy it, or borrow it from a library." }[nx.access.key] || ""}</p>
-      <a class="btn" href="#/path/${cont.slug}/work/${nx.id}">Continue</a></div></section>` : ""}
-    ${await (async () => { const n = await rvDueCount().catch(() => 0); return n ? `<a class="nextwork" href="#/practice"><small>Daily review</small><b>${n} question${n > 1 ? "s" : ""} ready</b><small>About ${Math.max(1, Math.round(n * 0.4))} minute${n > 2 ? "s" : ""}, from lessons you've finished</small>${ico("chev")}</a>` : ""; })()}
-    <form id="homesearch" role="search"><input type="search" id="homeq" class="bigsearch" placeholder="Search ${PATHS.length} subjects" aria-label="Search ${PATHS.length} subjects" autocomplete="off"><button type="submit" aria-label="Search">${ico("search")}</button></form>
-    <section>${cont || mine ? `<h2>${cont ? "Start another climb" : "Picked for you"}</h2>` : ""}<div class="grid">${picks.map(m => pathCard(m, POPULAR[m.slug] || esc(DOMAINS.find(a => m.doms.includes(a.slug)).short))).join("")}</div></section>
-    <div class="row"><a class="btn ghost" href="#/atlas">See all subjects</a>${cont ? "" : `<button class="btn ghost" type="button" data-welcome>How Ascent works</button>`}</div>
+    <div style="display:grid;gap:6px">${cont ? `<p class="muted" style="font-weight:700">Welcome back</p><h1>Ready for your next lesson?</h1>`
+      : `<h1>What do you want to learn?</h1><p class="lede">Pick a subject. Your first step takes two minutes and costs nothing.</p>
+         <button class="linkbtn" type="button" data-welcome>New here? How Ascent works in 30 seconds</button>`}</div>
+    ${xpState().total ? todayCard() : ""}
+    ${await (async () => { const n = await rvDueCount().catch(() => 0); return n ? `<a class="hero continue" href="#/practice" style="${C("mint")}"><small style="font-weight:700">Daily review</small><h2>${n} question${n > 1 ? "s" : ""} ready</h2><span>About ${Math.max(1, Math.round(n * 0.4))} minute${n > 2 ? "s" : ""}, from lessons you've finished</span></a>` : ""; })()}
+    <form id="homesearch" role="search" class="row" style="flex-wrap:nowrap"><input type="search" id="homeq" class="bigsearch" placeholder="Try psychology, black holes…" aria-label="Search everything" autocomplete="off"><button class="btn" type="submit">${ico("search")}<span class="sr-only">Search</span></button></form>
+    ${cont ? "" : `<div class="picks popular" aria-label="Popular subjects">${POPULAR.map(x => PATHS.find(p => p.slug === x)).filter(Boolean).map(m => `<a class="pick" href="#/path/${m.slug}">${ico(m.icon)}${esc(m.title)}</a>`).join("")}</div>`}
+    ${cont ? `<a class="hero continue" href="#/path/${cont.slug}/work/${nx.id}" style="${C("lilac")}">
+      <small style="font-weight:700">${esc(cont.title)}, stage ${nx.stage.num}: ${esc(nx.stage.name)}</small><h2>${esc(nx.title)}</h2>
+      <span>${esc([VERB[nx.type], nx.creator, nx.length].filter(Boolean).join(", "))}. ${{ free: "Free.", "free-and-paid": "Partly free.", paid: "Buy it, or borrow it from a library." }[nx.access.key] || ""}</span>
+      ${stageBar(progressOf(cont.slug, cont.data).fill)}<span>${doneCount(cont.slug, cont.data.works)} of ${cont.data.works.length} lessons done</span><span class="btn" style="justify-self:start">${ico("play")}Continue</span></a>` : ""}
+    <section><p class="label">${mine ? "Picked for you" : "Good first paths"}</p><div class="grid">${picks.map(m => pathCard(m, "First step: two minutes, free")).join("")}</div></section>
+    <section><p class="label">Browse by area</p>
+      <div class="topics">${DOMAINS.slice(0, 6).map(topic).join("")}</div>
+      <details class="more"><summary>Show all ${DOMAINS.length} areas</summary><div class="topics">${DOMAINS.slice(6).map(topic).join("")}</div></details>
+    </section>
+    <a class="hero maplink" href="#/atlas" style="${C("sky")}"><span class="row" style="align-items:center;gap:12px;flex-wrap:nowrap">${ico("tree")}<span><b>Explore all subjects</b><br><small>All ${PATHS.length} paths, sorted by area</small></span></span></a>
     ${!auth.user && sb ? `<p class="muted small"><a href="#/signin">Sign in</a> to save your progress on every device. No password needed.</p>` : ""}
     ${footer()}
   </div>`;
@@ -269,30 +276,32 @@ function renderStreak() {
   el.classList.toggle("lit", today >= DAY_GOAL);
 }
 function todayCard() {
-  const s = xpState(), today = s.days[dayKey()] || 0, n = streakOf(s);
+  const s = xpState(), today = s.days[dayKey()] || 0, n = streakOf(s), p = Math.min(1, today / DAY_GOAL);
   const week = Array.from({ length: 7 }, (_, k) => { const d = new Date(); d.setDate(d.getDate() - 6 + k); return { l: "SMTWTFS"[d.getDay()], on: (s.days[dayKey(d)] || 0) > 0, now: k === 6 }; });
-  return `<section class="today"><h2>${n} day${n === 1 ? "" : "s"} in a row</h2>
-    <span class="week">${week.map(w => `<i class="${w.on ? "on" : ""}${w.now ? " now" : ""}" title="${w.on ? "Learned" : "No learning"}">${w.l}</i>`).join("")}</span>
-    <p class="muted">${today >= DAY_GOAL ? `${today} XP today, goal reached.` : `${today} of ${DAY_GOAL} XP today.`} ${s.total.toLocaleString("en")} XP in all.</p></section>`;
+  return `<a class="today" href="#/practice" style="${C(today >= DAY_GOAL ? "mint" : "peach")}">
+    <span class="ring" style="--p:${p}"><b>${today}</b><small>/ ${DAY_GOAL} XP</small></span>
+    <span style="display:grid;gap:6px"><b class="tday-h">${today >= DAY_GOAL ? "Daily goal done!" : today ? "Keep going today" : "Start today's goal"}</b>
+      <span class="row" style="gap:6px;align-items:center">${ico("flame")}<b>${n}-day streak</b><span class="muted">${s.total.toLocaleString("en")} XP in all</span></span>
+      <span class="week">${week.map(w => `<i class="${w.on ? "on" : ""}${w.now ? " now" : ""}" title="${w.on ? "Learned" : "No learning"}">${w.l}</i>`).join("")}</span></span></a>`;
 }
 const PRAISE = ["Right!", "Nice!", "Great!", "Spot on!", "Excellent!", "You got it!"];
 
 // --- welcome page: what Ascent is and how to use it (first visit, and "How Ascent works") ---
 function welcomeView() {
-  const step = (n, h, p) => `<li class="wl-step"><span class="wl-n">${n}</span><div><h3>${h}</h3><p>${p}</p></div></li>`;
-  const tile = (icon, h, p, href) => `<a class="card wl-tile" href="${href}">${ico(icon)}<div style="display:grid;gap:6px"><h3>${h}</h3><small>${p}</small></div></a>`;
+  const step = (n, icon, color, h, p) => `<li class="wl-step"><span class="wl-n">${n}</span><span class="ni" style="${C(color)}">${ico(icon)}</span><div><h3>${h}</h3><p>${p}</p></div></li>`;
+  const tile = (icon, color, h, p, href) => `<a class="card wl-tile" href="${href}" style="${C(color)}">${ico(icon)}<div style="display:grid;gap:6px"><h3>${h}</h3><small>${p}</small></div></a>`;
   return `<div class="stack welcome">
-    <section class="hero wl-hero">
+    <section class="hero wl-hero" style="${C("lilac")}"><span class="medal small">${ico("logo")}</span>
       <h1>Learn any subject, one step at a time</h1>
       <p class="lede">Ascent gives you guided paths from curious beginner to real expertise. Each path picks the best books, films, podcasts and courses, in order, with short lessons and quizzes to make it stick.</p>
       <div class="row"><button class="btn" type="button" data-welcome="2">${ico("spark")}Pick what interests me</button><a class="btn ghost" href="#/" data-welcomedone>Browse all paths</a></div></section>
 
     <section><p class="label">How it works</p><ol class="wl-steps">
-      ${step(1, "Choose a path", `There are ${PATHS.length} paths, from Physics to Poetry. Find one on the home page, by searching, or under Explore.`)}
-      ${step(2, "Climb six stages", "Every path starts easy and rises to expert level. Each stage has about four lessons: a book, film, podcast or course.")}
-      ${step(3, "Do one lesson at a time", "A lesson is a quick story card, something to read, watch or listen to, a guide to help you understand it, and a short quiz.")}
-      ${step(4, "Pass the quizzes", "Score 70% across a stage's quizzes to pass it. Missed it? Try again, or continue anyway and come back later.")}
-      ${step(5, "Earn badges and mastery", "Pass all six stages, then the mastery check, to earn a certificate you can share and verify.")}
+      ${step(1, "compass", "sky", "Choose a path", `There are ${PATHS.length} paths, from Physics to Poetry. Find one on the home page, by searching, or under Explore.`)}
+      ${step(2, "trophy", "mint", "Climb six stages", "Every path starts easy and rises to expert level. Each stage has about four lessons: a book, film, podcast or course.")}
+      ${step(3, "play", "peach", "Do one lesson at a time", "A lesson is a quick story card, something to read, watch or listen to, a guide to help you understand it, and a short quiz.")}
+      ${step(4, "quiz", "butter", "Pass the quizzes", "Score 70% across a stage's quizzes to pass it. Missed it? Try again, or continue anyway and come back later.")}
+      ${step(5, "star", "rose", "Earn badges and mastery", "Pass all six stages, then the mastery check, to earn a certificate you can share and verify.")}
     </ol></section>
 
     <section class="section"><h2>Inside a lesson</h2><p class="muted">Open a lesson and you'll see its parts as a trail of circles. Do them in order; the next one is highlighted.</p>
@@ -300,19 +309,19 @@ function welcomeView() {
         .map(([i, t, s, d], k) => `<li class="step s${k % 2}"><span class="wl-fake"><span class="node-c${d ? " done" : ""}${k === 2 ? " cur" : ""}" style="${d || k === 2 ? C("mint") : ""}">${ico(d ? "check" : i)}</span><span class="st-t"><b>${t}</b><small>${s}</small>${k === 2 ? '<span class="go-pill">Next</span>' : ""}</span></span></li>`).join("")}</ol></section>
 
     <section><p class="label">Keep going every day</p><div class="grid">
-      ${tile("flame", "Streaks and XP", "Earn XP for every right answer and finished lesson. Learn a little each day to grow your streak.", "#/progress")}
-      ${tile("pulse", "Daily review", "A few questions from lessons you've finished, timed so you remember them for good.", "#/practice")}
-      ${tile("quiz", "Know some already?", "Take a path's placement test to skip the stages you already know.", "#/")}
+      ${tile("flame", "peach", "Streaks and XP", "Earn XP for every right answer and finished lesson. Learn a little each day to grow your streak.", "#/collection")}
+      ${tile("pulse", "mint", "Daily review", "A few questions from lessons you've finished, timed so you remember them for good.", "#/practice")}
+      ${tile("quiz", "butter", "Know some already?", "Take a path's placement test to skip the stages you already know.", "#/")}
     </div></section>
 
     <section><p class="label">Explore beyond the paths</p><div class="grid">
-      ${tile("tree", "Explore all subjects", "Every subject, sorted by area. Open one to see what it covers and which paths teach it.", "#/atlas")}
-      ${tile("star8", "Points of interest", "The people, places, events, works and ideas each subject studies. Open one to see where it fits and which lessons include it.", "#/atlas")}
-      ${tile("compass", "Timeline and world map", "See points of interest across history and around the world, and filter them by subject.", "#/explore?view=timeline")}
+      ${tile("tree", "sky", "Explore all subjects", "Every subject, sorted by area. Open one to see what it covers and which paths teach it.", "#/atlas")}
+      ${tile("star8", "lilac", "Points of interest", "The people, places, events, works and ideas each subject studies. Open one to see where it fits and which lessons include it.", "#/atlas")}
+      ${tile("compass", "rose", "Timeline and world map", "See points of interest across history and around the world, and filter them by subject.", "#/explore?view=timeline")}
     </div><p class="muted">New to these? A short guided tour starts the first time you open them, and the <b>How this page works</b> button replays it.</p></section>
 
     <section class="section"><h2>Your progress</h2>
-      <p>Your ticks, quiz scores, badges and XP are saved in this browser straight away. ${sb ? "Sign in with your email (no password) to keep them on every device." : ""} Everything you've earned is under <a href="#/progress">Progress</a>.</p>
+      <p>Your ticks, quiz scores, badges and XP are saved in this browser straight away. ${sb ? "Sign in with your email (no password) to keep them on every device." : ""} Everything you've earned is in <a href="#/collection">Collection</a>.</p>
       <p class="muted">Most paths have not been checked by an expert yet. Each path page says so. Spot a mistake? Each lesson has a <b>Report a problem</b> link.</p></section>
 
     <div class="row"><button class="btn" type="button" data-welcome="2">${ico("spark")}Pick what interests me</button><a class="btn ghost" href="#/" data-welcomedone>Go to the home page</a></div>
@@ -357,7 +366,7 @@ function picksFor(pr, n = 3) {
 function openWelcome(start = 0) {
   const pr = prefs();
   Object.assign(tour, { n: start, areas: new Set(pr?.areas || []), level: pr?.level || 0 });
-  $("#layer").innerHTML = `<div class="scrim" data-close data-welcomedone></div><div class="full enter" role="dialog" aria-modal="true" aria-label="Welcome to Ascent">
+  $("#layer").innerHTML = `<div class="scrim" data-close data-welcomedone></div><div class="full enter" style="${C("lilac")}" role="dialog" aria-modal="true" aria-label="Welcome to Ascent">
     <div class="segs">${Array.from({ length: TOUR_N }, (_, k) => `<i class="${k <= tour.n ? "on" : ""}"></i>`).join("")}</div>
     <div class="fullhead"><small style="font-weight:700">Ascent</small><button class="close" type="button" data-close data-welcomedone aria-label="Close">${ico("x")}</button></div>
     <div class="cardslot">${tourCard()}</div></div>`;
@@ -371,7 +380,7 @@ function drawTour(dir) {
 function tourCard() {
   const n = tour.n, back = n ? `<button class="btn ghost" type="button" data-tstep="-1">Back</button>` : `<button class="btn ghost" type="button" data-close data-welcomedone>Skip</button>`;
   const nav = label => `<div class="row tournav">${back}<button class="btn" type="button" data-tstep="1">${label}</button></div>`;
-  const card = (icon, h, p, body) => `<div class="story"><span class="medal small">${icon === "logo" ? LOGO : ico(icon)}</span><h2 tabindex="-1">${h}</h2><p class="lede">${p}</p>${body}</div>`;
+  const card = (icon, h, p, body) => `<div class="story"><span class="medal small">${ico(icon)}</span><h2 tabindex="-1">${h}</h2><p class="lede">${p}</p>${body}</div>`;
   if (n === 0) return card("logo", "Welcome to Ascent", "Guided paths that take you from curious beginner to someone who really knows a subject.",
     `<ol class="tsteps">${["Pick a path", "Read, watch or listen, one lesson at a time", "Pass a short quiz after each lesson", "Earn stage badges, all the way to mastery"].map(s => `<li>${s}</li>`).join("")}</ol>`) + nav("Show me how");
   if (n === 1) return card("trophy", "Every path is a climb", "Six stages, from first steps to expert level. Each lesson has a story, something to read, watch or listen to, a guide, and a quiz.",
@@ -384,7 +393,7 @@ function tourCard() {
     `<div class="levels" role="radiogroup" aria-label="Where you are starting from">${LEVELS.map((l, k) => `<button type="button" role="radio" class="level${tour.level === k ? " on" : ""}" aria-checked="${tour.level === k}" data-tlevel="${k}">${l}</button>`).join("")}</div>`) + nav("Show my paths");
   const picks = picksFor({ areas: [...tour.areas] });
   return card("check", "Your first climb", tour.level ? "Picked for you. Start a path, or take its placement test to skip what you know." : "Picked for you. Start with Stage 1: every path begins with lessons anyone can enjoy.",
-    `<div class="tpicks">${picks.map(m => `<div class="tpick"><span class="ni">${ico(m.icon)}</span><span><b>${esc(m.title)}</b>
+    `<div class="tpicks">${picks.map(m => `<div class="tpick"><span class="ni" style="${C(m.color)}">${ico(m.icon)}</span><span><b>${esc(m.title)}</b>
       <span class="row"><a href="#/path/${m.slug}" data-close>Start</a>${tour.level ? `<a href="#/path/${m.slug}/placement" data-close>Placement test</a>` : ""}</span></span></div>`).join("")}</div>
      <p class="badgeline">${ico("trophy")}Badge earned: Explorer</p>`)
     + `<div class="row tournav" style="flex-direction:column"><a class="btn" href="#/atlas" data-close>${ico("tree")}Explore all subjects</a>${!auth.user && sb ? `<a class="btn ghost" href="#/signin" data-close>Sign in to save progress</a>` : `<button class="btn ghost" type="button" data-close>Close</button>`}</div>`;
@@ -414,7 +423,7 @@ const stCounts = ps => ["ready", "checking"].map(k => [k, ps.filter(p => stOf(p.
 const legend = () => anyChecked() ? `<div class="legend" aria-label="What the dots mean"><span>${sdot("ready")}<b>Checked by experts</b></span><span>${sdot("checking")}<b>Being checked</b>: you can use it now</span></div>` : "";
 // data/index.json (tools/build_index.mjs): every path's stages, works and free-work count
 let ixP = null;
-const loadIx = () => ixP ||= fetch("data/index.json?v=41").then(r => r.json()).catch(() => ({}));
+const loadIx = () => ixP ||= fetch("data/index.json?v=42").then(r => r.json()).catch(() => ({}));
 const freeLine = (ix, slug) => ix[slug] ? `${ix[slug].f} of ${ix[slug].w.length} lessons free` : "6 stages";
 const touched = () => { const s = new Set(); for (const k of [...progress.done, ...progress.best.keys(), ...progress.skips]) s.add(k.split(":")[0]); return s; };
 async function liveStats() {
@@ -426,7 +435,7 @@ async function liveStats() {
 }
 const pathNode = s => { const L = atlas.live[s]; if (!L) return "";
   const prog = L.mastered ? "Mastery earned" : L.passed ? `${L.passed} of ${L.stages} stages passed` : L.started ? "Started" : "";
-  return `<a class="node" href="#/path/${s}"><span class="ni">${ico(L.m.icon)}</span><span><b>${esc(L.m.title)}</b><small>${[stTag(s), prog].filter(Boolean).join(" ")}</small></span></a>`; };
+  return `<a class="node" href="#/path/${s}" style="${C(L.m.color)}"><span class="ni">${ico(L.m.icon)}</span><span><b>${esc(L.m.title)}</b><small>${[stTag(s), prog].filter(Boolean).join(" ")}</small></span></a>`; };
 // how many paths sit at or below each field (only "Ready" ones when that filter is on)
 function litCounts(t) {
   const n = new Map();
@@ -454,15 +463,15 @@ async function atlasView() {
       <p class="muted small">Subject list: the Universal Academic Knowledge Base, version 1.1 (draft, 21 November 2026).</p></details>
   </div>`;
 }
-// Explore: the six broadest areas as mountains, the rest behind one tap. Searching here is the same search as everywhere else.
+// Explore: the six broadest areas first, the rest behind one tap. Searching here is the same search as everywhere else.
 const TOP_AREAS = ["natural-sciences", "social-and-behavioural-sciences", "humanities-and-historical-studies", "computer-information-and-data-sciences", "economics-business-finance-and-management", "medical-health-and-care-sciences"];
 const areaCard = D => { const ps = PATHS.filter(p => p.doms.includes(D.slug));
-  return `<a class="card climbcard" href="#/area/${D.slug}"><span class="peak">${ridge(D.slug, { w: 320, h: 150, top: 10, bare: true }).svg}</span><h2>${esc(D.short)}</h2><small>${stCounts(ps)}${ps.length} path${ps.length > 1 ? "s" : ""}</small></a>`; };
+  return `<a class="card" href="#/area/${D.slug}" style="${C(D.color)}">${ico(D.icon)}<div style="display:grid;gap:6px"><h2>${esc(D.short)}</h2><small>${stCounts(ps)}${ps.length} path${ps.length > 1 ? "s" : ""}</small></div></a>`; };
 function atlasBody() {
   const t = atlas.t;
   if (atlas.q.trim()) return `<div class="stack">${searchResults(atlas.q)}</div>`;
   if (atlas.view === "collections") return `<ul class="tree atlas">${t.collections.map(c => { const ex = atlas.open.has(c.id);
-    return `<li><button class="node" type="button" data-atlas="${c.id}" aria-expanded="${ex}"><span class="ni">${ico("layers")}</span><span><b>${esc(c.n)}</b><small>${c.members.length} subjects</small></span>${ico("chev", "i chev")}</button>
+    return `<li><button class="node" type="button" style="${C("lilac")}" data-atlas="${c.id}" aria-expanded="${ex}"><span class="ni">${ico("layers")}</span><span><b>${esc(c.n)}</b><small>${c.members.length} subjects</small></span>${ico("chev", "i chev")}</button>
       ${ex ? `<div class="subs">${c.members.map(m => `<a href="#/field/${m}">${esc(nameOf(t, m))}</a>`).join("")}</div>` : ""}</li>`; }).join("")}</ul>`;
   const top = TOP_AREAS.map(s => DOMAINS.find(D => D.slug === s)), rest = DOMAINS.filter(D => !top.includes(D));
   return `<div class="grid">${top.map(areaCard).join("")}</div><details class="more"><summary>Show the other ${rest.length} areas</summary><div class="grid">${rest.map(areaCard).join("")}</div></details>`;
@@ -470,7 +479,7 @@ function atlasBody() {
 // a subject row: first the paths you can start (cards with a Start button), then its topics as a plain list
 const pathRow = slug => { const L = atlas.live[slug]; if (!L) return "";
   const prog = L.mastered ? "Mastery earned" : L.passed ? `${L.passed} of ${L.stages} stages passed` : L.started ? "Started" : "6 stages";
-  return `<a class="prow" href="#/path/${slug}"><span class="ni">${ico(L.m.icon)}</span><span class="pt"><b>${esc(L.m.title)}</b><small>${stTag(slug)} ${prog}</small></span><span class="go">${L.started ? "Continue" : "Start"}</span></a>`; };
+  return `<a class="prow" href="#/path/${slug}" style="${C(L.m.color)}"><span class="ni">${ico(L.m.icon)}</span><span class="pt"><b>${esc(L.m.title)}</b><small>${stTag(slug)} ${prog}</small></span><span class="go">${L.started ? "Continue" : "Start"}</span></a>`; };
 function fieldRow(id) {
   const t = atlas.t, kids = children(t, id).filter(showsField), ex = atlas.open.has(id), homes = (t.ups[id] || []).length, k = atlas.lit.get(id) || 0;
   const ps = pathsFor(id).filter(p => !atlas.ready || stOf(p.slug) === "ready"), N = 8;
@@ -607,9 +616,9 @@ let guideIndex = null;
 const LEVEL_TEXT = { beginner: "Start here", intermediate: "Next", advanced: "Go deeper" };
 async function mountGuide(id) {
   const box = $("#guidesec"); if (!box) return;
-  guideIndex ||= await fetch("guides/index.json?v=41").then(r => r.json()).catch(() => ({}));
+  guideIndex ||= await fetch("guides/index.json?v=42").then(r => r.json()).catch(() => ({}));
   if (!guideIndex[id]) return box.remove();
-  const g = parseGuide(await fetch(`guides/${id}.md?v=41`).then(r => r.text()));
+  const g = parseGuide(await fetch(`guides/${id}.md?v=42`).then(r => r.text()));
   box.innerHTML = `<h2>Starter guide</h2>
     <div class="txt">${md(g.intro)}</div>
     <ol class="guideworks">${g.works.map(w => `<li><span class="chip">${esc(LEVEL_TEXT[w.level] || w.level)}</span> <b>${inline(w.title)}</b>${accessBadge({ key: w.access })}<br><small class="muted">${esc([w.creator, w.year].filter(Boolean).join(" · "))}</small><br>${inline(w.why)}</li>`).join("")}</ol>
@@ -761,7 +770,7 @@ async function verifyView(cid) {
   if (!c) return `<div class="stack"><h1>Certificate not found</h1><p>This link doesn't match a certificate issued by Ascent. Check that it was copied in full.</p></div>`;
   return `<div class="stack">
     <div class="status ok"><b>Verified.</b> Ascent issued this certificate on ${esc(certDate(c.issued_at))}.</div>
-    <div class="cert">${certInner(m?.title || c.path, c.name, c, certDate(c.issued_at), m?.icon || "trophy")}</div>
+    <div class="cert" style="${C(m?.color || "lilac")}">${certInner(m?.title || c.path, c.name, c, certDate(c.issued_at), m?.icon || "trophy")}</div>
     <p class="muted">${c.level === "full mastery" ? "Full mastery: every stage, the grand quiz, and a capstone essay passed by a reviewer." : "Grand quiz: every stage and the grand quiz passed. The capstone essay hasn't been marked yet."} Quiz answers are checked in the learner's browser; essays are marked by people.</p>
     <a class="btn ghost" href="#/" style="justify-self:start">What is Ascent?</a></div>`;
 }
@@ -778,7 +787,7 @@ const centuryText = c => c === -1e9 ? "Before 3000 BCE" : c < -500 ? `${ordinal(
 function ordinal(n) { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 async function exploreData() {
   const [t, p] = await Promise.all([loadTax(), loadPoi()]);
-  ex.ww ||= await fetch("data/poi/when-where.json?v=41").then(r => r.json()).catch(() => ({}));
+  ex.ww ||= await fetch("data/poi/when-where.json?v=42").then(r => r.json()).catch(() => ({}));
   let items = ex.field ? poisUnder(t, p, ex.field) : p.items;
   if (ex.type) items = items.filter(i => i.ty === ex.type);
   return { t, p, items: items.map(i => ({ i, w: ex.ww[i.id] })).filter(x => x.w) };
@@ -907,7 +916,7 @@ async function practiceView() {
   const later = Object.values(st).map(r => r.d).filter(d => d > today()).sort()[0];
   return `<div class="stack">
     <div class="crumbs"><a href="#/">Home</a>›<span>Daily review</span></div>
-    <div data-practice><div class="hero"><span class="medal small">${ico("spark")}</span><h1>Daily review</h1>
+    <div data-practice><div class="hero" style="${C("mint")}"><span class="medal small">${ico("spark")}</span><h1>Daily review</h1>
       <p>A few questions from lessons you've already finished, spaced out so they come back just before you'd forget them. Right answers come back less often; wrong ones come back tomorrow.</p>
       ${pick.length ? `<button class="btn" type="button" data-practicestart>${ico("play")}Start: ${pick.length} question${pick.length > 1 ? "s" : ""}</button>`
         : pool.length ? `<p><b>You're all caught up.</b> ${later ? `Your next review is on ${esc(new Date(later).toLocaleDateString("en-GB", { day: "numeric", month: "long" }))}.` : ""}</p>`
@@ -980,8 +989,8 @@ async function classView(id) {
   };
   const list = [...people.entries()].sort((a, b) => a[1].name.localeCompare(b[1].name));
   return `<div class="stack">${head}
-    <div class="hero"><small style="font-weight:700">Join code</small><h2 class="joincode">${esc(c.join_code)}</h2>
-      <p>Share this code with your learners. They open Ascent, tap the person icon, open <b>Classes</b>, and enter it. Path: <a href="#/path/${c.path}">${esc(m?.title || c.path)}</a>.</p></div>
+    <div class="hero" style="${C(m?.color || "lilac")}"><small style="font-weight:700">Join code</small><h2 class="joincode">${esc(c.join_code)}</h2>
+      <p>Share this code with your learners. They open Ascent, go to <b>Settings</b>, open <b>Classes</b>, and enter it. Path: <a href="#/path/${c.path}">${esc(m?.title || c.path)}</a>.</p></div>
     <section class="section"><h2>Progress (${list.length} learner${list.length === 1 ? "" : "s"})</h2>
       ${list.length ? `<div class="tablewrap"><table class="classtable"><thead><tr><th scope="col">Learner</th><th scope="col">Lessons ticked</th><th scope="col">Stages passed</th><th scope="col">Quiz average</th><th scope="col">Mastery</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead><tbody>
         ${list.map(([uid, x]) => { const l = line(x); return `<tr><th scope="row">${esc(x.name)}</th><td>${x.done.size} of ${p?.works.length || "?"}</td><td>${l.passed} of ${p?.stages.length || "?"}</td><td>${l.avg == null ? "–" : pct(l.avg)}</td><td>${l.mastered ? "Yes" : "–"}</td>
@@ -1014,7 +1023,7 @@ async function classAction(d) {
 
 // --- pilot survey: five quick questions, saved as a flag (category "survey") for Admin › Insights --
 function surveyView() {
-  const head = `<div class="crumbs"><a href="#/">Home</a>›<a href="#/settings">Account and settings</a>›<span>Pilot survey</span></div><h1>Pilot survey</h1>`;
+  const head = `<div class="crumbs"><a href="#/">Home</a>›<a href="#/settings">Settings</a>›<span>Pilot survey</span></div><h1>Pilot survey</h1>`;
   if (!sb || !auth.user) return `<div class="stack">${head}<p class="notice"><a href="#/signin">Sign in</a> to answer the survey, so we can match it to your progress.</p></div>`;
   const scale = (name, from, to, lo, hi) => `<div class="row" style="gap:6px;flex-wrap:wrap">${Array.from({ length: to - from + 1 }, (_, i) => from + i).map(n => `<label class="chip"><input type="radio" name="${name}" value="${n}"> ${n}</label>`).join("")}</div><small class="muted">${from} = ${lo}, ${to} = ${hi}</small>`;
   return `<div class="stack">${head}<p class="lede">Two minutes, five questions. Your answers help decide what to fix first.</p>
@@ -1048,9 +1057,7 @@ const resetting = { path: null };
 function settingsView() {
   const th = getTheme(), r = resetting.path;
   return `<div class="stack">
-    <div class="crumbs"><a href="#/">Home</a>›<span>Account and settings</span></div><h1>Account and settings</h1>
-    ${auth.user ? `<section class="section"><h2>Account</h2><p>Signed in as <b>${esc(auth.user.email)}</b>.</p><div class="row"><a class="btn ghost" href="#/account">Name, sign out, delete account</a>${isReviewer() ? `<a class="btn ghost" href="#/review">Review</a>` : ""}${isStaff() ? `<a class="btn ghost" href="#/admin">Admin</a>` : ""}</div></section>`
-      : sb ? `<section class="section"><h2>Account</h2><p>Sign in to keep your progress on every device. No password needed.</p><a class="btn" href="#/signin" style="justify-self:start">Sign in</a></section>` : ""}
+    <div class="crumbs"><a href="#/">Home</a>›<span>Settings</span></div><h1>Settings</h1>
     <section class="section"><h2>Light or dark</h2>
       <div class="switch" role="radiogroup" aria-label="Light or dark">${THEMES.map(([v, l]) => `<button type="button" role="radio" aria-checked="${th === v}" data-theme-set="${v}">${l}</button>`).join("")}</div></section>
     <section class="section"><h2>Classes</h2><p>Teach a group with any path, or join your teacher's class with a code.</p>
@@ -1095,10 +1102,10 @@ async function domainView(slug) {
   if (atlas.tree !== slug) atlas.tree = "";
   Object.assign(dom, { f: "all", all: false });
   const cards = await Promise.all(ps.map(async (m, i) => { const p = T.has(m.slug) ? await getPath(m.slug).catch(() => null) : null, n = p ? doneCount(m.slug, p.works) : 0, tot = p?.works.length || 0;
-    return `<a class="prow" href="#/path/${m.slug}"${i < DOM_N ? "" : " hidden"} data-st="${stOf(m.slug)}" data-free="${free(m) >= 0.6 ? 1 : 0}" data-title="${esc(m.title.toLowerCase())}"><span class="ni">${ico(m.icon)}</span><span class="pt"><b>${esc(m.title)}</b><small>${stTag(m.slug)} ${p ? `${n} of ${tot} lessons done` : freeLine(ix, m.slug)}</small></span>${ico("chev")}</a>`; }));
+    return `<a class="prow" href="#/path/${m.slug}" style="${C(m.color)}"${i < DOM_N ? "" : " hidden"} data-st="${stOf(m.slug)}" data-free="${free(m) >= 0.6 ? 1 : 0}" data-title="${esc(m.title.toLowerCase())}"><span class="ni">${ico(m.icon)}</span><span class="pt"><b>${esc(m.title)}</b><small>${stTag(m.slug)} ${p ? `${n} of ${tot} lessons done` : freeLine(ix, m.slug)}</small></span>${ico("chev")}</a>`; }));
   return `<div class="stack">
     <div class="crumbs"><a href="#/atlas">Explore</a>›<span>${esc(D.title)}</span></div>
-    <div class="hero"><h1>${esc(D.title)}</h1><p class="lede">${esc(D.blurb)}. ${ps.length} path${ps.length === 1 ? "" : "s"}.</p></div>
+    <div class="hero" style="${C(D.color)}">${ico(D.icon)}<h1>${esc(D.title)}</h1><p class="lede">${esc(D.blurb)}. ${ps.length} path${ps.length === 1 ? "" : "s"}.</p></div>
     ${ps.length ? `<section><h2>Good places to start</h2><div class="grid">${start.map(m => pathCard(m, freeLine(ix, m.slug))).join("")}</div></section>
     <section class="allpaths"><h2>All ${ps.length} paths, A to Z</h2>
       <input type="search" id="domq" class="bigsearch" placeholder="Search ${esc(D.short.toLowerCase())}" aria-label="Search ${esc(D.short.toLowerCase())}" autocomplete="off">
@@ -1131,7 +1138,7 @@ function hereStage(sts) {
 function nextStep(slug, p, sts) {
   if (!doneCount(slug, p.works) && !visited().has(slug + ":warmup") && sts[0].state === "open") return { href: "start", label: "Take the first step", sub: "Two minutes, free" };
   const s = p.stages[hereStage(sts)], w = s.works.find(w => !isDone(slug, w.id));
-  if (sts[s.index].state === "passed") { const m = mastery(slug, p); return m.passed ? { href: "certificate", label: "See your certificate", sub: "You've reached the top" } : { href: "mastery", label: "Take the mastery check", sub: "Every stage is finished" }; }
+  if (sts[s.index].state === "passed") { const m = mastery(slug, p); return m.passed ? { href: "certificate", label: "See your certificate", sub: "Every stage is finished" } : { href: "mastery", label: "Take the mastery check", sub: "Every stage is finished" }; }
   if (w) return { href: `work/${w.id}`, label: "Continue", sub: w.title };
   const low = w => { const b = best(slug, w.id); return w.quiz.length && (!b || b.score / b.total < PASS_MARK); }, q = s.works.find(low) || s.works[0];
   return { href: `work/${q.id}/quiz`, label: best(slug, q.id) ? "Try the quiz again" : "Take the quiz", sub: q.title };
@@ -1161,16 +1168,9 @@ async function openStage(slug, num) {
   history.replaceState(null, "", `#/path/${slug}/stage/${num}`); lastRoute = location.hash; if (navStack.length) navStack[navStack.length - 1].hash = lastRoute;
   mountEssays(slug); row.focus({ preventScroll: true }); showPanel();
 }
-// keep the opened stage's name in view: the list moves when another stage closes, and on a phone it sits below the mountain
+// keep the opened stage's name in view: the list moves when another stage closes, and on a phone it can sit off screen
 const showPanel = () => { const a = $(".srow[aria-expanded='true']"), y = a?.getBoundingClientRect().top; if (y < 0 || y > innerHeight * .6) a.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
-function mountMountain() {
-  const el = $("#mountain"); if (!el) return;
-  const { slug } = el.dataset, { fill, t, here, sts } = JSON.parse(el.dataset.climb), done = sts.map(s => s === "passed"), h = el.clientHeight, m = ridge(slug, { w: el.clientWidth, h, top: 44, fill, t });
-  el.innerHTML = m.svg + m.stops.map(([x, y], i) => `<a class="stop${done[i] ? " done" : i === here ? " here" : ""}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px" href="#/path/${slug}/stage/${i + 1}" data-open="${i + 1}" tabindex="-1">${done[i] ? ico("check") : i + 1}</a>`).join("");
-}
-let mtW = innerWidth;
-addEventListener("resize", () => { if (innerWidth !== mtW) { mtW = innerWidth; mountMountain(); } });
-// the long reading lives in closed dropdowns, so the mountain and the start button come first
+// the long reading lives in closed dropdowns, so your progress and the start button come first
 const fold = (slug, title, html, cls = "") => html ? `<details class="section fold ${cls}" data-fold="${esc(title)}"${foldOpen.get(slug)?.has(title) ? " open" : ""}><summary><h2>${esc(title)}</h2>${ico("chev", "i chev")}</summary><div class="txt">${html}</div></details>` : "";
 async function pathView(slug, num) {
   const meta = PATHS.find(p => p.slug === slug); if (!meta) return notFound();
@@ -1189,12 +1189,12 @@ async function pathView(slug, num) {
   return `<div class="stack">
     <div class="crumbs"><a href="#/atlas">Explore</a>›${(a => a ? `<a href="#/area/${a.slug}">${esc(a.title)}</a>›` : "")(DOMAINS.find(a => a.slug === meta.doms[0]))}<span>${esc(p.title)}</span></div>
     <div class="pathtop"><div>
-      <h1>${esc(p.title)}</h1><p class="muted">Six stages, from curious to expert. ${n ? `${n} of ${p.works.length} lessons done.` : sts[here].state === "passed" ? "You've reached the top." : here ? `You're on stage ${here + 1}.` : "Start at the bottom."}</p>
-      <div class="gorow"><a class="btn" href="#/path/${slug}/${step.href}">${step.label}</a><span class="muted">${esc(step.sub)}</span></div>
-      ${step.href === "start" ? `<p class="muted small">Already know some of this? <a href="#/path/${slug}/placement">Take the placement test</a></p>` : ""}
-      <div class="mountain" id="mountain" data-slug="${slug}" data-climb="${esc(JSON.stringify({ ...climbOf(slug, p), sts: sts.map(s => s.state) }))}" aria-hidden="true"></div></div>
+      <h1>${esc(p.title)}</h1><p class="muted">Six stages, from curious to expert. ${n ? `${n} of ${p.works.length} lessons done.` : sts[here].state === "passed" ? "Every stage is finished." : here ? `You're on stage ${here + 1}.` : "Start with stage 1."}</p>
+      ${stageBar(progressOf(slug, p).fill, true)}
+      <div class="gorow"><a class="btn" href="#/path/${slug}/${step.href}">${ico("play")}${step.label}</a><span class="muted">${esc(step.sub)}</span></div>
+      ${step.href === "start" ? `<p class="muted small">Already know some of this? <a href="#/path/${slug}/placement">Take the placement test</a></p>` : ""}</div>
       <ol class="stagelist" aria-label="Stages">${await (async panel => p.stages.map(s => { const st = sts[s.index].state, on = s.index === open, note = s.index === here && st !== "passed" ? "You're here" : { passed: "Finished", notfinished: "Not finished" }[st];
-        return `<li><h2><a class="srow" href="#/path/${slug}/stage/${s.num}" data-open="${s.num}" data-state="${st}" aria-expanded="${on}"><span class="n" style="${C(stageColor(s))}">${st === "passed" ? ico("check") : s.num}</span><span><span class="sr-only">Stage ${s.num}: </span><b>${esc(s.name)}</b>${note ? `<span class="s">${note}</span>` : ""}</span>${ico("chev", "i chev")}</a></h2>${on ? `<div class="stagebody" id="stagepanel">${panel}</div>` : ""}</li>`; }).join(""))(await stagePanel(slug, open))}
+        return `<li><h2><a class="srow" href="#/path/${slug}/stage/${s.num}" data-open="${s.num}" data-state="${st}" aria-expanded="${on}" style="${C(stageColor(s))}"><span class="n">${st === "passed" ? ico("check") : s.num}</span><span><span class="sr-only">Stage ${s.num}: </span><b>${esc(s.name)}</b>${note ? `<span class="s">${note}</span>` : ""}</span>${ico("chev", "i chev")}</a></h2>${on ? `<div class="stagebody" id="stagepanel">${panel}</div>` : ""}</li>`; }).join(""))(await stagePanel(slug, open))}
         ${(m => `<li><a class="srow mastery-card" href="#/path/${slug}/${m.passed ? "certificate" : "mastery"}"><span class="n">${ico("trophy")}</span><span><b>Mastery check</b><span class="s">${m.passed ? "Certificate earned" : m.ready ? "Ready for you" : `After all ${p.stages.length} stages`}</span></span>${ico("chev", "i chev")}</a></li>`)(mastery(slug, p))}</ol></div>
     ${go.skills.length ? `<section class="outcomes" aria-labelledby="outcomes-h"><h2 id="outcomes-h">By the end, you'll be able to</h2><ul>${go.skills.map(s => `<li>${inline(s)}</li>`).join("")}</ul></section>` : ""}
     <p class="muted small" id="trust">No expert has checked this path yet. The lessons, links and quizzes all work.</p>
@@ -1230,7 +1230,7 @@ function splitAbout(body) {
 
 // --- the warm-up: a path's first two minutes, a short story and one question (data/warmups.json) ---
 let warmP = null;
-const loadWarm = () => warmP ||= fetch("data/warmups.json?v=41").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
+const loadWarm = () => warmP ||= fetch("data/warmups.json?v=42").then(r => { if (!r.ok) throw new Error("The first step didn't load."); return r.json(); }).catch(e => { warmP = null; throw e; });
 async function warmView(slug) {
   if (!PATHS.some(m => m.slug === slug)) return notFound();
   const [p, all] = await Promise.all([getPath(slug), loadWarm()]), w = all[slug]; if (!w) return notFound();
@@ -1243,12 +1243,12 @@ async function warmQuestion(slug) {
   $("#warm2").style.background = "var(--mint-ink)";
   const quiz = [{ kind: "mc", q: w.q, opts: w.o.map((text, k) => ({ text, ok: !k })), why: "" }];
   runQuiz(box, { slug, p, w: { quiz, stage: p.stages[0] }, noRecord: true, onDone: async () => {
-    const from = climbOf(slug, p); markVisited(`${slug}:warmup`);
+    const from = progressOf(slug, p); markVisited(`${slug}:warmup`);
     const nx = nextWork(slug, p) || p.works[0], free = { free: ", free", "free-and-paid": ", partly free" }[nx.access.key] || "", alt = await freeBox(slug, nx);
-    box.innerHTML = `<div class="qresult finish"><div class="peak" data-climb></div><h1>You've started ${esc(p.title)}</h1>
+    box.innerHTML = `<div class="qresult finish"><span class="medal small">${ico("check")}</span><div data-bar></div><h1>You've started ${esc(p.title)}</h1>
         <p>Next: <b>${esc(nx.title)}</b>${/[?!.]$/.test(nx.title) ? "" : "."} ${esc(VERB[nx.type])}${nx.length ? `, ${esc(nx.length)}` : ""}${free}.</p></div>
       <a class="btn wide" href="#/path/${slug}/work/${nx.id}">Go to your first lesson</a>${alt}<a class="linkbtn" href="#/path/${slug}">See the whole path</a>`;
-    showClimb(box, slug, from, climbOf(slug, p));
+    showGain(box, from, progressOf(slug, p));
   } });
   box.querySelector("[data-opt]")?.focus({ preventScroll: true });
 }
@@ -1385,7 +1385,7 @@ function runQuiz(box, ctx) {
   };
   const finish = async () => {
     if (ctx.noRecord) return ctx.onDone(right / qs.length >= PASS_MARK, right);
-    const before = climbOf(slug, p), old = best(slug, w.id), again = !!old && old.score / old.total >= PASS_MARK; // passed before: nothing new to climb
+    const before = progressOf(slug, p), old = best(slug, w.id), again = !!old && old.score / old.total >= PASS_MARK; // passed before: nothing new to add
     box.innerHTML = `<div class="qprog"><i style="width:100%;background:var(--${color}-ink)"></i></div><p class="status">Saving your result…</p>`;
     let pass;
     try { pass = await recordAttempt(slug, w.id, right, qs.length, ctx.mark); }
@@ -1393,10 +1393,10 @@ function runQuiz(box, ctx) {
     if (pass) addXp(XP.pass);
     if (ctx.onDone) return ctx.onDone(pass, right);
     if (pass && !isDone(slug, w.id)) await setDone(slug, w.id, true).catch(() => {});
-    const after = climbOf(slug, p), k = w.stage.index, stage = after.fill[k] === 1 && before.fill[k] < 1, score = `${right} of ${qs.length} right.`, xp = right * XP.right + (pass ? XP.pass : 0);
+    const after = progressOf(slug, p), k = w.stage.index, stage = after.fill[k] === 1 && before.fill[k] < 1, score = `${right} of ${qs.length} right.`, xp = right * XP.right + (pass ? XP.pass : 0);
     if (stage || pass) {
       box.innerHTML = finishHtml(slug, p, w, { stage, score, xp, again });
-      return showClimb(box, slug, again || before.fill[k] === 1 ? before : climbOf(slug, p, w.id), after);
+      return showGain(box, again || before.fill[k] === 1 ? before : progressOf(slug, p, w.id), after);
     }
     box.innerHTML = `<div class="qresult fail"><span class="medal small">${ico("quiz")}</span>
       <h1>${right} of ${qs.length}</h1><p>Not passed yet. The pass mark is ${pct(PASS_MARK)}.</p>${xp ? xpLine(xp) : ""}</div>
@@ -1427,14 +1427,14 @@ async function placementView(slug) {
   const p = await getPath(slug);
   return `<div class="stack">
     <div class="crumbs"><a href="#/">Home</a>›<a href="#/path/${slug}">${esc(p.title)}</a>›<span>Placement test</span></div>
-    <div data-placement="${slug}"><div class="hero"><h1>Placement test</h1>
+    <div data-placement="${slug}"><div class="hero" style="${C(PATHS.find(x => x.slug === slug).color)}"><h1>Placement test</h1>
       <p>Already know some ${esc(p.title.toLowerCase())}? Answer ${PLACE_Q} questions for each stage, starting with Stage 1. Get ${Math.ceil(PLACE_Q * PASS_MARK)} of ${PLACE_Q} right and that stage counts as passed, so you can skip ahead. The test stops at the first stage you don't pass, and you can take it again any time.</p>
       <button class="btn" type="button" data-placestart>${ico("play")}Start</button></div></div></div>`;
 }
 async function mountPlacement(slug) {
   const root = $("[data-placement]"); if (!root) return;
   const p = await getPath(slug);
-  const from = climbOf(slug, p), startAt = Math.max(0, statuses(slug, p).findIndex(st => st.state !== "passed"));
+  const from = progressOf(slug, p), startAt = Math.max(0, statuses(slug, p).findIndex(st => st.state !== "passed"));
   const runStage = i => {
     const s = p.stages[i], qs = placementSample(s);
     if (!qs.length) return result(i);
@@ -1444,11 +1444,11 @@ async function mountPlacement(slug) {
   };
   const result = n => {
     const s = p.stages[n];
-    root.innerHTML = `<div class="qresult finish"><div class="peak" data-climb></div>
+    root.innerHTML = `<div class="qresult finish"><span class="medal small">${ico("check")}</span><div data-bar></div>
       <h1>${s ? `Start at Stage ${s.num}` : "All stages passed"}</h1>
       <p>${n ? `You placed out of ${n === 1 ? "Stage 1" : `Stages 1 to ${n}`}.` : "Stage 1 is the right place to begin."} ${s ? `Stage ${s.num}, ${esc(s.name)}, is waiting for you.` : "You can still open any lesson you like."}</p></div>
       <div class="stack" style="gap:10px">${s ? `<a class="btn wide" href="#/path/${slug}/stage/${s.num}">Go to Stage ${s.num}</a>` : ""}<a class="btn wide ghost" href="#/path/${slug}">Back to the path</a></div>`;
-    showClimb(root, slug, from, climbOf(slug, p));
+    showGain(root, from, progressOf(slug, p));
   };
   if (startAt >= p.stages.length) return result(p.stages.length);
   root.querySelector("[data-placestart]")?.addEventListener("click", () => runStage(startAt));
@@ -1468,7 +1468,7 @@ async function masteryView(slug) {
   const p = await getPath(slug), m = mastery(slug, p), b = m.best;
   return `<div class="stack">
     <div class="crumbs"><a href="#/">Home</a>›<a href="#/path/${slug}">${esc(p.title)}</a>›<span>Mastery check</span></div>
-    <div data-mastery="${slug}"><div class="hero"><span class="medal small">${ico("trophy")}</span><h1>Mastery check: ${esc(p.title)}</h1>
+    <div data-mastery="${slug}"><div class="hero" style="${C(PATHS.find(x => x.slug === slug).color)}"><span class="medal small">${ico("trophy")}</span><h1>Mastery check: ${esc(p.title)}</h1>
       <p>The grand quiz: ${MASTERY_Q} questions from all ${p.stages.length} stages, getting harder as it goes. Score ${pct(MASTERY_MARK)} to earn your certificate. You can retake it as often as you like.</p>
       ${b ? `<p><b>Your best so far: ${b.score} of ${b.total} (${pct(b.score / b.total)}).</b></p>` : ""}
       ${m.passed ? `<a class="btn" href="#/path/${slug}/certificate">${ico("trophy")}See your certificate</a><button class="btn ghost" type="button" data-masterystart>Take it again</button>`
@@ -1499,7 +1499,7 @@ async function mountMastery(slug) {
   });
 }
 function celebrateMastery(slug, p) {
-  $("#layer").innerHTML = `<div class="scrim"></div><div class="full celebrate enter" role="dialog" aria-modal="true" aria-label="Mastery earned"><canvas id="confetti"></canvas>
+  $("#layer").innerHTML = `<div class="scrim"></div><div class="full celebrate enter" style="${C(PATHS.find(x => x.slug === slug).color)}" role="dialog" aria-modal="true" aria-label="Mastery earned"><canvas id="confetti"></canvas>
     <div class="medal">${ico("trophy")}</div><small style="font-weight:700">Mastery badge earned</small><h1>${esc(p.title)}: mastery</h1>
     <p>You've passed every stage and the grand quiz. Your certificate is ready.</p>
     <div style="display:grid;gap:10px;width:100%"><a class="btn" href="#/path/${slug}/certificate" data-close>See your certificate</a><button class="btn ghost" type="button" data-close>Close</button></div></div>`;
@@ -1514,7 +1514,7 @@ async function certView(slug) {
     <h1>No certificate yet</h1><p>Pass every stage and the grand quiz to earn it.</p><a class="btn" href="#/path/${slug}/mastery" style="justify-self:start">Go to the mastery check</a></div>`;
   return `<div class="stack">
     <div class="crumbs"><a href="#/">Home</a>›<a href="#/path/${slug}">${esc(p.title)}</a>›<span>Certificate</span></div>
-    <div class="cert" data-cert="${slug}" data-score="${m.best.score}" data-total="${m.best.total}" data-date="${esc(certDate(m.best.at))}">${certInner(p.title, certName(), m.best, certDate(m.best.at), meta.icon)}</div>
+    <div class="cert" style="${C(meta.color)}" data-cert="${slug}" data-score="${m.best.score}" data-total="${m.best.total}" data-date="${esc(certDate(m.best.at))}">${certInner(p.title, certName(), m.best, certDate(m.best.at), meta.icon)}</div>
     <div class="field"><label for="certname">Name on the certificate</label><input id="certname" value="${esc(certName())}" autocomplete="name" maxlength="60"></div>
     <div class="row"><button class="btn" type="button" data-certimg>${ico("trophy")}Download as an image</button>${navigator.share ? `<button class="btn ghost" type="button" data-certshare>Share</button>` : ""}</div>
     ${auth.user && sb ? `<section class="section"><h2>Verified link</h2><p>Get a link anyone can open to check this certificate is real. It shows your name, the path, your score and the date, nothing else.</p>
@@ -1543,12 +1543,12 @@ function certCanvas(card) {
 // --- the finish screen: after a lesson, or the lesson that finishes its stage -----------
 function finishHtml(slug, p, w, { stage, score, xp, again }) {
   if (stage) { addXp(XP.stage); xp += XP.stage; }
-  const { here, t } = climbOf(slug, p), up = p.stages[here], nx = nextWork(slug, p), n = doneCount(slug, p.works);
-  const go = t === 1 ? (m => [m ? "certificate" : "mastery", m ? "See your certificate" : "Take the mastery check"])(mastery(slug, p).passed) : stage ? [`stage/${up.num}`, `See stage ${up.num}`] : nx ? [`work/${nx.id}`, `Next: ${nx.title}`] : null;
-  return `<div class="qresult finish"><div class="peak" data-climb></div>
-      <h1>${stage ? `You finished stage ${w.stage.num}` : again ? "Passed again" : t === 1 ? "You're at the top" : "One lesson higher"}</h1>
-      <p>${score} ${stage ? (t === 1 ? "That was the last one. You're at the top." : `Next is ${esc(up.name)}.`) : `${n} of ${p.works.length} lessons done.`}</p>${xpLine(xp)}</div>
-    <div class="stack finishgo">${go ? `<a class="btn wide" href="#/path/${slug}/${go[0]}">${esc(go[1])}</a>` : ""}<a class="btn ${go ? "ghost" : "wide"}" href="#/path/${slug}">See your mountain</a>
+  const { here, all } = progressOf(slug, p), up = p.stages[here], nx = nextWork(slug, p), n = doneCount(slug, p.works);
+  const go = all ? (m => [m ? "certificate" : "mastery", m ? "See your certificate" : "Take the mastery check"])(mastery(slug, p).passed) : stage ? [`stage/${up.num}`, `See stage ${up.num}`] : nx ? [`work/${nx.id}`, `Next: ${nx.title}`] : null;
+  return `<div class="qresult finish"><span class="medal small">${ico("check")}</span><div data-bar></div>
+      <h1>${stage ? `You finished stage ${w.stage.num}` : again ? "Passed again" : all ? "Every stage finished" : "Lesson finished"}</h1>
+      <p>${score} ${stage ? (all ? "That was the last one." : `Next is ${esc(up.name)}.`) : `${n} of ${p.works.length} lessons done.`}</p>${xpLine(xp)}</div>
+    <div class="stack finishgo">${go ? `<a class="btn wide" href="#/path/${slug}/${go[0]}">${esc(go[1])}</a>` : ""}<a class="btn ${go ? "ghost" : "wide"}" href="#/path/${slug}">See the whole path</a>
       <a class="btn ghost" href="#/">Stop here for today</a></div>`;
 }
 function confetti() {
@@ -1573,22 +1573,22 @@ async function collectionView() {
   const rows = all.filter(x => x.p).map(x => ({ ...x, sts: statuses(x.slug, x.p) }));
   rows.sort((a, b) => doneCount(b.slug, b.p.works) - doneCount(a.slug, a.p.works));
   const worksDone = rows.reduce((a, r) => a + doneCount(r.slug, r.p.works), 0);
-  const cards = rows.map(r => { const c = climbOf(r.slug, r.p), n = doneCount(r.slug, r.p.works); return pathCard(r, `${n ? `${n} of ${r.p.works.length} lessons, ` : ""}${c.t === 1 ? "every stage finished" : `stage ${c.here + 1} of ${r.p.stages.length}`}`.replace(/^./, x => x.toUpperCase()), r.p); });
-  const range = x => `<div class="grid">${x.join("")}</div>`;
+  const cards = rows.map(r => { const c = progressOf(r.slug, r.p), n = doneCount(r.slug, r.p.works);
+    return `<a class="went" href="#/path/${r.slug}"><b>${esc(r.title)}</b><small>${n} of ${r.p.works.length} lessons. ${c.all ? "Every stage finished" : `Stage ${c.here + 1} of ${r.p.stages.length}`}</small>${stageBar(c.fill)}</a>`; });
+  const list = x => `<div class="wents">${x.join("")}</div>`;
   const unfinished = rows.flatMap(r => r.p.stages.filter((s, i) => r.sts[i].state === "notfinished").map(s => ({ r, s })));
   const anyQuiz = rows.some(r => r.p.works.some(w => best(r.slug, w.id)?.score / best(r.slug, w.id)?.total >= PASS_MARK));
   return `<div class="stack">
-    <div style="display:grid;gap:6px"><h1>Your progress</h1><p class="lede">${rows.length ? `${rows.length} mountain${rows.length > 1 ? "s" : ""} started, ${worksDone} lesson${worksDone === 1 ? "" : "s"} done.` : "Nothing climbed yet. Finish one lesson and your first mountain appears here in colour."}</p></div>
-    ${rows.length ? `<section>${range(cards.slice(0, 12))}${cards.length > 12 ? `<details class="more"><summary>Show ${cards.length - 12} more</summary>${range(cards.slice(12))}</details>` : ""}</section>`
-      : `<div class="peak" style="max-width:460px">${ridge("your-first", { w: 460, h: 240, top: 20, bare: true }).svg}</div><div><a class="btn" href="#/">Pick a subject</a></div>`}
-    ${xpState().total ? todayCard() : ""}
-    ${!auth.user && sb ? `<p class="notice">You're not signed in, so your progress is saved in this browser only. <a href="#/signin">Sign in</a> to keep it on every device.</p>` : ""}
+    <div style="display:grid;gap:6px"><h1>Your collection</h1><p class="muted">${rows.length ? `${rows.length} path${rows.length > 1 ? "s" : ""} started, ${worksDone} lesson${worksDone === 1 ? "" : "s"} done` : "Nothing here yet. Finish one lesson and its path appears here, with a bar that fills as you go."}</p></div>
+    ${rows.length ? `<section>${list(cards.slice(0, 12))}${cards.length > 12 ? `<details class="more"><summary>Show ${cards.length - 12} more</summary>${list(cards.slice(12))}</details>` : ""}</section>`
+      : `<div><a class="btn" href="#/">Pick a subject</a></div>`}
+    ${!auth.user && sb ? `<p class="notice">You're not signed in, so this collection is saved in this browser only. <a href="#/signin">Sign in</a> to keep it on every device.</p>` : ""}
     ${unfinished.length ? `<div class="status warn"><b>Not finished.</b> You continued past ${unfinished.length === 1 ? "this stage" : "these stages"}: ${unfinished.map(({ r, s }) => `<a href="#/path/${r.slug}/stage/${s.num}">${esc(r.title)}, Stage ${s.num}</a>`).join(", ")}. Pass ${unfinished.length === 1 ? "it" : "them"} to complete the badge${unfinished.length === 1 ? "" : "s"}.</div>` : ""}
     ${rows.length ? `<details class="more"><summary>Badges and finished lessons</summary><div class="stack"><section><p class="label">Special badges</p><div class="badges">
-      <div class="bdg${prefs() ? "" : " off"}"><div class="m">${ico("globe")}</div>Explorer: took the tour</div>
-      <div class="bdg${anyQuiz ? "" : " off"}"><div class="m">${ico("spark")}</div>First quiz passed</div>
-      ${rows.map(r => { const all3 = r.sts.every(s => s.state === "passed"); return `<div class="bdg${all3 ? "" : " off"}"><div class="m">${ico(r.icon)}</div>${esc(r.title)}: every stage passed</div>`; }).join("")}
-      ${rows.map(r => `<div class="bdg${mastery(r.slug, r.p).passed ? "" : " off"}"><div class="m">${ico("trophy")}</div>${esc(r.title)}: mastery</div>`).join("")}
+      <div class="bdg${prefs() ? "" : " off"}"><div class="m" style="${C("lilac")}">${ico("globe")}</div>Explorer: took the tour</div>
+      <div class="bdg${anyQuiz ? "" : " off"}"><div class="m" style="${C("butter")}">${ico("spark")}</div>First quiz passed</div>
+      ${rows.map(r => { const all3 = r.sts.every(s => s.state === "passed"); return `<div class="bdg${all3 ? "" : " off"}"><div class="m" style="${C(r.color)}">${ico(r.icon)}</div>${esc(r.title)}: every stage passed</div>`; }).join("")}
+      ${rows.map(r => `<div class="bdg${mastery(r.slug, r.p).passed ? "" : " off"}"><div class="m" style="${C(r.color)}">${ico("trophy")}</div>${esc(r.title)}: mastery</div>`).join("")}
     </div></section>
     ${rows.map(r => `<section class="section"><div class="row" style="justify-content:space-between;align-items:baseline"><h2>${esc(r.title)}</h2><a href="#/path/${r.slug}" class="muted" style="font-weight:700">Open the path</a></div>
       <p class="label" style="margin:0">Stage badges</p>
@@ -1744,27 +1744,31 @@ const ROUTES = [
   [/^#\/path\/([\w-]+)\/mastery$/, m => masteryView(m[1]), "home"],
   [/^#\/path\/([\w-]+)\/certificate$/, m => certView(m[1]), "home"],
   [/^#\/atlas$/, () => atlasView(), "explore"],
-  [/^#\/(?:progress|collection)$/, () => collectionView(), "progress"],
-  [/^#\/settings$/, () => settingsView(), "me"],
-  [/^#\/practice$/, () => practiceView(), "progress"],
-  [/^#\/classes$/, () => classesView(), "me"],
-  [/^#\/survey$/, () => surveyView(), "me"],
-  [/^#\/class\/([0-9a-f-]{36})$/, m => classView(m[1]), "me"],
+  [/^#\/(?:progress|collection)$/, () => collectionView(), "collection"],
+  [/^#\/settings$/, () => settingsView(), "settings"],
+  [/^#\/practice$/, () => practiceView(), "home"],
+  [/^#\/classes$/, () => classesView(), "settings"],
+  [/^#\/survey$/, () => surveyView(), "settings"],
+  [/^#\/class\/([0-9a-f-]{36})$/, m => classView(m[1]), "settings"],
   [/^#\/explore(?:\?(.*))?$/, m => exploreView(m[1]), "explore"],
   [/^#\/verify\/([0-9a-f-]{36})$/, m => verifyView(m[1]), "home"],
   [/^#\/search(?:\?q=(.*))?$/, m => searchView(m[1]), "home"],
-  [/^#\/admin(?:\/(\w+))?$/, async m => (await admin()).adminView(m[1]), "me"],
-  [/^#\/review(?:\/([\w-]+))?$/, async m => (await admin()).reviewView(m[1]), "me"],
+  [/^#\/admin(?:\/(\w+))?$/, async m => (await admin()).adminView(m[1]), "admin"],
+  [/^#\/review(?:\/([\w-]+))?$/, async m => (await admin()).reviewView(m[1]), "review"],
   [/^#\/privacy$/, () => privacyView(), "home"],
   [/^#\/welcome$/, () => { try { localStorage.setItem("ascent-welcomed", "1"); } catch { /* storage blocked */ } return welcomeView(); }, "home"],
-  [/^#\/signin$/, () => signinView(), "me"],
-  [/^#\/account$/, () => accountView(), "me"],
+  [/^#\/signin$/, () => signinView(), "account"],
+  [/^#\/account$/, () => accountView(), "account"],
 ];
 
 function renderNav(tab) {
-  $("#tabs").innerHTML = [["#/", "Home", "home"], ["#/atlas", "Explore", "explore"], ["#/progress", "Progress", "progress"]]
-    .map(([h, l, k]) => `<a href="${h}"${k === tab ? ' aria-current="page"' : ""}>${l}</a>`).join("");
-  const me = $("#me"); me.classList.toggle("in", !!auth.user); tab === "me" ? me.setAttribute("aria-current", "page") : me.removeAttribute("aria-current");
+  const items = [["#/", "Home", "home", "home"], ["#/atlas", "Explore", "tree", "explore"], ["#/collection", "Collection", "trophy", "collection"], ["#/settings", "Settings", "gear", "settings"]];
+  if (isReviewer()) items.push(["#/review", "Review", "eye", "review"]);
+  if (isStaff()) items.push(["#/admin", "Admin", "layers", "admin"]);
+  items.push([auth.user ? "#/account" : "#/signin", auth.user ? "Account" : "Sign in", "user", "account"]);
+  $("#tabs").innerHTML = `<a class="brand side-brand" href="#/">${ico("logo")}Ascent</a>` +
+    items.map(([h, l, i, t]) => `<a href="${h}" ${t === tab ? 'aria-current="page"' : ""}>${ico(i)}${l}</a>`).join("");
+  $("#who").textContent = auth.user?.email || "";
   renderStreak();
 }
 
@@ -1801,11 +1805,11 @@ async function route({ keepScroll = false } = {}) {
     if (restoreY) setTimeout(() => { if (lastRoute === hash && Math.abs(scrollY - restoreY) > 4) window.scrollTo(0, restoreY); }, 350); } // again once late content has loaded
   else if (keepScroll) window.scrollTo(0, y);
   if (/\/work\/[\w-]+\/quiz$/.test(hash)) mountQuizRun(m[1]);
-  if ($("#mountain")) { mountMountain(); fillTrust(m[1]); if (m[2] && hash !== shown && !restoreY) showPanel(); }
+  if ($(".pathtop")) { fillTrust(m[1]); if (m[2] && hash !== shown && !restoreY) showPanel(); }
   document.querySelectorAll("#view [data-research]").forEach(mountResearch);
   if (/\/placement$/.test(hash)) mountPlacement(m[1]);
   if (/\/mastery$/.test(hash)) mountMastery(m[1]);
-  if (/^#\/path\/[\w-]+\/(stage\/\d+|mastery)$/.test(hash) || $("#mountain")) mountEssays(m[1]);
+  if (/^#\/path\/[\w-]+\/(stage\/\d+|mastery)$/.test(hash) || $(".pathtop")) mountEssays(m[1]);
   if (/^#\/field\//.test(hash)) { mountPoiSection(m[1]); mountGuide(m[1]); }
   if (/^#\/poi\//.test(hash)) pageTour("poi");
   if (/^#\/explore/.test(hash)) setTimeout(() => lastRoute === hash && pageTour(ex.view === "map" ? "map" : "timeline"), ex.view === "map" ? 900 : 0);
@@ -1929,7 +1933,7 @@ document.addEventListener("click", async e => {
     await refresh();
     if (was) { toast("Unticked"); return; }
     addXp(XP.done);
-    toast(`${DONE_VERB[w.type]}: ticked off. The quiz is next.`); // every lesson has one: passing it moves the mountain
+    toast(`${DONE_VERB[w.type]}: ticked off. The quiz is next.`); // every lesson has one: passing it fills the stage bar
     return;
   }
   if (d.skip) {

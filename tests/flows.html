@@ -20,8 +20,8 @@
 <ol id="out"></ol>
 <iframe id="app" title="App under test"></iframe>
 <script type="module">
-import { parsePath } from "../src/content.js?v=41";
-import { PATHS } from "../src/paths.js?v=41";
+import { parsePath } from "../src/content.js?v=42";
+import { PATHS } from "../src/paths.js?v=42";
 
 const frame = document.getElementById("app"), out = document.getElementById("out");
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -83,7 +83,7 @@ const TESTS = {
       const p = await getPath(m.slug);
       await go(`#/path/${m.slug}`);
       await until(() => $("h1")?.textContent === p.title, `${m.slug} title`);
-      ok($$(".srow[data-open]").length === p.stages.length && $("#mountain svg") && $$(".lessons li").length === p.stages[0].works.length, `${m.slug}: ${$$(".srow[data-open]").length} stages, expected ${p.stages.length}`);
+      ok($$(".srow[data-open]").length === p.stages.length && $(".pathtop .sbar.big").children.length === p.stages.length && $$(".lessons li").length === p.stages[0].works.length, `${m.slug}: ${$$(".srow[data-open]").length} stages, expected ${p.stages.length}`);
     }
   },
   async "ticking a work saves it, and unticking removes it"() {
@@ -100,24 +100,25 @@ const TESTS = {
     ok(/4 of 4/.test(res), `result was "${res}"`);
     await until(() => stored("ascent-progress").includes("history:h1"), "the work to be ticked");
   },
-  async "finishing something shows on the mountain, and Progress is a range"() {
+  async "finishing something fills the stage bar, and Collection lists the path"() {
     const p = await getPath("history"), s1 = p.stages[0].works;
-    await fresh("#/progress");
-    await until(() => /Nothing climbed yet/.test($("#view").textContent) && $("#view .peak svg"), "the empty Progress page");
-    const dotY = () => +$(".finish [data-marker]").getAttribute("cy");
+    await fresh("#/collection");
+    await until(() => /Nothing here yet/.test($("#view").textContent), "the empty Collection page");
+    const wide = () => parseFloat($(".finish [data-bar] i").style.width);
     for (const w of s1) {
       await go(`#/path/history/work/${w.id}/quiz`); await answerAll(p, () => true);
-      const y0 = dotY(), last = w === s1[s1.length - 1];
-      ok($(".finish h1").textContent === (last ? "You finished stage 1" : "One lesson higher"), `after ${w.id}: ${$(".finish h1").textContent}`);
+      const w0 = wide(), last = w === s1[s1.length - 1];
+      ok($(".finish h1").textContent === (last ? "You finished stage 1" : "Lesson finished"), `after ${w.id}: ${$(".finish h1").textContent}`);
       ok(!$("#layer").children.length && !$(".xpfloat"), "nothing pops up over it");
-      if (w === s1[0]) await until(() => dotY() < y0 - 2, "the dot to climb");
+      if (w === s1[0]) await until(() => wide() > w0, "the bar to fill");
+      if (last) await until(() => wide() === 100, "stage 1 to be full");
     }
     ok($(".finishgo .btn").getAttribute("href") === "#/path/history/stage/2", "the main button leads to stage 2");
     await go(`#/path/history/work/${s1[0].id}/quiz`); await answerAll(p, () => true);
     ok($(".finish h1").textContent === "Passed again", "a second pass isn't a second finish");
-    await go("#/progress");
-    const card = await until(() => $(".climbcard[href='#/path/history']"), "the History mountain");
-    ok(card.textContent.includes(`${s1.length} of ${p.works.length} lessons, stage 2 of 6`), card.textContent);
+    await go("#/collection");
+    const card = await until(() => $(".went[href='#/path/history']"), "the History card");
+    ok(card.textContent.includes(`${s1.length} of ${p.works.length} lessons. Stage 2 of 6`) && $$(".went .sbar i")[0].style.width === "100%", card.textContent);
     ok($$(".bdg").length && !$("details.more").open, "badges are kept, folded away");
   },
   async "failing a stage, then continue anyway, opens the next stage as Not finished"() {
@@ -156,7 +157,7 @@ const TESTS = {
     await fresh(); localStorage.removeItem("ascent-welcomed");
     const loaded = new Promise(r => frame.addEventListener("load", r, { once: true })); frame.contentWindow.location.reload(); await loaded;
     await until(() => $("h1")?.textContent === "What do you want to learn?", "the newcomer home page on a first visit");
-    ok($$(".climbcard").length === 6 && $("a.climbcard[href='#/path/psychology']") && $("#homeq"), "six subjects to start with, and a search box");
+    ok($$(".popular .pick").length === 6 && $$("a.card").length === 3 && $("a.card[href='#/path/psychology']") && $("#homeq"), "six popular subjects, three first paths and a search box");
     $(".stack > div [data-welcome]").click();
     await until(() => $(".welcome .wl-steps"), "the welcome page from the New here link");
     $("[data-welcome='2']").click();
@@ -173,12 +174,12 @@ const TESTS = {
     ok(pr.areas.includes("natural-sciences") && pr.level === 1 && localStorage.getItem("ascent-welcomed"), "choices should be saved");
     $("button[data-close]").click();
     await go("#/collection"); await go("#/");
-    await until(() => $$("h2").some(l => l.textContent === "Picked for you"), "Picked for you on the home page");
+    await until(() => $$(".label").some(l => l.textContent === "Picked for you"), "Picked for you on the home page");
     localStorage.removeItem("ascent-prefs");
   },
   async "map of knowledge: 17 domains, search, field pages with several homes"() {
     await fresh("#/atlas");
-    await until(() => $("#atlasbody .climbcard"), "the areas");
+    await until(() => $("#atlasbody .card"), "the areas");
     const areas = $$("#atlasbody a[href^='#/area/']"); ok(new Set(areas.map(a => a.hash)).size === 17, `17 areas, found ${areas.length}`);
     ok(areas.filter(a => !a.closest("details")).length === 6, "six areas show at first");
     const q = $("#atlasq"); q.value = "genetics"; q.dispatchEvent(new Event("input", { bubbles: true }));
@@ -193,7 +194,7 @@ const TESTS = {
     await until(() => $("a[href='#/path/biology']"), "Biology's field page links its path");
     await go("#/area/natural-sciences");
     await until(() => $("a.prow[href='#/path/physics']") && $("a.prow[href='#/path/biology']"), "both natural-science paths on the domain page");
-    ok($$(".climbcard").length === 6, "six places to start");
+    ok($$(".card").length === 6, "six places to start");
     const rows = () => $$("#dompaths a.prow"), seen = () => rows().filter(a => !a.hidden), ts = rows().map(a => a.dataset.title);
     ok(ts.join() === [...ts].sort((a, b) => a.localeCompare(b)).join(), "the list runs A to Z");
     ok(seen().length === 20 && ts.length > 60, `20 paths at first, found ${seen().length} of ${ts.length}`);
@@ -331,7 +332,7 @@ const TESTS = {
     localStorage.removeItem("ascent-review");
     const loaded = new Promise(r => frame.addEventListener("load", r, { once: true })); frame.contentWindow.location.reload(); await loaded;
     await go("#/");
-    await until(() => $("a.nextwork[href='#/practice']"), "the review card on the home page");
+    await until(() => $("a.hero[href='#/practice']"), "the review card on the home page");
     await go("#/practice");
     (await until(() => $("[data-practicestart]"), "the start button")).click();
     const res = await answerAll(await getPath("physics"), () => true, "[data-practice]");
@@ -393,10 +394,10 @@ const TESTS = {
     await go("#/path/art-history");
     await until(() => $(".pathtop .gorow .btn")?.textContent === "Continue", "the path to say Continue");
   },
-  async "tapping a stage on the mountain shows its lessons in place, and Back returns to it"() {
+  async "tapping a stage shows its lessons in place, and Back returns to it"() {
     const p = await getPath("history");
-    await fresh("#/path/history/map"); // old map links open the mountain
-    (await until(() => $(".srow[data-open='4']"), "the mountain")).click();
+    await fresh("#/path/history/map"); // old map links open the path
+    (await until(() => $(".srow[data-open='4']"), "the stages")).click();
     await until(() => $(".srow[aria-expanded='true'] b")?.textContent === p.stages[3].name, "stage 4's lessons");
     ok(/opens when you finish stage 3/.test($("#stagepanel").textContent), "a stage ahead should say when it opens");
     ok($(".pathtop .gorow .btn").textContent === "Take the first step", "the main button stays while looking ahead");
@@ -406,17 +407,15 @@ const TESTS = {
     frame.contentWindow.history.back();
     await until(() => $(".srow[aria-expanded='true']")?.dataset.open === "4", "stage 4 again after Back");
   },
-  async "three tabs, the person icon, and old links still open"() {
+  async "the lower bar, and old links still open"() {
     await fresh("#/");
-    await until(() => $$("#tabs a").map(x => x.textContent).join() === "Home,Explore,Progress", "the tabs are Home, Explore, Progress");
+    await until(() => $$("#tabs a:not(.brand)").map(x => x.textContent).join() === "Home,Explore,Collection,Settings,Sign in" && $$("#tabs a svg").length === 6, "five tabs with icons");
     const at = async (h, h1, tab) => { await go(h); await until(() => $("h1")?.textContent === h1, `${h1} at ${h}`);
-      const on = [...$$("#tabs a, #me")].filter(x => x.getAttribute("aria-current")).map(x => x.id || x.textContent).join();
+      const on = $$("#tabs a[aria-current]").map(x => x.textContent).join();
       ok(on === tab, `${h} should mark ${tab}, not ${on}`); };
-    await at("#/progress", "Your progress", "Progress"); await at("#/collection", "Your progress", "Progress");
-    await at("#/atlas", "Explore", "Explore"); await at("#/settings", "Account and settings", "me"); await at("#/signin", "Sign in", "me");
-    await go("#/"); $("#me").click(); await until(() => $("h1")?.textContent === "Account and settings", "the person icon opens account and settings");
-    ok($("#view a[href='#/signin']"), "sign-in is behind the person icon");
-    await go("#/"); await until(() => $(".climbcard .peak svg"), "mountains on the path cards");
+    await at("#/collection", "Your collection", "Collection"); await at("#/progress", "Your collection", "Collection");
+    await at("#/atlas", "Explore", "Explore"); await at("#/settings", "Settings", "Settings"); await at("#/signin", "Sign in", "Sign in"); await at("#/practice", "Daily review", "Home");
+    await go("#/"); await until(() => $(".popular"), "Home again");
     ok(!/\bDraft\b|Free \+ paid|\bworks (done|free)\b/.test($("#view").textContent), "old wording on the home page");
   },
 };
