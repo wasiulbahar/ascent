@@ -447,7 +447,7 @@ This stage covers the reference interview, a model of how people search, a class
 ## Question-negotiation and information seeking in libraries
 - id: lf13 · type: read · creator: Robert S. Taylor · year: 1968 · length: about 2 hours
 - access: free | free online
-- link: https://crl.acrl.org/index.php/crl/rt/printerFriendly/16421/0
+- link: https://crl.acrl.org/index.php/crl/article/view/16421
 
 ### Introduction
 Taylor described how a vague, felt need becomes the question a person finally asks, and how librarians help through the reference interview.

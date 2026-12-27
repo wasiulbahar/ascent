@@ -345,7 +345,7 @@ The classic reference on marine diesel engines: two-stroke and four-stroke desig
 ## Basic Principles of Ship Propulsion
 - id: gx10 · type: read · creator: MAN Energy Solutions · length: about 4 hours
 - access: free | free online
-- link: https://man-es.com/docs/default-source/document-sync-archive/basic-principles-of-ship-propulsion-eng.pdf
+- link: https://web.archive.org/web/2024/https://man-es.com/docs/default-source/document-sync-archive/basic-principles-of-ship-propulsion-eng.pdf
 
 ### Introduction
 A free guide from an engine maker explaining hull resistance, propeller types and efficiency, and how to match engine and propeller.

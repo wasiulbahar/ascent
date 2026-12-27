@@ -150,7 +150,7 @@ An overview of the main questions about meaning and the rival theories that try 
 ## Tractatus Logico-Philosophicus
 - id: pl4 · type: read · creator: Ludwig Wittgenstein · year: 1921 · length: about 6 hours
 - access: free | free online
-- link: https://www.gutenberg.org/cache/epub/5740/pg5740-images.html
+- link: https://www.gutenberg.org/ebooks/5740
 
 ### Introduction
 Numbered remarks arguing that sentences picture facts, and that what cannot be said must be passed over in silence.

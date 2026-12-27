@@ -316,7 +316,7 @@ This stage covers cognitive bias in analysis, words of estimative probability, w
 ## Psychology of Intelligence Analysis
 - id: ib9 · type: read · creator: Richards Heuer, CIA Center for the Study of Intelligence · year: 1999 · length: about 8 hours
 - access: free | free online
-- link: https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf
+- link: https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf
 
 ### Introduction
 A former analyst explains how cognitive biases distort judgement and offers the method of analysis of competing hypotheses.

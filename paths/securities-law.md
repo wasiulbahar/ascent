@@ -736,7 +736,7 @@ A sweeping reform after the 2008 crisis that, among much else, created rewards f
 ## *SEC v Ripple Labs*
 - id: kb22 · type: read · creator: US District Court for the Southern District of New York, with free case summaries · year: 2023 · length: about 2 hours
 - access: free | free online
-- link: https://www.nysd.uscourts.gov/sites/default/files/2023-07/SEC%20vs%20Ripple%207-13-23.pdf
+- link: https://storage.courtlistener.com/recap/gov.uscourts.nysd.551082/gov.uscourts.nysd.551082.874.0_6.pdf
 
 ### Introduction
 The court held that sales of the XRP token to institutional buyers were investment contracts, but that anonymous sales on exchanges were not.

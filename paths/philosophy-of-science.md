@@ -415,7 +415,7 @@ This stage asks what science achieves: explanation, Bayesian reasoning about evi
 ## Scientific explanation
 - id: ps13 · type: read · creator: Stanford Encyclopedia entry; Wesley Salmon · length: about 4 hours
 - access: free | free online
-- link: https://plato.stanford.edu/entries/scientific-explanation/
+- link: https://plato.stanford.edu/archives/fall2025/entries/scientific-explanation/
 
 ### Introduction
 What is it to explain something? The covering-law model (deriving it from laws), causal accounts, and unification. Why a flagpole's height explains its shadow, but not the reverse.

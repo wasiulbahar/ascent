@@ -245,7 +245,7 @@ Archimedes proves that a sphere has two-thirds the volume and surface area of th
 ## Foundations of Geometry
 - id: gm7 · type: read · creator: David Hilbert · year: 1899 · length: about 8 hours
 - access: free | free online
-- link: https://www.gutenberg.org/cache/epub/17384/pg17384-images.html
+- link: https://www.gutenberg.org/ebooks/17384
 
 ### Introduction
 Hilbert gave Euclidean geometry a complete set of axioms, filling gaps in Euclid and shaping modern mathematics.
@@ -347,7 +347,7 @@ Lobachevsky and Bolyai independently built a consistent geometry where many para
 ## Theorema Egregium
 - id: gm10 · type: read · creator: Carl Friedrich Gauss, with free explainers · year: 1827 · length: about 3 hours
 - access: free | free online
-- link: https://www.gutenberg.org/cache/epub/36856/pg36856-images.html
+- link: https://www.gutenberg.org/ebooks/36856
 
 ### Introduction
 Gauss's “remarkable theorem” shows curvature can be measured from inside a surface, which is why flat maps of the Earth must distort.

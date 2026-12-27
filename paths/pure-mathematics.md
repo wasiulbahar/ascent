@@ -505,7 +505,7 @@ Cauchy's textbook for the École Polytechnique rebuilt calculus on careful defin
 ## A Course of Pure Mathematics
 - id: zj15 · type: read · creator: G. H. Hardy · year: 1908 · length: about 40 hours
 - access: free | free online (public domain)
-- link: https://www.gutenberg.org/cache/epub/38769/pg38769-images.html
+- link: https://www.gutenberg.org/ebooks/38769
 
 ### Introduction
 The book that brought rigorous analysis to English-language students: real numbers, limits, series and functions.

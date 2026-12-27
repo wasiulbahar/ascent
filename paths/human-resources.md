@@ -212,7 +212,7 @@ Decades of research compare work samples, cognitive tests and interviews; a 2022
 ## Structured interviewing guide
 - id: hr6 · type: read · creator: Google re:Work · length: about 2 hours
 - access: free | free online
-- link: https://rework.withgoogle.com/en/guides/hiring-use-structured-interviewing
+- link: https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices
 
 ### Introduction
 Ask every candidate the same job-related questions and score answers against agreed rubrics to make interviews fairer and more predictive.

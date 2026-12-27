@@ -216,7 +216,7 @@ Khayyam classified cubic equations and solved each type by intersecting two coni
 ## La Géométrie
 - id: qci6 · type: read · creator: René Descartes · year: 1637 · length: about 5 hours
 - access: free | free online
-- link: https://www.gutenberg.org/cache/epub/26400/pg26400-images.html
+- link: https://www.gutenberg.org/ebooks/26400
 
 ### Introduction
 An appendix to Descartes's Discourse on Method that described curves by equations, joining algebra to geometry.

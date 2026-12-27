@@ -486,7 +486,7 @@ A study of over 300 campaigns from 1900 to 2006 finding that nonviolent campaign
 ## A Force More Powerful
 - id: pc16 · type: watch · creator: Steve York · year: 2000 · length: about 3 hours
 - access: free-and-paid | available on video platforms; DVD is paid
-- link: https://www.nonviolent-conflict.org/a-force-more-powerful/
+- link: https://civilresistance.org/resources/a-force-more-powerful
 
 ### Introduction
 A documentary series on nonviolent movements: India's independence struggle, the US civil rights movement, South Africa's anti-apartheid boycotts, Poland's Solidarity, Denmark's resistance to occupation and Chile's movement against Pinochet.

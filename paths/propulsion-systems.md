@@ -273,7 +273,7 @@ Free lecture notes and problems covering jet engines, their parts and their perf
 ## Rankine and Froude's actuator disc theory
 - id: tw8 · type: read · creator: Free university notes and explainers · year: 1865 · length: about 2 hours
 - access: free | free online
-- link: https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/cvanalysis/node50.html
+- link: https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node86.html
 
 ### Introduction
 A simple model treats a propeller as a thin disc that speeds up the air, showing why bigger, slower propellers and fans waste less energy.

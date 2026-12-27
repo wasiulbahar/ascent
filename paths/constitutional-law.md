@@ -246,7 +246,7 @@ Liberty needs legislative, executive and judicial power held by different hands,
 ## Introduction to the Study of the Law of the Constitution
 - id: cl7 · type: read · creator: A. V. Dicey · year: 1885 · length: about 8 hours
 - access: free | free online
-- link: https://oll.libertyfund.org/title/dicey-introduction-to-the-study-of-the-law-of-the-constitution-5th-ed
+- link: https://archive.org/details/introductiontost00diceiala
 
 ### Introduction
 The classic account of parliamentary sovereignty, the rule of law and constitutional conventions in Britain.

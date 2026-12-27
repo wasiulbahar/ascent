@@ -734,7 +734,7 @@ The core textbook for the Chartered Alternative Investment Analyst programme, co
 ## The Santiago Principles
 - id: kyu22 · type: read · creator: International Working Group of Sovereign Wealth Funds · year: 2008 · length: about 2 hours
 - access: free | free online
-- link: https://ifswf.org/sites/default/files/santiagoprinciples_0_0.pdf
+- link: https://www.ifswf.org/santiago-principles-landing/santiago-principles
 
 ### Introduction
 Twenty-four voluntary principles on governance, accountability and investment practice agreed by sovereign wealth funds from many countries.

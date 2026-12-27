@@ -629,7 +629,7 @@ A free guide to the Copernicus Sentinel-2 satellites, their 13 spectral bands an
 ## Hitomi Experience Report: Investigation of Anomalies Affecting the X-ray Astronomy Satellite Hitomi (ASTRO-H)
 - id: hq19 · type: read · creator: Japan Aerospace Exploration Agency (JAXA) · year: 2016 · length: about 3 hours
 - access: free | free online
-- link: https://global.jaxa.jp/projects/sat/astro_h/files/topics_20160524.pdf
+- link: https://web.archive.org/web/20250921220534/https://global.jaxa.jp/projects/sat/astro_h/files/topics_20160524.pdf
 
 ### Introduction
 Japan's new X-ray observatory broke apart weeks after launch when a wrong attitude reading and a bad thruster command set it spinning.

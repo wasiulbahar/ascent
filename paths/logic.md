@@ -341,7 +341,7 @@ Continue *forall x* with truth tables, natural deduction proofs, and predicate l
 ## The Laws of Thought
 - id: lg10 · type: read · creator: George Boole · year: 1854 · length: about 4 hours for selected chapters
 - access: free | free online (out of copyright)
-- link: https://www.gutenberg.org/cache/epub/15114/pg15114-images.html
+- link: https://www.gutenberg.org/ebooks/15114
 
 ### Introduction
 Boole showed that logic could be written as algebra, using 1 and 0 for true and false. His “Boolean algebra” later became the basis of every digital computer.

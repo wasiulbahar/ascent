@@ -370,7 +370,7 @@ A much-cited survey that found most IT projects ran late, over budget or were ca
 ## Report 1: Building and Implementing the Phoenix Pay System
 - id: vs11 · type: read · creator: Office of the Auditor General of Canada · year: 2018 · length: about 3 hours
 - access: free | free online
-- link: https://www.oag-bvg.gc.ca/internet/English/parl_oag_201805_01_e_43033.html
+- link: https://publications.gc.ca/site/eng/9.855364/publication.html
 
 ### Introduction
 The auditors found that executives launched a pay system despite known problems, calling it an “incomprehensible failure” of management.

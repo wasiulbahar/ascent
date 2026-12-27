@@ -319,6 +319,8 @@ details.endorsers ul{margin:6px 0 0;padding-left:20px}
 .storytxt p:has(> img){display:grid;gap:6px;font-family:var(--body);font-size:13px;opacity:.85}
 .tapzones{position:absolute;inset:0;display:grid;grid-template-columns:1fr 2fr;z-index:1}
 .tapzones button{background:none;border:0}
+/* links in a card sit above the tap areas, or a tap on them turns the card instead */
+.story a{position:relative;z-index:2}
 .hint{font-size:13px;text-align:center;opacity:.75}
 .sheet{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(480px,100%);background:var(--bg);z-index:21;border-radius:26px 26px 0 0;display:grid;gap:14px;
   padding:12px max(18px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px))}

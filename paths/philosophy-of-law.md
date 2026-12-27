@@ -188,7 +188,7 @@ This stage covers a Roman classic of natural law, the command theory of law, a m
 ## On the Laws
 - id: du5 · type: read · creator: Marcus Tullius Cicero · year: c. 52 BCE · length: about 5 hours
 - access: free | free online
-- link: https://oll.libertyfund.org/page/cicero-s-treatise-on-the-laws
+- link: https://topostext.org/work/752
 
 ### Introduction
 A dialogue arguing that true law is right reason in agreement with nature, so unjust decrees do not deserve the name of law.

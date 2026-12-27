@@ -472,7 +472,7 @@ A Bell Labs engineer's rotating antenna traced a steady hiss to the centre of th
 ## Essential Radio Astronomy
 - id: oi14 · type: read · creator: James Condon and Scott Ransom, National Radio Astronomy Observatory · year: 2016 · length: about 30 hours
 - access: free-and-paid | free online course version
-- link: https://www.cv.nrao.edu/~sransom/web/Chx1.html
+- link: https://web.archive.org/web/20260112180122/https://www.cv.nrao.edu/~sransom/web/Chx1.html
 
 ### Introduction
 A course and textbook on radio telescopes, interferometers and the physical processes that make radio waves in space.

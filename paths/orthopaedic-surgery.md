@@ -217,7 +217,7 @@ A French physician coined the word for preventing and correcting deformities in 
 ## The Thomas splint and the First World War
 - id: qma6 · type: read · creator: Hugh Owen Thomas, Robert Jones and free histories · year: 1916 · length: about 2 hours
 - access: free | free online
-- link: https://blog.nationalarchives.gov.uk/thomas-splint
+- link: https://theworldwar.org/learn/educator-resource/thomas-splint-revolution-treatment
 
 ### Introduction
 A Welsh bonesetter's son designed a simple splint; used on the Western Front, it cut deaths from broken thigh bones dramatically.

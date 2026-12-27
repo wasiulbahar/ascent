@@ -88,7 +88,7 @@ metaphysics	mf11	https://www.gutenberg.org/cache/epub/4724/pg4724-images.html	ca
 industrial-revolution	iv13	https://www.gutenberg.org/cache/epub/17306/pg17306-images.html	catalog	Gutenberg: The Condition of the Working-Class in England in 1844 / Engels, Friedrich, 1820-1895; Kelley, Florence, 18
 industrial-revolution	iv19	https://www.gutenberg.org/cache/epub/4276/pg4276-images.html	catalog	Gutenberg: North and South / Gaskell, Elizabeth Cleghorn, 1810-1865
 geometry	gm1	https://www.gutenberg.org/cache/epub/97/pg97-images.html	catalog	Gutenberg: Flatland: A Romance of Many Dimensions / Abbott, Edwin Abbott, 1838-1926
-geometry	gm7	https://www.gutenberg.org/cache/epub/17384/pg17384-images.html	catalog	Gutenberg: The Foundations of Geometry / Hilbert, David, 1862-1943; Townsend, E. J. (Edgar 
+geometry	gm7	https://www.gutenberg.org/ebooks/17384	200	replaced 2026-12-27, old page gone
 property-law	pv5	https://www.gutenberg.org/cache/epub/360/pg360-images.html	catalog	Gutenberg: What is Property? An Inquiry into the Principle of Right and / Proudhon, P.-J. (Pierre-Joseph), 1809-1865
 property-law	pv7	https://www.gutenberg.org/cache/epub/55308/pg55308-images.html	catalog	Gutenberg: Progress and Poverty, Volumes I and II / George, Henry, 1839-1897
 existentialism	xs7	https://www.gutenberg.org/cache/epub/5200/pg5200-images.html	catalog	Gutenberg: Metamorphosis / Kafka, Franz, 1883-1924; Wyllie, David (Translator
@@ -230,7 +230,7 @@ interior-design	kl11	https://www.gutenberg.org/cache/epub/14715/pg14715-images.h
 theology	xj13	https://www.gutenberg.org/cache/epub/35110/pg35110-images.html	catalog	Gutenberg: An Essay on the Development of Christian Doctrine / Newman, John Henry, 1801-1890
 secularism-studies	xk5	https://www.gutenberg.org/cache/epub/65739/pg65739-images.html	catalog	Gutenberg: The Bloudy Tenent of Persecution for Cause of Conscience Dis / Williams, Roger, 1604?-1683; Underhill, Edward Bea
 pure-mathematics	zj6	https://www.gutenberg.org/cache/epub/78050/pg78050-images.html	catalog	Gutenberg: Principia mathematica, vol. 1 (of 3) / Whitehead, Alfred North, 1861-1947; Russell, Bertr
-pure-mathematics	zj15	https://www.gutenberg.org/cache/epub/38769/pg38769-images.html	catalog	Gutenberg: A Course of Pure Mathematics / Hardy, G. H. (Godfrey Harold), 1877-1947
+pure-mathematics	zj15	https://www.gutenberg.org/ebooks/38769	200	replaced 2026-12-27, old page gone
 pure-mathematics	zj21	https://www.gutenberg.org/cache/epub/71655/pg71655-images.html	catalog	Gutenberg: Mathematical Problems / Hilbert, David, 1862-1943; Newson, Mary Frances Wi
 behavioural-biology	xr3	https://www.gutenberg.org/cache/epub/1227/pg1227-images.html	catalog	Gutenberg: The Expression of the Emotions in Man and Animals / Darwin, Charles, 1809-1882
 succession-law	uu1	https://www.gutenberg.org/cache/epub/1023/pg1023-images.html	catalog	Gutenberg: Bleak House / Dickens, Charles, 1812-1870
@@ -381,7 +381,7 @@ genetics	ge6	https://www.khanacademy.org/science/ap-biology/heredity	200	AP Biol
 space-exploration	sx3	https://tv.apple.com/movie/umc.cmc.26k0ddkuz4rkm9d7pxpe9lrx5	200	Apple TV listing, paid
 space-exploration	sx6	https://store.steampowered.com/app/220200/Kerbal_Space_Program/	200	Steam store page, paid
 energy	en6	https://www.khanacademy.org/science/ap-college-physics-1/xf557a762645cccc5:work-energy-and-power	200	Khan work, energy, power unit
-peace-and-conflict	pc16	https://www.nonviolent-conflict.org/a-force-more-powerful/	blocked	ICNC official film page
+peace-and-conflict	pc16	https://civilresistance.org/resources/a-force-more-powerful	200	replaced 2026-12-27, old page gone
 poetry	po4	https://podcasts.apple.com/us/podcast/id1492928827	200	Apple Podcasts series page
 poetry	po7	https://www.coursera.org/learn/modpo	200	
 world-war-ii	ww20	https://www.criterion.com/films/153-army-of-shadows	blocked	Criterion page, film only
@@ -972,7 +972,7 @@ animal-behaviour	aq3	https://www.primevideo.com/detail/0RS3VE42E7YF808SJHGVCL9AR
 paediatrics	av3	https://www.openpediatrics.org/	200	official site
 paediatrics	av4	https://www.ted.com/talks/nadine_burke_harris_how_childhood_trauma_affects_health_across_a_lifetime	200	
 dermatology	dc4	https://ed.ted.com/lessons/the-science-of-skin-color-angela-koine-flynn	200	TED-Ed lesson
-dermatology	dc20	https://www.nfsa.gov.au/collection/curated/slip-slop-slap-tv-advertisement	blocked	NFSA archive of original ad
+dermatology	dc20	https://www.sunsmart.com.au/about-sunsmart/media-and-communications/sunsmart-campaigns/1980s	200	replaced 2026-12-27, old page gone
 anaesthesiology	ax4	https://www.ted.com/talks/steven_zheng_how_does_anesthesia_work	200	
 palliative-care	az2	https://www.netflix.com/title/80106307	200	Netflix, paywalled
 palliative-care	az3	https://www.ted.com/talks/bj_miller_what_really_matters_at_the_end_of_life	200	
@@ -1013,7 +1013,7 @@ actuarial-science	hz19	https://ocw.mit.edu/courses/18-s096-topics-in-mathematics
 complex-systems	ik7	https://www.complexityexplorer.org/courses/166-introduction-to-dynamical-systems-and-chaos	200	
 complex-systems	ik19	https://ccl.northwestern.edu/netlogo/models	200	
 archival-science	in3	https://www.ica.org/resource/universal-declaration-on-archives-uda/	200	
-early-childhood-education	io3	https://mff.com.br/en/films/the-beggining-of-life/	200	film official page
+early-childhood-education	io3	https://mff.com.br/filmes/o-comeco-da-vida/?lang=en	200	replaced 2026-12-27, old page gone
 special-education	ip2	https://www.netflix.com/bd/title/81001496	200	Netflix title page; free-access status unverified
 educational-technology	it4	https://www.ted.com/talks/sugata_mitra_build_a_school_in_the_cloud	200	
 educational-technology	it13	https://www.capetowndeclaration.org/read/	blocked	official declaration text
@@ -1184,7 +1184,7 @@ sound-design	ls22	https://sound-effects.bbcrewind.co.uk/	200
 sound-design	ls23	https://podcasts.apple.com/us/podcast/tonebenders-podcast/id599310888	200	
 photojournalism	lu21	https://www.nationalgeographic.com/photography/article/life-in-africa-unfiltered	200	article about the project
 podcasting	lv2	https://99percentinvisible.org/about/the-show/	200	
-podcasting	lv3	https://www.npr.org/podcasts/510315/radio-ambulante	blocked	
+podcasting	lv3	https://radioambulante.org/en	200	replaced 2026-12-27, old page gone
 podcasting	lv4	https://podcasts.apple.com/gb/podcast/have-you-heard-georges-podcast/id1436036246	200	
 podcasting	lv8	https://podcasts.apple.com/us/podcast/sound-school-podcast/id453044527	200	renamed Sound School
 podcasting	lv10	https://www.npr.org/sections/npr-training/2025/06/01/g-s1-69027/about-npr-training	blocked	
@@ -1579,7 +1579,7 @@ latin-american-studies	lt7	https://www.gutenberg.org/cache/epub/20321/pg20321-im
 latin-american-studies	lt12	https://cuny.manifoldapp.org/read/our-america-by-jose-marti	200	Allen translation
 ethics	et6	https://www.gutenberg.org/cache/epub/5682/pg5682-images.html	200	Abbott
 logic	lg7	https://classics.mit.edu/Aristotle/sophist_refut.html	200	Pickard-Cambridge
-logic	lg10	https://www.gutenberg.org/cache/epub/15114/pg15114-images.html	blocked	Gutenberg 504s
+logic	lg10	https://www.gutenberg.org/ebooks/15114	200	replaced 2026-12-27, old page gone
 mythology	my10	https://sacred-texts.com/shi/kojiki.htm	blocked	Chamberlain
 mythology	my13	https://www.gutenberg.org/cache/epub/5314/pg5314-images.html	200	Hunt translation
 genetics	ge5	https://cs.brown.edu/people/rblumber/MendelWeb/Mendel.html	200	MendelWeb
@@ -1621,7 +1621,7 @@ public-speaking	ps6	https://classics.mit.edu/Aristotle/rhetoric.html	200
 differential-equations	de8	https://jirka.org/diffyqs/html/numer_section.html	200	
 differential-equations	de16	https://math.unm.edu/~sulsky/mathcamp/KermackMcKendrick1927.pdf	blocked	connection failed, search shows exact paper
 discrete-mathematics	dm14	https://scholarlycommons.pacific.edu/euler-works/53	200	Latin original
-real-analysis	ra7	https://www.gutenberg.org/cache/epub/21016/pg21016-images.html	blocked	Gutenberg 504 at check time; Essays on the Theory of Numbers
+real-analysis	ra7	https://www.gutenberg.org/ebooks/21016	200	replaced 2026-12-27, old page gone
 real-analysis	ra10	https://www2.math.upenn.edu/~gressman/analysis/09-nowhere.html	blocked	
 real-analysis	ra13	https://www.jirka.org/ra/realanal.pdf	200	author PDF, ch.5
 thermodynamics	th7	https://www.aps.org/apsnews/2015/06/joule-mechanical-equivalent-heat	200	
@@ -1673,7 +1673,7 @@ fluid-mechanics	fm11	https://physicstoday.aip.org/features/ludwig-prandtls-bound
 fluid-mechanics	fm13	https://www.grc.nasa.gov/www/BGH/nseqs.html	200	
 fluid-mechanics	fm16	https://rct.uk/collection/912660/studies-of-water	blocked	
 constitutional-law	cl6	https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)	200	
-constitutional-law	cl7	https://oll.libertyfund.org/title/dicey-introduction-to-the-study-of-the-law-of-the-constitution-5th-ed	blocked	
+constitutional-law	cl7	https://archive.org/details/introductiontost00diceiala	200	replaced 2026-12-27, old page gone
 constitutional-law	cl9	https://www.law.cornell.edu/supremecourt/text/5/137	200	
 constitutional-law	cl10	https://blogs.loc.gov/law/2020/10/100-year-anniversary-of-the-austrian-constitution/	200	
 constitutional-law	cl18	https://encyclopedia.ushmm.org/content/en/article/article-48	200	
@@ -1693,7 +1693,7 @@ econometrics	ec8	https://galton.org/bib/JournalItem.aspx_action=view_id=157	200	
 econometrics	ec9	https://dspace.gipe.ac.in/xmlui/handle/10973/24323	200	scan of Wright 1928 book
 seismology	se5	https://opac.geologie.ac.at/ais312/dokumente/Oldham_1906_Constitution.pdf	200	Oldham 1906 paper PDF
 seismology	se9	https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/reid.php	200	USGS page on Reid
-philosophy-of-language	pl4	https://www.gutenberg.org/cache/epub/5740/pg5740-images.html	blocked	Gutenberg Ogden translation
+philosophy-of-language	pl4	https://www.gutenberg.org/ebooks/5740	200	replaced 2026-12-27, old page gone
 philosophy-of-language	pl6	https://en.wikisource.org/wiki/On_Denoting	200	
 philosophy-of-language	pl21	https://iep.utm.edu/bhartrihari/	200	IEP entry
 classical-mechanics	km5	https://archive.org/details/dialoguesconcern00gali_0	200	Crew and de Salvio translation
@@ -1759,7 +1759,7 @@ complex-analysis	cx14	https://ocw.mit.edu/courses/18-112-functions-of-a-complex-
 geometry	gm5	https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/	200	MacTutor summary
 geometry	gm6	https://archive.org/details/worksofarchimede00arch	200	Heath 1897
 geometry	gm9	https://mathshistory.st-andrews.ac.uk/HistTopics/Non-Euclidean_geometry/	200	MacTutor explainer
-geometry	gm10	https://www.gutenberg.org/cache/epub/36856/pg36856-images.html	blocked	Gutenberg 504 at check; English translation of 1827 paper
+geometry	gm10	https://www.gutenberg.org/ebooks/36856	200	replaced 2026-12-27, old page gone
 geometry	gm12	https://arxiv.org/abs/0807.3161	200	Haskell translation
 geometry	gm13	https://mathshistory.st-andrews.ac.uk/Biographies/Desargues/	200	MacTutor biography
 geometry	gm15	https://mathshistory.st-andrews.ac.uk/Biographies/Poncelet/	200	biography summary
@@ -1811,7 +1811,7 @@ french-revolution	fe11	https://standardebooks.org/ebooks/edmund-burke/reflection
 french-revolution	fe12	https://www.gutenberg.org/cache/epub/3742/pg3742-images.html	blocked	504 from here
 french-revolution	fe14	https://sourcebooks.web.fordham.edu/mod/1794robespierre.asp	200	
 french-revolution	fe18	https://encyclopediavirginia.org/primary-documents/the-haitian-declaration-of-independence-january-1-1804/	200	
-french-revolution	fe20	https://oll.libertyfund.org/title/bonaparte-the-code-napoleon-or-the-french-civil-code	blocked	Spence translation
+french-revolution	fe20	https://www.napoleon-series.org/research/government/c_code.html	200	replaced 2026-12-27, old page gone
 world-war-i	wa6	https://alphahistory.com/worldwar1/austro-hungarian-ultimatum-1914/	blocked	
 world-war-i	wa7	https://alphahistory.com/worldwar1/nicky-and-willy-telegrams-1914/	blocked	
 world-war-i	wa18	https://avalon.law.yale.edu/20th_century/wilson14.asp	200	
@@ -1900,7 +1900,7 @@ international-humanitarian-law	ie5	https://avalon.law.yale.edu/20th_century/hagu
 immigration-law	if3	https://www.legislation.gov.au/C1901A00017/asmade/text	200	as-made text
 immigration-law	if5	https://www.law.cornell.edu/supremecourt/text/130/581	200	
 immigration-law	if6	https://www.law.cornell.edu/supremecourt/text/169/649	200	
-philosophy-of-law	du5	https://oll.libertyfund.org/page/cicero-s-treatise-on-the-laws	blocked	Barham translation
+philosophy-of-law	du5	https://topostext.org/work/752	200	replaced 2026-12-27, old page gone
 philosophy-of-law	du6	https://archive.org/details/provincejurispr02austgoog	200	check volume
 philosophy-of-law	du13	https://www.gutenberg.org/cache/epub/2373/pg2373-images.html	blocked	Gutenberg 504 at check
 philosophy-of-law	du14	https://archive.org/details/natureofjudicial0000card	200	may be borrow-only
@@ -1996,7 +1996,7 @@ special-education	ip5	https://wellcomecollection.org/works/yaqhvngx	200	1802 Eng
 special-education	ip6	https://archive.org/details/cu31924012161810	200	
 internal-medicine	ih3	https://archive.org/details/principlespract00osle	200	
 nuclear-medicine	nc2	https://www.nobelprize.org/prizes/chemistry/1943/hevesy/facts/	200	
-sexual-and-reproductive-health	gn8	https://sanger.hosting.nyu.edu/aboutms/organization_brownsville_clinic/	blocked	NYU Sanger Papers page
+sexual-and-reproductive-health	gn8	https://embryo.asu.edu/pages/first-american-birth-control-clinic-brownsville-clinic-1916	200	replaced 2026-12-27, old page gone
 occupational-health	oj8	https://www.nationalarchives.gov.uk/explore-the-collection/stories/1888-matchgirls-strike	200	
 health-policy	hj5	https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/grundprinzipien/geschichte.html	200	German ministry history page
 medical-education	gp1	https://archive.org/details/medicaleducation00flexiala	200	
@@ -2179,7 +2179,7 @@ nuclear-chemistry	yy1	https://www.gutenberg.org/cache/epub/60564/pg60564-images.
 nuclear-chemistry	yy5	https://doi.org/10.1080/14786440209462856	blocked	Taylor & Francis DOI
 nuclear-chemistry	yy6	https://www.nobelprize.org/prizes/chemistry/1921/soddy/lecture/	200	
 reinsurance	wu1	https://www.lloyds.com/about-lloyds/history	200	Lloyd's own history, not 1688 text
-civil-law	zw3	https://oll.libertyfund.org/title/bonaparte-the-code-napoleon-or-the-french-civil-code	blocked	1804 English translation
+civil-law	zw3	https://www.napoleon-series.org/research/government/c_code.html	200	replaced 2026-12-27, old page gone
 civil-law	zw5	https://droitromain.univ-grenoble-alpes.fr/Anglica/Gaius_Poste.html	200	Poste translation
 civil-law	zw6	https://droitromain.univ-grenoble-alpes.fr/Anglica/digest_Scott.htm	200	Scott translation
 civil-law	zw9	https://justice.gc.ca/eng/rp-pr/csj-sjc/ilp-pji/code/index.html	200	English translation
@@ -2213,7 +2213,7 @@ generative-art	wl18	https://imslp.org/wiki/Dice_Waltz_(Mozart%2C_Wolfgang_Amadeu
 physical-education	vn5	https://www.britannica.com/biography/Per-Henrik-Ling	blocked	
 rural-sociology	xf5	https://catalog.hathitrust.org/Record/100111176	blocked	HathiTrust page images
 medical-geography	yi5	https://wellcomecollection.org/works/vygbrfuc	200	Wellcome scan, 2 vols public domain
-propulsion-systems	tw8	https://www-mdp.eng.cam.ac.uk/web/library/enginfo/aerothermal_dvd_only/aero/fprops/cvanalysis/node50.html	blocked	Cambridge course page on Froude propeller theory
+propulsion-systems	tw8	https://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node86.html	200	replaced 2026-12-27, old page gone
 propulsion-systems	tw18	https://www.wright-brothers.org/Information_Desk/Just_the_Facts/Engines_&_Props/1903_Engine.htm	200	
 flight-mechanics	vw5	https://catalog.hathitrust.org/Record/001115085	blocked	English translation, HathiTrust
 flight-mechanics	vw6	https://patents.google.com/patent/US821393	200	
@@ -2249,7 +2249,7 @@ measure-theory	jse6	https://zenodo.org/records/2313710	blocked	title matched via
 measure-theory	jse9	https://eudml.org/doc/58921	blocked	title matched via search
 measure-theory	jse17	https://eudml.org/doc/158784	blocked	title matched via search
 algebraic-geometry	qci5	https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/	200	
-algebraic-geometry	qci6	https://www.gutenberg.org/cache/epub/26400/pg26400-images.html	blocked	gutenberg timeout; French text
+algebraic-geometry	qci6	https://www.gutenberg.org/ebooks/26400	200	replaced 2026-12-27, old page gone
 algebraic-geometry	qci8	https://www.maths.tcd.ie/pub/HistMath/People/Riemann/AbelFn	200	German original
 model-theory	kdu6	https://plato.stanford.edu/entries/paradox-skolem/	200	
 regression-analysis	qgo6	https://archive.org/details/theoryofmotionof00gaus	200	
@@ -2260,7 +2260,7 @@ survival-analysis	qnu5	https://www.semel.ucla.edu/sites/default/files/publicatio
 bridge-engineering	kqa3	https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/zhaozhou-bridge	200	
 bridge-engineering	kqa4	https://www.english-heritage.org.uk/visit/places/iron-bridge/history	blocked	
 bridge-engineering	kqa8	https://whc.unesco.org/en/list/1485	blocked	
-foundation-engineering	qqa12	https://cgs.ca/pdf/heritage/Rev5-CGA19-Transcona-EN.pdf	200	
+foundation-engineering	qqa12	https://web.archive.org/web/20250813141216/https://cgs.ca/pdf/heritage/Rev5-CGA19-Transcona-EN.pdf	200	replaced 2026-12-27, old page gone
 rock-mechanics	jke2	https://alberta.preserve.ucalgary.ca/sites/frank-slide-and-turtle-mountain/	200	
 railway-engineering	qxi3	https://collection.sciencemuseumgroup.org.uk/objects/co26704	blocked	Rocket object page
 railway-engineering	qxi12	https://www.siemens.com/global/en/company/about/history/stories/from-berlin-to-budapest-to-the-world.html	200	
@@ -2295,7 +2295,7 @@ neurosurgery	jmi6	https://zenodo.org/records/1431633	blocked	CC0 full PDF
 neurosurgery	jmi8	https://pmc.ncbi.nlm.nih.gov/articles/PMC5610728	200	
 neurosurgery	jmi12	https://pmc.ncbi.nlm.nih.gov/articles/PMC9835920	200	
 orthopaedic-surgery	qma5	https://wellcomecollection.org/works/yxwetpm4	200	Wellcome digitised 1741 ed.
-orthopaedic-surgery	qma6	https://blog.nationalarchives.gov.uk/thomas-splint	blocked	
+orthopaedic-surgery	qma6	https://theworldwar.org/learn/educator-resource/thomas-splint-revolution-treatment	200	replaced 2026-12-27, old page gone
 orthopaedic-surgery	qma7	https://pmc.ncbi.nlm.nih.gov/articles/PMC5420179	200	
 plastic-surgery	qpi5	https://dlc.library.columbia.edu/catalog/ldpd:113754	200	Columbia digitised 1597 ed.
 plastic-surgery	qpi6	https://zenodo.org/records/2226640	blocked	Ehrenfried 1909 history
@@ -2472,7 +2472,7 @@ alternative-investments	kyu14	https://www.nber.org/papers/w24112	200	NBER
 alternative-investments	kyu16	https://www.nber.org/papers/w18706	200	NBER
 alternative-investments	kyu19	https://www.nber.org/papers/w24877	200	NBER
 alternative-investments	kyu20	https://www.nber.org/papers/w17874	200	NBER
-alternative-investments	kyu22	https://ifswf.org/sites/default/files/santiagoprinciples_0_0.pdf	200	official PDF
+alternative-investments	kyu22	https://www.ifswf.org/santiago-principles-landing/santiago-principles	200	replaced 2026-12-27, old page gone
 american-literature	ox23	https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/	200	
 anaesthesiology	ax8	https://doi.org/10.1097/00000542-194207000-00006	200	DOI
 anaesthesiology	ax10	https://resources.wfsahq.org/anaesthesia-tutorial-of-the-week/	200	WFSA
@@ -3653,7 +3653,7 @@ environmental-impact-assessment	rs11	https://bac-lac.wayback.archive-it.org/web/
 environmental-impact-assessment	rs13	https://iaia.org/best-practice-sia-principles	200	IAIA page
 environmental-impact-assessment	rs14	https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards	200	IFC page
 environmental-impact-assessment	rs15	https://equator-principles.com/wp-content/uploads/2019/11/The-Equator-Principles-November-2019.pdf	200	EP4 current edition
-environmental-impact-assessment	rs18	https://www.iaia.org/pdf/EIA/EAE/EAE_10E.PDF	200	IAIA PDF
+environmental-impact-assessment	rs18	https://web.archive.org/web/20250527015502/https://www.iaia.org/pdf/EIA/EAE/EAE_10E.PDF	200	replaced 2026-12-27, old page gone
 environmental-impact-assessment	rs20	https://www.cecc.gov/resources/legal-provisions/peoples-republic-of-china-environmental-impact-assessment-law-2003	200	English translation
 environmental-impact-assessment	rs21	https://supremecourt.uk/cases/uksc-2022-0064	200	UK Supreme Court case page
 environmental-impact-assessment	rs22	https://www.forest-trends.org/wp-content/uploads/bbop/bbop_standard_on_biodiversity_offsets_1_feb_2013-pdf.pdf	200	official PDF
@@ -4186,7 +4186,7 @@ human-computer-interaction	hc15	https://billbuxton.com/multitouchOverview.html	2
 human-computer-interaction	hc20	https://webaim.org/projects/screenreadersurvey/	200	WebAIM survey
 human-geography	he14	https://openknowledge.worldbank.org/entities/publication/58557d74-baf0-5f97-a255-00482909810a	200	World Bank, CC BY
 human-geography	he16	https://www.nber.org/papers/w6849	200	NBER working paper
-human-resources	hr6	https://rework.withgoogle.com/en/guides/hiring-use-structured-interviewing	200	Google re:Work guide
+human-resources	hr6	https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices	200	replaced 2026-12-27, old page gone
 human-resources	hr7	https://www.nber.org/papers/w9873	200	NBER working paper version
 human-resources	hr12	https://www.ilo.org/sites/default/files/2025-01/GWR-2024-25.pdf	200	latest edition 2024-25, official PDF
 human-resources	hr19	https://www.ilo.org/resource/ilc/108/violence-and-harassment-convention-2019-no-190	200	official ILO text
@@ -4313,14 +4313,14 @@ intellectual-property-law	ia18	https://www.supremecourt.gov/opinions/20pdf/18-95
 intellectual-property-law	ia19	https://www.wipo.int/wipolex/en/text/301016	200	WIPO official text
 intellectual-property-law	ia23	https://caselaw.nationalarchives.gov.uk/uksc/2023/49	200	UK National Archives
 intelligence-studies	ib4	https://www.cia.gov/resources/csi/studies-in-intelligence/	200	CIA journal page
-intelligence-studies	ib9	https://www.cia.gov/resources/csi/static/Pyschology-of-Intelligence-Analysis.pdf	200	official CIA PDF
+intelligence-studies	ib9	https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf	200	replaced 2026-12-27, old page gone
 intelligence-studies	ib10	https://www.cia.gov/resources/csi/studies-in-intelligence/archives/vol-8-no-4/words-of-estimative-probability	200	CIA Studies in Intelligence
 intelligence-studies	ib13	https://www.govinfo.gov/features/911-commission-report	200	official GPO edition
 intelligence-studies	ib18	https://assets.publishing.service.gov.uk/media/5a7f9b66ed915d74e622b7ca/IPR-Report-Web-Accessible1.pdf	200	gov.uk PDF
 intelligence-studies	ib19	https://www.justiceinitiative.org/publications/global-principles-national-security-and-freedom-information-tshwane-principles	200	OSJI page with full PDF
 intercultural-communication	nf11	https://webarchive.unesco.org/web/20151215174123/http://unesdoc.unesco.org/images/0021/002197/219768e.pdf	200	UNESCO web archive PDF
 intercultural-communication	nf16	https://theculturalatlas.org/	200	culturalatlas.sbs.com.au redirects here
-intercultural-communication	nf19	https://www.uis.unesco.org/sites/default/files/documents/unesco-world-report-inveseting-in-cultural-diversity-and-intercultural-dialogue-2009-en.pdf	200	UNESCO UIS PDF, full report
+intercultural-communication	nf19	https://web.archive.org/web/20250906064438/https://uis.unesco.org/sites/default/files/documents/unesco-world-report-inveseting-in-cultural-diversity-and-intercultural-dialogue-2009-en.pdf	200	replaced 2026-12-27, old page gone
 interfaith-studies	xi5	https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html	200	Vatican text
 interfaith-studies	xi9	https://www.acommonword.com/the-acw-document/	200	official site
 interfaith-studies	xi11	https://www.ammanmessage.com/media/english.pdf	200	official site PDF
@@ -4444,7 +4444,7 @@ islamic-finance	jv4	https://www.lseg.com/en/data-analytics/islamic-finance/islam
 islamic-finance	jv14	https://www.ifsb.org/wp-content/uploads/2023/10/Islamic-Financial-Services-Industry-Stability-Report-2013_En.pdf	200	official IFSB PDF
 islamic-finance	jv16	https://openknowledge.worldbank.org/entities/publication/9afeddfc-6b8e-52b6-9965-1a2a91aa903d	200	World Bank working paper version
 islamic-finance	jv21	https://openknowledge.worldbank.org/entities/publication/8d79920e-460f-5e91-a956-2576c134fd01	200	World Bank WPS 5920
-it-governance	vs11	https://www.oag-bvg.gc.ca/internet/English/parl_oag_201805_01_e_43033.html	200	OAG official
+it-governance	vs11	https://publications.gc.ca/site/eng/9.855364/publication.html	200	replaced 2026-12-27, old page gone
 it-governance	vs12	https://www.judiciary.uk/judgments/bates-others-v-post-office/	200	judiciary.uk official
 it-governance	vs15	https://www.bis.org/bcbs/publ/d516.htm	200	BIS official
 it-governance	vs16	https://www.cisa.gov/resources-tools/resources/CSRB-Review-Summer-2023-MEO-Intrusion	200	CISA report page
@@ -4508,7 +4508,7 @@ law	la7	https://www.un.org/en/about-us/universal-declaration-of-human-rights	200
 law	la10	https://www.constituteproject.org/	200	Constitute site
 law	la16	https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf	200	official ICC PDF
 law	la23	https://lessig.org/product/codev2	200	author's page with free PDF
-leadership	ld3	https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness	200	re:Work guide
+leadership	ld3	https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness	200	replaced 2026-12-27, old page gone
 leadership	ld8	https://globeproject.com/	200	GLOBE project site
 learning-sciences	ql15	https://jigsaw.org/	200	Aronson's site
 learning-sciences	ql16	https://www.gerrystahl.net/cscl/CSCL_English.pdf	200	author's free PDF
@@ -4540,7 +4540,7 @@ lexicography	nz22	https://elex.link/elex2017/wp-content/uploads/2017/09/paper41.
 lexicography	nz23	https://en.wiktionary.org/	200	
 library-science	lf2	https://repository.ifla.org/items/0cd26664-4908-464c-8ade-f355c555730e	200	official IFLA repository
 library-science	lf11	https://repository.ifla.org/items/337c56f7-e78c-4812-835a-07c48fa86717	200	official IFLA repository
-library-science	lf13	https://crl.acrl.org/index.php/crl/rt/printerFriendly/16421/0	200	CRL 2015 reprint
+library-science	lf13	https://crl.acrl.org/index.php/crl/article/view/16421	200	replaced 2026-12-27, old page gone
 library-science	lf15	https://informationr.net/tdw/publ/papers/1981infoneeds.html	200	author's site
 library-science	lf16	https://www.ala.org/acrl/standards/ilframework	200	
 library-science	lf23	https://repository.ifla.org/handle/20.500.14598/1850	200	long version
@@ -4625,7 +4625,7 @@ marine-conservation	fv13	https://www.nature.com/articles/s41598-018-22939-w	200	
 marine-conservation	fv16	https://pmc.ncbi.nlm.nih.gov/articles/PMC3986184	200	PMC open access
 marine-conservation	fv18	https://faolex.fao.org/docs/pdf/ins193291Eng.pdf	200	FAO agreement text PDF
 marine-engineering	gx8	https://ittc.info/downloads/quality-systems-manual/recommended-procedures-and-guidelines/	200	official register
-marine-engineering	gx10	https://man-es.com/docs/default-source/document-sync-archive/basic-principles-of-ship-propulsion-eng.pdf	200	official PDF
+marine-engineering	gx10	https://web.archive.org/web/2024/https://man-es.com/docs/default-source/document-sync-archive/basic-principles-of-ship-propulsion-eng.pdf	200	replaced 2026-12-27, old page gone
 marine-engineering	gx14	https://www.imo.org/en/ourwork/partnershipsprojects/pages/globallast-programme.aspx	200	IMO programme page
 marine-engineering	gx15	https://www.dnv.com/services/alternative-fuels-insight-afi/	200	DNV platform page
 marine-engineering	gx17	https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf	200	official GOV.UK PDF
@@ -5013,7 +5013,7 @@ object-oriented-programming	qku10	https://www.cs.columbia.edu/~wing/publications
 object-oriented-programming	qku12	https://c2.com/doc/oopsla89/paper.html	200	authors' site
 object-oriented-programming	qku22	https://homepages.inf.ed.ac.uk/wadler/papers/expression/expression.txt	200	author's page
 observational-astronomy	oi4	https://arxiv.org/pdf/1609.01041	200	author arXiv preprint of open-access paper
-observational-astronomy	oi14	https://www.cv.nrao.edu/~sransom/web/Chx1.html	200	free online edition (start at preface)
+observational-astronomy	oi14	https://web.archive.org/web/20260112180122/https://www.cv.nrao.edu/~sransom/web/Chx1.html	200	replaced 2026-12-27, old page gone
 observational-astronomy	oi15	https://www.nobelprize.org/prizes/physics/1974/summary/	200	Nobel Prize official page
 observational-astronomy	oi17	https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19910003124.pdf	200	NASA NTRS PDF
 observational-astronomy	oi19	https://arxiv.org/abs/astro-ph/0006396	200	arXiv
@@ -5247,7 +5247,7 @@ philosophy-of-religion	pe2	https://plato.stanford.edu/entries/philosophy-religio
 philosophy-of-religion	pe4	https://www.gutenberg.org/cache/epub/1642/pg1642-images.html	200	Jowett translation
 philosophy-of-science	ps4	https://calteches.library.caltech.edu/51/2/CargoCult.htm	200	Caltech Engineering and Science
 philosophy-of-science	ps7	https://plato.stanford.edu/entries/confirmation/	200	SEP Confirmation
-philosophy-of-science	ps13	https://plato.stanford.edu/entries/scientific-explanation/	200	SEP; Woodward entry
+philosophy-of-science	ps13	https://plato.stanford.edu/archives/fall2025/entries/scientific-explanation/	200	replaced 2026-12-27, old page gone
 philosophy-of-science	ps21	https://doi.org/10.1371/journal.pmed.0020124	200	PLOS Medicine open access
 philosophy-of-technology	ki1	https://plato.stanford.edu/entries/technology/	200	SEP
 photochemistry	ft3	https://www.nobelprize.org/prizes/medicine/1967/wald/lecture/	200	Nobel Prize site
@@ -5579,7 +5579,7 @@ safety-engineering	gy12	https://engc.org.uk/media/ye2lwps1/guidance-on-risk.pdf	
 safety-engineering	gy15	https://books.hse.gov.uk/gempdf/hsg48.pdf	200	official free PDF
 safety-engineering	gy22	https://www-pub.iaea.org/MTCD/Publications/PDF/Pub882_web.pdf	200	official IAEA PDF
 safety-engineering	gy23	https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_protect/%40protrav/%40safework/documents/publication/wcms_903140.pdf	200	ILO PDF linked from official publication page
-satellite-engineering	hq19	https://global.jaxa.jp/projects/sat/astro_h/files/topics_20160524.pdf	200	JAXA official PDF, 24 May 2016
+satellite-engineering	hq19	https://web.archive.org/web/20250921220534/https://global.jaxa.jp/projects/sat/astro_h/files/topics_20160524.pdf	200	replaced 2026-12-27, old page gone
 satellite-engineering	hq20	https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf	200	NASA LLIS PDF
 satellite-engineering	hq21	https://www.nasa.gov/smallsat-institute/sst-soa	200	NASA report page, latest edition
 satellite-engineering	hq23	https://arxiv.org/abs/2003.01992	200	arXiv
@@ -5625,7 +5625,7 @@ securities-law	kb11	https://www.govinfo.gov/app/details/USREPORTS-521/USREPORTS-
 securities-law	kb12	https://www.law.cornell.edu/supremecourt/text/485/224	200	Cornell LII
 securities-law	kb15	https://subsites.chinadaily.com.cn/npc/2019-12/28/c_674672.htm	200	NPC English translation
 securities-law	kb21	https://www.govinfo.gov/content/pkg/PLAW-111publ203/html/PLAW-111publ203.htm	200	govinfo enacted text
-securities-law	kb22	https://www.nysd.uscourts.gov/sites/default/files/2023-07/SEC%20vs%20Ripple%207-13-23.pdf	200	court PDF of 13 July 2023 order
+securities-law	kb22	https://storage.courtlistener.com/recap/gov.uscourts.nysd.551082/gov.uscourts.nysd.551082.874.0_6.pdf	200	replaced 2026-12-27, old page gone
 security-studies	sv12	https://documents.un.org/doc/undoc/gen/n00/720/18/pdf/n0072018.pdf	200	official UN PDF
 security-studies	sv14	https://documents.un.org/doc/undoc/gen/n17/209/73/pdf/n1720973.pdf	200	official UN PDF A/CONF.229/2017/8
 security-studies	sv22	https://www.sipri.org/publications/2022/policy-reports/environment-peace-security-new-era-risk	200	SIPRI publication page with report

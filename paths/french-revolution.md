@@ -665,7 +665,7 @@ Essays placing the French Revolution in a wave of revolutions from the Americas 
 ## The Civil Code (Napoleonic Code)
 - id: fe20 · type: read · creator: French Consulate under Napoleon Bonaparte · year: 1804 · length: about 3 hours
 - access: free | free online
-- link: https://oll.libertyfund.org/title/bonaparte-the-code-napoleon-or-the-french-civil-code
+- link: https://www.napoleon-series.org/research/government/c_code.html
 
 ### Introduction
 The law code that ended feudal privilege and set equality before the law, but strengthened fathers' and husbands' power over women.

@@ -630,7 +630,7 @@ An article arguing that communication theory reflects Western assumptions, and t
 ## Investing in Cultural Diversity and Intercultural Dialogue
 - id: nf19 · type: read · creator: UNESCO World Report · year: 2009 · length: about 8 hours
 - access: free | free online
-- link: https://www.uis.unesco.org/sites/default/files/documents/unesco-world-report-inveseting-in-cultural-diversity-and-intercultural-dialogue-2009-en.pdf
+- link: https://web.archive.org/web/20250906064438/https://uis.unesco.org/sites/default/files/documents/unesco-world-report-inveseting-in-cultural-diversity-and-intercultural-dialogue-2009-en.pdf
 
 ### Introduction
 A global report arguing that cultural diversity is a resource for development and peace, and that dialogue depends on fair conditions.

@@ -661,7 +661,7 @@ Using Global Burden of Disease data, the study found skin conditions are the fou
 ## Slip, Slop, Slap
 - id: dc20 · type: watch · creator: Cancer Council Victoria (SunSmart) · year: 1981 · length: about 1 hour
 - access: free | free online
-- link: https://www.nfsa.gov.au/collection/curated/slip-slop-slap-tv-advertisement
+- link: https://www.sunsmart.com.au/about-sunsmart/media-and-communications/sunsmart-campaigns/1980s
 
 ### Introduction
 A famous campaign telling people to slip on a shirt, slop on sunscreen and slap on a hat, part of efforts that cut skin cancer in young Australians.

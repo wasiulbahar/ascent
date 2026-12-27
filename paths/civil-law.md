@@ -121,7 +121,7 @@ A free online collection of Roman legal sources, from early statutes to Justinia
 ## The French Civil Code (Code civil)
 - id: zw3 · type: read · creator: French Republic, on Légifrance, with free English translations · year: 1804 · length: about 6 hours to explore
 - access: free | free online
-- link: https://oll.libertyfund.org/title/bonaparte-the-code-napoleon-or-the-french-civil-code
+- link: https://www.napoleon-series.org/research/government/c_code.html
 
 ### Introduction
 Napoleon's code of private law, clear and short, which became the model for codes across Europe, Latin America and the Middle East.

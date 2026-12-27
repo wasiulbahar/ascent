@@ -244,7 +244,7 @@ A free textbook covering the real numbers, sequences, continuity, derivatives, i
 ## Continuity and Irrational Numbers
 - id: ra7 · type: read · creator: Richard Dedekind · year: 1872 · length: about 3 hours
 - access: free | free online
-- link: https://www.gutenberg.org/cache/epub/21016/pg21016-images.html
+- link: https://www.gutenberg.org/ebooks/21016
 
 ### Introduction
 Dedekind defined each real number as a “cut” splitting the rational numbers in two, giving the real line no gaps.

@@ -607,7 +607,7 @@ Explains how to assess the environmental effects of plans, programmes and polici
 ## Environmental Assessment in a Changing World: Evaluating Practice to Improve Performance
 - id: rs18 · type: read · creator: Barry Sadler, for the Canadian Environmental Assessment Agency and IAIA · year: 1996 · length: about 8 hours
 - access: free | free online
-- link: https://www.iaia.org/pdf/EIA/EAE/EAE_10E.PDF
+- link: https://web.archive.org/web/20250527015502/https://www.iaia.org/pdf/EIA/EAE/EAE_10E.PDF
 
 ### Introduction
 The final report of a global study finding that EIA often came too late to change decisions and recommending reforms.
